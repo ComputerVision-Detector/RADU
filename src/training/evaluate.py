@@ -65,7 +65,7 @@ def elements(items, check):
     return kept
 
 
-def score_record(text, gold, width, height):
+def score_record(text, gold, width, height, *, directed_only=False):
     """Return true-positive/predicted/gold counts per task, plus whether output parsed."""
     try:
         pred = json.loads(text)
@@ -94,9 +94,16 @@ def score_record(text, gold, width, height):
     # Numbering nodes and arrows separately reuses ids; a relation then means the node.
     mapping = {**arrow_map, **node_map}
     # An open end (FA's initial-state arrow) is not a pair, so neither side scores it.
-    gold_pairs = Counter((r["source"], r["target"]) for r in gold.get("relations", []) if r["source"] is not None and r["target"] is not None)
+    gold_pairs = Counter((r["source"], r["target"]) for r in gold.get("relations", [])
+                         if r["source"] is not None and r["target"] is not None
+                         and (not directed_only or r.get("directed") is True))
     relations = [r for r in pred.get("relations", []) if isinstance(r, dict) and r.get("source") is not None and r.get("target") is not None] if isinstance(pred.get("relations"), list) else []
-    pred_pairs = Counter((mapping.get(element_id(r.get("source"))), mapping.get(element_id(r.get("target")))) for r in relations)
+    pred_pairs = Counter((mapping.get(element_id(r.get("source"))), mapping.get(element_id(r.get("target"))))
+                         for r in relations if not directed_only or r.get("directed") is True)
+    # Undirected predictions cannot recover a directed edge. Keep them in the
+    # predicted count so setting directed=false cannot evade an error.
+    if directed_only:
+        pred_pairs[(None, None)] += sum(r.get("directed") is not True for r in relations)
     correct = sum(min(count, gold_pairs[pair]) for pair, count in pred_pairs.items() if None not in pair)
     return {"parsed": parsed,
             "nodes": (len(node_map), len(nodes), len(gold.get("nodes", []))),
@@ -156,6 +163,35 @@ def structure_bucket(row_id, manifests):
     return None
 
 
+def load_predictor(config, adapter, max_new_tokens):
+    """Load one adapter once and produce raw predictions with generation diagnostics."""
+    import torch
+    from PIL import Image
+
+    processor, model = load_base_model(config)
+    if not config.get("load_in_4bit", False):
+        model.to("cuda")
+    if adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, adapter)
+    model.eval()
+    device = next(model.parameters()).device
+
+    def predict(row):
+        with Image.open(row["image"]) as source:
+            image = source.convert("RGB")
+        messages = [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": row["prompt"]}]}]
+        prompt = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+        inputs = processor(text=[prompt], images=[image], return_tensors="pt").to(device)
+        with torch.inference_mode(), torch.autocast("cuda", dtype=torch.bfloat16):
+            generated = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
+        tokens = generated[0][inputs["input_ids"].shape[1]:]
+        text = processor.tokenizer.decode(tokens, skip_special_tokens=True)
+        return text, image.width, image.height, len(tokens)
+
+    return predict
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", required=True)
@@ -168,8 +204,6 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--split-manifest", action="append", default=[])
     args = parser.parse_args()
-    import torch
-    from PIL import Image
 
     output = Path(args.output)
     require(not output.exists(), "output exists; use a new directory")
@@ -181,28 +215,12 @@ def main():
     for path in args.split_manifest:
         manifest = json.loads(Path(path).read_text(encoding="utf-8"))
         manifests[manifest["dataset"]] = manifest["samples"]
-    processor, model = load_base_model(config)
-    if not config.get("load_in_4bit", False):
-        model.to("cuda")
-    if args.adapter:
-        from peft import PeftModel
-        model = PeftModel.from_pretrained(model, args.adapter)
-    model.eval()
-    device = next(model.parameters()).device
+    predict = load_predictor(config, args.adapter, args.max_new_tokens)
     output.mkdir(parents=True)
     groups, scores = defaultdict(list), []
     with (output / "predictions.jsonl").open("w", encoding="utf-8") as handle:
         for index, row in enumerate(rows, 1):
-            with Image.open(row["image"]) as image:
-                image = image.convert("RGB")
-            messages = [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": row["prompt"]}]}]
-            prompt = processor.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
-            inputs = processor(text=[prompt], images=[image], return_tensors="pt").to(device)
-            with torch.inference_mode(), torch.autocast("cuda", dtype=torch.bfloat16):
-                generated = model.generate(**inputs, max_new_tokens=args.max_new_tokens, do_sample=False)
-            text = processor.tokenizer.decode(generated[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
-            with Image.open(row["image"]) as image:
-                width, height = image.size
+            text, width, height, _ = predict(row)
             score = score_record(text, json.loads(row["completion"]), width, height)
             scores.append(score)
             groups[row["dataset"]].append(score)

@@ -15,6 +15,10 @@ def score(pred):
 
 
 class ScoreTests(unittest.TestCase):
+    def test_direction_is_required_for_team_structure(self):
+        wrong = {**GOLD, "relations": [{**GOLD["relations"][0], "directed": False}]}
+        self.assertEqual(score_record(json.dumps(wrong), GOLD, 1000, 1000, directed_only=True)["relations"], (0, 1, 1))
+
     def test_perfect_prediction_with_different_ids(self):
         pred = {"nodes": [{"id": "x", "bbox": [0, 0, 100, 100], "kind": "process"}, {"id": "y", "bbox": [0, 200, 100, 300], "kind": "data"}],
                 "arrows": [{"id": "z", "bbox": [40, 100, 60, 200], "start": [50, 100], "end": [50, 200]}],

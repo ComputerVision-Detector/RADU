@@ -178,7 +178,21 @@ def load_prepared(path):
     return rows
 
 
-def run(config_path, preflight_only=False, max_steps=None, resume=None, output_dir=None):
+def adapter_digest(model):
+    import hashlib
+    import torch
+
+    digest = hashlib.sha256()
+    for name, parameter in sorted(model.named_parameters()):
+        if parameter.requires_grad:
+            value = parameter.detach().cpu().contiguous()
+            require(bool(torch.isfinite(value).all()), f"nonfinite adapter parameter: {name}")
+            digest.update(name.encode("utf8"))
+            digest.update(value.view(torch.uint8).numpy().tobytes())
+    return digest.hexdigest()
+
+
+def run(config_path, preflight_only=False, max_steps=None, resume=None, output_dir=None, interrupt_after_step=None):
     import platform
     import subprocess
     import sys
@@ -186,7 +200,7 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
     import transformers
     import peft
     from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
-    from transformers import Trainer, TrainingArguments, set_seed
+    from transformers import Trainer, TrainerCallback, TrainingArguments, set_seed
 
     config = json.loads(Path(config_path).read_text(encoding="utf-8"))
     require(torch.cuda.is_available(), "CUDA GPU required; prepare/import/tests can run on CPU")
@@ -210,7 +224,20 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
     else:
         train = load_prepared(train_path)
         validation = load_prepared(val_path)
+    order = None
+    if config.get("epoch_order"):
+        from .retrain import EpochOrder, read
+        order_path = Path(config["epoch_order"])
+        require(sha256(order_path) == manifest["order_sha256"], "frozen epoch order changed")
+        order = EpochOrder(read(order_path))
+        require(len(order.epochs) == config["epochs"] and len(order) == config["samples_per_epoch"],
+                "schedule and config disagree")
+        require(all(type(i) is int and 0 <= i < len(train) for epoch in order.epochs for i in epoch),
+                "frozen row index is invalid")
+        require(max_steps is None, "a frozen schedule cannot be shortened with --max-steps")
     total_steps, warmup_steps = training_schedule(len(train), config, max_steps)
+    if interrupt_after_step is not None:
+        require(order is not None and 0 < interrupt_after_step < total_steps, "invalid rehearsal interruption")
     print(json.dumps({"plan": {"train_pool": len(train), "validation_pool": len(validation), "optimizer_steps": total_steps, "warmup_steps": warmup_steps, "learning_rate": config["learning_rate"]}}), flush=True)
     require(all(row["split"] == "train" for row in train) and all(row["split"] == "validation" for row in validation), "wrong split passed to training")
     require(not ({row["image_sha256"] for row in train} & {row["image_sha256"] for row in validation}), "image leakage")
@@ -236,8 +263,17 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
     model.config.use_cache = False
     model.config.get_text_config().use_cache = False
     targets = language_lora_targets(dict(model.named_modules()))
-    model = get_peft_model(model, LoraConfig(r=config["lora_r"], lora_alpha=config["lora_alpha"],
-                lora_dropout=config["lora_dropout"], target_modules=targets, bias="none", task_type="CAUSAL_LM"))
+    initial_sha = None
+    if config.get("initial_adapter"):
+        adapter_path = Path(config["initial_adapter"])
+        initial_sha = sha256(adapter_path / "adapter_model.safetensors")
+        require(initial_sha == config["initial_adapter_sha256"] and
+                sha256(adapter_path / "adapter_config.json") == config["initial_adapter_config_sha256"],
+                "public adapter changed after selection")
+        model = peft.PeftModel.from_pretrained(model, adapter_path, is_trainable=True)
+    else:
+        model = get_peft_model(model, LoraConfig(r=config["lora_r"], lora_alpha=config["lora_alpha"],
+                    lora_dropout=config["lora_dropout"], target_modules=targets, bias="none", task_type="CAUSAL_LM"))
     trainable = [name for name, p in model.named_parameters() if p.requires_grad]
     require(trainable and all("lora_" in name and "language_model" in name and "visual" not in name for name in trainable), "unexpected trainable parameters")
     model.print_trainable_parameters()
@@ -255,8 +291,21 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
                 "peft":peft.__version__, "train_sha256":sha256(train_path), "validation_sha256":sha256(val_path),
                 "manifest_sha256":sha256(manifest_path), "partial":manifest["partial"], "lora_targets":targets,
                 "trainable_parameters":trainable, "gpu":torch.cuda.get_device_name(0)}
-    (output / "run_metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
-    (output / "environment.txt").write_text(subprocess.check_output([sys.executable, "-m", "pip", "freeze"], text=True), encoding="utf-8")
+    metadata["initial_adapter_sha256"] = initial_sha
+    initial_digest = adapter_digest(model) if order is not None else None
+    if order is not None:
+        metadata.update(order_sha256=manifest["order_sha256"], total_steps=total_steps,
+                        training_code_sha256=sha256(__file__), initial_tensor_sha256=initial_digest)
+    metadata_path = output / "run_metadata.json"
+    if resume and order is not None:
+        checkpoint = Path(resume).resolve()
+        require(checkpoint.parent == output.resolve(), "resume must use a checkpoint from this run")
+        require(json.loads(metadata_path.read_text()) == metadata, "resume configuration or inputs changed")
+        for filename in ("trainer_state.json", "scheduler.pt", "optimizer.pt", "rng_state.pth", "adapter_model.safetensors"):
+            require((checkpoint / filename).is_file(), f"incomplete checkpoint: {filename}")
+    else:
+        metadata_path.write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+        (output / "environment.txt").write_text(subprocess.check_output([sys.executable, "-m", "pip", "freeze"], text=True), encoding="utf-8")
     args = TrainingArguments(output_dir=str(output), num_train_epochs=config["epochs"], learning_rate=config["learning_rate"],
                 per_device_train_batch_size=config["batch_size"], per_device_eval_batch_size=1,
                 gradient_accumulation_steps=config["gradient_accumulation_steps"], bf16=True,
@@ -269,7 +318,12 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
                 dataloader_persistent_workers=config.get("dataloader_num_workers", 0) > 0,
                 max_steps=max_steps if max_steps is not None else -1)
     trainer_class = Trainer
-    if config.get("balance_sources", False):
+    if order is not None:
+        class FixedOrderTrainer(Trainer):
+            def _get_train_sampler(self, train_dataset=None):
+                return order
+        trainer_class = FixedOrderTrainer
+    elif config.get("balance_sources", False):
         class SourceBalancedTrainer(Trainer):
             def _get_train_sampler(self, train_dataset=None):
                 if config.get("sample_without_repeats"):
@@ -285,7 +339,22 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
         eval_rows = evaluation_subset(validation, config.get("max_eval_samples"), config["seed"])
     trainer = trainer_class(model=model, args=args, train_dataset=train, eval_dataset=eval_rows,
                             data_collator=collator, processing_class=processor)
+    if interrupt_after_step is not None:
+        class InterruptRehearsal(TrainerCallback):
+            def on_step_end(self, args, state, control, **kwargs):
+                if state.global_step == interrupt_after_step:
+                    control.should_save = True
+                    control.should_training_stop = True
+                return control
+        trainer.add_callback(InterruptRehearsal())
     trainer.train(resume_from_checkpoint=resume)
+    if interrupt_after_step is not None and trainer.state.global_step == interrupt_after_step:
+        print(json.dumps({"paused_checkpoint": str(output / f"checkpoint-{interrupt_after_step}")}), flush=True)
+        return
+    if order is not None:
+        require(trainer.state.global_step == total_steps and math.isclose(trainer.state.epoch, config["epochs"]),
+                "trainer ended before the scheduled final epoch")
+        require(adapter_digest(model) != initial_digest, "adapter parameters did not change")
     # lora_B starts at exactly zero; all-zero after training means nothing was learned.
     require(any(float(p.abs().sum()) > 0 for name, p in model.named_parameters() if "lora_B" in name), "LoRA weights unchanged after training: no update reached the adapter")
     # Periodic evaluation can stop short of the last step; always score the saved weights.
@@ -293,6 +362,11 @@ def run(config_path, preflight_only=False, max_steps=None, resume=None, output_d
     print(json.dumps({"peak_allocated_mib":torch.cuda.max_memory_allocated() // 2**20, "peak_reserved_mib":torch.cuda.max_memory_reserved() // 2**20}))
     trainer.save_model(str(output / "final"))
     processor.save_pretrained(output / "final")
+    if order is not None:
+        receipt = {"epoch": trainer.state.epoch, "global_step": trainer.state.global_step,
+                   "presentations": sum(map(len, order.epochs)), "order_sha256": manifest["order_sha256"],
+                   "final_adapter_sha256": sha256(output / "final" / "adapter_model.safetensors")}
+        (output / "completion.json").write_text(json.dumps(receipt, indent=2) + "\n")
 
 
 def main():
@@ -300,6 +374,7 @@ def main():
     parser.add_argument("--config", default="configs/qwen3_vl_4b_lora.json")
     parser.add_argument("--preflight-only", action="store_true")
     parser.add_argument("--max-steps", type=int)
+    parser.add_argument("--interrupt-after-step", type=int, help="Checkpoint and stop a separate resume rehearsal")
     parser.add_argument("--resume")
     parser.add_argument("--output-dir", help="Override the config output_dir, for example to keep a smoke test apart")
     args = parser.parse_args()
@@ -307,7 +382,7 @@ def main():
         require(args.max_steps > 0, "max-steps must be positive")
     # Long and short answers alternate; without this, fragmentation caused OOM at 6,016 tokens with 3.4 GiB idle.
     os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
-    run(args.config, args.preflight_only, args.max_steps, args.resume, args.output_dir)
+    run(args.config, args.preflight_only, args.max_steps, args.resume, args.output_dir, args.interrupt_after_step)
 
 
 if __name__ == "__main__":
