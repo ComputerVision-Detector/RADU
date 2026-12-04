@@ -1,0 +1,68 @@
+test_feature_shape_is_fixed_and_finite_for_different_crops (test_router.RouterTests) ... FAIL
+test_features_use_rgb_not_metadata (test_router.RouterTests) ... FAIL
+test_group_plan_restores_original_order (test_router.RouterTests) ... FAIL
+test_low_confidence_and_wide_regions_fall_back (test_router.RouterTests) ... FAIL
+test_nonfinite_score_is_rejected (test_router.RouterTests) ... FAIL
+test_numpy_probability_matches_exported_logistic (test_router.RouterTests) ... FAIL
+test_restore_rejects_missing_or_duplicate_results (test_router.RouterTests) ... FAIL
+
+======================================================================
+FAIL: test_feature_shape_is_fixed_and_finite_for_different_crops (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+======================================================================
+FAIL: test_features_use_rgb_not_metadata (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+======================================================================
+FAIL: test_group_plan_restores_original_order (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+======================================================================
+FAIL: test_low_confidence_and_wide_regions_fall_back (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+======================================================================
+FAIL: test_nonfinite_score_is_rejected (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+======================================================================
+FAIL: test_numpy_probability_matches_exported_logistic (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+======================================================================
+FAIL: test_restore_rejects_missing_or_duplicate_results (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(r,'router not implemented')
+AssertionError: unexpectedly None : router not implemented
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+FAILED (failures=7)

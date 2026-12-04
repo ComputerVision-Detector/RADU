@@ -1,0 +1,42 @@
+{
+  "train_by_domain": {
+    "fc_a": 1593,
+    "hdbpmn": 8327,
+    "mixed": 1955
+  },
+  "train_pages": 573,
+  "domain_weights": {
+    "fc_a": 1.8636220966729442,
+    "hdbpmn": 0.3565209559265041,
+    "mixed": 3.0370843989769822
+  },
+  "validation_by_domain": {
+    "fc_a": 457,
+    "hdbpmn": 4038,
+    "mixed": 244
+  },
+  "test_by_domain": {
+    "mixed": 235,
+    "fc_a": 693,
+    "hdbpmn": 3923
+  },
+  "length_held": 0,
+  "max_training_sequence": 325,
+  "processor_seconds": 28.16154133575037,
+  "estimate": {
+    "optimizer_steps": 2970,
+    "training_inputs": 23750,
+    "baseline_validation_inferences": 4739,
+    "epoch_validation_inferences": 9478,
+    "conditional_test_inferences": 9702,
+    "smoke_steps": 1,
+    "smoke_training_inputs": 8,
+    "expected_seconds": {
+      "training": 1336.5,
+      "validation": 995.19,
+      "conditional_test": 679.1400000000001,
+      "preparation_report_verify_io": 300
+    },
+    "note": "initial RTX4090 estimate from prior same-model runs, not a reservation or throughput guarantee; update with measured progress"
+  }
+}

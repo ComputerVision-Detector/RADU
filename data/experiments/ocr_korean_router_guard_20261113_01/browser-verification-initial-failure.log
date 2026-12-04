@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/home/data/ocr_korean_router_guard_20261113_01/browser_verify.py", line 88, in main
+    r=asyncio.run(check(int(active.read_text().splitlines()[0])))
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/home/data/ocr_korean_router_guard_20261113_01/browser_verify.py", line 77, in check
+    assert all(checks.values()),(checks,errors)
+AssertionError: ({'test_all_cases': False, 'pagination': False, 'mixed_native_denominator': True, 'three_expert_outputs': True, 'empty_search_clears_detail': True, 'CER_NA_denominator': True, 'harm_includes_actual_bad_choices': True, 'formula_separate_full_set': True, 'math_plain_text_full_set': True, 'validation_plus_test_all': True, 'desktop_width': True, 'mobile_width': True, 'actual_pipeline_four_pages': True, 'actual_processed_page_0': True, 'actual_processed_page_1': True, 'actual_processed_page_2': True, 'actual_processed_page_3': True, 'actual_parent_router_toggle': True, 'actual_pipeline_desktop_width': True, 'actual_pipeline_mobile_width': True, 'no_JS_exceptions': True}, [])
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/data/ocr_korean_router_guard_20261113_01/browser_verify.py", line 95, in <module>
+    if __name__=='__main__':main()
+  File "/home/data/ocr_korean_router_guard_20261113_01/browser_verify.py", line 93, in main
+    shutil.rmtree(profile)
+  File "/usr/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/usr/lib/python3.10/shutil.py", line 664, in _rmtree_safe_fd
+    onerror(os.rmdir, fullname, sys.exc_info())
+  File "/usr/lib/python3.10/shutil.py", line 662, in _rmtree_safe_fd
+    os.rmdir(entry.name, dir_fd=topfd)
+OSError: [Errno 39] Directory not empty: 'Default'

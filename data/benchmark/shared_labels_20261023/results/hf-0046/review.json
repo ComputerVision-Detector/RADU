@@ -1,0 +1,27 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- CNN 23\n\n- 참고어린 신경망.\n\nMUSIC\n\n2) → Conv → ReLU → Pooling → Conv → ReLU → Pooling → Conv → ReLU → Affine → ReLU\n\nT\n\n- Affine → Softmax →\n\n- 합성곱 계층 폭포계층.\n\n- 특정 멜 (= 입력 데이터)\n\n- 합성곱 계층의 입력 데이터.\n\n- 입력 데이터 : 입력 특정 멜\n\n- 출력 데이터 : 출력 특정 멜.\n\n- 합성곱 연산\n\n- 이미지 내부에서 일하는 필터 연산\n\n- 필터의 윈도우\n\n- 필터가 현재 입력 데이터에서 보고 있는 영역.\n\n- 필터 (= 커널).\n\n- 이미지에서 특정한 특징을 찾아내는 작은 가중치 행렬\n\n- 합성곱 연산\n\n- 필터의 윈도우를 일정 간격으로 이동해가며 입력 데이터에 적용\n\n- 연일 곱셈 누산\n\n- 입력데이터와 필터에서 대응하는 원소끼리 곱한 후 그 총합을 구한것\n\n- 행렬의 플리핑\n\n- 원소들을 좌우 상하로 각 한 번씩 뒤집는 것.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.0725584030151367,
+    "inference_seconds": 8.526218616985716,
+    "total_seconds": 10.853197011048906,
+    "input_tokens": 7328,
+    "generated_tokens": 375,
+    "peak_allocated_mib": 17274.716796875,
+    "peak_reserved_mib": 17478.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

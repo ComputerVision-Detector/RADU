@@ -1,0 +1,23 @@
+/home/user/Desktop/RADU/.venv/lib/python3.10/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+F.F..........
+======================================================================
+FAIL: test_baseline_gpu_model_is_released_before_lora_starts (test_ocr_lora_backend.ComparisonTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 129, in test_baseline_gpu_model_is_released_before_lora_starts
+    self.assertEqual(result['successful_engines'],2)
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_failed_baseline_releases_gpu_before_lora_starts (test_ocr_lora_backend.ComparisonTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 141, in test_failed_baseline_releases_gpu_before_lora_starts
+    self.assertEqual(result['successful_engines'],1)
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.487s
+
+FAILED (failures=2)

@@ -1,0 +1,41 @@
+{
+  "phase": "validation",
+  "actual_calls": 390,
+  "jobs": 382,
+  "sentinel_calls": 8,
+  "failures": 0,
+  "load_seconds": 0.7231182660907507,
+  "inference_seconds": 58.293669203761965,
+  "peak_gpu_bytes": 1884091904,
+  "strict_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "trainable_parameters": 0,
+  "optimizer_steps": 0,
+  "config": {
+    "attention": "sdpa",
+    "do_sample": false,
+    "dtype": "bfloat16",
+    "generation_batch_size": 1,
+    "max_new_tokens": 128,
+    "max_pixels": 200704,
+    "max_sequence": 768,
+    "min_pixels": 112896,
+    "num_beams": 1,
+    "padding_side": "left",
+    "prompt": "OCR:",
+    "seed": 42,
+    "model": "/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6",
+    "dataset": "/home/user/Desktop/RADU/data/experiments/ocr_multiline_comparison_20261112_01",
+    "device": "cuda:0"
+  },
+  "resources_before": "1743, /usr/libexec/gnome-remote-desktop-daemon, 392 MiB\n",
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "hf-0102",
+  "image_sha256": "8c120ff66b63fffe69156a2ae4f31ea5ac21a3d392401b97fb61a3f3087ef041",
+  "width": 3024,
+  "height": 4032,
+  "detector_seconds": 0.21739344496745616,
+  "regions": [
+    {
+      "id": "hf-0102-region-001",
+      "bbox": [
+        49,
+        266,
+        2735,
+        1536
+      ],
+      "kind": "image",
+      "order": 0,
+      "score": 0.8503273725509644,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    }
+  ],
+  "status": "draft",
+  "raw": {
+    "input_path": "/home/user/Desktop/RADU/HybridOCR/data/benchmark/qwen_ablation_pilot/images/hf-0102.png",
+    "page_index": null,
+    "boxes": [
+      {
+        "cls_id": 14,
+        "label": "image",
+        "score": 0.8503273725509644,
+        "coordinate": [
+          49,
+          266,
+          2735,
+          1536
+        ],
+        "order": null,
+        "polygon_points": [
+          [
+            49.0,
+            266.0
+          ],
+          [
+            2735.0,
+            266.0
+          ],
+          [
+            2735.0,
+            1536.0
+          ],
+          [
+            49.0,
+            1536.0
+          ]
+        ]
+      }
+    ]
+  },
+  "execution_source_sha256": "be5246438dee356ffb9eff00b940a516a78cb53d0f0021c2ce704174a12c1a85"
+}

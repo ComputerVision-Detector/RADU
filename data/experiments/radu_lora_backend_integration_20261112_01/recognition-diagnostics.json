@@ -1,0 +1,84 @@
+{
+  "independent_DP_verified": true,
+  "changes": {
+    "same_error_count": 80,
+    "worsened": 42,
+    "improved": 113
+  },
+  "strata": {
+    "without_hangul": {
+      "samples": 67,
+      "reference_characters": 993,
+      "base_errors": 203,
+      "lora_errors": 153,
+      "base_CER": 0.20443101711983888,
+      "lora_CER": 0.1540785498489426
+    },
+    "mixed": {
+      "samples": 37,
+      "reference_characters": 845,
+      "base_errors": 178,
+      "lora_errors": 107,
+      "base_CER": 0.2106508875739645,
+      "lora_CER": 0.12662721893491125
+    },
+    "hangul_no_ASCII_letters": {
+      "samples": 131,
+      "reference_characters": 2563,
+      "base_errors": 559,
+      "lora_errors": 415,
+      "base_CER": 0.21810378462738977,
+      "lora_CER": 0.16191962543893873
+    }
+  },
+  "observed_worst_regressions": [
+    {
+      "page_id": "hf-0008",
+      "region_id": "hf-0008-line-0008",
+      "reference": "└ GPtoss Rostary Embedding",
+      "base": "L GPT-033 Rostary Embedding",
+      "lora": "L GPT O S R o s t a r y Embedding",
+      "delta": 6
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "hf-0008-line-0010",
+      "reference": "- Position_ids",
+      "base": "- Position_ids",
+      "lora": "- Position 记录",
+      "delta": 4
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "line-15f4e0c4-7288-4ca0-af8f-65e51e10ebb7",
+      "reference": "└ GptOssMoedl, forword ()",
+      "base": "L Gpt+OssModel, forward (1)",
+      "lora": "GP+OssModel, forward(1)",
+      "delta": 3
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "hf-0013-line-0005",
+      "reference": "└'컴퓨터와 관련된 ','컴퓨터를이용하여 만드는'",
+      "base": "ㄱ·컴퓨터와 관련된'.'컴퓨터를 이용하여 만드는'",
+      "lora": "- 컴퓨터와 관련된. 컴퓨터를 이용하여 만드는",
+      "delta": 3
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "hf-0013-line-0015",
+      "reference": "· 기계 학습 방법론",
+      "base": "어제 학습 방법론",
+      "lora": "어제학습 방법은",
+      "delta": 2
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "hf-0013-line-0019",
+      "reference": "즉, 일반화 능력을 극대화",
+      "base": "증폭히 높이는 즉, 일반화 농력을 극대화",
+      "lora": "증핵하 담누이는 즉, 일반화 누격을 극대화",
+      "delta": 2
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "all": {
+    "current": {
+      "pages": 183,
+      "boxes": 4550,
+      "seconds": 187.8264968493022,
+      "median_page": 0.8966340669430792,
+      "p95_page": 2.29178034523502,
+      "hog_seconds": 6.124660350847989,
+      "CNN_with_preprocessing_transfer_seconds": 0.004891849588602781,
+      "switch_seconds": 1.648663134779781,
+      "generation_seconds": 179.87511332146823,
+      "io_seconds": 0.02321563707664609,
+      "outside_restore_seconds": 0.503009726293385
+    },
+    "guard": {
+      "pages": 183,
+      "boxes": 4550,
+      "seconds": 189.9436291870661,
+      "median_page": 0.9092760309576988,
+      "p95_page": 2.3215036229230464,
+      "hog_seconds": 6.091974263545126,
+      "CNN_with_preprocessing_transfer_seconds": 1.74331930372864,
+      "switch_seconds": 1.6579523561522365,
+      "generation_seconds": 180.27705388097093,
+      "io_seconds": 0.025795907247811556,
+      "outside_restore_seconds": 0.49733581161126494
+    },
+    "ratio": 1.0112717447925492
+  },
+  "mixed": {
+    "current": {
+      "pages": 2,
+      "boxes": 57,
+      "seconds": 6.266409734264016,
+      "median_page": 3.133204867132008,
+      "p95_page": 4.248246534587815,
+      "hog_seconds": 0.1575056449510157,
+      "CNN_with_preprocessing_transfer_seconds": 8.536269888281822e-05,
+      "switch_seconds": 0.020065539982169867,
+      "generation_seconds": 6.0837130029685795,
+      "io_seconds": 0.00030476925894618034,
+      "outside_restore_seconds": 0.0052851526997983456
+    },
+    "guard": {
+      "pages": 2,
+      "boxes": 57,
+      "seconds": 6.24346265848726,
+      "median_page": 3.12173132924363,
+      "p95_page": 4.222907602181658,
+      "hog_seconds": 0.15837012510746717,
+      "CNN_with_preprocessing_transfer_seconds": 0.0048538995906710625,
+      "switch_seconds": 0.01543926214799285,
+      "generation_seconds": 6.059590168762952,
+      "io_seconds": 0.0003107716329395771,
+      "outside_restore_seconds": 0.005525267217308283
+    },
+    "ratio": 0.9963380824507398
+  },
+  "fc_a": {
+    "current": {
+      "pages": 89,
+      "boxes": 915,
+      "seconds": 41.61570006934926,
+      "median_page": 0.4734933879226446,
+      "p95_page": 0.9201567202806472,
+      "hog_seconds": 1.1096470509655774,
+      "CNN_with_preprocessing_transfer_seconds": 0.0018137786537408829,
+      "switch_seconds": 0.7300374372862279,
+      "generation_seconds": 39.73571503581479,
+      "io_seconds": 0.006662408355623484,
+      "outside_restore_seconds": 0.24714550655335188
+    },
+    "guard": {
+      "pages": 89,
+      "boxes": 915,
+      "seconds": 41.632312656380236,
+      "median_page": 0.428333539981395,
+      "p95_page": 0.9299755741842091,
+      "hog_seconds": 1.1037223120220006,
+      "CNN_with_preprocessing_transfer_seconds": 0.2640737830661237,
+      "switch_seconds": 0.7414502073079348,
+      "generation_seconds": 39.48566311458126,
+      "io_seconds": 0.007383239455521107,
+      "outside_restore_seconds": 0.24376447079703212
+    },
+    "ratio": 1.0003991903777492
+  },
+  "hdbpmn": {
+    "current": {
+      "pages": 92,
+      "boxes": 3578,
+      "seconds": 139.94438704568893,
+      "median_page": 1.4569787757936865,
+      "p95_page": 2.5205988005734983,
+      "hog_seconds": 4.857507654931396,
+      "CNN_with_preprocessing_transfer_seconds": 0.00299270823597908,
+      "switch_seconds": 0.8985601575113833,
+      "generation_seconds": 134.05568528268486,
+      "io_seconds": 0.016248459462076426,
+      "outside_restore_seconds": 0.2505790670402348
+    },
+    "guard": {
+      "pages": 92,
+      "boxes": 3578,
+      "seconds": 142.0678538721986,
+      "median_page": 1.4829685029108077,
+      "p95_page": 2.5070777197834104,
+      "hog_seconds": 4.829881826415658,
+      "CNN_with_preprocessing_transfer_seconds": 1.4743916210718453,
+      "switch_seconds": 0.9010628866963089,
+      "generation_seconds": 134.73180059762672,
+      "io_seconds": 0.018101896159350872,
+      "outside_restore_seconds": 0.24804607359692454
+    },
+    "ratio": 1.015173647699185
+  }
+}

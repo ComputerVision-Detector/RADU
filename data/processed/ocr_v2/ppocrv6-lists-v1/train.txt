@@ -1,0 +1,763 @@
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0001.png	GPT - OSS-20B model.py 700.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0004.png	Embedding - Embedding Matrix[201088, 2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0006.png	Transformer Block x 24
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0007.png	AttentionBlock
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0008.png	RMSNorm [N,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0009.png	QKV Projection [N,2880] → [N,5120]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0011.png	Q/K/V/ Reshape [n,8,8,64],[N,8,64],[N,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0012.png	RoPE [N,8,8,64],[N,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0013.png	SDPA
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0014.png	K/V Expand [N,8,8,64],[N,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0015.png	Sink Reshape/Expand [64],[8,8,1,1],[8,8,N,1]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0016.png	causal Mask [N,N]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0017.png	sliding window [N,N]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0018.png	QK^T [8,8,N,N]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0019.png	SCaling [8,8,N,N]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0022.png	Softmax [8,8,N,N+1]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0024.png	Attention x V [8,8,N,N],[N,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0025.png	output projection [N,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0026.png	[N,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0028.png	Pesidual [N,2880] reshape [N,8,8,64]→[N,4096]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0029.png	MLPBlock(MOE)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0030.png	RMSNorm [N,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0031.png	Router [N,32]→Linear 2880→32
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0032.png	Top-4 [N,32→N,4]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0033.png	Expert MLP
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0034.png	MLP #1 [32,5760,2880] → [N,4,5760,2880] → [N,4,5760]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0035.png	SwiGLU [N,4,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0036.png	MLP #2 [32,2880,2880], [N,4,2880,2880] → [N,4,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0037.png	Expert weighted Sum output [N,4,2880], weight [N,4] → [N,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0000-0038.png	Residual [N,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0002.png	Final RMSNorm [ N,2800]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0004.png	Logits
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0005.png	Unembedding [N,2880] → Linear 2880 → 201098 → [N,210088]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0007.png	Logits [N, 201088]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0010.png	Temperature [201088]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0011.png	Sampling Scalar Token ID.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0001-0012.png	NexToken
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0006.png	Vocab_size=201088
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0007.png	hidden_siz=2880
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0016.png	Std::vector<std::vector<float>>embeddings(2,
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0018.png	Std:vector<float>(2880));
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0023.png	embr dailings [0] [2079]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0024.png	embeddiings[1][2763]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0025.png	· Vocab_size= 201088
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0028.png	· max_Position = 131072.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0002-0031.png	token: zer.json.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0002.png	Token IDs [24912, 2504] → shape = [2] → N = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0003.png	↓ hello hip
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0004.png	Embedding.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0005.png	Embedding Matrix [201088, 2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0006.png	Token IDs [2]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0010.png	x[2,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0012.png	Transformer Block x 24.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0013.png	Attention Block
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0014.png	RMSNorm [2,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0015.png	QKV Projection
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0016.png	head. dim x (num. attention_heads + 2 x num_key_
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0017.png	value_heads)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0018.png	Input [2, 2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0019.png	= 64 x (64 + 2 x 8) = 64 x 80
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0021.png	= 5120
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0022.png	output [2,5120]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0024.png	Q 64x64=4096 →[2,4096]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0025.png	K 8x64=512 → [2,512]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0026.png	V 8x64=512 → [2,512]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0027.png	Q/K/V reshape
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0028.png	Q [2,4096] → [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0029.png	8=KV Head
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0030.png	8= Q multiplier
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0031.png	64 = Head Dimension
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0032.png	K [2,512] → [2,8,64] 8=KV Head
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0033.png	V [2,512] → [2,8,64] 8=KV Head
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0034.png	RoPE(Q,K)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0035.png	Q [2,8,8,64] → [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0036.png	K [2,8,64] → [2,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0037.png	SDPA
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0003-0038.png	K/V Expand
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0001.png	k[2,8,64] → [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0002.png	V[2,8,64] → [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0005.png	Sink Reshape / Expand
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0006.png	- S [64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0007.png	- reshape [8,8,1,1]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0008.png	expand [8,8,2,1]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0012.png	Q = [2,8,8,44]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0013.png	k = [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0014.png	eimsum → [8,8,2,2]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0016.png	2x2 Score matrix.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0017.png	Scaling [8,8,2,2]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0020.png	QK [8,8,2,2]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0021.png	S [8,8,2,1]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0022.png	↓Cat (dim-1)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0023.png	[8,8,2,3]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0025.png	Softmax [8,8,2,3]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0027.png	Attention x V
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0028.png	W = [8,8,2,2]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0029.png	V = [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0030.png	einsun → [2,8,8,64]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0004-0031.png	Reshape [2,8,8,64] → [2,4096]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0001.png	Attention output projection
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0002.png	Attention Residual
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0003.png	Post-Attention RMS Norm
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0004.png	GPtoss MLP (MoE)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0006.png	GPtoosExperts
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0008.png	MLP output
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0011.png	MLP Residual
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0014.png	Hook
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0019.png	Final RMS Norm
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0022.png	GPtoss for causal LM
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0026.png	logits
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0028.png	Gneration mixin
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0009-0030.png	Hook
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0014-0001.png	NO.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0014-0002.png	year month day ( )
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0014-0023.png	Keun Young Co.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0021-0001.png	NO.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0021-0002.png	year month day ( )
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0021-0022.png	Keun Young Co.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0024-0004.png	z_j^l = T_l(s_j^l)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0026-0016.png	Adam
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0026-0017.png	RMS prop
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0032-0018.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0034-0013.png	a= np.array([1010, 1000, 990])
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0034-0014.png	C = np.max(a)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0034-0015.png	np.exp(a-C) / np.sum(np.exp(a-C))
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0041-0011.png	αz/αy = 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0041-0013.png	αz/αx = y
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0041-0014.png	αz/αy = x
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0043-0003.png	- AdaGrad
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0051-0001.png	AlexNet, Clarifi, VGG. GoogLeNet, ResNet
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0051-0003.png	- VGG
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0051-0015.png	- FCN
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0015.png	col
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0017.png	6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0018.png	4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0019.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0020.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0021.png	3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0022.png	5
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0053-0023.png	row
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0056-0001.png	· World Net
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0062-0023.png	Distributed Representation ex. apple → [0.23, -1.01, 0.54,..., 0.87]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0062-0024.png	Dense Vector
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0064-0021.png	· bag - of - words
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0065-0011.png	-  (P(A,B)=P(A|B)P(B)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0065-0023.png	 (Large Language Model)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0067-0001.png	· BPTT (Back Pro Pagation Through Time).
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0067-0006.png	· Truncated BPTT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0068-0006.png	· open CV -
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0068-0012.png	(Blue, Green, Red)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0073-0003.png	(in-place)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0078-0001.png	NO.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0078-0002.png	year month day ( )
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0082-0016.png	· SLIC
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0084-0015.png	· LBP (Local Binary Pattern)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0085-0001.png	· LTP (Local Ternary Pattern)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0085-0019.png	122
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0086-0005.png	- SIFT ( Scale-Invariant Feature Transform)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0086-0017.png	- SIFT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0086-0028.png	Keun Young Co.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0002.png	(6,3)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0003.png	(-1, -1), (0, -1), (1, -1)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0004.png	NO.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0006.png	year month day ( )
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0009.png	v = -1, u = -1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0010.png	f(6,2) f(6,3) f(6,4)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0089-0011.png	f(7,2) f(7,3) f(7,4)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0093-0003.png	10% 10%
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0002.png	#include<stdio>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0003.png	int main(void) {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0004.png	int money = 0; in_min = 0; out_min = 0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0005.png	int ch_num = 0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0012.png	scanf("%d",&in_mn);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0013.png	money = money + in_mn;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0015.png	break;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0016.png	} else if(ch_num == 2){
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0018.png	scanf("%d",&out_mn);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0019.png	money = money - out _mn;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0020.png	if(money < 0){
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0024.png	breake;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0099-0026.png	return o;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0001.png	{i=;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0003.png	#include <stdio.h>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0004.png	#include <windows.h>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0005.png	void Jul();
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0007.png	void main(){
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0008.png	int money=0, in_mn=0, out_mn=0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0009.png	int ch_mn=0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0010.png	int num2=0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0011.png	Jul();
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0014.png	printf(":");
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0015.png	scanf("%d", &ch_mn);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0016.png	Jul();
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0017.png	if(ch_mn==1){
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0020.png	scanf("%d", &in_mn); money = money + in_mn;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0022.png	Jul(); exit(0);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0023.png	}else if(ch_mn==2){
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0026.png	scanf("%d", out_mn);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0027.png	money = money - out_mn;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0029.png	Jul(); exit(0);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0100-0030.png	void Jul(){
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0103-0001.png	(2020.04.28)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0001.png	2021.03.23
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0002.png	HTML
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0003.png	<html>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0004.png	<head>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0005.png	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0007.png	<link href="style.css" type="text/css" rel="styletext">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0008.png	<script src="script.js" defer="defer" type="text/javascript">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0009.png	</script>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0010.png	<script src = "jquery-1.12.3.js" type = "text/javascript"></script>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0011.png	</head>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0012.png	<body>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0013.png	<div id="imageslide" class="wrap">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0014.png	<div class="imgs">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0015.png	<div class="slideimg"><img src="image/images.png" alt="no">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0016.png	<div class="slideimg"><img src="image/images(2).jpg" alt="no"></div>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0017.png	<div class="slideimg"><img src="image/images(3).jpg" alt="no"></div>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0018.png	</div>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0019.png	</div>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0020.png	</body>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0105-0021.png	</html>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0107-0001.png	2021.03.23
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0107-0003.png	JavaScript
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0001.png	2021.04.01
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0003.png	HTML
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0004.png	<html>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0005.png	<head>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0006.png	<meta http-equal = "content-type" content = "text/html; charset = utf-8"/>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0008.png	<link href = "style.css" type = "text/css" rel = "stylesheet">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0009.png	<script src = "script.js" defer = "defer" type = "text/javascript"></script>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0010.png	<script src = "jquery - 1.12.3.js" type = "text/javascript"/</script>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0011.png	</head>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0012.png	<body>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0013.png	<header class = "wrap">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0014.png	<nav>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0015.png	<ul class = "menu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0017.png	<ul class = "submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0021.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0022.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0024.png	<ul class = "submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0028.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0029.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0108-0031.png	<ul class = "submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0002.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0003.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0005.png	<ul class = "submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0009.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0010.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0011.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0012.png	</nav>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0013.png	</header>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0014.png	</body>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0109-0015.png	</html>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0001.png	2021.04.01
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0003.png	CSS
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0004.png	@chatset="utf-8"
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0006.png	margin: 0 auto;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0007.png	Padding: 0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0009.png	list-style: none;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0011.png	a{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0012.png	color: inherit;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0013.png	text-decoration: none;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0015.png	.wrap{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0016.png	width: 1000px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0017.png	header {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0018.png	height: 100px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0019.png	margin-top: 20px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0021.png	nav{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0022.png	float : left;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0023.png	text-align: center;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0025.png	.menu{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0026.png	width: 800px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0110-0027.png	height: 20px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0112-0001.png	2021.04.01
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0112-0003.png	JavaScript
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0001.png	2021.04.13
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0004.png	HTH HTML
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0005.png	<nav>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0006.png	<ul class="menu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0008.png	<ul class="submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0013.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0014.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0016.png	<ul class="submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0021.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0022.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0024.png	<ul class="submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0029.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0030.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0113-0032.png	<ul class="submenu">
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0001.png	2021.04.13
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0004.png	CSS
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0005.png	nav {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0006.png	width: 180px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0007.png	text-align: center;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0008.png	margin-top: 10px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0010.png	.menu > li{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0011.png	float: left;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0012.png	width: 180px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0014.png	.menu > li > a {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0015.png	height: 40px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0016.png	width: 180px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0017.png	line-height: 40px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0018.png	font-size: 16px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0019.png	font-weight: bold;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0020.png	background-color: #222328;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0021.png	color: #fffffff;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0022.png	float: left;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0024.png	.menu > li > a :hover{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0025.png	background-color: #930930;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0026.png	color: #ffff00;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0028.png	.submenu {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0029.png	float: left;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0030.png	width: 100%;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0031.png	display: none;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0115-0032.png	submenu > li > a {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0001.png	height: 40px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0002.png	width: 180px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0003.png	line-height: 40px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0004.png	font-size: 14px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0005.png	font-weight: bold;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0006.png	background-color: cccccc;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0007.png	color: #ffffff;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0008.png	float: left;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0010.png	.submenu > li > a:hover{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0011.png	background-color: #999999;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0116-0012.png	color: #ffffff00;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0002.png	→ Set- Execution Policy Remote Signed
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0003.png	→ Y
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0006.png	- npm install -g nodemon
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0008.png	- nodemon server.js
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0010.png	→ execution policy → get-exe cution Policy unrestricted
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0011.png	→ Y
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0120-0013.png	· Boot strap.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0010.png	3-1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0020.png	(w, -1),(-1,2),(2,w)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0029.png	TCS
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0032.png	TC#1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0033.png	TC#2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0034.png	TC#3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0122-0035.png	TC#4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0123-0003.png	EDA
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0003.png	IT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0006.png	ICT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0026.png	· 1.0, 2.0, 3.0, ....
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0028.png	· TCP / IP
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0029.png	· IPv4, IPv6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0030.png	· co.kr, ac …
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0035.png	· ICBMSA
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0124-0036.png	SAAS, IAAS, PAAS
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0125-0001.png	ch.3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0125-0008.png	----- · HCI (Human Computer Interection) -----
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0001.png	Validation 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0002.png	Verification
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0003.png	N M W
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0004.png	Never
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0005.png	Must want.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0009.png	WMW
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0010.png	Never
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0015.png	Must
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0027.png	Want
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0127-0040.png	( unit-
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0005.png	FROM Orders
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0006.png	WHERE saleprice > (SELECT AVG(saleprice) FROM Orders);
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0007.png	REPLACE
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0011.png	FROM Book
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0013.png	ADD
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0015.png	DATE
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0017.png	FROM Orders;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0027.png	ACID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0037.png	READ UNCOMMITTED
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0038.png	O
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0039.png	O
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0040.png	O
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0041.png	READ COMMITTED
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0042.png	X
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0043.png	O
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0044.png	O
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0045.png	REPEATABLE READ
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0046.png	X
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0047.png	X
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0048.png	O
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0049.png	SERIALIZABLE
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0050.png	X
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0051.png	X
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0052.png	X
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0053.png	SQL.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0059.png	Firebase
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0128-0064.png	onSnapshot
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0007.png	x_t
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0008.png	Null prompt
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0009.png	Text Prompt
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0010.png	· self-attention
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0011.png	U-Net
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0012.png	U-Net
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0013.png	→ Query, Key, Value: Image
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0014.png	ε_uncond
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0016.png	ε_cond
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0017.png	· cross.attention
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0129-0022.png	Key, Value: Text.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0130-0003.png	1) f(x) = 3x^2-5x
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0130-0007.png	2) y = (2x+1)^4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0130-0013.png	2) y = (2x+1)^4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0018.png	y-8 = 4x-4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0023.png	+ 3e
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0025.png	4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0026.png	x-4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0028.png	=x^4+x
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0030.png	3dx = 
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0032.png	sinxd
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0034.png	-4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0037.png	dx
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0038.png	=3x+c
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0135-0039.png	[1,3]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0006.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0008.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0009.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0011.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0012.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0015.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0017.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0020.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0028.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0033.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0034.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0136-0035.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0002.png	int number Of Row
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0004.png	makeArray() A int [][] make Array()
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0007.png	B int[][] initializeArray(int[][] array)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0008.png	void printArray (int[][] array)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0009.png	D int sumRowData (int [] Array)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0010.png	E void main (int[][] Array)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0011.png	while, for-each. for-each
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0012.png	B. -for
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0013.png	B-1 do-while
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0017.png	(i+1)*10+j
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0018.png	i < array.length
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0020.png	i < array.length
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0022.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0024.png	j < array[i]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0025.png	B-1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0028.png	i + t
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0029.png	D
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0030.png	for each element in array
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0031.png	to each element in array?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0032.png	sum += data
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0035.png	sum += data
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0138-0037.png	return sum
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0001.png	(a) int [][] makeArray()
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0002.png	(B) int findlongestRowlength(int[][] raggedArray)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0005.png	(A) makeArray
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0011.png	(B) findLogestRowLength
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0014.png	longestRowLength = raggedArray[0].length
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0018.png	(C) calculateArray
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0019.png	for each element in raggedArray
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0022.png	longestRowLength
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0023.png	False
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0025.png	array.length
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0026.png	(C) void calculateArray(int[][] array, int row)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0028.png	↓True
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0030.png	longestRowLength = array length
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0034.png	↓True
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0036.png	Sum = 0, n = 0, average = 0.0, i = 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0039.png	SUM t = array [i][j]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0043.png	i++, n++
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0045.png	True
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0046.png	i < array.length
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0047.png	False
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0139-0048.png	average = sum / n
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0140-0019.png	… 1970's
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0140-0022.png	… 1980's
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0140-0025.png	… 1990's
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0140-0028.png	… 2010 ~
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0002.png	1)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0005.png	2)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0007.png	3)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0009.png	4)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0011.png	5)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0017.png	1)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0019.png	2)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0021.png	3)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0024.png	1)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0026.png	2)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0028.png	3)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0030.png	4)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0039.png	1)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0141-0041.png	2)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0001.png	C4W1L
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0004.png	Horizontal
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0006.png	vertical example →
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0007.png	filter
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0009.png	horizontal example →
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0022.png	· Valid and Some Convolutions
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0144-0024.png	ex) nn * ff = n-f+1 * n-f+1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0002.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0009.png	Convolutions on RGB image
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0012.png	6*6*3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0016.png	height width channels.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0019.png	horizontal
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0021.png	= 4 × 4 × 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0023.png	- - - - ConvNet
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0024.png	convolution layer 'l':
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0028.png	p[l] = padding
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0145-0029.png	s[l] = stride
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0001.png	example)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0002.png	39·39·3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0003.png	 f^{[1]}= 3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0004.png	S^{[x]} = 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0005.png	p^{[1]} = 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0006.png	n_H^{[1]} = n_w^{[1]} = 37
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0007.png	37·37·10
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0008.png	f^{(2)} = 5
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0009.png	S^{[2]} = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0010.png	p^{([2]} = 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0011.png	n_H^{[2]} = n_w^{[2]} = 17
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0012.png	17·17·20
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0013.png	a^{[2]}
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0014.png	p^{[3]} = 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0015.png	S^{[3]} = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0016.png	f^{[2]} = 5
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0017.png	7·7·40
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0018.png	n_c^{[0]} = 3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0019.png	n_c^{[1]} = 10
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0020.png	20filters
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0021.png	n_c^{[2]} = 20
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0022.png	40filters
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0023.png	· Types of layer in a convolutional network:
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0029.png	ex)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0030.png	Hyper parameter: f = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0031.png	S = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0032.png	4×4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0034.png	Why?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0036.png	ex)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0037.png	Hyper parameter: f = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0038.png	4×4 ------> 2×2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0047.png	2×2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0048.png	a^{[1]}
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0049.png	n_H^{[0]} = n_w^{[0]} = 39
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0050.png	10filters
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0052.png	S = 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0053.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0054.png	3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0055.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0056.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0057.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0058.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0059.png	9
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0060.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0061.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0062.png	3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0063.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0064.png	3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0065.png	5
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0066.png	6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0067.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0068.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0069.png	3.75
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0070.png	1.25
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0071.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0146-0072.png	4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0003.png	example)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0005.png	filter 6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0006.png	32×32×3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0007.png	28×28×6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0008.png	3,072
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0009.png	4,704
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0010.png	⇒ 3,072×4,704 ≈ 14M
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0016.png	1) Parameter sharing
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0018.png	example)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0021.png	2) Sparsity of connections
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0023.png	example)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0148-0031.png	f=5
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0149-0001.png	C4W2L
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0151-0020.png	→ L1 - norm.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0151-0024.png	Ridge
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0151-0025.png	Lasso
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0151-0026.png	Flastic Net.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0151-0027.png	L2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0151-0028.png	Norm
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0002.png	→ [SD 1.5 Inpainting Model.]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0003.png	· Diffusion Inpainting
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0006.png	· Pose control
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0008.png	· pose estimator: head, shoulder, heep, knee, ankle
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0009.png	⇒ Original - pose estimator - Control net pose - Diffusion
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0010.png	keypoint-pose skeleton-control image-control net-U-Net conditioning
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0011.png	· Pseudo-ID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0018.png	referencem pseudo ID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0021.png	A
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0030.png	C
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0035.png	Person ID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0037.png	Pseudo ID lookup
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0038.png	ID001 → PID001
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0042.png	origenal+mask+Pose
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0154-0044.png	Diffusion.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0156-0001.png	" SD 1.5 Inpainting Model."
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0156-0007.png	1) Noisy Latent: 4 channel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0156-0008.png	2) Mask: 1 channel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0156-0009.png	Total: 9 channels
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0156-0010.png	3) Masked Image Latent: 4 channel.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0156-0022.png	- Strength
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0002.png	Original Image
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0005.png	Person Mask
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0006.png	Pose Estimator
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0008.png	Masked Image
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0009.png	Pose Map
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0011.png	VAE Encoder
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0012.png	Control Net
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0015.png	Masked Latent
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0018.png	Noisy Latent + Mask + Masked Latent
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0019.png	Inpainting U-Net
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0020.png	control Net Residual
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0021.png	Noise Prediction
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0023.png	Pose Influence
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0032.png	2) consistency: D→D
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0033.png	3) Utility: Yolo
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0158-0035.png	4) Quality: LPIPS / Failure Rate
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0159-0014.png	1) BBox
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0159-0015.png	2) full Image pose
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0159-0016.png	target person crop
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0159-0018.png	pose estimation
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0159-0022.png	∴ [Person ID → BBox → Pose] → ID001 Pose 
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0001.png	x=0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0002.png	a>0 and b>0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0004.png	(T,T)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0005.png	a
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0006.png	b
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0007.png	c
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0008.png	if
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0009.png	if
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0010.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0011.png	(T,F)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0012.png	TC#1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0013.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0014.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0015.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0016.png	T,T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0017.png	 T, T 
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0018.png	x + 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0019.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0020.png	(F,T)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0021.png	TC#2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0022.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0023.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0024.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0025.png	T,F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0026.png	F,T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0027.png	(F,F)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0028.png	TC#3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0029.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0030.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0031.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0032.png	F,T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0033.png	T,F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0034.png	C>0 or a>0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0037.png	TC#4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0038.png	0,
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0039.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0040.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0041.png	F,F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0042.png	F,F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0043.png	(T,T)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0044.png	x+2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0045.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0046.png	(T,F)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0047.png	(F,T)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0048.png	return
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0049.png	(F,F)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0050.png	result = 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0053.png	( x > 0 ) and ( y > 0 )
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0054.png	or
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0055.png	z > 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0056.png	FFT FFF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0057.png	TC#1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0058.png	TC#2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0059.png	x
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0060.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0061.png	y
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0062.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0063.png	2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0064.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0065.png	TTT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0066.png	if 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0067.png	FT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0068.png	if 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0069.png	6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0070.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0071.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0072.png	TTF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0073.png	TT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0074.png	result + 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0075.png	TC#3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0076.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0077.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0078.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0079.png	FFT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0080.png	FT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0081.png	TC#4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0082.png	6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0083.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0084.png	3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0085.png	TFT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0086.png	TF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0087.png	coverage
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0088.png	x > 5 and z < 3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0090.png	TC#5
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0091.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0092.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0093.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0094.png	TFF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0095.png	FT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0096.png	TC#6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0097.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0098.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0099.png	4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0100.png	FTT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0101.png	FF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0102.png	T
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0103.png	F
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0104.png	TC#7
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0105.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0106.png	1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0107.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0108.png	FTF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0109.png	FT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0110.png	result + 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0111.png	TC#8
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0112.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0113.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0114.png	0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0115.png	FFF
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0160-0116.png	FT
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0161-0025.png	· No mirror No man No make up
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0001.png	myFrame
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0002.png	Library Application
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0004.png	book ←
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0005.png	LibraryApplication → myLabel_Title
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0006.png	→ title Panel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0007.png	myComboBox1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0008.png	myComboBox2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0009.png	myComboBox3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0010.png	⇒ northPanel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0014.png	→ menuPanel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0015.png	myLabel_BorrowerName
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0016.png	myTextField_BorrowerName
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0017.png	myTextArea
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0019.png	myTextField_PhoneNumber
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0020.png	myLabel_PhoneNumber
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0022.png	myLabel_Book Title
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0023.png	myTextField_BookTitle
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0024.png	CenterPanel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0025.png	myLabel_BookAuthor
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0026.png	myTextField_BookAuthor
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0027.png	myLabel_BookID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0028.png	myTextField_BookID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0029.png	scroll
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0031.png	buttonPanel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0032.png	southPanel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0033.png	myButton_Run
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0034.png	myButton_Clear
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0035.png	inputPanel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0036.png	output Panel
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0037.png	_BorrowerName, PhoneNumber, Book Title, Book Author, Book ID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0039.png	2. EO: ActionEvent
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v1/crops/hf-0162-0040.png	3. ELO: MyListener

@@ -1,0 +1,92 @@
+[
+  {
+    "epoch": 1,
+    "step": 315,
+    "mean_train_loss": 0.462592474574278,
+    "validation": {
+      "samples": 244,
+      "substitutions": 520,
+      "deletions": 112,
+      "insertions": 130,
+      "errors": 762,
+      "reference_units": 5613,
+      "cer_micro": 0.13575628006413681,
+      "cer_no_space_micro": 0.1367595818815331,
+      "exact_match_rate": 0.22540983606557377,
+      "empty_reference_insertions": 0
+    },
+    "full_validation_diagnostic": {
+      "samples": 297,
+      "substitutions": 708,
+      "deletions": 143,
+      "insertions": 170,
+      "errors": 1021,
+      "reference_units": 6865,
+      "cer_micro": 0.14872541879096868,
+      "cer_no_space_micro": 0.15428776462145677,
+      "exact_match_rate": 0.19528619528619529,
+      "empty_reference_insertions": 0
+    },
+    "seconds": 128.2760723172687
+  },
+  {
+    "epoch": 2,
+    "step": 630,
+    "mean_train_loss": 0.4228231355173005,
+    "validation": {
+      "samples": 244,
+      "substitutions": 506,
+      "deletions": 115,
+      "insertions": 135,
+      "errors": 756,
+      "reference_units": 5613,
+      "cer_micro": 0.13468733297701763,
+      "cer_no_space_micro": 0.1332752613240418,
+      "exact_match_rate": 0.22131147540983606,
+      "empty_reference_insertions": 0
+    },
+    "full_validation_diagnostic": {
+      "samples": 297,
+      "substitutions": 701,
+      "deletions": 148,
+      "insertions": 179,
+      "errors": 1028,
+      "reference_units": 6865,
+      "cer_micro": 0.14974508375819373,
+      "cer_no_space_micro": 0.15410836024398997,
+      "exact_match_rate": 0.19528619528619529,
+      "empty_reference_insertions": 0
+    },
+    "seconds": 128.40109571581706
+  },
+  {
+    "epoch": 3,
+    "step": 945,
+    "mean_train_loss": 0.4029836158580076,
+    "validation": {
+      "samples": 244,
+      "substitutions": 493,
+      "deletions": 108,
+      "insertions": 147,
+      "errors": 748,
+      "reference_units": 5613,
+      "cer_micro": 0.13326207019419206,
+      "cer_no_space_micro": 0.13131533101045295,
+      "exact_match_rate": 0.21311475409836064,
+      "empty_reference_insertions": 0
+    },
+    "full_validation_diagnostic": {
+      "samples": 297,
+      "substitutions": 679,
+      "deletions": 141,
+      "insertions": 180,
+      "errors": 1000,
+      "reference_units": 6865,
+      "cer_micro": 0.14566642388929352,
+      "cer_no_space_micro": 0.14890563329745246,
+      "exact_match_rate": 0.18518518518518517,
+      "empty_reference_insertions": 0
+    },
+    "seconds": 129.22924811812118
+  }
+]

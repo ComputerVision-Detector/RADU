@@ -1,0 +1,249 @@
+{
+  "version": "1.0",
+  "image": {
+    "width": 414,
+    "height": 1333,
+    "source_url": "/api/sessions/3e65a2eed47e4119bcb24aa366febe17/image",
+    "processed_source_url": "/api/sessions/3e65a2eed47e4119bcb24aa366febe17/processed-image",
+    "source_file": "writer10_10b.png"
+  },
+  "elements": [
+    {
+      "id": "ocr-text-0001",
+      "type": "Text",
+      "bbox": [
+        202.03199999999998,
+        31.992,
+        367.632,
+        107.973
+      ],
+      "text": "Start",
+      "original_text": "Start",
+      "confidence": null,
+      "source": "paddleocrvl16"
+    },
+    {
+      "id": "ocr-text-0002",
+      "type": "Text",
+      "bbox": [
+        86.94,
+        285.262,
+        319.608,
+        365.242
+      ],
+      "text": "Input V",
+      "original_text": "Input V",
+      "confidence": null,
+      "source": "paddleocrvl16"
+    },
+    {
+      "id": "ocr-text-0003",
+      "type": "Text",
+      "bbox": [
+        134.55,
+        581.188,
+        258.336,
+        637.174
+      ],
+      "text": "V>0",
+      "original_text": "V>0",
+      "confidence": null,
+      "source": "paddleocrvl16"
+    },
+    {
+      "id": "ocr-text-0004",
+      "type": "Text",
+      "bbox": [
+        202.03199999999998,
+        783.804,
+        332.856,
+        863.784
+      ],
+      "text": "True",
+      "original_text": "True",
+      "confidence": null,
+      "source": "paddleocrvl16"
+    },
+    {
+      "id": "ocr-text-0005",
+      "type": "Text",
+      "bbox": [
+        49.68,
+        945.097,
+        322.092,
+        1023.744
+      ],
+      "text": "output V",
+      "original_text": "output V",
+      "confidence": null,
+      "source": "paddleocrvl16"
+    },
+    {
+      "id": "ocr-text-0006",
+      "type": "Text",
+      "bbox": [
+        64.584,
+        1210.364,
+        181.332,
+        1293.01
+      ],
+      "text": "end",
+      "original_text": "end",
+      "confidence": null,
+      "source": "paddleocrvl16"
+    }
+  ],
+  "relations": [],
+  "warnings": [
+    {
+      "code": "radu_not_run",
+      "message": "PaddleOCR-VL 비교 모드입니다. RADU 검출·관계 복원은 실행하지 않았습니다."
+    }
+  ],
+  "radu": {
+    "status": "not_run"
+  },
+  "ocr": {
+    "engine": "paddleocrvl16",
+    "text": "Start\n\nInput V\n\nV>0\n\nTrue\n\noutput V\n\nend",
+    "lines": [
+      {
+        "text": "Start",
+        "bbox": [
+          [
+            202.03199999999998,
+            31.992
+          ],
+          [
+            367.632,
+            31.992
+          ],
+          [
+            367.632,
+            107.973
+          ],
+          [
+            202.03199999999998,
+            107.973
+          ]
+        ]
+      },
+      {
+        "text": "Input V",
+        "bbox": [
+          [
+            86.94,
+            285.262
+          ],
+          [
+            319.608,
+            285.262
+          ],
+          [
+            319.608,
+            365.242
+          ],
+          [
+            86.94,
+            365.242
+          ]
+        ]
+      },
+      {
+        "text": "V>0",
+        "bbox": [
+          [
+            134.55,
+            581.188
+          ],
+          [
+            258.336,
+            581.188
+          ],
+          [
+            258.336,
+            637.174
+          ],
+          [
+            134.55,
+            637.174
+          ]
+        ]
+      },
+      {
+        "text": "True",
+        "bbox": [
+          [
+            202.03199999999998,
+            783.804
+          ],
+          [
+            332.856,
+            783.804
+          ],
+          [
+            332.856,
+            863.784
+          ],
+          [
+            202.03199999999998,
+            863.784
+          ]
+        ]
+      },
+      {
+        "text": "output V",
+        "bbox": [
+          [
+            49.68,
+            945.097
+          ],
+          [
+            322.092,
+            945.097
+          ],
+          [
+            322.092,
+            1023.744
+          ],
+          [
+            49.68,
+            1023.744
+          ]
+        ]
+      },
+      {
+        "text": "end",
+        "bbox": [
+          [
+            64.584,
+            1210.364
+          ],
+          [
+            181.332,
+            1210.364
+          ],
+          [
+            181.332,
+            1293.01
+          ],
+          [
+            64.584,
+            1293.01
+          ]
+        ]
+      }
+    ],
+    "metadata": {
+      "model": "PaddleOCR-VL-1.6",
+      "device": "gpu:0",
+      "mode": "isolated direct spotting inference",
+      "max_pixels": 602112,
+      "max_new_tokens": 2048,
+      "model_initialization_seconds": 3.3269,
+      "inference_seconds": 0.9291
+    }
+  },
+  "session_id": "3e65a2eed47e4119bcb24aa366febe17",
+  "created_at": "2026-11-12T11:26:15.269021+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "validation_results_sha256": "f299635981b5a2d6d37c7f0be235f0dce918c1bde0f226de2aa0cac8d876a94b",
+  "protocol_sha256": "094e42b544da551af011c808041b79043df471a77e56b18108e056c67fad8de7",
+  "baseline": {
+    "samples": 25,
+    "exact_match_rate": 0.0,
+    "cer_micro": 0.11655043844507354,
+    "cer_macro": 0.11763444938166354,
+    "cer_errors": 1688,
+    "cer_reference_units": 14483,
+    "cer_no_space_micro": 0.1165039686160022,
+    "cer_no_space_macro": 0.11952886300814186,
+    "cer_no_space_errors": 1277,
+    "cer_no_space_reference_units": 10961,
+    "wer_micro": 0.30617423174513675,
+    "wer_macro": 0.31253036484350444,
+    "wer_errors": 1086,
+    "wer_reference_units": 3547
+  },
+  "candidates": {
+    "semantic_regions": {
+      "metrics": {
+        "samples": 25,
+        "exact_match_rate": 0.0,
+        "cer_micro": 0.16004971345715666,
+        "cer_macro": 0.16733675892686167,
+        "cer_errors": 2318,
+        "cer_reference_units": 14483,
+        "cer_no_space_micro": 0.16038682601952375,
+        "cer_no_space_macro": 0.1681083442337853,
+        "cer_no_space_errors": 1758,
+        "cer_no_space_reference_units": 10961,
+        "wer_micro": 0.3219622215957147,
+        "wer_macro": 0.3367628588247434,
+        "wer_errors": 1142,
+        "wer_reference_units": 3547
+      },
+      "cer_reduction_pp": -4.349927501208311,
+      "worsened_pages": 17,
+      "worsened_rate": 0.68,
+      "median_latency_ratio": 2.3393378578878394,
+      "fallback_pages": 7
+    },
+    "coverage_tiles": {
+      "metrics": {
+        "samples": 25,
+        "exact_match_rate": 0.0,
+        "cer_micro": 0.17089000897604087,
+        "cer_macro": 0.20334780969127042,
+        "cer_errors": 2475,
+        "cer_reference_units": 14483,
+        "cer_no_space_micro": 0.16248517471033666,
+        "cer_no_space_macro": 0.1974041587312093,
+        "cer_no_space_errors": 1781,
+        "cer_no_space_reference_units": 10961,
+        "wer_micro": 0.35635748519875954,
+        "wer_macro": 0.3944848653294803,
+        "wer_errors": 1264,
+        "wer_reference_units": 3547
+      },
+      "cer_reduction_pp": -5.433957053096733,
+      "worsened_pages": 18,
+      "worsened_rate": 0.72,
+      "median_latency_ratio": 1.2125219129217895,
+      "fallback_pages": 0
+    }
+  },
+  "selected_candidate": "semantic_regions",
+  "adopted": false,
+  "default_policy": "full_page",
+  "test_used_for_selection": false
+}

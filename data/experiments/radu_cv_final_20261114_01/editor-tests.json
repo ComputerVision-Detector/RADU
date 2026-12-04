@@ -1,0 +1,21 @@
+{
+  "runner": "Node VM adapter for existing Deno.test cases",
+  "tests": [
+    {
+      "name": "grouping, page switching and attached element data remain intact",
+      "passed": true
+    },
+    {
+      "name": "translation moves bbox, freehand points and both endpoint formats",
+      "passed": true
+    },
+    {
+      "name": "shape resize and connector boundary use updated geometry",
+      "passed": true
+    },
+    {
+      "name": "crossing lines remain separate relation objects",
+      "passed": true
+    }
+  ]
+}

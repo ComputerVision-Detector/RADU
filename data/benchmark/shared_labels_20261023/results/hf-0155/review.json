@@ -1,0 +1,127 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "A to C 같은 point.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- Mask 가 사람을 충분히 보는가?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "- \" 구변 배경을 너무 침범하지 않는가?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- Mask ↔ frame ↔ Person ID Mapping이 정확한가?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "G (to B)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "- C에서 B로 전달하는 것: Original & Diffusion Image.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "- 이로써 얻고자 하는 것 ①가명하한 사람을 보고 옆에 가명이 사감이 어떤 사감인지 찾을 수 있는가?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "(기명차기된 PID001을 다른 자녀라에서로 PID001로 달아볼 수 있는가.)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "①: D → O Rank -1↑, D → O mAP↑",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "- Original identity 제거 성공.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "②: D → D Rank-1♀, D → D mAP↑",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- Pesudo-ID consistency 줄어.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "G C to D",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "- 전달해야 할 정보: diffusion-quality, generation-failure, runtime, consistency. summary",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "- 배경 보존으로 인해 SSIYI의 우리가 폐수 높게 4을 수 있으므로;",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "G Quality 평가 → '좌의 frame, Mask내부, Mask 의복'에 따른 것을 줄여 줄겠다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "SSIM: 이미지의 구조적 익사성 matrix. (이미지 구조 보존 검토) 평가해야 할!!",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "LPIPS: Deep Network feature 를 이용해 두 이미지 사이의 perceptual similarity를 측정;",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "Generate failure Rate.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "Inference time",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "GPU memory",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.0542565369978547,
+    "inference_seconds": 20.1065366899129,
+    "total_seconds": 22.306039620074444,
+    "input_tokens": 6428,
+    "generated_tokens": 982,
+    "peak_allocated_mib": 17102.10009765625,
+    "peak_reserved_mib": 17346.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

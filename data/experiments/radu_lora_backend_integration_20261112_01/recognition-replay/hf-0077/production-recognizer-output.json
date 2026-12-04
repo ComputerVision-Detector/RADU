@@ -1,0 +1,68 @@
+{
+  "lines": [
+    {
+      "id": "hf-0077-line-0002",
+      "text": "NO.",
+      "bbox": [
+        1802,
+        137,
+        1966,
+        230
+      ],
+      "crop_sha256": "71830c22b48787ae67df0cd0487aa9f3fc80c3752278aca4c6682946ab0f85d4",
+      "confidence": null
+    },
+    {
+      "id": "hf-0077-line-0003",
+      "text": "year month day ( )",
+      "bbox": [
+        1802,
+        197,
+        2574,
+        315
+      ],
+      "crop_sha256": "98290ddee3ccb08b0ab438929712ac2226069b289f382b23abefeb4cdb957e61",
+      "confidence": null
+    },
+    {
+      "id": "hf-0077-line-0005",
+      "text": "◦에지 검출 (edge detection)",
+      "bbox": [
+        214,
+        491,
+        908,
+        593
+      ],
+      "crop_sha256": "5964d0a430368f47f128b3a487e19e69696024a70623b38c4ae5f2ab6421fc5d",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 0.7732699569314718,
+    "peak_gpu_bytes": 1868789760,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+test_analysis_worker_output_is_forwarded_to_server_console (test_ocr_first_analysis.OcrFirstAnalysisTests) ... ok
+test_cv_text_proposals_remain_enabled_when_ocr_is_disabled (test_ocr_first_analysis.OcrFirstAnalysisTests) ... [RADU] analysis_start session=session-2 engine=none requested_device=cpu input=20x10
+ok
+test_detector_can_omit_opencv_text_candidates_without_disabling_shapes (test_ocr_first_analysis.OcrFirstAnalysisTests) ... ok
+test_non_vl_ocr_remains_combined_with_detector_results (test_ocr_first_analysis.OcrFirstAnalysisTests) ... [RADU] analysis_start session=session-1 engine=paddleocrv6 requested_device=gpu:0 input=20x10
+[RADU] ocr_success session=session-1 engine=paddleocrv6 model=PP-OCRv6 device=gpu:0 lines=1 valid_boxes=1 sample_lines=[{"text": "\uc2dc\uc791", "bbox": [2.0, 2.0, 8.0, 6.0]}]
+ok
+test_paddleocr_vl_failure_is_reported_and_still_skips_radu (test_ocr_first_analysis.OcrFirstAnalysisTests) ... ok
+test_paddleocr_vl_only_overlays_ocr_and_skips_radu_processing (test_ocr_first_analysis.OcrFirstAnalysisTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK

@@ -1,0 +1,23 @@
+test_korean_escape_remains_disqualifying (test_scope.ScopeTests) ... FAIL
+test_non_korean_error_in_mixed_source_does_not_mean_korean_escape (test_scope.ScopeTests) ... FAIL
+
+======================================================================
+FAIL: test_korean_escape_remains_disqualifying (test_scope.ScopeTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_precision_20261113_01/test_scope.py", line 10, in test_korean_escape_remains_disqualifying
+    self.assertIsNotNone(SPEC,'language gate missing');v=dict(errors=10,korean_errors=5,exact=2)
+AssertionError: unexpectedly None : language gate missing
+
+======================================================================
+FAIL: test_non_korean_error_in_mixed_source_does_not_mean_korean_escape (test_scope.ScopeTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_precision_20261113_01/test_scope.py", line 6, in test_non_korean_error_in_mixed_source_does_not_mean_korean_escape
+    self.assertIsNotNone(SPEC,'language and mixed-source gates must be separate')
+AssertionError: unexpectedly None : language and mixed-source gates must be separate
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=2)

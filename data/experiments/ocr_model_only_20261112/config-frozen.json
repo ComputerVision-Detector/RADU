@@ -1,0 +1,76 @@
+{
+  "parent": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+  "parent_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+  "base_config": {
+    "model": "models/vision_language/PaddleOCR-VL-1.6",
+    "dataset": "data/processed/ocr_v2/pilot-v2",
+    "output": "data/experiments/ocr_v2_vl_lora",
+    "seed": 42,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "batch_size": 2,
+    "accumulation": 4,
+    "epochs": 3,
+    "min_pixels": 112896,
+    "max_pixels": 200704,
+    "max_sequence": 768,
+    "max_new_tokens": 128,
+    "generation_batch_size": 4,
+    "prompt": "OCR:",
+    "device": "cuda:0",
+    "test_status": "exploratory: previous test results informed choosing this LoRA experiment"
+  },
+  "training": {
+    "epochs": 2,
+    "learning_rate": 1e-05,
+    "batch_size": 2,
+    "accumulation": 4,
+    "seed": 42,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "latin_token_weight": 1.5,
+    "warmup_steps": 10,
+    "schedule": "linear warmup then cosine decay to 10% initial LR"
+  },
+  "arms": [
+    {
+      "name": "latin_weighted",
+      "KL_weight": 0.0
+    },
+    {
+      "name": "latin_weighted_parent_KL",
+      "KL_weight": 0.1
+    }
+  ],
+  "selection": "parent included; strictly lower validation244 singleton CER, no-space CER non-increase, Latin-including-mixed CER non-increase, Korean-only CER <= parent+0.5 percentage point; select minimum passing CER; no test selection",
+  "inference": {
+    "batch_size": 1,
+    "seed_per_input": 42,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "padding": "left",
+    "prompt": "OCR:",
+    "min_pixels": 112896,
+    "max_pixels": 200704,
+    "max_new_tokens": 128
+  },
+  "scope": "recognizer language attention LoRA weights only; existing clean train/crops/labels/splits unchanged; no human review claimed; no detector/crop/order/postprocessing modification",
+  "train_regions": 2341,
+  "validation_regions": 244,
+  "train_strata": {
+    "latin": 543,
+    "mixed": 657,
+    "korean": 1070,
+    "other": 71
+  },
+  "validation_strata": {
+    "latin": 78,
+    "other": 5,
+    "mixed": 79,
+    "korean": 82
+  },
+  "test_policy": "only after validation selection; reused235 is diagnostic, not independent test; no successful candidate means no new test inference"
+}

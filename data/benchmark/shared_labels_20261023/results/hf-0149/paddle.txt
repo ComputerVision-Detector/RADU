@@ -1,0 +1,18 @@
+C4W2L
+234 - - - - - - Classic Network
+-
+LenNet - 5: 60k parameters （率率） ∵ channel1 ≠ 74767)
+$n_H, n_W \downarrow n_C \uparrow$ 的 割裂率 卍（전혀 작성했던 example 라 비슷.）
+=> [CONV pool conv pool... f_c f_c output] ≠ 과정을 가졌.
+-
+AlexNet: 60 m parameters (RGB 닫을 모두 연산)
+$n_H, n_W \downarrow n_C \uparrow$ 的 割裂率 卍 (LenNet ≠ 4.)
+* LenNet ≠ (1) much bigger
+2) use RelU
+-
+VGG - 16 : ~138m parameters
+CONV = 3x3 filter, s = 1, same: Max pool = 2x2, s = 2
+filter size 20%, 100% 100% 100% 100% 100% 100% 100% 100% 100%
+224x224x3 [conv (4)]
+→ 224x224x64 $\rightarrow$ 112x112x64 $\rightarrow$ 112x112x128 $\rightarrow$ 112x112x128
+\[ [conv_{128}] \times 2 \]

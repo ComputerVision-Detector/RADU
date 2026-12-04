@@ -1,0 +1,68 @@
+{
+  "lines": [
+    {
+      "id": "hf-0137-line-0001",
+      "text": "프로젝트 name: 실습 #1(202504187)",
+      "bbox": [
+        1101,
+        27,
+        1912,
+        104
+      ],
+      "crop_sha256": "0bc634d1f38b08830bd58bf20ae79f3dde6c628edb029ec8085488e1540e624e",
+      "confidence": null
+    },
+    {
+      "id": "hf-0137-line-0002",
+      "text": "실습#1.",
+      "bbox": [
+        77,
+        89,
+        412,
+        180
+      ],
+      "crop_sha256": "1f2ce26f2a5fe5105c48a86fbaf5933db05c301248fe89305d9366f63a7ede9b",
+      "confidence": null
+    },
+    {
+      "id": "hf-0137-line-0003",
+      "text": "(힘풀)",
+      "bbox": [
+        514,
+        103,
+        708,
+        180
+      ],
+      "crop_sha256": "c3dbc3390b8c30894f3fd1a70b5d3314dc6d418eadd2079daa8e13db53510daa",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 0.8905547889880836,
+    "peak_gpu_bytes": 1878718464,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

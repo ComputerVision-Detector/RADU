@@ -1,0 +1,87 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0007",
+      "text": "$\\therefore \\angle C = \\angle D$",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "ex) 6×6 이미지를 3×3 filter에 합병곱 시킬 때, padding이 떠오면 n-f+1의 수닭을 붙새해",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "6-3+1 = 4. 따라서 4×4 사이즈로 축소된.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "그러나 p=1을 적용하면, n+2p-f+1이 되고, 6+2-3+1=6 이므로 여러 이미지의",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "Size 가 축소되지 않았음을 확인할 수 있죠.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "Valid and Some Convolutions",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "Valid: 유효 합병곱. => 패넘(padding)이 없는 것을 의미.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "ex) n-n * f-f = n-f+1 * n-f+1",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "Same: 동일 합병곱 => input size out output size가 동일한 것을 의미.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0026",
+      "text": "ex) p=1을 적용했을 때, n+2p-f+1 * n+2p-f+1 = n*n",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0027",
+      "text": "× 딱이 빛나를 거쳐 사용하지 않음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0028",
+      "text": "그 이유는 중심점이 없기 때문에 합병곱 면산지, 홍주개념 filter 보다",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0029",
+      "text": "멀리 연산을 기대할 수 없음. $\\Rightarrow$ 따라서, 성능이 좋게 보기 어려운",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.057568251970224,
+    "inference_seconds": 15.065413634991273,
+    "total_seconds": 17.28850322891958,
+    "input_tokens": 7161,
+    "generated_tokens": 712,
+    "peak_allocated_mib": 17242.91650390625,
+    "peak_reserved_mib": 17452.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

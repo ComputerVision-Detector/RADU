@@ -1,0 +1,56 @@
+{
+  "phase": "validation",
+  "cases": 1856,
+  "unique_new_recognizer_inputs": 3038,
+  "candidates": {
+    "I": {
+      "scale": 2,
+      "mode": "independent"
+    },
+    "P": {
+      "scale": 2,
+      "mode": "packed"
+    }
+  },
+  "intervention_and_fallbacks": {
+    "I|one_supported_region": 1018,
+    "P|one_supported_region": 1018,
+    "I|hierarchical_text_regions": 383,
+    "I|intervened": 331,
+    "P|hierarchical_text_regions": 383,
+    "P|intervened": 331,
+    "I|one_text_level": 7,
+    "P|one_text_level": 7,
+    "I|thin_or_wide_patch_fallback": 52,
+    "P|thin_or_wide_patch_fallback": 52,
+    "I|math_structure_protected": 95,
+    "P|math_structure_protected": 95,
+    "I|uncovered_ink": 12,
+    "P|uncovered_ink": 12,
+    "I|no_supported_proposals": 12,
+    "P|no_supported_proposals": 12,
+    "I|small_or_vertical": 329,
+    "P|small_or_vertical": 329
+  },
+  "logical_calls": {
+    "I": 2696,
+    "P": 1856
+  },
+  "support_config": {
+    "score_min": 0.6,
+    "coverage_min": 0.85,
+    "parent_coverage_min": 0.9,
+    "max_depth": 3,
+    "max_nodes": 12,
+    "gap_min": 2,
+    "pad": 1,
+    "fraction_min_width": 0.26,
+    "fraction_max_width": 0.86,
+    "bar_darkness_tolerance": 25,
+    "duplicate_ink_fraction": 0.85,
+    "max_packed_aspect": 30
+  },
+  "version": "layout-guard-v1",
+  "seconds": 14.952,
+  "gt_used_for_proposals": false
+}

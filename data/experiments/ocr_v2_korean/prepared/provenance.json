@@ -1,0 +1,39 @@
+{
+  "config": {
+    "upstream": ".cache/PaddleOCR-ocr-v2",
+    "official_config": ".cache/PaddleOCR-ocr-v2/configs/rec/PP-OCRv5/multi_language/korean_PP-OCRv5_mobile_rec.yml",
+    "dictionary": ".cache/PaddleOCR-ocr-v2/ppocr/utils/dict/ppocrv5_korean_dict.txt",
+    "pretrained": ".cache/korean_PP-OCRv5_mobile_rec_pretrained.pdparams",
+    "dataset": "data/processed/ocr_v2/pilot-v2",
+    "prepared": "data/experiments/ocr_v2_korean/prepared",
+    "trained": "data/experiments/ocr_v2_korean/train",
+    "device": "gpu:0",
+    "seed": 42,
+    "width": 768,
+    "max_length": 96,
+    "batch_size": 16,
+    "epochs": 8,
+    "patience": 3,
+    "learning_rate": 5e-05,
+    "contrast_augmentation": true
+  },
+  "compatibility": {
+    "parameters": 968,
+    "all_keys_and_shapes_match": true,
+    "ctc_classes": 11947
+  },
+  "counts": {
+    "train": 2348,
+    "validation": 273,
+    "test": 199
+  },
+  "held": 225,
+  "upstream_commit": "dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf",
+  "hashes": {
+    "official_config": "c7aaf8d53df433865a76d7f8af417a0416c2902fbc073f51d98b45629fcd64ea",
+    "dictionary": "a88071c68c01707489baa79ebe0405b7beb5cca229f4fc94cc3ef992328802d7",
+    "pretrained": "8975dede5e0c2f47e0a7712b3d79ffdc766972f872fd0441ebcccd9d77cd52a3"
+  },
+  "dataset_manifest_sha256": "c8adbdb2abd9e9a2d775bc36bd40866f6592f658a5c6e8fc0d1a0247d1eb094a",
+  "source_sha256": "f4daa8642aa046b4894e8048108a93cf8f805422b53b1d6126ccbadbe5f55040"
+}

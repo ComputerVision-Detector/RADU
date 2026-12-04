@@ -1,0 +1,543 @@
+{
+  "chosen": {
+    "name": "parent",
+    "checkpoint": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+    "metrics": {
+      "all": {
+        "samples": 244,
+        "substitutions": 516,
+        "deletions": 107,
+        "insertions": 116,
+        "errors": 739,
+        "reference_units": 5613,
+        "cer_micro": 0.13165864956351328,
+        "cer_no_space_micro": 0.13458188153310105,
+        "exact_match_rate": 0.21721311475409835,
+        "empty_reference_insertions": 0
+      },
+      "strata": {
+        "korean": {
+          "samples": 82,
+          "substitutions": 179,
+          "deletions": 25,
+          "insertions": 35,
+          "errors": 239,
+          "reference_units": 1695,
+          "cer_micro": 0.1410029498525074,
+          "cer_no_space_micro": 0.15984848484848485,
+          "exact_match_rate": 0.15853658536585366,
+          "empty_reference_insertions": 0
+        },
+        "mixed": {
+          "samples": 79,
+          "substitutions": 260,
+          "deletions": 37,
+          "insertions": 60,
+          "errors": 357,
+          "reference_units": 2761,
+          "cer_micro": 0.1293009779065556,
+          "cer_no_space_micro": 0.13660714285714284,
+          "exact_match_rate": 0.06329113924050633,
+          "empty_reference_insertions": 0
+        },
+        "latin": {
+          "samples": 78,
+          "substitutions": 75,
+          "deletions": 44,
+          "insertions": 20,
+          "errors": 139,
+          "reference_units": 1118,
+          "cer_micro": 0.12432915921288014,
+          "cer_no_space_micro": 0.09859154929577464,
+          "exact_match_rate": 0.41025641025641024,
+          "empty_reference_insertions": 0
+        },
+        "other": {
+          "samples": 5,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "errors": 4,
+          "reference_units": 39,
+          "cer_micro": 0.10256410256410256,
+          "cer_no_space_micro": 0.07894736842105263,
+          "exact_match_rate": 0.6,
+          "empty_reference_insertions": 0
+        },
+        "latin_including_mixed": {
+          "samples": 157,
+          "substitutions": 335,
+          "deletions": 81,
+          "insertions": 80,
+          "errors": 496,
+          "reference_units": 3879,
+          "cer_micro": 0.12786800721835526,
+          "cer_no_space_micro": 0.12492269635126778,
+          "exact_match_rate": 0.2356687898089172,
+          "empty_reference_insertions": 0
+        }
+      }
+    },
+    "failures": [],
+    "strict_load": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "active_adapters": [
+      "default"
+    ],
+    "dtype": "torch.bfloat16",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "repeat_equal": true
+  },
+  "parent": {
+    "name": "parent",
+    "checkpoint": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+    "metrics": {
+      "all": {
+        "samples": 244,
+        "substitutions": 516,
+        "deletions": 107,
+        "insertions": 116,
+        "errors": 739,
+        "reference_units": 5613,
+        "cer_micro": 0.13165864956351328,
+        "cer_no_space_micro": 0.13458188153310105,
+        "exact_match_rate": 0.21721311475409835,
+        "empty_reference_insertions": 0
+      },
+      "strata": {
+        "korean": {
+          "samples": 82,
+          "substitutions": 179,
+          "deletions": 25,
+          "insertions": 35,
+          "errors": 239,
+          "reference_units": 1695,
+          "cer_micro": 0.1410029498525074,
+          "cer_no_space_micro": 0.15984848484848485,
+          "exact_match_rate": 0.15853658536585366,
+          "empty_reference_insertions": 0
+        },
+        "mixed": {
+          "samples": 79,
+          "substitutions": 260,
+          "deletions": 37,
+          "insertions": 60,
+          "errors": 357,
+          "reference_units": 2761,
+          "cer_micro": 0.1293009779065556,
+          "cer_no_space_micro": 0.13660714285714284,
+          "exact_match_rate": 0.06329113924050633,
+          "empty_reference_insertions": 0
+        },
+        "latin": {
+          "samples": 78,
+          "substitutions": 75,
+          "deletions": 44,
+          "insertions": 20,
+          "errors": 139,
+          "reference_units": 1118,
+          "cer_micro": 0.12432915921288014,
+          "cer_no_space_micro": 0.09859154929577464,
+          "exact_match_rate": 0.41025641025641024,
+          "empty_reference_insertions": 0
+        },
+        "other": {
+          "samples": 5,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "errors": 4,
+          "reference_units": 39,
+          "cer_micro": 0.10256410256410256,
+          "cer_no_space_micro": 0.07894736842105263,
+          "exact_match_rate": 0.6,
+          "empty_reference_insertions": 0
+        },
+        "latin_including_mixed": {
+          "samples": 157,
+          "substitutions": 335,
+          "deletions": 81,
+          "insertions": 80,
+          "errors": 496,
+          "reference_units": 3879,
+          "cer_micro": 0.12786800721835526,
+          "cer_no_space_micro": 0.12492269635126778,
+          "exact_match_rate": 0.2356687898089172,
+          "empty_reference_insertions": 0
+        }
+      }
+    },
+    "failures": [],
+    "strict_load": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "active_adapters": [
+      "default"
+    ],
+    "dtype": "torch.bfloat16",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "repeat_equal": true
+  },
+  "candidates": [
+    {
+      "name": "latin_weighted-epoch-1",
+      "checkpoint": "data/experiments/ocr_model_only_20261112/latin_weighted/epoch-1-adapter",
+      "metrics": {
+        "all": {
+          "samples": 244,
+          "substitutions": 528,
+          "deletions": 103,
+          "insertions": 121,
+          "errors": 752,
+          "reference_units": 5613,
+          "cer_micro": 0.13397470158560484,
+          "cer_no_space_micro": 0.1374128919860627,
+          "exact_match_rate": 0.22131147540983606,
+          "empty_reference_insertions": 0
+        },
+        "strata": {
+          "korean": {
+            "samples": 82,
+            "substitutions": 188,
+            "deletions": 28,
+            "insertions": 36,
+            "errors": 252,
+            "reference_units": 1695,
+            "cer_micro": 0.1486725663716814,
+            "cer_no_space_micro": 0.16742424242424242,
+            "exact_match_rate": 0.15853658536585366,
+            "empty_reference_insertions": 0
+          },
+          "mixed": {
+            "samples": 79,
+            "substitutions": 260,
+            "deletions": 33,
+            "insertions": 62,
+            "errors": 355,
+            "reference_units": 2761,
+            "cer_micro": 0.12857660268018833,
+            "cer_no_space_micro": 0.13660714285714284,
+            "exact_match_rate": 0.06329113924050633,
+            "empty_reference_insertions": 0
+          },
+          "latin": {
+            "samples": 78,
+            "substitutions": 78,
+            "deletions": 42,
+            "insertions": 21,
+            "errors": 141,
+            "reference_units": 1118,
+            "cer_micro": 0.1261180679785331,
+            "cer_no_space_micro": 0.10261569416498995,
+            "exact_match_rate": 0.4358974358974359,
+            "empty_reference_insertions": 0
+          },
+          "other": {
+            "samples": 5,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 2,
+            "errors": 4,
+            "reference_units": 39,
+            "cer_micro": 0.10256410256410256,
+            "cer_no_space_micro": 0.05263157894736842,
+            "exact_match_rate": 0.4,
+            "empty_reference_insertions": 0
+          },
+          "latin_including_mixed": {
+            "samples": 157,
+            "substitutions": 338,
+            "deletions": 75,
+            "insertions": 83,
+            "errors": 496,
+            "reference_units": 3879,
+            "cer_micro": 0.12786800721835526,
+            "cer_no_space_micro": 0.1261595547309833,
+            "exact_match_rate": 0.2484076433121019,
+            "empty_reference_insertions": 0
+          }
+        }
+      },
+      "failures": [],
+      "epoch": 1,
+      "step": 293,
+      "mean_CE": 0.4326861227437437,
+      "mean_KL": 0.0,
+      "seconds": 112.2559724478051
+    },
+    {
+      "name": "latin_weighted-epoch-2",
+      "checkpoint": "data/experiments/ocr_model_only_20261112/latin_weighted/epoch-2-adapter",
+      "metrics": {
+        "all": {
+          "samples": 244,
+          "substitutions": 531,
+          "deletions": 101,
+          "insertions": 133,
+          "errors": 765,
+          "reference_units": 5613,
+          "cer_micro": 0.1362907536076964,
+          "cer_no_space_micro": 0.140897212543554,
+          "exact_match_rate": 0.22540983606557377,
+          "empty_reference_insertions": 0
+        },
+        "strata": {
+          "korean": {
+            "samples": 82,
+            "substitutions": 188,
+            "deletions": 28,
+            "insertions": 36,
+            "errors": 252,
+            "reference_units": 1695,
+            "cer_micro": 0.1486725663716814,
+            "cer_no_space_micro": 0.1712121212121212,
+            "exact_match_rate": 0.15853658536585366,
+            "empty_reference_insertions": 0
+          },
+          "mixed": {
+            "samples": 79,
+            "substitutions": 262,
+            "deletions": 35,
+            "insertions": 74,
+            "errors": 371,
+            "reference_units": 2761,
+            "cer_micro": 0.1343716044911264,
+            "cer_no_space_micro": 0.14017857142857143,
+            "exact_match_rate": 0.06329113924050633,
+            "empty_reference_insertions": 0
+          },
+          "latin": {
+            "samples": 78,
+            "substitutions": 79,
+            "deletions": 38,
+            "insertions": 21,
+            "errors": 138,
+            "reference_units": 1118,
+            "cer_micro": 0.12343470483005367,
+            "cer_no_space_micro": 0.1056338028169014,
+            "exact_match_rate": 0.44871794871794873,
+            "empty_reference_insertions": 0
+          },
+          "other": {
+            "samples": 5,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 2,
+            "errors": 4,
+            "reference_units": 39,
+            "cer_micro": 0.10256410256410256,
+            "cer_no_space_micro": 0.05263157894736842,
+            "exact_match_rate": 0.4,
+            "empty_reference_insertions": 0
+          },
+          "latin_including_mixed": {
+            "samples": 157,
+            "substitutions": 341,
+            "deletions": 73,
+            "insertions": 95,
+            "errors": 509,
+            "reference_units": 3879,
+            "cer_micro": 0.13121938643980408,
+            "cer_no_space_micro": 0.129560915275201,
+            "exact_match_rate": 0.25477707006369427,
+            "empty_reference_insertions": 0
+          }
+        }
+      },
+      "failures": [],
+      "epoch": 2,
+      "step": 586,
+      "mean_CE": 0.4078495500250986,
+      "mean_KL": 0.0,
+      "seconds": 111.08502605929971
+    },
+    {
+      "name": "latin_weighted_parent_KL-epoch-1",
+      "checkpoint": "data/experiments/ocr_model_only_20261112/latin_weighted_parent_KL/epoch-1-adapter",
+      "metrics": {
+        "all": {
+          "samples": 244,
+          "substitutions": 527,
+          "deletions": 96,
+          "insertions": 125,
+          "errors": 748,
+          "reference_units": 5613,
+          "cer_micro": 0.13326207019419206,
+          "cer_no_space_micro": 0.1374128919860627,
+          "exact_match_rate": 0.22131147540983606,
+          "empty_reference_insertions": 0
+        },
+        "strata": {
+          "korean": {
+            "samples": 82,
+            "substitutions": 189,
+            "deletions": 25,
+            "insertions": 35,
+            "errors": 249,
+            "reference_units": 1695,
+            "cer_micro": 0.14690265486725665,
+            "cer_no_space_micro": 0.16742424242424242,
+            "exact_match_rate": 0.15853658536585366,
+            "empty_reference_insertions": 0
+          },
+          "mixed": {
+            "samples": 79,
+            "substitutions": 256,
+            "deletions": 35,
+            "insertions": 67,
+            "errors": 358,
+            "reference_units": 2761,
+            "cer_micro": 0.12966316551973922,
+            "cer_no_space_micro": 0.1357142857142857,
+            "exact_match_rate": 0.06329113924050633,
+            "empty_reference_insertions": 0
+          },
+          "latin": {
+            "samples": 78,
+            "substitutions": 80,
+            "deletions": 36,
+            "insertions": 21,
+            "errors": 137,
+            "reference_units": 1118,
+            "cer_micro": 0.12254025044722719,
+            "cer_no_space_micro": 0.10462776659959759,
+            "exact_match_rate": 0.4358974358974359,
+            "empty_reference_insertions": 0
+          },
+          "other": {
+            "samples": 5,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 2,
+            "errors": 4,
+            "reference_units": 39,
+            "cer_micro": 0.10256410256410256,
+            "cer_no_space_micro": 0.05263157894736842,
+            "exact_match_rate": 0.4,
+            "empty_reference_insertions": 0
+          },
+          "latin_including_mixed": {
+            "samples": 157,
+            "substitutions": 336,
+            "deletions": 71,
+            "insertions": 88,
+            "errors": 495,
+            "reference_units": 3879,
+            "cer_micro": 0.12761020881670534,
+            "cer_no_space_micro": 0.1261595547309833,
+            "exact_match_rate": 0.2484076433121019,
+            "empty_reference_insertions": 0
+          }
+        }
+      },
+      "failures": [],
+      "epoch": 1,
+      "step": 293,
+      "mean_CE": 0.43254518775662276,
+      "mean_KL": 0.004843480400245639,
+      "seconds": 146.16716487472877
+    },
+    {
+      "name": "latin_weighted_parent_KL-epoch-2",
+      "checkpoint": "data/experiments/ocr_model_only_20261112/latin_weighted_parent_KL/epoch-2-adapter",
+      "metrics": {
+        "all": {
+          "samples": 244,
+          "substitutions": 520,
+          "deletions": 95,
+          "insertions": 133,
+          "errors": 748,
+          "reference_units": 5613,
+          "cer_micro": 0.13326207019419206,
+          "cer_no_space_micro": 0.13719512195121952,
+          "exact_match_rate": 0.22540983606557377,
+          "empty_reference_insertions": 0
+        },
+        "strata": {
+          "korean": {
+            "samples": 82,
+            "substitutions": 185,
+            "deletions": 26,
+            "insertions": 36,
+            "errors": 247,
+            "reference_units": 1695,
+            "cer_micro": 0.1457227138643068,
+            "cer_no_space_micro": 0.16742424242424242,
+            "exact_match_rate": 0.15853658536585366,
+            "empty_reference_insertions": 0
+          },
+          "mixed": {
+            "samples": 79,
+            "substitutions": 257,
+            "deletions": 31,
+            "insertions": 74,
+            "errors": 362,
+            "reference_units": 2761,
+            "cer_micro": 0.13111191597247374,
+            "cer_no_space_micro": 0.1375,
+            "exact_match_rate": 0.06329113924050633,
+            "empty_reference_insertions": 0
+          },
+          "latin": {
+            "samples": 78,
+            "substitutions": 76,
+            "deletions": 38,
+            "insertions": 21,
+            "errors": 135,
+            "reference_units": 1118,
+            "cer_micro": 0.12075134168157424,
+            "cer_no_space_micro": 0.09959758551307847,
+            "exact_match_rate": 0.44871794871794873,
+            "empty_reference_insertions": 0
+          },
+          "other": {
+            "samples": 5,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 2,
+            "errors": 4,
+            "reference_units": 39,
+            "cer_micro": 0.10256410256410256,
+            "cer_no_space_micro": 0.05263157894736842,
+            "exact_match_rate": 0.4,
+            "empty_reference_insertions": 0
+          },
+          "latin_including_mixed": {
+            "samples": 157,
+            "substitutions": 333,
+            "deletions": 69,
+            "insertions": 95,
+            "errors": 497,
+            "reference_units": 3879,
+            "cer_micro": 0.12812580562000517,
+            "cer_no_space_micro": 0.12585034013605442,
+            "exact_match_rate": 0.25477707006369427,
+            "empty_reference_insertions": 0
+          }
+        }
+      },
+      "failures": [],
+      "epoch": 2,
+      "step": 586,
+      "mean_CE": 0.4083404235442803,
+      "mean_KL": 0.007446535221455311,
+      "seconds": 145.9631362450309
+    }
+  ],
+  "policy": "parent included; strictly lower validation244 singleton CER, no-space CER non-increase, Latin-including-mixed CER non-increase, Korean-only CER <= parent+0.5 percentage point; select minimum passing CER; no test selection",
+  "test_used": false,
+  "parent_overwritten": false
+}

@@ -1,0 +1,14 @@
+test_worker_resolves_project_package_from_an_unrelated_cwd (test_entrypoint.EntryPointTests) ... FAIL
+
+======================================================================
+FAIL: test_worker_resolves_project_package_from_an_unrelated_cwd (test_entrypoint.EntryPointTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/data/ocr_korean_router_guard_20261113_01/test_entrypoint.py", line 8, in test_worker_resolves_project_package_from_an_unrelated_cwd
+    self.assertEqual(r.returncode,1);self.assertTrue(out.exists());self.assertTrue(json.loads(out.read_text())['error'].startswith('FileNotFoundError'),json.loads(out.read_text()))
+AssertionError: False is not true : {'error': "ModuleNotFoundError: No module named 'src'"}
+
+----------------------------------------------------------------------
+Ran 1 test in 0.055s
+
+FAILED (failures=1)

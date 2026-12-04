@@ -1,0 +1,122 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "year month date (1)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- 컴벨 상호정보창 (PMI)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "- PMI 값이 높을 수록 관련성이 높다는 얘기",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- 두 단어의 동시발생 횟수가 0이면 log₂ 0 = -∞가 됨.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "해당 문제를 파악하기 위해 구현시에는",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "양의 상호정보량 (PMI)를 사용.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "- 양의 상호정보량: 음수는 전부 0으로 만들.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "- 차원 감소",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "- 벡터의 차원을 줄이는 방법.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "- 가장 적합한 축을 찾아가는 방식",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "- 희소 벡터에서 중요한 축을 찾아내어 더 작은 차원으로 다시 표현하는 것.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- 원소 대부분이 0인 행렬 또는 벡터",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "→ 이로 인해 0이 아닌 값으로 구성된 일정 벡터로 변환됨.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "- 특위값 분해 (SVD)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "- 자원 감소 방법 중 하나",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "- 해외 큰 행복을 세계적으로 챙겨 향해 밝혀.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "- 듯잇잇: '배송 죄'의 중요도",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "- 사찰복잡성 (CN³) 억수 오랜 정치에 Truncated SVD처럼 윤리적 검을 이용",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "- PTB 데이터셋 (편 터뱅크)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "- 열등치 데이터셋",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.592639944050461,
+    "inference_seconds": 18.95409583603032,
+    "total_seconds": 21.799390246975236,
+    "input_tokens": 7297,
+    "generated_tokens": 912,
+    "peak_allocated_mib": 17270.47900390625,
+    "peak_reserved_mib": 17468.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

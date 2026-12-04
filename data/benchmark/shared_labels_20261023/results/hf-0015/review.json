@@ -1,0 +1,112 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "모델 선택",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "일반화 능력 확장",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "복유별로 옮은 부유와 들린 뉴욕 계속를 객관 행복.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "긍정 → 긍정",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "긍정 → 부정",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "병정 → 긍정",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "책정 → 병정",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "종 병정 (TN) 진행",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "T",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "예측층",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "긍정 → 긍정 (긍정 → 부정 : 긍정을 부정으로 예측한 경우)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "종령(TP) 정책",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "책 병(FN) 위응성",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "거짓 긍정 (FP) 위응성",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "진응성",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "정확률 (accuracy)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "가장 널리 쓰이는 성능 측정 기준",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "정확률 = \\( \\frac{대한 샘플 수}{진취 샘플 수} = \\frac{TP or TN}{전체 샘플 수} \\)",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.1003913750173524,
+    "inference_seconds": 16.309150066925213,
+    "total_seconds": 18.66476749291178,
+    "input_tokens": 8365,
+    "generated_tokens": 761,
+    "peak_allocated_mib": 17473.64892578125,
+    "peak_reserved_mib": 17930.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

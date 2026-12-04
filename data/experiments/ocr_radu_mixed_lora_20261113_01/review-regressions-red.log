@@ -1,0 +1,38 @@
+test_completion_loss_ignores_prompt_and_padding_and_shifts_once (test_training.TrainingTests.test_completion_loss_ignores_prompt_and_padding_and_shifts_once) ... ok
+test_domain_weighting_keeps_short_accumulation_window_sample_denominator (test_training.TrainingTests.test_domain_weighting_keeps_short_accumulation_window_sample_denominator) ... ok
+test_full_public_validation_failure_cannot_hide_in_risk_subset (test_training.TrainingTests.test_full_public_validation_failure_cannot_hide_in_risk_subset) ... FAIL
+test_missing_or_incomplete_training_receipt_blocks_selection (test_training.TrainingTests.test_missing_or_incomplete_training_receipt_blocks_selection) ... ERROR
+test_no_completion_is_rejected (test_training.TrainingTests.test_no_completion_is_rejected) ... ok
+test_referenced_source_change_is_rejected (test_training.TrainingTests.test_referenced_source_change_is_rejected) ... ERROR
+
+======================================================================
+ERROR: test_missing_or_incomplete_training_receipt_blocks_selection (test_training.TrainingTests.test_missing_or_incomplete_training_receipt_blocks_selection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_training.py", line 29, in test_missing_or_incomplete_training_receipt_blocks_selection
+    with self.assertRaises(ValueError):t.validate_training_receipt(None,10)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'train_job' has no attribute 'validate_training_receipt'
+
+======================================================================
+ERROR: test_referenced_source_change_is_rejected (test_training.TrainingTests.test_referenced_source_change_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_training.py", line 26, in test_referenced_source_change_is_rejected
+    t.verify_sources({str(p):h});p.write_bytes(b'changed')
+    ^^^^^^^^^^^^^^^^
+AttributeError: module 'train_job' has no attribute 'verify_sources'
+
+======================================================================
+FAIL: test_full_public_validation_failure_cannot_hide_in_risk_subset (test_training.TrainingTests.test_full_public_validation_failure_cannot_hide_in_risk_subset)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_training.py", line 22, in test_full_public_validation_failure_cannot_hide_in_risk_subset
+    out=t.primary(m);self.assertEqual(out['hdbpmn']['failures'],1);self.assertEqual(out['hdbpmn']['limits'],1)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.021s
+
+FAILED (failures=1, errors=2)

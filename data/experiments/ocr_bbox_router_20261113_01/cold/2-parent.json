@@ -1,0 +1,119 @@
+{
+  "outputs": [
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0000",
+      "crop_sha256": "5fc15eacd0cb9a9840393099e753b543da2a0844ee3c4f14442c14d5f63919a3",
+      "text": "start",
+      "limit": false,
+      "tokens": 2,
+      "error": null,
+      "seconds": 0.33531657326966524,
+      "expert": "parent",
+      "score": null
+    },
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0001",
+      "crop_sha256": "18142b9a3f745dfb6bb03113891014692123626d1e1824af29e2a8846d277034",
+      "text": "Input A,B",
+      "limit": false,
+      "tokens": 5,
+      "error": null,
+      "seconds": 0.05564412521198392,
+      "expert": "parent",
+      "score": null
+    },
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0002",
+      "crop_sha256": "aa209c171f261a283dead4afbe0a5d6e38be90e37a06d96f1d78cb4939595c9e",
+      "text": "No",
+      "limit": false,
+      "tokens": 2,
+      "error": null,
+      "seconds": 0.03163117915391922,
+      "expert": "parent",
+      "score": null
+    },
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0003",
+      "crop_sha256": "d7f0733bff707a3375487ce257320eff63a6acab9d07e182dd2c4092c1bc170e",
+      "text": "A> = B",
+      "limit": false,
+      "tokens": 5,
+      "error": null,
+      "seconds": 0.053157334215939045,
+      "expert": "parent",
+      "score": null
+    },
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0004",
+      "crop_sha256": "8b1a51ce5e5f5305ec771667a49778363a016609196df569c8de9540beabcb34",
+      "text": "Yes",
+      "limit": false,
+      "tokens": 2,
+      "error": null,
+      "seconds": 0.03238539397716522,
+      "expert": "parent",
+      "score": null
+    },
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0005",
+      "crop_sha256": "9dc5393534093adfc417437718e357ce4ca59ac99605fc30ec30a3c9b87a0960",
+      "text": "Output A",
+      "limit": false,
+      "tokens": 3,
+      "error": null,
+      "seconds": 0.04018243961036205,
+      "expert": "parent",
+      "score": null
+    },
+    {
+      "id": "detected|det|fc_a:writer13_3|det-0006",
+      "crop_sha256": "1ac67d22512b9f1b9e28fd148cc3217e129e25c1a123e1c11d0cfa0ac8a7da27",
+      "text": "OutpltB",
+      "limit": false,
+      "tokens": 5,
+      "error": null,
+      "seconds": 0.05768041405826807,
+      "expert": "parent",
+      "score": null
+    }
+  ],
+  "timing": {
+    "mode": "parent",
+    "boxes": 7,
+    "seconds": 0.6084517212584615,
+    "hash_seconds": 0.00010796124115586281,
+    "classifier_seconds": 9.690411388874054e-07,
+    "switch_seconds": 0.0022440641187131405,
+    "generation_seconds": 0.6059974594973028,
+    "diagram_choices": 0,
+    "failures": 0,
+    "limits": 0
+  },
+  "load": {
+    "seconds": 0.7204221491701901,
+    "strict_load": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "adapters": [
+      "parent"
+    ],
+    "trainable_parameters": 0,
+    "torch": "2.14.1+cu126",
+    "peft": "0.21.2",
+    "transformers": "5.22.1"
+  },
+  "resource": {
+    "peak_allocated": 1878060544,
+    "peak_reserved": 1937768448,
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   41703468 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86679174\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84970790\n",
+    "disk_free_GiB": 8.631732940673828
+  }
+}

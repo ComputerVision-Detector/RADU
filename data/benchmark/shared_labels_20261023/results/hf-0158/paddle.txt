@@ -1,0 +1,36 @@
+- 빈틴 연구의 궤화 구조
+Original Image
+- 잘 입력이 앞당하는 맥한.
+1) Original Image: 기존 정면 정보.
+Person Mask
+Pose Estimator
+2) Mask: 허디를 바꿀지
+Masked Image
+Pose Map
+3) Masked Image: 주변 context
+VAE Encoder
+Control Net
+4) Prompt: 뚜렷을 생성하자
+5) Pose: 어떤 자세로 생성할지
+Masked Latent
+(1) Seed: stochastic generation) 초기 생긴.
+9) reference: ~처리로 보게 한.
+Noisy Latent + Mask + Masked Latent
+Inpainting U-Net
+control Net Residual
+Noise Prediction
+- Control Strength (control Net of AI 메우 꽃한 parameter)
+Pore Influence
+넓은 길: 모델이 개념에 생검.
+- 감전: 자체 숫지, 혈동 정보 보존
+단점: 뭔므로 자체가 바뀌 수 있도.
+단점: 생명 자료가 감소하며,
+갑뜰돌 rose estimation of 갑제조
+... Control Strength는 실천 변호 굉용.
+변별릴 수 없음
+- 측정 (1) privacy: D→O
+2) constant consistency: D→D
+3) Utility: Yolo
+를 비교.
+4) Quality: LPIPS / Failure Rate
+느낄다다 연결된.

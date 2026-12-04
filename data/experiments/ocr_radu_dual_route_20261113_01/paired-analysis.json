@@ -1,0 +1,2035 @@
+{
+  "validation": {
+    "groups": {
+      "native|mixed|all": {
+        "inputs": 244,
+        "valid": 244,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 5613,
+            "errors": 739,
+            "cer": 0.13165864956351328,
+            "no_space_chars": 4592,
+            "no_space_errors": 618,
+            "no_space_cer": 0.13458188153310105,
+            "exact": 53,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 5613,
+            "errors": 873,
+            "cer": 0.15553180117584178,
+            "no_space_chars": 4592,
+            "no_space_errors": 710,
+            "no_space_cer": 0.15461672473867596,
+            "exact": 49,
+            "improved": 49,
+            "regressed": 89
+          },
+          "router": {
+            "chars": 5613,
+            "errors": 734,
+            "cer": 0.13076786032424728,
+            "no_space_chars": 4592,
+            "no_space_errors": 608,
+            "no_space_cer": 0.13240418118466898,
+            "exact": 53,
+            "improved": 2,
+            "regressed": 1
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 14,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.002469690281209683,
+            "high": 0.0
+          },
+          "diagram": {
+            "low": 0.008003285593934288,
+            "high": 0.0366886646296846
+          }
+        },
+        "choice": {
+          "diagram": 12,
+          "parent": 232,
+          "unequal_experts": 138,
+          "harm": 48,
+          "missed_gain": 47,
+          "harmful_diagram": 1,
+          "oracle_errors": 652,
+          "source_proxy_correct": 232
+        }
+      },
+      "native|mixed|clean": {
+        "inputs": 200,
+        "valid": 200,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 4385,
+            "errors": 581,
+            "cer": 0.13249714937286203,
+            "no_space_chars": 3631,
+            "no_space_errors": 491,
+            "no_space_cer": 0.13522445607270725,
+            "exact": 49,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 4385,
+            "errors": 688,
+            "cer": 0.15689851767388827,
+            "no_space_chars": 3631,
+            "no_space_errors": 555,
+            "no_space_cer": 0.1528504544202699,
+            "exact": 47,
+            "improved": 39,
+            "regressed": 74
+          },
+          "router": {
+            "chars": 4385,
+            "errors": 576,
+            "cer": 0.13135689851767388,
+            "no_space_chars": 3631,
+            "no_space_errors": 481,
+            "no_space_cer": 0.1324703938309006,
+            "exact": 49,
+            "improved": 2,
+            "regressed": 1
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 14,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.003116953097951396,
+            "high": 0.0
+          },
+          "diagram": {
+            "low": 0.0028221951542585976,
+            "high": 0.03957108163815804
+          }
+        },
+        "choice": {
+          "diagram": 12,
+          "parent": 188,
+          "unequal_experts": 113,
+          "harm": 38,
+          "missed_gain": 37,
+          "harmful_diagram": 1,
+          "oracle_errors": 510,
+          "source_proxy_correct": 188
+        }
+      },
+      "native|mixed|risk": {
+        "inputs": 44,
+        "valid": 44,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 1228,
+            "errors": 158,
+            "cer": 0.12866449511400652,
+            "no_space_chars": 961,
+            "no_space_errors": 127,
+            "no_space_cer": 0.13215400624349635,
+            "exact": 4,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 1228,
+            "errors": 185,
+            "cer": 0.15065146579804561,
+            "no_space_chars": 961,
+            "no_space_errors": 155,
+            "no_space_cer": 0.16129032258064516,
+            "exact": 2,
+            "improved": 10,
+            "regressed": 15
+          },
+          "router": {
+            "chars": 1228,
+            "errors": 158,
+            "cer": 0.12866449511400652,
+            "no_space_chars": 961,
+            "no_space_errors": 127,
+            "no_space_cer": 0.13215400624349635,
+            "exact": 4,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 5,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": 0.0,
+            "high": 0.0
+          },
+          "diagram": {
+            "low": 0.005747126436781609,
+            "high": 0.02664067576348278
+          }
+        },
+        "choice": {
+          "diagram": 0,
+          "parent": 44,
+          "unequal_experts": 25,
+          "harm": 10,
+          "missed_gain": 10,
+          "harmful_diagram": 0,
+          "oracle_errors": 142,
+          "source_proxy_correct": 44
+        }
+      },
+      "native|fc_a|all": {
+        "inputs": 457,
+        "valid": 457,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 3196,
+            "errors": 971,
+            "cer": 0.30381727158948685,
+            "no_space_chars": 3053,
+            "no_space_errors": 744,
+            "no_space_cer": 0.24369472649852603,
+            "exact": 177,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3196,
+            "errors": 513,
+            "cer": 0.16051314142678347,
+            "no_space_chars": 3053,
+            "no_space_errors": 499,
+            "no_space_cer": 0.16344579102522108,
+            "exact": 269,
+            "improved": 172,
+            "regressed": 19
+          },
+          "router": {
+            "chars": 3196,
+            "errors": 596,
+            "cer": 0.18648310387984982,
+            "no_space_chars": 3053,
+            "no_space_errors": 545,
+            "no_space_cer": 0.17851293809367835,
+            "exact": 260,
+            "improved": 148,
+            "regressed": 16
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 5,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.13721848154167635,
+            "high": -0.08327501749475158
+          },
+          "diagram": {
+            "low": -0.16993281075027997,
+            "high": -0.10489220563847429
+          }
+        },
+        "choice": {
+          "diagram": 409,
+          "parent": 48,
+          "unequal_experts": 191,
+          "harm": 40,
+          "missed_gain": 24,
+          "harmful_diagram": 16,
+          "oracle_errors": 480,
+          "source_proxy_correct": 409
+        }
+      },
+      "native|fc_a|clean": {
+        "inputs": 457,
+        "valid": 457,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 3196,
+            "errors": 971,
+            "cer": 0.30381727158948685,
+            "no_space_chars": 3053,
+            "no_space_errors": 744,
+            "no_space_cer": 0.24369472649852603,
+            "exact": 177,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3196,
+            "errors": 513,
+            "cer": 0.16051314142678347,
+            "no_space_chars": 3053,
+            "no_space_errors": 499,
+            "no_space_cer": 0.16344579102522108,
+            "exact": 269,
+            "improved": 172,
+            "regressed": 19
+          },
+          "router": {
+            "chars": 3196,
+            "errors": 596,
+            "cer": 0.18648310387984982,
+            "no_space_chars": 3053,
+            "no_space_errors": 545,
+            "no_space_cer": 0.17851293809367835,
+            "exact": 260,
+            "improved": 148,
+            "regressed": 16
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 5,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.13721848154167635,
+            "high": -0.08327501749475158
+          },
+          "diagram": {
+            "low": -0.16993281075027997,
+            "high": -0.10489220563847429
+          }
+        },
+        "choice": {
+          "diagram": 409,
+          "parent": 48,
+          "unequal_experts": 191,
+          "harm": 40,
+          "missed_gain": 24,
+          "harmful_diagram": 16,
+          "oracle_errors": 480,
+          "source_proxy_correct": 409
+        }
+      },
+      "native|fc_a|risk": {
+        "inputs": 0,
+        "valid": 0,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": null,
+        "choice": {
+          "diagram": 0,
+          "parent": 0,
+          "unequal_experts": 0,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 0,
+          "source_proxy_correct": 0
+        }
+      },
+      "native|hdbpmn|all": {
+        "inputs": 4038,
+        "valid": 4038,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 24533,
+            "errors": 4727,
+            "cer": 0.1926792483593527,
+            "no_space_chars": 24531,
+            "no_space_errors": 4619,
+            "no_space_cer": 0.188292364762953,
+            "exact": 2271,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 24533,
+            "errors": 3311,
+            "cer": 0.1349610728406636,
+            "no_space_chars": 24531,
+            "no_space_errors": 3269,
+            "no_space_cer": 0.13325995678936856,
+            "exact": 2863,
+            "improved": 970,
+            "regressed": 299
+          },
+          "router": {
+            "chars": 24533,
+            "errors": 3422,
+            "cer": 0.139485590836832,
+            "no_space_chars": 24531,
+            "no_space_errors": 3379,
+            "no_space_cer": 0.13774407892054952,
+            "exact": 2806,
+            "improved": 885,
+            "regressed": 268
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.06725582064812068,
+            "high": -0.04245802390395365
+          },
+          "diagram": {
+            "low": -0.07298806221578359,
+            "high": -0.04532495786748178
+          }
+        },
+        "choice": {
+          "diagram": 3655,
+          "parent": 383,
+          "unequal_experts": 1269,
+          "harm": 353,
+          "missed_gain": 85,
+          "harmful_diagram": 268,
+          "oracle_errors": 2725,
+          "source_proxy_correct": 3655
+        }
+      },
+      "native|hdbpmn|clean": {
+        "inputs": 2443,
+        "valid": 2443,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 13844,
+            "errors": 2676,
+            "cer": 0.19329673504767408,
+            "no_space_chars": 13842,
+            "no_space_errors": 2621,
+            "no_space_cer": 0.18935124981939025,
+            "exact": 1397,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 13844,
+            "errors": 1869,
+            "cer": 0.13500433400751227,
+            "no_space_chars": 13842,
+            "no_space_errors": 1852,
+            "no_space_cer": 0.1337956942638347,
+            "exact": 1755,
+            "improved": 577,
+            "regressed": 176
+          },
+          "router": {
+            "chars": 13844,
+            "errors": 1913,
+            "cer": 0.13818260618318406,
+            "no_space_chars": 13842,
+            "no_space_errors": 1895,
+            "no_space_cer": 0.1369021817656408,
+            "exact": 1727,
+            "improved": 537,
+            "regressed": 157
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.07346542272829408,
+            "high": -0.04239410737813306
+          },
+          "diagram": {
+            "low": -0.07841892835384706,
+            "high": -0.04433124472762827
+          }
+        },
+        "choice": {
+          "diagram": 2241,
+          "parent": 202,
+          "unequal_experts": 753,
+          "harm": 197,
+          "missed_gain": 40,
+          "harmful_diagram": 157,
+          "oracle_errors": 1537,
+          "source_proxy_correct": 2241
+        }
+      },
+      "native|hdbpmn|risk": {
+        "inputs": 1595,
+        "valid": 1595,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 10689,
+            "errors": 2051,
+            "cer": 0.19187950229207595,
+            "no_space_chars": 10689,
+            "no_space_errors": 1998,
+            "no_space_cer": 0.18692113387594725,
+            "exact": 874,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 10689,
+            "errors": 1442,
+            "cer": 0.13490504256712507,
+            "no_space_chars": 10689,
+            "no_space_errors": 1417,
+            "no_space_cer": 0.13256618954064928,
+            "exact": 1108,
+            "improved": 393,
+            "regressed": 123
+          },
+          "router": {
+            "chars": 10689,
+            "errors": 1509,
+            "cer": 0.14117316867808027,
+            "no_space_chars": 10689,
+            "no_space_errors": 1484,
+            "no_space_cer": 0.13883431565160445,
+            "exact": 1079,
+            "improved": 348,
+            "regressed": 111
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.06597282118483586,
+            "high": -0.03525734280543868
+          },
+          "diagram": {
+            "low": -0.07354222756770945,
+            "high": -0.039886294587835026
+          }
+        },
+        "choice": {
+          "diagram": 1414,
+          "parent": 181,
+          "unequal_experts": 516,
+          "harm": 156,
+          "missed_gain": 45,
+          "harmful_diagram": 111,
+          "oracle_errors": 1188,
+          "source_proxy_correct": 1414
+        }
+      },
+      "detected|fc_a|all": {
+        "inputs": 182,
+        "valid": 104,
+        "CER_NA": 78,
+        "methods": {
+          "parent": {
+            "chars": 599,
+            "errors": 183,
+            "cer": 0.3055091819699499,
+            "no_space_chars": 583,
+            "no_space_errors": 143,
+            "no_space_cer": 0.24528301886792453,
+            "exact": 37,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 599,
+            "errors": 115,
+            "cer": 0.19198664440734559,
+            "no_space_chars": 583,
+            "no_space_errors": 108,
+            "no_space_cer": 0.18524871355060035,
+            "exact": 58,
+            "improved": 36,
+            "regressed": 6
+          },
+          "router": {
+            "chars": 599,
+            "errors": 126,
+            "cer": 0.21035058430717862,
+            "no_space_chars": 583,
+            "no_space_errors": 110,
+            "no_space_cer": 0.18867924528301888,
+            "exact": 55,
+            "improved": 29,
+            "regressed": 4
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 4,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.11842105263157894,
+            "high": -0.06451612903225806
+          },
+          "diagram": {
+            "low": -0.16377171215880892,
+            "high": -0.06222222222222222
+          }
+        },
+        "choice": {
+          "diagram": 150,
+          "parent": 32,
+          "unequal_experts": 42,
+          "harm": 11,
+          "missed_gain": 7,
+          "harmful_diagram": 4,
+          "oracle_errors": 97,
+          "source_proxy_correct": 150
+        }
+      },
+      "detected|fc_a|clean": {
+        "inputs": 182,
+        "valid": 104,
+        "CER_NA": 78,
+        "methods": {
+          "parent": {
+            "chars": 599,
+            "errors": 183,
+            "cer": 0.3055091819699499,
+            "no_space_chars": 583,
+            "no_space_errors": 143,
+            "no_space_cer": 0.24528301886792453,
+            "exact": 37,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 599,
+            "errors": 115,
+            "cer": 0.19198664440734559,
+            "no_space_chars": 583,
+            "no_space_errors": 108,
+            "no_space_cer": 0.18524871355060035,
+            "exact": 58,
+            "improved": 36,
+            "regressed": 6
+          },
+          "router": {
+            "chars": 599,
+            "errors": 126,
+            "cer": 0.21035058430717862,
+            "no_space_chars": 583,
+            "no_space_errors": 110,
+            "no_space_cer": 0.18867924528301888,
+            "exact": 55,
+            "improved": 29,
+            "regressed": 4
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 4,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.11842105263157894,
+            "high": -0.06451612903225806
+          },
+          "diagram": {
+            "low": -0.16377171215880892,
+            "high": -0.06222222222222222
+          }
+        },
+        "choice": {
+          "diagram": 150,
+          "parent": 32,
+          "unequal_experts": 42,
+          "harm": 11,
+          "missed_gain": 7,
+          "harmful_diagram": 4,
+          "oracle_errors": 97,
+          "source_proxy_correct": 150
+        }
+      },
+      "detected|fc_a|risk": {
+        "inputs": 0,
+        "valid": 0,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": null,
+        "choice": {
+          "diagram": 0,
+          "parent": 0,
+          "unequal_experts": 0,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 0,
+          "source_proxy_correct": 0
+        }
+      },
+      "detected|hdbpmn|all": {
+        "inputs": 585,
+        "valid": 88,
+        "CER_NA": 497,
+        "methods": {
+          "parent": {
+            "chars": 507,
+            "errors": 107,
+            "cer": 0.21104536489151873,
+            "no_space_chars": 507,
+            "no_space_errors": 101,
+            "no_space_cer": 0.1992110453648915,
+            "exact": 45,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 507,
+            "errors": 80,
+            "cer": 0.15779092702169625,
+            "no_space_chars": 507,
+            "no_space_errors": 78,
+            "no_space_cer": 0.15384615384615385,
+            "exact": 63,
+            "improved": 25,
+            "regressed": 4
+          },
+          "router": {
+            "chars": 507,
+            "errors": 82,
+            "cer": 0.16173570019723865,
+            "no_space_chars": 507,
+            "no_space_errors": 78,
+            "no_space_cer": 0.15384615384615385,
+            "exact": 63,
+            "improved": 23,
+            "regressed": 3
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 12,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.10393327956391145,
+            "high": -0.0020034127661263204
+          },
+          "diagram": {
+            "low": -0.10981824816848135,
+            "high": -0.0024387283921382947
+          }
+        },
+        "choice": {
+          "diagram": 509,
+          "parent": 76,
+          "unequal_experts": 29,
+          "harm": 5,
+          "missed_gain": 2,
+          "harmful_diagram": 3,
+          "oracle_errors": 63,
+          "source_proxy_correct": 509
+        }
+      },
+      "detected|hdbpmn|clean": {
+        "inputs": 585,
+        "valid": 88,
+        "CER_NA": 497,
+        "methods": {
+          "parent": {
+            "chars": 507,
+            "errors": 107,
+            "cer": 0.21104536489151873,
+            "no_space_chars": 507,
+            "no_space_errors": 101,
+            "no_space_cer": 0.1992110453648915,
+            "exact": 45,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 507,
+            "errors": 80,
+            "cer": 0.15779092702169625,
+            "no_space_chars": 507,
+            "no_space_errors": 78,
+            "no_space_cer": 0.15384615384615385,
+            "exact": 63,
+            "improved": 25,
+            "regressed": 4
+          },
+          "router": {
+            "chars": 507,
+            "errors": 82,
+            "cer": 0.16173570019723865,
+            "no_space_chars": 507,
+            "no_space_errors": 78,
+            "no_space_cer": 0.15384615384615385,
+            "exact": 63,
+            "improved": 23,
+            "regressed": 3
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 12,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.10393327956391145,
+            "high": -0.0020034127661263204
+          },
+          "diagram": {
+            "low": -0.10981824816848135,
+            "high": -0.0024387283921382947
+          }
+        },
+        "choice": {
+          "diagram": 509,
+          "parent": 76,
+          "unequal_experts": 29,
+          "harm": 5,
+          "missed_gain": 2,
+          "harmful_diagram": 3,
+          "oracle_errors": 63,
+          "source_proxy_correct": 509
+        }
+      },
+      "detected|hdbpmn|risk": {
+        "inputs": 0,
+        "valid": 0,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": null,
+        "choice": {
+          "diagram": 0,
+          "parent": 0,
+          "unequal_experts": 0,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 0,
+          "source_proxy_correct": 0
+        }
+      }
+    },
+    "independent_DP_scores": 14793,
+    "fallback_reasons_overlapping": {
+      "inputs": 5506,
+      "parent": 771,
+      "diagram": 4735,
+      "low_source_score": 400,
+      "hangul_suspected": 616,
+      "too_wide": 40
+    }
+  },
+  "test": {
+    "groups": {
+      "native|mixed|all": {
+        "inputs": 235,
+        "valid": 235,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 4401,
+            "errors": 675,
+            "cer": 0.15337423312883436,
+            "no_space_chars": 3539,
+            "no_space_errors": 549,
+            "no_space_cer": 0.15512856739191863,
+            "exact": 45,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 4401,
+            "errors": 735,
+            "cer": 0.16700749829584186,
+            "no_space_chars": 3539,
+            "no_space_errors": 608,
+            "no_space_cer": 0.1717999434868607,
+            "exact": 38,
+            "improved": 47,
+            "regressed": 80
+          },
+          "router": {
+            "chars": 4401,
+            "errors": 679,
+            "cer": 0.15428311747330153,
+            "no_space_chars": 3539,
+            "no_space_errors": 550,
+            "no_space_cer": 0.15541113308844307,
+            "exact": 44,
+            "improved": 1,
+            "regressed": 4
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 17,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": 0.0,
+            "high": 0.0020356493213724907
+          },
+          "diagram": {
+            "low": 0.0025846270866514416,
+            "high": 0.026552538361792756
+          }
+        },
+        "choice": {
+          "diagram": 11,
+          "parent": 224,
+          "unequal_experts": 127,
+          "harm": 50,
+          "missed_gain": 46,
+          "harmful_diagram": 4,
+          "oracle_errors": 596,
+          "source_proxy_correct": 224
+        }
+      },
+      "native|mixed|clean": {
+        "inputs": 192,
+        "valid": 192,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 3363,
+            "errors": 545,
+            "cer": 0.16205768658935474,
+            "no_space_chars": 2711,
+            "no_space_errors": 443,
+            "no_space_cer": 0.1634083364072298,
+            "exact": 36,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3363,
+            "errors": 585,
+            "cer": 0.17395182872435325,
+            "no_space_chars": 2711,
+            "no_space_errors": 482,
+            "no_space_cer": 0.17779417189229066,
+            "exact": 31,
+            "improved": 38,
+            "regressed": 60
+          },
+          "router": {
+            "chars": 3363,
+            "errors": 549,
+            "cer": 0.1632471008028546,
+            "no_space_chars": 2711,
+            "no_space_errors": 444,
+            "no_space_cer": 0.16377720398376983,
+            "exact": 35,
+            "improved": 1,
+            "regressed": 4
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 17,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": 0.0,
+            "high": 0.0028203276968936496
+          },
+          "diagram": {
+            "low": 0.001106171765534409,
+            "high": 0.025068070880919578
+          }
+        },
+        "choice": {
+          "diagram": 11,
+          "parent": 181,
+          "unequal_experts": 98,
+          "harm": 41,
+          "missed_gain": 37,
+          "harmful_diagram": 4,
+          "oracle_errors": 483,
+          "source_proxy_correct": 181
+        }
+      },
+      "native|mixed|risk": {
+        "inputs": 43,
+        "valid": 43,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 1038,
+            "errors": 130,
+            "cer": 0.1252408477842004,
+            "no_space_chars": 828,
+            "no_space_errors": 106,
+            "no_space_cer": 0.1280193236714976,
+            "exact": 9,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 1038,
+            "errors": 150,
+            "cer": 0.14450867052023122,
+            "no_space_chars": 828,
+            "no_space_errors": 126,
+            "no_space_cer": 0.15217391304347827,
+            "exact": 7,
+            "improved": 9,
+            "regressed": 20
+          },
+          "router": {
+            "chars": 1038,
+            "errors": 130,
+            "cer": 0.1252408477842004,
+            "no_space_chars": 828,
+            "no_space_errors": 106,
+            "no_space_cer": 0.1280193236714976,
+            "exact": 9,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 11,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": 0.0,
+            "high": 0.0
+          },
+          "diagram": {
+            "low": -0.0156973792983423,
+            "high": 0.052696116872093884
+          }
+        },
+        "choice": {
+          "diagram": 0,
+          "parent": 43,
+          "unequal_experts": 29,
+          "harm": 9,
+          "missed_gain": 9,
+          "harmful_diagram": 0,
+          "oracle_errors": 113,
+          "source_proxy_correct": 43
+        }
+      },
+      "native|fc_a|all": {
+        "inputs": 693,
+        "valid": 693,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 4727,
+            "errors": 1198,
+            "cer": 0.25343769832874974,
+            "no_space_chars": 4491,
+            "no_space_errors": 843,
+            "no_space_cer": 0.18770875083500335,
+            "exact": 327,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 4727,
+            "errors": 628,
+            "cer": 0.13285381848952824,
+            "no_space_chars": 4491,
+            "no_space_errors": 599,
+            "no_space_cer": 0.1333778668448007,
+            "exact": 457,
+            "improved": 241,
+            "regressed": 28
+          },
+          "router": {
+            "chars": 4727,
+            "errors": 698,
+            "cer": 0.14766236513645017,
+            "no_space_chars": 4491,
+            "no_space_errors": 614,
+            "no_space_cer": 0.13671788020485415,
+            "exact": 445,
+            "improved": 218,
+            "regressed": 24
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 7,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.12643906312028583,
+            "high": -0.08076009501187649
+          },
+          "diagram": {
+            "low": -0.14450354609929078,
+            "high": -0.09983556495184402
+          }
+        },
+        "choice": {
+          "diagram": 638,
+          "parent": 55,
+          "unequal_experts": 269,
+          "harm": 47,
+          "missed_gain": 23,
+          "harmful_diagram": 24,
+          "oracle_errors": 586,
+          "source_proxy_correct": 638
+        }
+      },
+      "native|fc_a|clean": {
+        "inputs": 692,
+        "valid": 692,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 4709,
+            "errors": 1193,
+            "cer": 0.2533446591633043,
+            "no_space_chars": 4473,
+            "no_space_errors": 842,
+            "no_space_cer": 0.18824055443773755,
+            "exact": 327,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 4709,
+            "errors": 624,
+            "cer": 0.13251221066043747,
+            "no_space_chars": 4473,
+            "no_space_errors": 596,
+            "no_space_cer": 0.13324390789179522,
+            "exact": 457,
+            "improved": 240,
+            "regressed": 28
+          },
+          "router": {
+            "chars": 4709,
+            "errors": 694,
+            "cer": 0.1473773624973455,
+            "no_space_chars": 4473,
+            "no_space_errors": 611,
+            "no_space_cer": 0.13659736194947464,
+            "exact": 445,
+            "improved": 217,
+            "regressed": 24
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 7,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.126599634369287,
+            "high": -0.08105746121913918
+          },
+          "diagram": {
+            "low": -0.14466321243523317,
+            "high": -0.10002359046945034
+          }
+        },
+        "choice": {
+          "diagram": 637,
+          "parent": 55,
+          "unequal_experts": 268,
+          "harm": 47,
+          "missed_gain": 23,
+          "harmful_diagram": 24,
+          "oracle_errors": 582,
+          "source_proxy_correct": 637
+        }
+      },
+      "native|fc_a|risk": {
+        "inputs": 1,
+        "valid": 1,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 18,
+            "errors": 5,
+            "cer": 0.2777777777777778,
+            "no_space_chars": 18,
+            "no_space_errors": 1,
+            "no_space_cer": 0.05555555555555555,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 18,
+            "errors": 4,
+            "cer": 0.2222222222222222,
+            "no_space_chars": 18,
+            "no_space_errors": 3,
+            "no_space_cer": 0.16666666666666666,
+            "exact": 0,
+            "improved": 1,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 18,
+            "errors": 4,
+            "cer": 0.2222222222222222,
+            "no_space_chars": 18,
+            "no_space_errors": 3,
+            "no_space_cer": 0.16666666666666666,
+            "exact": 0,
+            "improved": 1,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 1,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.05555555555555555,
+            "high": -0.05555555555555555
+          },
+          "diagram": {
+            "low": -0.05555555555555555,
+            "high": -0.05555555555555555
+          }
+        },
+        "choice": {
+          "diagram": 1,
+          "parent": 0,
+          "unequal_experts": 1,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 4,
+          "source_proxy_correct": 1
+        }
+      },
+      "native|hdbpmn|all": {
+        "inputs": 3923,
+        "valid": 3923,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 23640,
+            "errors": 4424,
+            "cer": 0.1871404399323181,
+            "no_space_chars": 23640,
+            "no_space_errors": 4340,
+            "no_space_cer": 0.18358714043993232,
+            "exact": 2303,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 23640,
+            "errors": 3030,
+            "cer": 0.1281725888324873,
+            "no_space_chars": 23640,
+            "no_space_errors": 2987,
+            "no_space_cer": 0.12635363790186124,
+            "exact": 2834,
+            "improved": 921,
+            "regressed": 289
+          },
+          "router": {
+            "chars": 23640,
+            "errors": 3133,
+            "cer": 0.13252961082910322,
+            "no_space_chars": 23640,
+            "no_space_errors": 3090,
+            "no_space_cer": 0.13071065989847716,
+            "exact": 2803,
+            "improved": 848,
+            "regressed": 264
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.07172988169018811,
+            "high": -0.03956915389363504
+          },
+          "diagram": {
+            "low": -0.07608268862979677,
+            "high": -0.043175522599824344
+          }
+        },
+        "choice": {
+          "diagram": 3619,
+          "parent": 304,
+          "unequal_experts": 1210,
+          "harm": 337,
+          "missed_gain": 73,
+          "harmful_diagram": 264,
+          "oracle_errors": 2513,
+          "source_proxy_correct": 3619
+        }
+      },
+      "native|hdbpmn|clean": {
+        "inputs": 2746,
+        "valid": 2746,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 15497,
+            "errors": 2844,
+            "cer": 0.1835193908498419,
+            "no_space_chars": 15497,
+            "no_space_errors": 2790,
+            "no_space_cer": 0.18003484545395884,
+            "exact": 1644,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 15497,
+            "errors": 1854,
+            "cer": 0.11963605859198555,
+            "no_space_chars": 15497,
+            "no_space_errors": 1827,
+            "no_space_cer": 0.117893785894044,
+            "exact": 2024,
+            "improved": 642,
+            "regressed": 198
+          },
+          "router": {
+            "chars": 15497,
+            "errors": 1934,
+            "cer": 0.12479834806736788,
+            "no_space_chars": 15497,
+            "no_space_errors": 1907,
+            "no_space_cer": 0.12305607536942634,
+            "exact": 2002,
+            "improved": 596,
+            "regressed": 189
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.07963887109958348,
+            "high": -0.04130407178724831
+          },
+          "diagram": {
+            "low": -0.08581652620644094,
+            "high": -0.045745317701018084
+          }
+        },
+        "choice": {
+          "diagram": 2573,
+          "parent": 173,
+          "unequal_experts": 840,
+          "harm": 235,
+          "missed_gain": 46,
+          "harmful_diagram": 189,
+          "oracle_errors": 1529,
+          "source_proxy_correct": 2573
+        }
+      },
+      "native|hdbpmn|risk": {
+        "inputs": 1177,
+        "valid": 1177,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 8143,
+            "errors": 1580,
+            "cer": 0.19403168365467272,
+            "no_space_chars": 8143,
+            "no_space_errors": 1550,
+            "no_space_cer": 0.19034753776249538,
+            "exact": 659,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 8143,
+            "errors": 1176,
+            "cer": 0.14441851897335134,
+            "no_space_chars": 8143,
+            "no_space_errors": 1160,
+            "no_space_cer": 0.1424536411641901,
+            "exact": 810,
+            "improved": 279,
+            "regressed": 91
+          },
+          "router": {
+            "chars": 8143,
+            "errors": 1199,
+            "cer": 0.14724303082402063,
+            "no_space_chars": 8143,
+            "no_space_errors": 1183,
+            "no_space_cer": 0.14527815301485938,
+            "exact": 801,
+            "improved": 252,
+            "regressed": 75
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.061703902982146834,
+            "high": -0.03223118552903506
+          },
+          "diagram": {
+            "low": -0.0657731459149698,
+            "high": -0.032831942490940305
+          }
+        },
+        "choice": {
+          "diagram": 1046,
+          "parent": 131,
+          "unequal_experts": 370,
+          "harm": 102,
+          "missed_gain": 27,
+          "harmful_diagram": 75,
+          "oracle_errors": 984,
+          "source_proxy_correct": 1046
+        }
+      },
+      "detected|mixed|all": {
+        "inputs": 57,
+        "valid": 6,
+        "CER_NA": 51,
+        "methods": {
+          "parent": {
+            "chars": 74,
+            "errors": 15,
+            "cer": 0.20270270270270271,
+            "no_space_chars": 65,
+            "no_space_errors": 15,
+            "no_space_cer": 0.23076923076923078,
+            "exact": 1,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 74,
+            "errors": 11,
+            "cer": 0.14864864864864866,
+            "no_space_chars": 65,
+            "no_space_errors": 9,
+            "no_space_cer": 0.13846153846153847,
+            "exact": 1,
+            "improved": 2,
+            "regressed": 1
+          },
+          "router": {
+            "chars": 74,
+            "errors": 15,
+            "cer": 0.20270270270270271,
+            "no_space_chars": 65,
+            "no_space_errors": 15,
+            "no_space_cer": 0.23076923076923078,
+            "exact": 1,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 2,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": 0.0,
+            "high": 0.0
+          },
+          "diagram": {
+            "low": -0.08823529411764706,
+            "high": 0.3333333333333333
+          }
+        },
+        "choice": {
+          "diagram": 5,
+          "parent": 52,
+          "unequal_experts": 3,
+          "harm": 2,
+          "missed_gain": 2,
+          "harmful_diagram": 0,
+          "oracle_errors": 9,
+          "source_proxy_correct": 52
+        }
+      },
+      "detected|mixed|clean": {
+        "inputs": 57,
+        "valid": 6,
+        "CER_NA": 51,
+        "methods": {
+          "parent": {
+            "chars": 74,
+            "errors": 15,
+            "cer": 0.20270270270270271,
+            "no_space_chars": 65,
+            "no_space_errors": 15,
+            "no_space_cer": 0.23076923076923078,
+            "exact": 1,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 74,
+            "errors": 11,
+            "cer": 0.14864864864864866,
+            "no_space_chars": 65,
+            "no_space_errors": 9,
+            "no_space_cer": 0.13846153846153847,
+            "exact": 1,
+            "improved": 2,
+            "regressed": 1
+          },
+          "router": {
+            "chars": 74,
+            "errors": 15,
+            "cer": 0.20270270270270271,
+            "no_space_chars": 65,
+            "no_space_errors": 15,
+            "no_space_cer": 0.23076923076923078,
+            "exact": 1,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 2,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": 0.0,
+            "high": 0.0
+          },
+          "diagram": {
+            "low": -0.08823529411764706,
+            "high": 0.3333333333333333
+          }
+        },
+        "choice": {
+          "diagram": 5,
+          "parent": 52,
+          "unequal_experts": 3,
+          "harm": 2,
+          "missed_gain": 2,
+          "harmful_diagram": 0,
+          "oracle_errors": 9,
+          "source_proxy_correct": 52
+        }
+      },
+      "detected|mixed|risk": {
+        "inputs": 0,
+        "valid": 0,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": null,
+        "choice": {
+          "diagram": 0,
+          "parent": 0,
+          "unequal_experts": 0,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 0,
+          "source_proxy_correct": 0
+        }
+      },
+      "detected|fc_a|all": {
+        "inputs": 915,
+        "valid": 566,
+        "CER_NA": 349,
+        "methods": {
+          "parent": {
+            "chars": 3329,
+            "errors": 764,
+            "cer": 0.22949834785220788,
+            "no_space_chars": 3187,
+            "no_space_errors": 529,
+            "no_space_cer": 0.16598682146219015,
+            "exact": 268,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3329,
+            "errors": 397,
+            "cer": 0.11925503154100331,
+            "no_space_chars": 3187,
+            "no_space_errors": 371,
+            "no_space_cer": 0.11641041732036397,
+            "exact": 354,
+            "improved": 171,
+            "regressed": 35
+          },
+          "router": {
+            "chars": 3329,
+            "errors": 489,
+            "cer": 0.14689095824571943,
+            "no_space_chars": 3187,
+            "no_space_errors": 395,
+            "no_space_cer": 0.12394101035456542,
+            "exact": 331,
+            "improved": 131,
+            "regressed": 31
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 7,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.09925705794947993,
+            "high": -0.062188325022000585
+          },
+          "diagram": {
+            "low": -0.12407732864674868,
+            "high": -0.09195046439628483
+          }
+        },
+        "choice": {
+          "diagram": 769,
+          "parent": 146,
+          "unequal_experts": 206,
+          "harm": 71,
+          "missed_gain": 40,
+          "harmful_diagram": 31,
+          "oracle_errors": 354,
+          "source_proxy_correct": 769
+        }
+      },
+      "detected|fc_a|clean": {
+        "inputs": 914,
+        "valid": 566,
+        "CER_NA": 348,
+        "methods": {
+          "parent": {
+            "chars": 3329,
+            "errors": 764,
+            "cer": 0.22949834785220788,
+            "no_space_chars": 3187,
+            "no_space_errors": 529,
+            "no_space_cer": 0.16598682146219015,
+            "exact": 268,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3329,
+            "errors": 397,
+            "cer": 0.11925503154100331,
+            "no_space_chars": 3187,
+            "no_space_errors": 371,
+            "no_space_cer": 0.11641041732036397,
+            "exact": 354,
+            "improved": 171,
+            "regressed": 35
+          },
+          "router": {
+            "chars": 3329,
+            "errors": 489,
+            "cer": 0.14689095824571943,
+            "no_space_chars": 3187,
+            "no_space_errors": 395,
+            "no_space_cer": 0.12394101035456542,
+            "exact": 331,
+            "improved": 131,
+            "regressed": 31
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 7,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.09925705794947993,
+            "high": -0.062188325022000585
+          },
+          "diagram": {
+            "low": -0.12407732864674868,
+            "high": -0.09195046439628483
+          }
+        },
+        "choice": {
+          "diagram": 768,
+          "parent": 146,
+          "unequal_experts": 206,
+          "harm": 71,
+          "missed_gain": 40,
+          "harmful_diagram": 31,
+          "oracle_errors": 354,
+          "source_proxy_correct": 768
+        }
+      },
+      "detected|fc_a|risk": {
+        "inputs": 1,
+        "valid": 0,
+        "CER_NA": 1,
+        "methods": {
+          "parent": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": null,
+        "choice": {
+          "diagram": 1,
+          "parent": 0,
+          "unequal_experts": 0,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 0,
+          "source_proxy_correct": 1
+        }
+      },
+      "detected|hdbpmn|all": {
+        "inputs": 3578,
+        "valid": 636,
+        "CER_NA": 2942,
+        "methods": {
+          "parent": {
+            "chars": 3982,
+            "errors": 515,
+            "cer": 0.12933199397287795,
+            "no_space_chars": 3982,
+            "no_space_errors": 488,
+            "no_space_cer": 0.12255148166750376,
+            "exact": 417,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3982,
+            "errors": 386,
+            "cer": 0.09693621295831241,
+            "no_space_chars": 3982,
+            "no_space_errors": 379,
+            "no_space_cer": 0.0951783023606228,
+            "exact": 464,
+            "improved": 113,
+            "regressed": 58
+          },
+          "router": {
+            "chars": 3982,
+            "errors": 403,
+            "cer": 0.1012054244098443,
+            "no_space_chars": 3982,
+            "no_space_errors": 387,
+            "no_space_cer": 0.09718734304369664,
+            "exact": 457,
+            "improved": 97,
+            "regressed": 47
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.050880685586013774,
+            "high": -0.011713432393728853
+          },
+          "diagram": {
+            "low": -0.05394602320609604,
+            "high": -0.016571844614784365
+          }
+        },
+        "choice": {
+          "diagram": 3087,
+          "parent": 491,
+          "unequal_experts": 171,
+          "harm": 63,
+          "missed_gain": 16,
+          "harmful_diagram": 47,
+          "oracle_errors": 304,
+          "source_proxy_correct": 3087
+        }
+      },
+      "detected|hdbpmn|clean": {
+        "inputs": 3578,
+        "valid": 636,
+        "CER_NA": 2942,
+        "methods": {
+          "parent": {
+            "chars": 3982,
+            "errors": 515,
+            "cer": 0.12933199397287795,
+            "no_space_chars": 3982,
+            "no_space_errors": 488,
+            "no_space_cer": 0.12255148166750376,
+            "exact": 417,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 3982,
+            "errors": 386,
+            "cer": 0.09693621295831241,
+            "no_space_chars": 3982,
+            "no_space_errors": 379,
+            "no_space_cer": 0.0951783023606228,
+            "exact": 464,
+            "improved": 113,
+            "regressed": 58
+          },
+          "router": {
+            "chars": 3982,
+            "errors": 403,
+            "cer": 0.1012054244098443,
+            "no_space_chars": 3982,
+            "no_space_errors": 387,
+            "no_space_cer": 0.09718734304369664,
+            "exact": 457,
+            "improved": 97,
+            "regressed": 47
+          }
+        },
+        "delta_CER_bootstrap": {
+          "groups": 21,
+          "replicates": 5000,
+          "unit": "public provided writer group; mixed original page; exploratory interval",
+          "router": {
+            "low": -0.050880685586013774,
+            "high": -0.011713432393728853
+          },
+          "diagram": {
+            "low": -0.05394602320609604,
+            "high": -0.016571844614784365
+          }
+        },
+        "choice": {
+          "diagram": 3087,
+          "parent": 491,
+          "unequal_experts": 171,
+          "harm": 63,
+          "missed_gain": 16,
+          "harmful_diagram": 47,
+          "oracle_errors": 304,
+          "source_proxy_correct": 3087
+        }
+      },
+      "detected|hdbpmn|risk": {
+        "inputs": 0,
+        "valid": 0,
+        "CER_NA": 0,
+        "methods": {
+          "parent": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "diagram": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "router": {
+            "chars": 0,
+            "errors": 0,
+            "cer": null,
+            "no_space_chars": 0,
+            "no_space_errors": 0,
+            "no_space_cer": null,
+            "exact": 0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "delta_CER_bootstrap": null,
+        "choice": {
+          "diagram": 0,
+          "parent": 0,
+          "unequal_experts": 0,
+          "harm": 0,
+          "missed_gain": 0,
+          "harmful_diagram": 0,
+          "oracle_errors": 0,
+          "source_proxy_correct": 0
+        }
+      }
+    },
+    "independent_DP_scores": 18177,
+    "fallback_reasons_overlapping": {
+      "inputs": 9401,
+      "parent": 1272,
+      "diagram": 8129,
+      "low_source_score": 731,
+      "hangul_suspected": 909,
+      "too_wide": 34
+    }
+  }
+}

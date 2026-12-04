@@ -1,0 +1,34 @@
+{
+  "metrics": {
+    "base": {
+      "samples": 235,
+      "substitutions": 582,
+      "deletions": 188,
+      "insertions": 170,
+      "errors": 940,
+      "reference_units": 4401,
+      "cer_micro": 0.21358782094978415,
+      "cer_no_space_micro": 0.21955354619949138,
+      "exact_match_rate": 0.13617021276595745,
+      "empty_reference_insertions": 0
+    },
+    "lora": {
+      "samples": 235,
+      "substitutions": 447,
+      "deletions": 103,
+      "insertions": 125,
+      "errors": 675,
+      "reference_units": 4401,
+      "cer_micro": 0.15337423312883436,
+      "cer_no_space_micro": 0.15512856739191863,
+      "exact_match_rate": 0.19148936170212766,
+      "empty_reference_insertions": 0
+    }
+  },
+  "rows": 235,
+  "pages": 17,
+  "scope": "GT crop recognition, existing reused exploratory test; not full-page accuracy",
+  "normalization": "NFC, collapse whitespace, preserve case and punctuation",
+  "production_recognizer_replayed": true,
+  "no_training": true
+}

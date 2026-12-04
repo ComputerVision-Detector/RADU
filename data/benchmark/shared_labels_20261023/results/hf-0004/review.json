@@ -1,0 +1,147 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "k[7,8,64] \\rightarrow [2,8,64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "U[2,8,64] \\rightarrow [2,8,64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "K와 V의 동일한 크기인 9_mul (Q multipli\\(\\)는 동일한 크기의 K와 V를 곱함)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "Causal Mask 생성 [2, 2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "Sliding window mask 추가 [2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "QK^T",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "Q = [2,8,8,64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "K = [2,8,8,64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "einsum \\rightarrow [2,8,2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "(2x2 score matrix)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "Scaling [2,8,2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "Mask 적용 [2,8,2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "Sink 추가",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "QK [2,8,2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "S [2,8,2,1]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "\\downarrow Cat(dim-1)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "[2,8,2,3]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "3 = 원래 2개 token + sink 1개",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "Softmax [2,8,2,3]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "sink weight 제거 [2,8,2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "Attention x V",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "W = [2,8,2,2]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "V = [2,8,8,64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "einsum \\rightarrow [2,8,8,64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "Reshape [28,8,64] \\rightarrow [2,4096]",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.067113802069798,
+    "inference_seconds": 23.169976424076594,
+    "total_seconds": 25.500390102970414,
+    "input_tokens": 9349,
+    "generated_tokens": 1068,
+    "peak_allocated_mib": 17660.88720703125,
+    "peak_reserved_mib": 17952.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

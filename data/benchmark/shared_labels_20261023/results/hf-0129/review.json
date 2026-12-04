@@ -1,0 +1,187 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "$\\Sigma$-cord: prompt $\\gamma$ 回図 $\\Sigma$ 彼.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "$\\Sigma$-uncord: prompt $\\gamma$ 回図 $\\Sigma$ 彼.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "- 채용 투개 값의 차로 사용하는 것이 CFG이 된다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "CFG: Classifier - Free Guidance, $\\Rightarrow$ Guidance 를 역할 분류기 (Classifier)를 사용하기 않는다는 뜻.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "$\\Rightarrow$ prompt가 있는 법으로 U-Net 헤츠 학습이 Guidance를 얻는다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "Reverse Diffusion Architecture.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "\\( x_t \\)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "Null Propt",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "Text Propt",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "self-attention",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "U-Net",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "U-Net",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "Query, Key, Value: Image",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "$\\Sigma$ uncord",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "$\\downarrow$",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "$\\Sigma$ cord",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "cross-attention",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "$\\Gamma_{\\text{guidance}} = \\sum_{\\text{uncord}} + W(\\sum_{\\text{uncord}} - \\Sigma \\text{cond})$",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "$\\rightarrow$ Query: Image",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "Reverse Diffusion - 긴장.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "Key, Value: Text.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "U-Net w/u/e",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "Transformer. (self $\\rightarrow$ Cross $\\rightarrow$ HLP)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "prinopt가 않는데도 복구하고 Cross attention 부류 수정하지 않는 이유?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "$\\Rightarrow$ future Map well token론은 서로의 의미를 모르기 때문에 A321 익숙한",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0026",
+      "text": "- 길가 위치 self attention를 연접적으로 수행.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0027",
+      "text": "$\\therefore$ 이미의 씨뿌리 문명을 떠올려 이번 자신인 것.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0028",
+      "text": "cross attention: self attention을 둘레 만들어진 문명 위패 prompt를 입히는 장려.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0029",
+      "text": "*",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0030",
+      "text": "Query = 0(1021), key, value = 팩치트인 •막는?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0031",
+      "text": "$\\Rightarrow$ Image를 prompt이 있게 변경하자 하는 것이 떠돼져;",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0032",
+      "text": "Image? prompt 이씨 지닌와 관련있는 정보를 참고가 하기 어렵다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0033",
+      "text": "MLP(Feel Fold Networks) 를 통해, prompt가 반영된 feature를 귀신했던 것이다.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.098065745085478,
+    "inference_seconds": 29.817855848930776,
+    "total_seconds": 32.07366317301057,
+    "input_tokens": 7986,
+    "generated_tokens": 1454,
+    "peak_allocated_mib": 17399.79541015625,
+    "peak_reserved_mib": 17566.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

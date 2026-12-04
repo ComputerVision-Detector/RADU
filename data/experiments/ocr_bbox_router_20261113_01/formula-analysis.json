@@ -1,0 +1,152 @@
+{
+  "groups": {
+    "validation|mixed_candidate": {
+      "cases": 6,
+      "chars": 87,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.27586206896551724,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.47881888085976243
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 2.0229885057471266,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.6862912313081324
+      }
+    },
+    "validation|operator_code_candidate": {
+      "cases": 6,
+      "chars": 68,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.29411764705882354,
+        "exact": 1,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.3264169590547681
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 1.6470588235294117,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.4692369448021054
+      }
+    },
+    "validation|plain_text_control": {
+      "cases": 6,
+      "chars": 21,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.5238095238095238,
+        "exact": 2,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.21490909485146403
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 2.4761904761904763,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.3334399969317019
+      }
+    },
+    "validation|root_fraction_candidate": {
+      "cases": 6,
+      "chars": 131,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.6183206106870229,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.8526444304734468
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 0.8625954198473282,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.6281409761868417
+      }
+    },
+    "test|mixed_candidate": {
+      "cases": 4,
+      "chars": 77,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.3246753246753247,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.3540290961973369
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 2.4805194805194803,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.6084100855514407
+      }
+    },
+    "test|operator_code_candidate": {
+      "cases": 6,
+      "chars": 43,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.5348837209302325,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.29908765759319067
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 1.8604651162790697,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.41768888710066676
+      }
+    },
+    "test|plain_text_control": {
+      "cases": 6,
+      "chars": 58,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.1206896551724138,
+        "exact": 3,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.22526183119043708
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 1.6551724137931034,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.4356143125332892
+      }
+    },
+    "test|root_fraction_candidate": {
+      "cases": 6,
+      "chars": 106,
+      "ocr": {
+        "plain_GT_diagnostic_CER": 0.6698113207547169,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.4799517155624926
+      },
+      "formula": {
+        "plain_GT_diagnostic_CER": 0.839622641509434,
+        "exact": 0,
+        "limits": 0,
+        "failures": 0,
+        "seconds": 0.5588260586373508
+      }
+    }
+  },
+  "cases": 46,
+  "model": "frozen base without LoRA",
+  "structural_math_accuracy": null,
+  "caveat": "Candidate labels include program text; no LaTeX or structure GT. Plain GT CER is a format-sensitive diagnostic, not formula accuracy. Prompt and token cap both differ; no prompt-only causal claim. Fixed low pixel budget, not official maximum-quality benchmark."
+}

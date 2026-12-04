@@ -1,0 +1,57 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- 중간 결론 & 답",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- 정확도를 손실함수로 쓰지 않는 이유 → 미분이 안 되기 때문",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "- 왜 교차엔트로피를 사용하는가? → 기울기가 확률 전달되기 때문",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- 왜 Embedding 에서 +=를 하는가? → 같은 단어의 gradients를 모두 합쳐야 하기 때문",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "- 왜 softmax 계층이 필요한가 → 가중치에 대한 gradient를 계산하기 쉬워서",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "- Softmax와 Cross Entropy 같이 사용 이유 → 양산과 수익이 관련해져서",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "- 순전파는 '축종' 역전파는 '학습'",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.048998143989593,
+    "inference_seconds": 8.208738225977868,
+    "total_seconds": 10.500442367978394,
+    "input_tokens": 4483,
+    "generated_tokens": 387,
+    "peak_allocated_mib": 16735.3818359375,
+    "peak_reserved_mib": 17068.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

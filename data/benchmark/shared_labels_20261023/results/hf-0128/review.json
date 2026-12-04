@@ -1,0 +1,272 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "제빵스 팁플린, 앤드류 리",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "부속질의",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "SELECT orderid AS 주문번호, saleprice AS 판매가격x",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "FROM Orders",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "WHERE saleprice > (SELECT AVG(saleprice) FROM Orders);",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "REPLACE",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "SELECT book AS 도서번호,",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "REPLACE(bookname, '축구', '농구') AS 변경된 쇄명,",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "publisher AS 출판사, price AS 가격",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "FROM Book",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "WHERE bookname LIKE '※축구/'",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "ADD",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "SELECT orderid AS 주문번호, orderdate AS 주문일,",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "DATE",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "ADDDATE(orderdate, INTERVAL 10 DAY) AS 매출확정일",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "FROM Orders;",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "LS 상태 | LX 상태",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "개념 - 본리 - 폴리",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "LS 요청 | 커뮤 | 여기",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "LX 요청 | 대기 | 대기",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "ACID",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "원자성 ; all or nothing - 회복관리자",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "REDO (재실행) : START(COMMIT)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "일관성: 일관된 상태 유지 - 무결성 제약조건",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "UNDO (취소): START/COMMIT",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0026",
+      "text": "고립성: 수행 중 게이트가 방지 - 동시성 제어",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0027",
+      "text": "지속성 : 완료된 건 영구 저장 - 회복",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0028",
+      "text": "오프",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0029",
+      "text": "비복벌기능",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0030",
+      "text": "유령데이터",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0031",
+      "text": "READ UNCOMMITTED",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0032",
+      "text": "0",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0033",
+      "text": "0",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0034",
+      "text": "0",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0035",
+      "text": "READ COMMITTED",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0036",
+      "text": "X",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0037",
+      "text": "0",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0038",
+      "text": "0",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0039",
+      "text": "REPEATABLE READ",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0040",
+      "text": "X",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0041",
+      "text": "X",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0042",
+      "text": "0",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0043",
+      "text": "SERIALIZABLE",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0044",
+      "text": "X",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0045",
+      "text": "X",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0046",
+      "text": "X",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0047",
+      "text": "SQL.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0048",
+      "text": "데이블 | 행 | 열 | 기본키 | 샌덱드",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0049",
+      "text": "Firebase",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0050",
+      "text": "캘렉션 문서 필드 문서ID onSnapshot",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.1728731229668483,
+    "inference_seconds": 38.82386297697667,
+    "total_seconds": 41.16516531794332,
+    "input_tokens": 10120,
+    "generated_tokens": 1855,
+    "peak_allocated_mib": 17812.52783203125,
+    "peak_reserved_mib": 18080.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

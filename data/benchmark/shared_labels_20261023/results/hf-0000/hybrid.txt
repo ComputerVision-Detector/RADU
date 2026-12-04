@@ -1,0 +1,34 @@
+GPT - OSS-20B model.py 700.
+08 a/e Tensor Shape Exam
+↓
+Torem IDs
+[N] N=입력 토큰 개수
+↓
+Embedding - Embedding Matrix [2010.01.28.00]
+↓
+Transformer Block x 24
+Attention Block
+RMS-Norm [N, 200]
+- q2u Projection [N, 200] → [N, 512]
+output
+Q/K/V 421 [N, 40%], [N, 512], [N, 512]
+Q/K/V Reshape [N, 8, 64], [N, 8, 64], [N, 8, 64]
+ROPE [N, 8, 64], [N, 8, 64]
+SDPA
+K/V Extend [N, 8, 64], [N, 8, 64]
+- sink Reshape / Expand [4], [20,11], [20,N]
+(cosN) Nwk [N, N]
+staling window [N,N]
+- αkT [θ,θ,N,N]
+SGling [θ,θ,N,N]
+Mask 248 [δ,δ,N,N]
+Sink 344 [δ,δ,N,N+1]
+Softmax [δ,δ,N,N+1]
+Attention x V [δ,δ,N,N], [N,N] [δ,δ,4]
+output Projection [N, 200] [N, 200]
+Residual [N,200] reduce [N,20,64] → [N,4026]
+MLP Block (NoE)
+RMS-Norm [N,200]
+Router [N, 32] Linear 2000 → 32
+Top-4 [N, 32 → N, 4]
+Expot MLP

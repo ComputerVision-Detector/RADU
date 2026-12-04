@@ -1,0 +1,179 @@
+{
+  "hot": {
+    "all": {
+      "modes": {
+        "parent": {
+          "pages": 183,
+          "boxes": 4550,
+          "total_seconds": 182.96677117561921,
+          "seconds_per_bbox": 0.04021247718145477,
+          "median_page_seconds": 0.887216717004776,
+          "p95_page_seconds": 2.267446985887364,
+          "classifier_seconds": 0.00024214806035161018,
+          "switch_seconds": 0.4874167959205806,
+          "generation_seconds": 182.31327470298856,
+          "hash_seconds": 0.08221253100782633,
+          "io_seconds": 0.03321821196004748,
+          "outside_restore_seconds": 0.7985342154279351
+        },
+        "router": {
+          "pages": 183,
+          "boxes": 4550,
+          "total_seconds": 185.5225987895392,
+          "seconds_per_bbox": 0.04077419753616246,
+          "median_page_seconds": 0.8856352381408215,
+          "p95_page_seconds": 2.242015740601346,
+          "classifier_seconds": 6.114503854420036,
+          "switch_seconds": 1.6920401453971863,
+          "generation_seconds": 177.55583034735173,
+          "hash_seconds": 0.083836127538234,
+          "io_seconds": 0.020573117304593325,
+          "outside_restore_seconds": 0.8016907963901758
+        }
+      },
+      "total_ratio": 1.0139688075462991,
+      "paired_page_delta_mean": 0.013966271114316794,
+      "paired_page_delta_median": 0.013876877259463072,
+      "paired_page_bootstrap95": [
+        0.004066537741871928,
+        0.024585178147370372
+      ]
+    },
+    "mixed": {
+      "modes": {
+        "parent": {
+          "pages": 2,
+          "boxes": 57,
+          "total_seconds": 5.921965929213911,
+          "seconds_per_bbox": 0.10389413910901599,
+          "median_page_seconds": 2.9609829646069556,
+          "p95_page_seconds": 4.015057018888183,
+          "classifier_seconds": 3.102235496044159e-06,
+          "switch_seconds": 0.005221473053097725,
+          "generation_seconds": 5.911819617729634,
+          "hash_seconds": 0.004000128246843815,
+          "io_seconds": 0.00026439083740115166,
+          "outside_restore_seconds": 0.00749597605317831
+        },
+        "router": {
+          "pages": 2,
+          "boxes": 57,
+          "total_seconds": 6.047538195736706,
+          "seconds_per_bbox": 0.10609716132871415,
+          "median_page_seconds": 3.023769097868353,
+          "p95_page_seconds": 4.0726566289085895,
+          "classifier_seconds": 0.15806852374225855,
+          "switch_seconds": 0.015367497690021992,
+          "generation_seconds": 5.869165594223887,
+          "hash_seconds": 0.003955989610403776,
+          "io_seconds": 0.0002660774625837803,
+          "outside_restore_seconds": 0.009725968819111586
+        }
+      },
+      "total_ratio": 1.0212044898643082,
+      "paired_page_delta_mean": 0.06278613326139748,
+      "paired_page_delta_median": 0.06278613326139748,
+      "paired_page_bootstrap95": [
+        0.05702332966029644,
+        0.06854893686249852
+      ]
+    },
+    "fc_a": {
+      "modes": {
+        "parent": {
+          "pages": 89,
+          "boxes": 915,
+          "total_seconds": 40.522867136169225,
+          "seconds_per_bbox": 0.04428728648761664,
+          "median_page_seconds": 0.4325874289497733,
+          "p95_page_seconds": 0.9204486943781376,
+          "classifier_seconds": 7.427763193845749e-05,
+          "switch_seconds": 0.23750872537493706,
+          "generation_seconds": 40.24135734280571,
+          "hash_seconds": 0.012265270110219717,
+          "io_seconds": 0.019400015473365784,
+          "outside_restore_seconds": 0.3905130997300148
+        },
+        "router": {
+          "pages": 89,
+          "boxes": 915,
+          "total_seconds": 42.221327644307166,
+          "seconds_per_bbox": 0.04614352748011712,
+          "median_page_seconds": 0.4585486352443695,
+          "p95_page_seconds": 0.9261633539572358,
+          "classifier_seconds": 1.1362649500370026,
+          "switch_seconds": 0.783868751488626,
+          "generation_seconds": 40.26800648495555,
+          "hash_seconds": 0.01254666829481721,
+          "io_seconds": 0.006145986262708902,
+          "outside_restore_seconds": 0.40059050219133496
+        }
+      },
+      "total_ratio": 1.0419136311957047,
+      "paired_page_delta_mean": 0.01908382593413417,
+      "paired_page_delta_median": 0.010215002112090588,
+      "paired_page_bootstrap95": [
+        0.007410883682052699,
+        0.03534564834606069
+      ]
+    },
+    "hdbpmn": {
+      "modes": {
+        "parent": {
+          "pages": 92,
+          "boxes": 3578,
+          "total_seconds": 136.52193811023608,
+          "seconds_per_bbox": 0.03815593574908778,
+          "median_page_seconds": 1.4384967188816518,
+          "p95_page_seconds": 2.446854087454267,
+          "classifier_seconds": 0.00016476819291710854,
+          "switch_seconds": 0.24468659749254584,
+          "generation_seconds": 136.16009774245322,
+          "hash_seconds": 0.0659471326507628,
+          "io_seconds": 0.013553805649280548,
+          "outside_restore_seconds": 0.400525139644742
+        },
+        "router": {
+          "pages": 92,
+          "boxes": 3578,
+          "total_seconds": 137.25373294949532,
+          "seconds_per_bbox": 0.03836046197582317,
+          "median_page_seconds": 1.4166757294442505,
+          "p95_page_seconds": 2.4514714343706148,
+          "classifier_seconds": 4.820170380640775,
+          "switch_seconds": 0.8928038962185383,
+          "generation_seconds": 131.4186582681723,
+          "hash_seconds": 0.06733346963301301,
+          "io_seconds": 0.014161053579300642,
+          "outside_restore_seconds": 0.39137432537972927
+        }
+      },
+      "total_ratio": 1.0053602728571605,
+      "paired_page_delta_mean": 0.007954291731078663,
+      "paired_page_delta_median": 0.022829997818917036,
+      "paired_page_bootstrap95": [
+        -0.006888918738442716,
+        0.02168407949780964
+      ]
+    }
+  },
+  "cold": {
+    "parent": {
+      "pages": 6,
+      "boxes": 139,
+      "process_wall_total": 44.56006003031507,
+      "process_wall_median": 7.2757953107357025,
+      "load_total": 4.33757303468883,
+      "peak_allocated": 1883725312
+    },
+    "router": {
+      "pages": 6,
+      "boxes": 139,
+      "process_wall_total": 45.37368511362001,
+      "process_wall_median": 7.417888401541859,
+      "load_total": 5.0324198440648615,
+      "peak_allocated": 1888738816
+    }
+  },
+  "scope": "Fixed detected crops: decode/hash/classifier/adapter switch/generation/serialize+write+flush; no detector, web queue/network or page rendering. Same base resident for hot parent/router. Cold parent loads one adapter; cold router two. Filesystem caches not purged."
+}

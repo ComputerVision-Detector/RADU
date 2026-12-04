@@ -1,0 +1,51 @@
+{
+  "texts_equal": true,
+  "tensors_equal": true,
+  "tensors": {
+    "input_ids": {
+      "shape": [
+        4,
+        181
+      ],
+      "dtype": "torch.int64",
+      "sha256": "9f9b3984cc6d10cbdcf0d7e36004b755c58beeb60ab00a4ff5f99ae324b0d05f"
+    },
+    "attention_mask": {
+      "shape": [
+        4,
+        181
+      ],
+      "dtype": "torch.int64",
+      "sha256": "b3f775d896ce841f22dbc1c7d5b3970e4bf489f4f3c8f90660979149f977dfca"
+    },
+    "mm_token_type_ids": {
+      "shape": [
+        4,
+        181
+      ],
+      "dtype": "torch.int64",
+      "sha256": "9d3a15cbed692ae387336b8338ec0aea0c19dbe32c6f958b9f1660a2400c9fa3"
+    },
+    "pixel_values": {
+      "shape": [
+        2580,
+        3,
+        14,
+        14
+      ],
+      "dtype": "torch.float32",
+      "sha256": "b77f7abc1b78166b4e02801981fece482ed3c732acdbce6d47b2cfabf4079cf2"
+    },
+    "image_grid_thw": {
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "torch.int64",
+      "sha256": "62df8ee4cf4fbba0569738c73c1500a2af94ac750bdb13e19dd8187ca1fa2eb9"
+    }
+  },
+  "active_adapters": [
+    "default"
+  ]
+}

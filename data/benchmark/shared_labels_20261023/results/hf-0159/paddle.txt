@@ -1,0 +1,26 @@
+- pose = 近照 30度 效果 是什么？
+- 追臨軌跡 0.025 Non-Identity Information in.
+하지만, pose / gait / body proportion 등이 변복적으로 나타나면 Identity cue가 필요한 듯한.
+(x)[7], 팔 길이. 다리 바뀔, 자세 습관]은 사람마다 다른데, 이러한 특징들이
+너무 보존되면 privacy 흑연에서 되려 문제가 될 수 있음.
+우리 연구매체 상황을 총체 확인해야 하는 것
+[pose preservation → Utility in. 하지만 Identity leakage?],
+- pose map 못한 듯한 정보
+- skeleton pose in RGB appearance 윗화되지 않다.
+∴ 얼굴. 웃색상. 피부덕, 텍쓰려는 포함되지 않음.
+- 여러 사람이 많은 경우.
+- (part of the type of person made) 기준으로 진행돼야 하므로,
+아래 듯 방식을 사용해야 한. (후 174 채택 필요)
+1) BBox BBox
+2) full Image pose
+target person crop
+BBBox1 검사는 skeleton 변형.
+pose estimation
+$\Rightarrow$ BBox1 Pose 잠깐하는 방법.
+: 전달 받은 BBox를 거져오 0.025 post estimation가 여러 skeleton을 찾고,
+BBBox 백복 keypoint 벽쇄이 가장 높은 skeleton을 매피한.
+$\therefore$ [Person ID $\rightarrow$ BBox $\rightarrow$ Pose] $\leftrightarrow$ ID001 Pose
+Control Net : gestrained Diffusion 모델의 생성 능력을 유지하며 추가 조건을 residual feature
+헝멍로 U-Net이 주합해 생성결과의 공간적 구조를 제안하는 패트리오도
+- 몸 본 연구에다, 사건의 낙병은 diffusion으로 변형이면서 원본 pose와
+협동 구조를 유지하기 위해 사용.

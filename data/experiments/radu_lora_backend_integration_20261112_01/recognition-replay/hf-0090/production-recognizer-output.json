@@ -1,0 +1,44 @@
+{
+  "lines": [
+    {
+      "id": "line-c6d3986e-3399-4ff3-b356-e5ed7e8a74c0",
+      "text": "◦ 얘와 이농이 같은 좌표를 가리키고",
+      "bbox": [
+        582,
+        1364,
+        2198,
+        1471
+      ],
+      "crop_sha256": "632196777f9b2950be0546f4eeb5ccc76d074526dd18d6ae9eb5969c978e77e5",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 0.7664918843656778,
+    "peak_gpu_bytes": 1880381952,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

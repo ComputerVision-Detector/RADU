@@ -1,0 +1,32 @@
+{
+  "calls": 4851,
+  "failures": 0,
+  "seconds": 196.0482029877603,
+  "load": {
+    "seconds": 0.8429610119201243,
+    "strict_load": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "adapters": [
+      "parent",
+      "diagram"
+    ],
+    "trainable_parameters": 0,
+    "torch": "2.14.1+cu126",
+    "peft": "0.21.2",
+    "transformers": "5.22.1"
+  },
+  "resource": {
+    "peak_allocated": 1889684992,
+    "peak_reserved": 1992294400,
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   41596996 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86684788\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84976388\n",
+    "disk_free_GiB": 967.1844482421875
+  }
+}

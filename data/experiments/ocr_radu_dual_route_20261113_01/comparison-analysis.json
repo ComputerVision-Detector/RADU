@@ -1,0 +1,402 @@
+{
+  "validation": {
+    "native|mixed": {
+      "valid": 244,
+      "inputs": 244,
+      "methods": {
+        "parent": {
+          "errors": 739,
+          "chars": 5613,
+          "cer": 0.13165864956351328,
+          "exact": 53
+        },
+        "previous_router": {
+          "errors": 739,
+          "chars": 5613,
+          "cer": 0.13165864956351328,
+          "exact": 53
+        },
+        "previous_diagram": {
+          "errors": 737,
+          "chars": 5613,
+          "cer": 0.13130233386780688,
+          "exact": 61
+        },
+        "diagram": {
+          "errors": 873,
+          "chars": 5613,
+          "cer": 0.15553180117584178,
+          "exact": 49
+        },
+        "router": {
+          "errors": 734,
+          "chars": 5613,
+          "cer": 0.13076786032424728,
+          "exact": 53
+        }
+      }
+    },
+    "native|fc_a": {
+      "valid": 457,
+      "inputs": 457,
+      "methods": {
+        "parent": {
+          "errors": 971,
+          "chars": 3196,
+          "cer": 0.30381727158948685,
+          "exact": 177
+        },
+        "previous_router": {
+          "errors": 622,
+          "chars": 3196,
+          "cer": 0.19461827284105132,
+          "exact": 258
+        },
+        "previous_diagram": {
+          "errors": 533,
+          "chars": 3196,
+          "cer": 0.1667709637046308,
+          "exact": 268
+        },
+        "diagram": {
+          "errors": 513,
+          "chars": 3196,
+          "cer": 0.16051314142678347,
+          "exact": 269
+        },
+        "router": {
+          "errors": 596,
+          "chars": 3196,
+          "cer": 0.18648310387984982,
+          "exact": 260
+        }
+      }
+    },
+    "native|hdbpmn": {
+      "valid": 4038,
+      "inputs": 4038,
+      "methods": {
+        "parent": {
+          "errors": 4727,
+          "chars": 24533,
+          "cer": 0.1926792483593527,
+          "exact": 2271
+        },
+        "previous_router": {
+          "errors": 3555,
+          "chars": 24533,
+          "cer": 0.14490686014755635,
+          "exact": 2754
+        },
+        "previous_diagram": {
+          "errors": 3462,
+          "chars": 24533,
+          "cer": 0.1411160477723882,
+          "exact": 2813
+        },
+        "diagram": {
+          "errors": 3311,
+          "chars": 24533,
+          "cer": 0.1349610728406636,
+          "exact": 2863
+        },
+        "router": {
+          "errors": 3422,
+          "chars": 24533,
+          "cer": 0.139485590836832,
+          "exact": 2806
+        }
+      }
+    },
+    "detected|fc_a": {
+      "valid": 104,
+      "inputs": 182,
+      "methods": {
+        "parent": {
+          "errors": 183,
+          "chars": 599,
+          "cer": 0.3055091819699499,
+          "exact": 37
+        },
+        "previous_router": {
+          "errors": 155,
+          "chars": 599,
+          "cer": 0.2587646076794658,
+          "exact": 49
+        },
+        "previous_diagram": {
+          "errors": 123,
+          "chars": 599,
+          "cer": 0.20534223706176963,
+          "exact": 56
+        },
+        "diagram": {
+          "errors": 115,
+          "chars": 599,
+          "cer": 0.19198664440734559,
+          "exact": 58
+        },
+        "router": {
+          "errors": 126,
+          "chars": 599,
+          "cer": 0.21035058430717862,
+          "exact": 55
+        }
+      }
+    },
+    "detected|hdbpmn": {
+      "valid": 88,
+      "inputs": 585,
+      "methods": {
+        "parent": {
+          "errors": 107,
+          "chars": 507,
+          "cer": 0.21104536489151873,
+          "exact": 45
+        },
+        "previous_router": {
+          "errors": 81,
+          "chars": 507,
+          "cer": 0.15976331360946747,
+          "exact": 62
+        },
+        "previous_diagram": {
+          "errors": 79,
+          "chars": 507,
+          "cer": 0.15581854043392504,
+          "exact": 62
+        },
+        "diagram": {
+          "errors": 80,
+          "chars": 507,
+          "cer": 0.15779092702169625,
+          "exact": 63
+        },
+        "router": {
+          "errors": 82,
+          "chars": 507,
+          "cer": 0.16173570019723865,
+          "exact": 63
+        }
+      }
+    }
+  },
+  "test": {
+    "native|mixed": {
+      "valid": 235,
+      "inputs": 235,
+      "methods": {
+        "parent": {
+          "errors": 675,
+          "chars": 4401,
+          "cer": 0.15337423312883436,
+          "exact": 45
+        },
+        "previous_router": {
+          "errors": 676,
+          "chars": 4401,
+          "cer": 0.15360145421495114,
+          "exact": 45
+        },
+        "previous_diagram": {
+          "errors": 708,
+          "chars": 4401,
+          "cer": 0.1608725289706885,
+          "exact": 44
+        },
+        "diagram": {
+          "errors": 735,
+          "chars": 4401,
+          "cer": 0.16700749829584186,
+          "exact": 38
+        },
+        "router": {
+          "errors": 679,
+          "chars": 4401,
+          "cer": 0.15428311747330153,
+          "exact": 44
+        }
+      }
+    },
+    "native|fc_a": {
+      "valid": 693,
+      "inputs": 693,
+      "methods": {
+        "parent": {
+          "errors": 1198,
+          "chars": 4727,
+          "cer": 0.25343769832874974,
+          "exact": 327
+        },
+        "previous_router": {
+          "errors": 746,
+          "chars": 4727,
+          "cer": 0.15781679712291094,
+          "exact": 430
+        },
+        "previous_diagram": {
+          "errors": 652,
+          "chars": 4727,
+          "cer": 0.13793103448275862,
+          "exact": 449
+        },
+        "diagram": {
+          "errors": 628,
+          "chars": 4727,
+          "cer": 0.13285381848952824,
+          "exact": 457
+        },
+        "router": {
+          "errors": 698,
+          "chars": 4727,
+          "cer": 0.14766236513645017,
+          "exact": 445
+        }
+      }
+    },
+    "native|hdbpmn": {
+      "valid": 3923,
+      "inputs": 3923,
+      "methods": {
+        "parent": {
+          "errors": 4424,
+          "chars": 23640,
+          "cer": 0.1871404399323181,
+          "exact": 2303
+        },
+        "previous_router": {
+          "errors": 3303,
+          "chars": 23640,
+          "cer": 0.13972081218274113,
+          "exact": 2753
+        },
+        "previous_diagram": {
+          "errors": 3204,
+          "chars": 23640,
+          "cer": 0.13553299492385787,
+          "exact": 2786
+        },
+        "diagram": {
+          "errors": 3030,
+          "chars": 23640,
+          "cer": 0.1281725888324873,
+          "exact": 2834
+        },
+        "router": {
+          "errors": 3133,
+          "chars": 23640,
+          "cer": 0.13252961082910322,
+          "exact": 2803
+        }
+      }
+    },
+    "detected|mixed": {
+      "valid": 6,
+      "inputs": 57,
+      "methods": {
+        "parent": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1
+        },
+        "previous_router": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1
+        },
+        "previous_diagram": {
+          "errors": 11,
+          "chars": 74,
+          "cer": 0.14864864864864866,
+          "exact": 1
+        },
+        "diagram": {
+          "errors": 11,
+          "chars": 74,
+          "cer": 0.14864864864864866,
+          "exact": 1
+        },
+        "router": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1
+        }
+      }
+    },
+    "detected|fc_a": {
+      "valid": 566,
+      "inputs": 915,
+      "methods": {
+        "parent": {
+          "errors": 764,
+          "chars": 3329,
+          "cer": 0.22949834785220788,
+          "exact": 268
+        },
+        "previous_router": {
+          "errors": 573,
+          "chars": 3329,
+          "cer": 0.1721237608891559,
+          "exact": 306
+        },
+        "previous_diagram": {
+          "errors": 465,
+          "chars": 3329,
+          "cer": 0.13968158606188044,
+          "exact": 330
+        },
+        "diagram": {
+          "errors": 397,
+          "chars": 3329,
+          "cer": 0.11925503154100331,
+          "exact": 354
+        },
+        "router": {
+          "errors": 489,
+          "chars": 3329,
+          "cer": 0.14689095824571943,
+          "exact": 331
+        }
+      }
+    },
+    "detected|hdbpmn": {
+      "valid": 636,
+      "inputs": 3578,
+      "methods": {
+        "parent": {
+          "errors": 515,
+          "chars": 3982,
+          "cer": 0.12933199397287795,
+          "exact": 417
+        },
+        "previous_router": {
+          "errors": 423,
+          "chars": 3982,
+          "cer": 0.10622802611752888,
+          "exact": 451
+        },
+        "previous_diagram": {
+          "errors": 402,
+          "chars": 3982,
+          "cer": 0.10095429432446007,
+          "exact": 462
+        },
+        "diagram": {
+          "errors": 386,
+          "chars": 3982,
+          "cer": 0.09693621295831241,
+          "exact": 464
+        },
+        "router": {
+          "errors": 403,
+          "chars": 3982,
+          "cer": 0.1012054244098443,
+          "exact": 457
+        }
+      }
+    }
+  }
+}

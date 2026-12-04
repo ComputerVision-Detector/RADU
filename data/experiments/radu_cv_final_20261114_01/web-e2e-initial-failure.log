@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/data/radu_cv_final_20261114_01/browser_e2e.py", line 125, in <module>
+    if __name__=='__main__':main()
+  File "/home/data/radu_cv_final_20261114_01/browser_e2e.py", line 113, in main
+    result=asyncio.run(check(int(active.read_text().splitlines()[0])));print(json.dumps(result))
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/home/data/radu_cv_final_20261114_01/browser_e2e.py", line 76, in check
+    rid,doc=await wait_response('/api/analyze?',previous);elapsed=time.perf_counter()-start
+  File "/home/data/radu_cv_final_20261114_01/browser_e2e.py", line 42, in wait_response
+    i=found[-1];body=await cmd('Network.getResponseBody',dict(requestId=i));raw=base64.b64decode(body['body']) if body.get('base64Encoded') else body['body'];return i,json.loads(raw)
+  File "/home/data/radu_cv_final_20261114_01/browser_e2e.py", line 24, in cmd
+    assert 'error' not in r,r;return r.get('result',{})
+AssertionError: {'id': 168, 'error': {'code': -32000, 'message': 'Request content was evicted from inspector cache'}}

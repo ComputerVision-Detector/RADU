@@ -1,0 +1,457 @@
+{
+  "conditions": [
+    {
+      "condition": "original297",
+      "targets": 15,
+      "changed_texts": 0,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 15
+    },
+    {
+      "condition": "original297_repeat",
+      "targets": 15,
+      "changed_texts": 0,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 15
+    },
+    {
+      "condition": "compact244",
+      "targets": 15,
+      "changed_texts": 13,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 1
+    },
+    {
+      "condition": "single",
+      "targets": 15,
+      "changed_texts": 8,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 0
+    },
+    {
+      "condition": "single_repeat",
+      "targets": 15,
+      "changed_texts": 8,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 0
+    },
+    {
+      "condition": "changed_members",
+      "targets": 15,
+      "changed_texts": 7,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 1
+    },
+    {
+      "condition": "reordered",
+      "targets": 15,
+      "changed_texts": 0,
+      "same_target_unpadded_inputs": 15,
+      "same_first_logits": 15
+    }
+  ],
+  "same_context_repeats": [
+    {
+      "target": "hf-0055/hf-0055-line-0007",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0007",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0019",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0019",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0020",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0020",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0022",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0022",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0023",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0023",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0066/line-5ac19af6-1118-4763-9dd2-d747933dc770",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0066/line-5ac19af6-1118-4763-9dd2-d747933dc770",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0004",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0004",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0007",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0007",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0080/hf-0080-line-0021",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0080/hf-0080-line-0021",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0106/hf-0106-line-0011",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0106/hf-0106-line-0011",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0155/hf-0155-line-0008",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0155/hf-0155-line-0008",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0012",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0012",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0015",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0015",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0147/hf-0147-line-0007",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0147/hf-0147-line-0007",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0006/hf-0006-line-0001",
+      "condition": "original297",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    },
+    {
+      "target": "hf-0006/hf-0006-line-0001",
+      "condition": "single",
+      "token_ids_equal": true,
+      "all_score_receipts_equal": true,
+      "input_tensors_equal": true
+    }
+  ],
+  "historical_cache_matches": [
+    {
+      "target": "hf-0055/hf-0055-line-0007",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0007",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0019",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0019",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0020",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0020",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0022",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0022",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0023",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0055/hf-0055-line-0023",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0066/line-5ac19af6-1118-4763-9dd2-d747933dc770",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0066/line-5ac19af6-1118-4763-9dd2-d747933dc770",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0004",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0004",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0007",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0075/hf-0075-line-0007",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0080/hf-0080-line-0021",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0080/hf-0080-line-0021",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0106/hf-0106-line-0011",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0106/hf-0106-line-0011",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0155/hf-0155-line-0008",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0155/hf-0155-line-0008",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0012",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0012",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0015",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0157/hf-0157-line-0015",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0147/hf-0147-line-0007",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0147/hf-0147-line-0007",
+      "condition": "compact244",
+      "equal": true
+    },
+    {
+      "target": "hf-0006/hf-0006-line-0001",
+      "condition": "original297",
+      "equal": true
+    },
+    {
+      "target": "hf-0006/hf-0006-line-0001",
+      "condition": "compact244",
+      "equal": true
+    }
+  ],
+  "conv2": [
+    {
+      "condition": "original297",
+      "text": "conv2"
+    },
+    {
+      "condition": "original297_repeat",
+      "text": "conv2"
+    },
+    {
+      "condition": "compact244",
+      "text": "conv2"
+    },
+    {
+      "condition": "single",
+      "text": "conv2"
+    },
+    {
+      "condition": "single_repeat",
+      "text": "conv2"
+    },
+    {
+      "condition": "changed_members",
+      "text": "conv2"
+    },
+    {
+      "condition": "reordered",
+      "text": "conv2"
+    }
+  ],
+  "inference_inputs": {
+    "matrix": 330,
+    "probe_v1_incorrect_whole_batch_hook": 8,
+    "probe_v2_target_slice": 8,
+    "probe_v3_attention_localization": 8,
+    "probe_v4_MLP_localization": 8,
+    "contract_smoke": 2,
+    "total": 364
+  },
+  "note": "probe v1 whole-batch hidden shapes incomparable; superseded by target-sliced probes v2-v4; no accuracy/threshold selection"
+}

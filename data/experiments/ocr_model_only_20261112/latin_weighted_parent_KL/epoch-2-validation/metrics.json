@@ -1,0 +1,76 @@
+{
+  "all": {
+    "samples": 244,
+    "substitutions": 520,
+    "deletions": 95,
+    "insertions": 133,
+    "errors": 748,
+    "reference_units": 5613,
+    "cer_micro": 0.13326207019419206,
+    "cer_no_space_micro": 0.13719512195121952,
+    "exact_match_rate": 0.22540983606557377,
+    "empty_reference_insertions": 0
+  },
+  "strata": {
+    "korean": {
+      "samples": 82,
+      "substitutions": 185,
+      "deletions": 26,
+      "insertions": 36,
+      "errors": 247,
+      "reference_units": 1695,
+      "cer_micro": 0.1457227138643068,
+      "cer_no_space_micro": 0.16742424242424242,
+      "exact_match_rate": 0.15853658536585366,
+      "empty_reference_insertions": 0
+    },
+    "mixed": {
+      "samples": 79,
+      "substitutions": 257,
+      "deletions": 31,
+      "insertions": 74,
+      "errors": 362,
+      "reference_units": 2761,
+      "cer_micro": 0.13111191597247374,
+      "cer_no_space_micro": 0.1375,
+      "exact_match_rate": 0.06329113924050633,
+      "empty_reference_insertions": 0
+    },
+    "latin": {
+      "samples": 78,
+      "substitutions": 76,
+      "deletions": 38,
+      "insertions": 21,
+      "errors": 135,
+      "reference_units": 1118,
+      "cer_micro": 0.12075134168157424,
+      "cer_no_space_micro": 0.09959758551307847,
+      "exact_match_rate": 0.44871794871794873,
+      "empty_reference_insertions": 0
+    },
+    "other": {
+      "samples": 5,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 2,
+      "errors": 4,
+      "reference_units": 39,
+      "cer_micro": 0.10256410256410256,
+      "cer_no_space_micro": 0.05263157894736842,
+      "exact_match_rate": 0.4,
+      "empty_reference_insertions": 0
+    },
+    "latin_including_mixed": {
+      "samples": 157,
+      "substitutions": 333,
+      "deletions": 69,
+      "insertions": 95,
+      "errors": 497,
+      "reference_units": 3879,
+      "cer_micro": 0.12812580562000517,
+      "cer_no_space_micro": 0.12585034013605442,
+      "exact_match_rate": 0.25477707006369427,
+      "empty_reference_insertions": 0
+    }
+  }
+}

@@ -1,0 +1,41 @@
+test_loss_mass_is_balanced_without_korean_samples (test_protocol.ProtocolTests) ... ok
+test_no_qualified_combination_disables_new_adapter (test_protocol.ProtocolTests) ... ok
+test_public_training_excludes_korean_replay_and_structure_completion (test_protocol.ProtocolTests) ... ok
+test_selection_uses_eligible_validation_only_with_fewer_switches_tie (test_protocol.ProtocolTests) ... ok
+test_training_rejects_page_not_in_manifest_train (test_protocol.ProtocolTests) ... ok
+test_feature_shape_is_fixed_and_finite_for_different_crops (test_router.RouterTests) ... ok
+test_features_use_rgb_not_metadata (test_router.RouterTests) ... ok
+test_group_plan_restores_original_order (test_router.RouterTests) ... ok
+test_hangul_presence_suspicion_forces_parent_without_reading_gt (test_router.RouterTests) ... ok
+test_low_confidence_and_wide_regions_fall_back (test_router.RouterTests) ... ok
+test_nonfinite_score_is_rejected (test_router.RouterTests) ... ok
+test_numpy_probability_matches_exported_logistic (test_router.RouterTests) ... ok
+test_paired_modes_keep_independent_adapter_state (test_router.RouterTests) ... ok
+test_restore_rejects_missing_or_duplicate_results (test_router.RouterTests) ... ok
+test_runtime_rejects_gt_and_domain_fields (test_router.RouterTests) ... ok
+test_fresh_routed_diagram_output_enters_expert_cache (test_evaluate.EvaluationTests) ... /home/data/ocr_radu_dual_route_20261113_01/evaluate.py:7: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi_p5o8mi/test-cache.json' mode='r' encoding='UTF-8'>
+  def read(n):return json.load(open(ROOT/n))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/data/ocr_radu_dual_route_20261113_01/evaluate.py:8: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi_p5o8mi/test-benchmark-predictions.jsonl' mode='r' encoding='UTF-8'>
+  def lines(n):return [json.loads(l) for l in open(ROOT/n) if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_raw_cache_conflict_is_not_silently_overwritten (test_evaluate.EvaluationTests) ... /home/data/ocr_radu_dual_route_20261113_01/evaluate.py:7: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpti6k5t6g/test-cache.json' mode='r' encoding='UTF-8'>
+  def read(n):return json.load(open(ROOT/n))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/data/ocr_radu_dual_route_20261113_01/evaluate.py:8: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpti6k5t6g/test-counterfactual-predictions.jsonl' mode='r' encoding='UTF-8'>
+  def lines(n):return [json.loads(l) for l in open(ROOT/n) if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_third_failing_bbox_is_journaled_before_fatal_stop (test_failure_receipt.FailureReceiptTests) ... ok
+test_empty_detection_is_valid_and_preserves_empty_result (test_integration.ContractTests) ... ok
+test_preserves_boxes_text_and_order_without_fake_ocr_confidence (test_integration.ContractTests) ... ok
+test_propagates_failed_bbox_instead_of_silent_empty_success (test_integration.ContractTests) ... ok
+test_rejects_crop_drift_instead_of_attaching_other_bbox_text (test_integration.ContractTests) ... ok
+test_rejects_permuted_or_missing_bbox_results (test_integration.ContractTests) ... ok
+test_rejects_unverified_third_expert (test_integration.ContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.006s
+
+OK

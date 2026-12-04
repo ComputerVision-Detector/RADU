@@ -1,0 +1,18 @@
+{
+  "selected": "epoch-2",
+  "has_new_test": true,
+  "recommendation": "새 후보는 공개 영문 도식용으로 보존하고 범용 교체는 보류; 기존 운영 LoRA 유지",
+  "summary": "공개 영문 도식에서 추가 CER 개선을 확인했으나 한글·혼합 test는 회귀했습니다. 범용 교체는 보류하고 기존 운영 LoRA를 유지합니다.",
+  "candidate_status": {
+    "epoch-1": {
+      "eligible": true,
+      "reasons": []
+    },
+    "epoch-2": {
+      "eligible": true,
+      "reasons": []
+    }
+  },
+  "all_case_count": 9590,
+  "assets": 9937
+}

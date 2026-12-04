@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<01:41,  7.18it/s]Loading weights:   4%|▍         | 29/729 [00:00<00:04, 144.99it/s]Loading weights:   9%|▉         | 64/729 [00:00<00:02, 230.34it/s]Loading weights:  13%|█▎        | 96/729 [00:00<00:02, 262.57it/s]Loading weights:  17%|█▋        | 126/729 [00:00<00:02, 267.04it/s]Loading weights:  22%|██▏       | 160/729 [00:00<00:02, 282.58it/s]Loading weights:  26%|██▌       | 189/729 [00:00<00:01, 276.13it/s]Loading weights:  30%|███       | 220/729 [00:00<00:01, 282.61it/s]Loading weights:  34%|███▍      | 249/729 [00:00<00:01, 268.05it/s]Loading weights:  38%|███▊      | 280/729 [00:01<00:01, 270.97it/s]Loading weights:  42%|████▏     | 308/729 [00:01<00:01, 262.86it/s]Loading weights:  49%|████▉     | 359/729 [00:01<00:01, 331.55it/s]Loading weights:  92%|█████████▏| 671/729 [00:01<00:00, 1124.77it/s]Loading weights: 100%|██████████| 729/729 [00:01<00:00, 503.59it/s] 
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/user/Desktop/RADU/HybridOCR/src/hybrid/pipeline.py", line 135, in <module>
+    review(args.image, args.directory / 'ocr.json', args.directory / 'review.json')
+  File "/home/user/Desktop/RADU/HybridOCR/src/hybrid/pipeline.py", line 91, in review
+    result = parse_review(raw)
+  File "/home/user/Desktop/RADU/HybridOCR/src/hybrid/pipeline.py", line 54, in parse_review
+    return validate_review(result)
+  File "/home/user/Desktop/RADU/HybridOCR/src/hybrid/pipeline.py", line 38, in validate_review
+    raise ValueError(f'Qwen {key} must be a list of strings')
+ValueError: Qwen uncertainties must be a list of strings

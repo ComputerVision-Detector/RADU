@@ -1,0 +1,35 @@
+test_completion_loss_ignores_prompt_and_padding_and_shifts_once (test_training.TrainingTests.test_completion_loss_ignores_prompt_and_padding_and_shifts_once) ... FAIL
+test_domain_weighting_keeps_short_accumulation_window_sample_denominator (test_training.TrainingTests.test_domain_weighting_keeps_short_accumulation_window_sample_denominator) ... FAIL
+test_no_completion_is_rejected (test_training.TrainingTests.test_no_completion_is_rejected) ... FAIL
+
+======================================================================
+FAIL: test_completion_loss_ignores_prompt_and_padding_and_shifts_once (test_training.TrainingTests.test_completion_loss_ignores_prompt_and_padding_and_shifts_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_training.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(t,'training objective not implemented')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : training objective not implemented
+
+======================================================================
+FAIL: test_domain_weighting_keeps_short_accumulation_window_sample_denominator (test_training.TrainingTests.test_domain_weighting_keeps_short_accumulation_window_sample_denominator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_training.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(t,'training objective not implemented')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : training objective not implemented
+
+======================================================================
+FAIL: test_no_completion_is_rejected (test_training.TrainingTests.test_no_completion_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_training.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(t,'training objective not implemented')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : training objective not implemented
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+FAILED (failures=3)

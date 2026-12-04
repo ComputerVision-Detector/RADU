@@ -1,0 +1,30 @@
+C4W1L
+02 감 ~ 03 감
+Vertical edge detection: 합병곱 면산을 통해 수직·수평으로 급격히 변화하는
+Horizontal
+경계선을 도출하는 것. (이미지의 검체 참기.)
+vertical example →
+$\therefore \angle C = \angle D$
+$\therefore$ filter
+$\therefore$ : 세로 선을 검출
+horizontal example →
+$\therefore$ 가로 선을 검출
+* 이전에는 filter 를 지정했으므로.
+그러나. 딥러닝 기술이 발전함에 따라 filter에 틀랄 값을 스스로 확습하고
+역전달 협약으로 학습된 9개의 숫자가 filter로 시뮬화는 협약으로 바뀔. (filter가 폭 3×3인 검은자)
+04강
+padding: 합병곱을 거치면 이미지가 축소된다는 단전과, 가끔지지의 값에 대한 연산이 비교적
+적게 된다는 문제를 해결하고자 외일된 방법.
+=7 합담을 연산을 할 이미지 가장지리미 필요를 즉가할. (이때 padding, 뒤는 극성, p=n)
+ex) 6×6 이미지를 3×3 filter에 합병곱 시킬 때, padding이 떠오면 n-f+1의 수닭을 붙새해
+6-3+1 = 9. 덕리서 4×4 사이즈로 축소된.
+그러나 p=1을 정형하면, n+2p-f+1이 되고, 6+2-3+1=6 이므로 여러 이미지의
+Size 가 축소되지 않았음을 확인할 수 있죠.
+Valid and Some Convolutions
+Valid: 유효 합병곱. => 패넘(padding)이 없는 것을 의미.
+ex) n-n * f-f = n-f+1 * n-f+1
+4 Same: 폼밀 합병곱 => input size out output size가 동일한 것을 의미.
+ex) p=1을 꼭흥했을 때, n+2p-f+1 * n+2p-f+1 = n*n
+× 딱이 빛나를 거쳐 사용하지 않음.
+그 이유는 중심점이 없기 때문에 합병곱 면산지, 홍주개념 filter 보다
+멀리 연산을 기대할 수 없음. $\Rightarrow$ 따라서, 성능이 좋게 보기 어려운

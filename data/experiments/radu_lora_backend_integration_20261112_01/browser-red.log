@@ -1,0 +1,11 @@
+[{"test": "existing engine and CPU defaults unchanged", "pass": true}, {"test": "LoRA selection reaches actual API", "pass": true}, {"test": "comparison immediately enabled after successful analysis", "pass": false}, {"test": "uncalibrated LoRA confidence not presented as manual or percent", "pass": true}, {"test": "comparison has two successful real engines", "pass": true}, {"test": "comparison uses identical input pixels", "pass": true}, {"test": "comparison leaves saved document unchanged", "pass": true}, {"test": "known generation truncation warning is visible", "pass": false}, {"test": "CPU selection fails clearly without launching comparison", "pass": true}, {"test": "switch back preserves original VL spotting-only behavior", "pass": true}]
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/radu_lora_backend_integration_20261112_01/browser_check.py", line 90, in <module>
+    asyncio.run(main())
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/home/user/Desktop/RADU/data/experiments/radu_lora_backend_integration_20261112_01/browser_check.py", line 77, in main
+    assert all(x['pass'] for x in results),'Browser contract failures are preserved in browser-tests.json'
+AssertionError: Browser contract failures are preserved in browser-tests.json

@@ -1,0 +1,29 @@
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 353/608 [00:00<00:00, 3529.18it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 4058.43it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+paddle base test 1/24 hf-0015
+paddle base test 2/24 hf-0016
+paddle base test 3/24 hf-0017
+paddle base test 4/24 hf-0018
+paddle base test 5/24 hf-0019
+paddle base test 6/24 hf-0065
+paddle base test 7/24 hf-0066
+paddle base test 8/24 hf-0067
+paddle base test 9/24 hf-0068
+paddle base test 10/24 hf-0069
+paddle base test 11/24 hf-0105
+paddle base test 12/24 hf-0106
+paddle base test 13/24 hf-0107
+paddle base test 14/24 hf-0108
+paddle base test 15/24 hf-0109
+paddle base test 16/24 hf-0120
+paddle base test 17/24 hf-0121
+paddle base test 18/24 hf-0122
+paddle base test 19/24 hf-0124
+paddle base test 20/24 hf-0155
+paddle base test 21/24 hf-0156
+paddle base test 22/24 hf-0157
+paddle base test 23/24 hf-0158
+paddle base test 24/24 hf-0159

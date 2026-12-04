@@ -1,0 +1,2025 @@
+[
+  {
+    "id": "gt|fc_a:writer30_7|gt-95004",
+    "phase": "test",
+    "dataset": "fc_a",
+    "page_id": "fc_a:writer30_7",
+    "region_id": "gt-95004",
+    "scope": "gt",
+    "scope_kind": "native_gt",
+    "unit": "text_region",
+    "bbox": [
+      387,
+      210,
+      624,
+      298
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer30_7.png",
+    "source_sha256": "74531979f5666d54b084d4459c2600e087e55853824097b62707397c176d07f4",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/056-gt-95004.png",
+    "crop_sha256": "9d859361c39d26eea27433b45adaa5c6593c6cd1f294ce1e9aeb607f04c39684",
+    "original_reference": "i=0 swapped=false",
+    "evaluation_reference": "i=0 swapped=false",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "one_text_level",
+        "boxes": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "version": "layout-guard-v2",
+        "parents": [
+          {
+            "bbox": [
+              0,
+              25,
+              237,
+              88
+            ],
+            "score": 0.8066171489830689,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                20,
+                237,
+                88
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 16,
+              "max_glyph_height": 53,
+              "span": 236,
+              "round_fraction": 0.3125,
+              "repeated_small_dots": false,
+              "ink_pixels": 3254
+            }
+          },
+          {
+            "bbox": [
+              63,
+              0,
+              162,
+              39
+            ],
+            "score": 0.773619045092851,
+            "parent": 1,
+            "children": [
+              [
+                60,
+                0,
+                165,
+                42
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 5,
+              "max_glyph_height": 22,
+              "span": 76,
+              "round_fraction": 0.2,
+              "repeated_small_dots": false,
+              "ink_pixels": 443
+            }
+          }
+        ],
+        "rejected": [],
+        "duplicates": []
+      }
+    },
+    "variants": {
+      "A": [
+        "9d859361c39d26eea27433b45adaa5c6593c6cd1f294ce1e9aeb607f04c39684"
+      ],
+      "NEW": [
+        "9d859361c39d26eea27433b45adaa5c6593c6cd1f294ce1e9aeb607f04c39684"
+      ]
+    },
+    "image_index": {
+      "9d859361c39d26eea27433b45adaa5c6593c6cd1f294ce1e9aeb607f04c39684": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/056-gt-95004.png"
+    },
+    "math_reference": true,
+    "texts": {
+      "A": "swapped = false",
+      "NEW": "swapped = false",
+      "PREV": "i = 0 swapped = false"
+    },
+    "scores": {
+      "A": {
+        "errors": 6,
+        "reference_chars": 17,
+        "cer": 0.35294117647058826,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 4,
+        "insertions": 2
+      },
+      "NEW": {
+        "errors": 6,
+        "reference_chars": 17,
+        "cer": 0.35294117647058826,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 4,
+        "insertions": 2
+      },
+      "PREV": {
+        "errors": 4,
+        "reference_chars": 17,
+        "cer": 0.23529411764705882,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 4
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "필수: i=0 이전 복구 유지 실패",
+    "example_id": "E01",
+    "example_assets": {
+      "original": "assets/9d859361c39d26eea27433b4.png",
+      "overlay": "assets/E01-overlay.png",
+      "new_inputs": [
+        "assets/9d859361c39d26eea27433b4.png"
+      ],
+      "previous_inputs": [
+        "assets/a523d4ff06673e7a1af89d03.png"
+      ]
+    }
+  },
+  {
+    "id": "det|hdbpmn:ex07_writer0096|det-0017",
+    "phase": "test",
+    "dataset": "hdbpmn",
+    "page_id": "hdbpmn:ex07_writer0096",
+    "region_id": "det-0017",
+    "scope": "det",
+    "scope_kind": "multi_partial_gt",
+    "unit": "text_line",
+    "bbox": [
+      306,
+      247,
+      585,
+      295
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex07_writer0096.jpg",
+    "source_sha256": "7f5bbe2a3760ed3139a2041db25b969cbf1a9a2bc521b9398bd7fcc02319f891",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/167-det-0017.png",
+    "crop_sha256": "2ab6c51dd1435a747bb649dc417ef37595f9913dc34837540ee1ef08fa120c15",
+    "original_reference": null,
+    "evaluation_reference": null,
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [
+      "response",
+      "time",
+      "in",
+      "until",
+      "external",
+      "asks"
+    ],
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "one_text_level",
+        "boxes": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "version": "layout-guard-v2",
+        "parents": [
+          {
+            "bbox": [
+              0,
+              6,
+              182,
+              46
+            ],
+            "score": 0.7183477838088607,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                3,
+                185,
+                48
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 9,
+              "max_glyph_height": 38,
+              "span": 182,
+              "round_fraction": 0.3333333333333333,
+              "repeated_small_dots": false,
+              "ink_pixels": 1583
+            }
+          },
+          {
+            "bbox": [
+              157,
+              2,
+              278,
+              41
+            ],
+            "score": 0.6533881478575483,
+            "parent": 1,
+            "children": [
+              [
+                154,
+                0,
+                279,
+                44
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 13,
+              "max_glyph_height": 25,
+              "span": 116,
+              "round_fraction": 0.6153846153846154,
+              "repeated_small_dots": false,
+              "ink_pixels": 1085
+            }
+          }
+        ],
+        "rejected": [],
+        "duplicates": []
+      }
+    },
+    "variants": {
+      "A": [
+        "2ab6c51dd1435a747bb649dc417ef37595f9913dc34837540ee1ef08fa120c15"
+      ],
+      "NEW": [
+        "2ab6c51dd1435a747bb649dc417ef37595f9913dc34837540ee1ef08fa120c15"
+      ]
+    },
+    "image_index": {
+      "2ab6c51dd1435a747bb649dc417ef37595f9913dc34837540ee1ef08fa120c15": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/167-det-0017.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "asks external response",
+      "NEW": "asks external response",
+      "PREV": "asks external response"
+    },
+    "scores": {
+      "A": null,
+      "NEW": null,
+      "PREV": null
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        3,
+        6
+      ],
+      "NEW": [
+        3,
+        6
+      ],
+      "PREV": [
+        3,
+        6
+      ]
+    },
+    "example_label": "필수: until in time 분리·복구 실패",
+    "example_id": "E02",
+    "example_assets": {
+      "original": "assets/2ab6c51dd1435a747bb649dc.png",
+      "overlay": "assets/E02-overlay.png",
+      "new_inputs": [
+        "assets/2ab6c51dd1435a747bb649dc.png"
+      ],
+      "previous_inputs": [
+        "assets/2ab6c51dd1435a747bb649dc.png"
+      ]
+    }
+  },
+  {
+    "id": "gt|fc_a:writer6_14|gt-62018",
+    "phase": "test",
+    "dataset": "fc_a",
+    "page_id": "fc_a:writer6_14",
+    "region_id": "gt-62018",
+    "scope": "gt",
+    "scope_kind": "native_gt",
+    "unit": "text_region",
+    "bbox": [
+      71,
+      1208,
+      305,
+      1305
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer6_14.png",
+    "source_sha256": "4799223daa214daba6b01c0dcf4d95b4ad8da622531c1a39fb19f5789e9e0a37",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/079-gt-62018.png",
+    "crop_sha256": "1b11b3d7578d4dedc51bba39f3bd1b616c8e526b1dbaa59229ed198ce9d89a68",
+    "original_reference": "Output (-b+sqrt(delta))/2a",
+    "evaluation_reference": "Output (-b+sqrt(delta))/2a",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "math_structure_protected",
+        "boxes": [],
+        "math_guard": {
+          "protected": true,
+          "bars": [
+            {
+              "line": [
+                121,
+                60,
+                231,
+                54
+              ],
+              "above": 1192,
+              "below": 629,
+              "shared_columns": 70,
+              "bar_intensity": 0.0
+            },
+            {
+              "line": [
+                150,
+                59,
+                231,
+                56
+              ],
+              "above": 885,
+              "below": 449,
+              "shared_columns": 43,
+              "bar_intensity": 0.0
+            },
+            {
+              "line": [
+                122,
+                59,
+                184,
+                56
+              ],
+              "above": 588,
+              "below": 520,
+              "shared_columns": 53,
+              "bar_intensity": 0.0
+            }
+          ]
+        },
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "1b11b3d7578d4dedc51bba39f3bd1b616c8e526b1dbaa59229ed198ce9d89a68"
+      ],
+      "NEW": [
+        "1b11b3d7578d4dedc51bba39f3bd1b616c8e526b1dbaa59229ed198ce9d89a68"
+      ]
+    },
+    "image_index": {
+      "1b11b3d7578d4dedc51bba39f3bd1b616c8e526b1dbaa59229ed198ce9d89a68": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/079-gt-62018.png"
+    },
+    "math_reference": true,
+    "texts": {
+      "A": "Output 2a",
+      "NEW": "Output 2a",
+      "PREV": "- b + \\sqrt{\\Delta} a + p a t = t \\frac{v}{2a}"
+    },
+    "scores": {
+      "A": {
+        "errors": 17,
+        "reference_chars": 26,
+        "cer": 0.6538461538461539,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 17,
+        "insertions": 0
+      },
+      "NEW": {
+        "errors": 17,
+        "reference_chars": 26,
+        "cer": 0.6538461538461539,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 17,
+        "insertions": 0
+      },
+      "PREV": {
+        "errors": 39,
+        "reference_chars": 26,
+        "cer": 1.5,
+        "exact": false,
+        "substitutions": 19,
+        "deletions": 0,
+        "insertions": 20
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "수식 참조: 원 입력 유지·직전 오류 회피",
+    "example_id": "E03",
+    "example_assets": {
+      "original": "assets/1b11b3d7578d4dedc51bba39.png",
+      "overlay": "assets/E03-overlay.png",
+      "new_inputs": [
+        "assets/1b11b3d7578d4dedc51bba39.png"
+      ],
+      "previous_inputs": [
+        "assets/88a683e9679742af2b3105c5.png"
+      ]
+    }
+  },
+  {
+    "id": "gt|hdbpmn:ex02_writer0088|gt-29",
+    "phase": "test",
+    "dataset": "hdbpmn",
+    "page_id": "hdbpmn:ex02_writer0088",
+    "region_id": "gt-29",
+    "scope": "gt",
+    "scope_kind": "native_gt",
+    "unit": "word",
+    "bbox": [
+      204,
+      1014,
+      282,
+      1051
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex02_writer0088.jpg",
+    "source_sha256": "6e852dc099ffb5d76b794e49acf91aeee204fd95c932ed70e5ab0a41aa821552",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/114-gt-29.png",
+    "crop_sha256": "6530833652dbcddb7497b1b79e0e68074c76d4f4e3940af586ffa02574869906",
+    "original_reference": "received",
+    "evaluation_reference": "received",
+    "scope_risks": [
+      "neighbor_GT_overlap:gt-31"
+    ],
+    "scope_clean": false,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "math_structure_protected",
+        "boxes": [],
+        "math_guard": {
+          "protected": true,
+          "bars": [
+            {
+              "line": [
+                8,
+                19,
+                35,
+                19
+              ],
+              "above": 122,
+              "below": 47,
+              "shared_columns": 17,
+              "bar_intensity": 80.5
+            },
+            {
+              "line": [
+                8,
+                18,
+                36,
+                18
+              ],
+              "above": 113,
+              "below": 61,
+              "shared_columns": 16,
+              "bar_intensity": 74.0
+            }
+          ]
+        },
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "6530833652dbcddb7497b1b79e0e68074c76d4f4e3940af586ffa02574869906"
+      ],
+      "NEW": [
+        "6530833652dbcddb7497b1b79e0e68074c76d4f4e3940af586ffa02574869906"
+      ]
+    },
+    "image_index": {
+      "6530833652dbcddb7497b1b79e0e68074c76d4f4e3940af586ffa02574869906": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/114-gt-29.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "received",
+      "NEW": "received",
+      "PREV": "claim received"
+    },
+    "scores": {
+      "A": {
+        "errors": 0,
+        "reference_chars": 8,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "NEW": {
+        "errors": 0,
+        "reference_chars": 8,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "PREV": {
+        "errors": 6,
+        "reference_chars": 8,
+        "cer": 0.75,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 6
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "비수식 보호 오탐: 원 입력 유지·직전 오류 회피",
+    "example_id": "E04",
+    "example_assets": {
+      "original": "assets/6530833652dbcddb7497b1b7.png",
+      "overlay": "assets/E04-overlay.png",
+      "new_inputs": [
+        "assets/6530833652dbcddb7497b1b7.png"
+      ],
+      "previous_inputs": [
+        "assets/0aa3852f2216007420dbb7e0.png"
+      ]
+    }
+  },
+  {
+    "id": "gt|fc_a:writer30_5|gt-28004",
+    "phase": "test",
+    "dataset": "fc_a",
+    "page_id": "fc_a:writer30_5",
+    "region_id": "gt-28004",
+    "scope": "gt",
+    "scope_kind": "native_gt",
+    "unit": "text_region",
+    "bbox": [
+      293,
+      212,
+      454,
+      313
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer30_5.png",
+    "source_sha256": "14c4bb14bb8ce21b4c99d04fc7743ff4f247345e04df7af39a9600edeabe1790",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/054-gt-28004.png",
+    "crop_sha256": "277ba51c344b6c84edb2e4732b3f287994bba902e9a2d43cbec15282b634feff",
+    "original_reference": "more examples?",
+    "evaluation_reference": "more examples?",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "split",
+        "reason": "hierarchical_text_regions",
+        "boxes": [
+          [
+            0,
+            0,
+            124,
+            48
+          ],
+          [
+            0,
+            24,
+            161,
+            37
+          ],
+          [
+            0,
+            44,
+            161,
+            101
+          ]
+        ],
+        "regions": [
+          {
+            "bbox": [
+              0,
+              0,
+              124,
+              48
+            ],
+            "score": 0.8127831651063788,
+            "parent": 1
+          },
+          {
+            "bbox": [
+              0,
+              24,
+              161,
+              37
+            ],
+            "score": 0.8242504788453632,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              0,
+              44,
+              161,
+              101
+            ],
+            "score": 0.8242504788453632,
+            "parent": 0
+          }
+        ],
+        "parents": [
+          {
+            "bbox": [
+              0,
+              30,
+              161,
+              101
+            ],
+            "score": 0.8242504788453632,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                24,
+                161,
+                37
+              ],
+              [
+                0,
+                44,
+                161,
+                101
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 14,
+              "max_glyph_height": 44,
+              "span": 161,
+              "round_fraction": 0.6428571428571429,
+              "repeated_small_dots": false,
+              "ink_pixels": 1872
+            }
+          },
+          {
+            "bbox": [
+              0,
+              0,
+              120,
+              44
+            ],
+            "score": 0.8127831651063788,
+            "parent": 1,
+            "children": [
+              [
+                0,
+                0,
+                124,
+                48
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 4,
+              "max_glyph_height": 34,
+              "span": 107,
+              "round_fraction": 1.0,
+              "repeated_small_dots": false,
+              "ink_pixels": 961
+            }
+          }
+        ],
+        "duplicates": [],
+        "rejected": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "ink_coverage": 0.9578840970350404,
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "277ba51c344b6c84edb2e4732b3f287994bba902e9a2d43cbec15282b634feff"
+      ],
+      "NEW": [
+        "5b63f4cfc7afffbc0f1b8eb0e0616980bddda74c3c45a4cd5ac040eb17f41f6d"
+      ]
+    },
+    "image_index": {
+      "277ba51c344b6c84edb2e4732b3f287994bba902e9a2d43cbec15282b634feff": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/054-gt-28004.png",
+      "5b63f4cfc7afffbc0f1b8eb0e0616980bddda74c3c45a4cd5ac040eb17f41f6d": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/5b63f4cfc7afffbc0f1b8eb0e0616980bddda74c3c45a4cd5ac040eb17f41f6d.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "More examples?",
+      "NEW": "/More, ... examples?",
+      "PREV": "More examples?"
+    },
+    "scores": {
+      "A": {
+        "errors": 1,
+        "reference_chars": 14,
+        "cer": 0.07142857142857142,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "NEW": {
+        "errors": 7,
+        "reference_chars": 14,
+        "cer": 0.5,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 6
+      },
+      "PREV": {
+        "errors": 1,
+        "reference_chars": 14,
+        "cer": 0.07142857142857142,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "fc_a: clean 오류 증가 상위",
+    "example_id": "E05",
+    "example_assets": {
+      "original": "assets/277ba51c344b6c84edb2e473.png",
+      "overlay": "assets/E05-overlay.png",
+      "new_inputs": [
+        "assets/5b63f4cfc7afffbc0f1b8eb0.png"
+      ],
+      "previous_inputs": [
+        "assets/7494aee38d42dab9075a1c20.png"
+      ]
+    }
+  },
+  {
+    "id": "gt|hdbpmn:ex01_writer0102|gt-12",
+    "phase": "test",
+    "dataset": "hdbpmn",
+    "page_id": "hdbpmn:ex01_writer0102",
+    "region_id": "gt-12",
+    "scope": "gt",
+    "scope_kind": "native_gt",
+    "unit": "word",
+    "bbox": [
+      3177,
+      1217,
+      3506,
+      1357
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex01_writer0102.jpg",
+    "source_sha256": "40b2280d538c442e4618865acd4562d359ad2a1d01a07971cd16e8eafb0e03c1",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/110-gt-12.png",
+    "crop_sha256": "47a310a0442f2a605afd76c2f2539d9ceca0db58135be4e45c93d44d99f972a7",
+    "original_reference": "risk",
+    "evaluation_reference": "risk",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "split",
+        "reason": "hierarchical_text_regions",
+        "boxes": [
+          [
+            19,
+            56,
+            92,
+            119
+          ],
+          [
+            121,
+            26,
+            141,
+            59
+          ],
+          [
+            113,
+            74,
+            133,
+            116
+          ],
+          [
+            174,
+            53,
+            212,
+            116
+          ],
+          [
+            229,
+            21,
+            317,
+            111
+          ]
+        ],
+        "regions": [
+          {
+            "bbox": [
+              19,
+              56,
+              92,
+              119
+            ],
+            "score": 0.8164205971457674,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              121,
+              26,
+              141,
+              59
+            ],
+            "score": 0.8164205971457674,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              113,
+              74,
+              133,
+              116
+            ],
+            "score": 0.8164205971457674,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              174,
+              53,
+              212,
+              116
+            ],
+            "score": 0.8164205971457674,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              229,
+              21,
+              317,
+              111
+            ],
+            "score": 0.8164205971457674,
+            "parent": 0
+          }
+        ],
+        "parents": [
+          {
+            "bbox": [
+              0,
+              2,
+              329,
+              140
+            ],
+            "score": 0.8164205971457674,
+            "parent": 0,
+            "children": [
+              [
+                19,
+                56,
+                92,
+                119
+              ],
+              [
+                121,
+                26,
+                141,
+                59
+              ],
+              [
+                113,
+                74,
+                133,
+                116
+              ],
+              [
+                174,
+                53,
+                212,
+                116
+              ],
+              [
+                229,
+                21,
+                317,
+                111
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 11,
+              "max_glyph_height": 88,
+              "span": 296,
+              "round_fraction": 0.6363636363636364,
+              "repeated_small_dots": false,
+              "ink_pixels": 4549
+            }
+          }
+        ],
+        "duplicates": [],
+        "rejected": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "ink_coverage": 1.0,
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "47a310a0442f2a605afd76c2f2539d9ceca0db58135be4e45c93d44d99f972a7"
+      ],
+      "NEW": [
+        "85fcc1a1bf1e28cf7feb5c4664c5c5b79dbc594cfd46091d22d397fc32cee123"
+      ]
+    },
+    "image_index": {
+      "47a310a0442f2a605afd76c2f2539d9ceca0db58135be4e45c93d44d99f972a7": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/110-gt-12.png",
+      "85fcc1a1bf1e28cf7feb5c4664c5c5b79dbc594cfd46091d22d397fc32cee123": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/85fcc1a1bf1e28cf7feb5c4664c5c5b79dbc594cfd46091d22d397fc32cee123.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "risk",
+      "NEW": "r=13K",
+      "PREV": "risk"
+    },
+    "scores": {
+      "A": {
+        "errors": 0,
+        "reference_chars": 4,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "NEW": {
+        "errors": 4,
+        "reference_chars": 4,
+        "cer": 1.0,
+        "exact": false,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "PREV": {
+        "errors": 0,
+        "reference_chars": 4,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "hdbpmn: clean 오류 증가 상위",
+    "example_id": "E06",
+    "example_assets": {
+      "original": "assets/47a310a0442f2a605afd76c2.png",
+      "overlay": "assets/E06-overlay.png",
+      "new_inputs": [
+        "assets/85fcc1a1bf1e28cf7feb5c46.png"
+      ],
+      "previous_inputs": [
+        "assets/47a310a0442f2a605afd76c2.png"
+      ]
+    }
+  },
+  {
+    "id": "mixed|hf-0081|hf-0081-line-0006",
+    "phase": "test",
+    "dataset": "mixed",
+    "page_id": "hf-0081",
+    "region_id": "hf-0081-line-0006",
+    "scope": "mixed",
+    "scope_kind": "native_gt",
+    "unit": "text_line",
+    "bbox": [
+      235,
+      1072,
+      1633,
+      1198
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/processed/ocr_v2/originals/images/hf-0081.png",
+    "source_sha256": "259862374eee4c11cc4e5fbcb5027c90a8974081fd5e6312b6013e335b61c7c2",
+    "crop_path": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0081-0006.png",
+    "crop_sha256": "f759205fcb0ffec7a6481bb9dee26eee2b92421d56c175d1aa5d5f5f8878cd4c",
+    "original_reference": "- 아웃라이어를 걸러내는 과정을 가진 추정 기법",
+    "evaluation_reference": "- 아웃라이어를 걸러내는 과정을 가진 추정 기법",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "split",
+        "reason": "hierarchical_text_regions",
+        "boxes": [
+          [
+            75,
+            20,
+            270,
+            105
+          ],
+          [
+            271,
+            45,
+            338,
+            108
+          ],
+          [
+            341,
+            52,
+            381,
+            84
+          ],
+          [
+            347,
+            95,
+            384,
+            126
+          ],
+          [
+            424,
+            0,
+            1398,
+            126
+          ]
+        ],
+        "regions": [
+          {
+            "bbox": [
+              75,
+              20,
+              270,
+              105
+            ],
+            "score": 0.7603011871562759,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              271,
+              45,
+              338,
+              108
+            ],
+            "score": 0.7603011871562759,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              341,
+              52,
+              381,
+              84
+            ],
+            "score": 0.7603011871562759,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              347,
+              95,
+              384,
+              126
+            ],
+            "score": 0.7603011871562759,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              424,
+              0,
+              1398,
+              126
+            ],
+            "score": 0.8257103438384159,
+            "parent": 1
+          }
+        ],
+        "parents": [
+          {
+            "bbox": [
+              2,
+              28,
+              433,
+              124
+            ],
+            "score": 0.7603011871562759,
+            "parent": 0,
+            "children": [
+              [
+                75,
+                20,
+                270,
+                105
+              ],
+              [
+                271,
+                45,
+                338,
+                108
+              ],
+              [
+                341,
+                52,
+                381,
+                84
+              ],
+              [
+                347,
+                95,
+                384,
+                126
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 19,
+              "max_glyph_height": 58,
+              "span": 352,
+              "round_fraction": 0.7368421052631579,
+              "repeated_small_dots": false,
+              "ink_pixels": 4643
+            }
+          },
+          {
+            "bbox": [
+              434,
+              3,
+              1398,
+              124
+            ],
+            "score": 0.8257103438384159,
+            "parent": 1,
+            "children": [
+              [
+                424,
+                0,
+                1398,
+                126
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 93,
+              "max_glyph_height": 72,
+              "span": 956,
+              "round_fraction": 0.8064516129032258,
+              "repeated_small_dots": false,
+              "ink_pixels": 14194
+            }
+          }
+        ],
+        "duplicates": [],
+        "rejected": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "ink_coverage": 0.9681107408356832,
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "f759205fcb0ffec7a6481bb9dee26eee2b92421d56c175d1aa5d5f5f8878cd4c"
+      ],
+      "NEW": [
+        "68ee103a810d08f5f2118c23f8f207b5c31734e4f97b914159cbba86820fbb73"
+      ]
+    },
+    "image_index": {
+      "f759205fcb0ffec7a6481bb9dee26eee2b92421d56c175d1aa5d5f5f8878cd4c": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0081-0006.png",
+      "68ee103a810d08f5f2118c23f8f207b5c31734e4f97b914159cbba86820fbb73": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/68ee103a810d08f5f2118c23f8f207b5c31734e4f97b914159cbba86820fbb73.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "- 아웃라이어를 갈래내는 과정을 가진 축정 기법",
+      "NEW": "아웃라이어 22 길레내는 피정을 가진 축정 기법",
+      "PREV": "- 아웃라이어를 갈래내는 과정을 가진 축정 기법"
+    },
+    "scores": {
+      "A": {
+        "errors": 3,
+        "reference_chars": 26,
+        "cer": 0.11538461538461539,
+        "exact": false,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "NEW": {
+        "errors": 9,
+        "reference_chars": 26,
+        "cer": 0.34615384615384615,
+        "exact": false,
+        "substitutions": 5,
+        "deletions": 2,
+        "insertions": 2
+      },
+      "PREV": {
+        "errors": 3,
+        "reference_chars": 26,
+        "cer": 0.11538461538461539,
+        "exact": false,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "mixed: clean 오류 증가 상위",
+    "example_id": "E07",
+    "example_assets": {
+      "original": "assets/f759205fcb0ffec7a6481bb9.png",
+      "overlay": "assets/E07-overlay.png",
+      "new_inputs": [
+        "assets/68ee103a810d08f5f2118c23.png"
+      ],
+      "previous_inputs": [
+        "assets/f759205fcb0ffec7a6481bb9.png"
+      ]
+    }
+  },
+  {
+    "id": "gt|fc_a:writer32_5b|gt-141018",
+    "phase": "test",
+    "dataset": "fc_a",
+    "page_id": "fc_a:writer32_5b",
+    "region_id": "gt-141018",
+    "scope": "gt",
+    "scope_kind": "native_gt",
+    "unit": "text_region",
+    "bbox": [
+      307,
+      464,
+      458,
+      544
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/test/writer32_5b.png",
+    "source_sha256": "b58ae4c28e14a3c48f1155d3d020dd843f583c5d25b867aba0b6854d43ce9d23",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/066-gt-141018.png",
+    "crop_sha256": "f38c023631b60b407fabb730745eeb5fd2fafbd4ce18b96e1d28e8ab1a1c4683",
+    "original_reference": "best_error=error",
+    "evaluation_reference": "best_error=error",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "split",
+        "reason": "hierarchical_text_regions",
+        "boxes": [
+          [
+            0,
+            0,
+            151,
+            42
+          ],
+          [
+            0,
+            35,
+            151,
+            80
+          ]
+        ],
+        "regions": [
+          {
+            "bbox": [
+              0,
+              0,
+              151,
+              42
+            ],
+            "score": 0.8517892653342419,
+            "parent": 1
+          },
+          {
+            "bbox": [
+              0,
+              35,
+              151,
+              80
+            ],
+            "score": 0.8276619131933421,
+            "parent": 0
+          }
+        ],
+        "parents": [
+          {
+            "bbox": [
+              0,
+              38,
+              151,
+              80
+            ],
+            "score": 0.8276619131933421,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                35,
+                151,
+                80
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 5,
+              "max_glyph_height": 27,
+              "span": 91,
+              "round_fraction": 0.4,
+              "repeated_small_dots": false,
+              "ink_pixels": 698
+            }
+          },
+          {
+            "bbox": [
+              0,
+              0,
+              151,
+              39
+            ],
+            "score": 0.8517892653342419,
+            "parent": 1,
+            "children": [
+              [
+                0,
+                0,
+                151,
+                42
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 6,
+              "max_glyph_height": 33,
+              "span": 149,
+              "round_fraction": 0.3333333333333333,
+              "repeated_small_dots": false,
+              "ink_pixels": 1272
+            }
+          }
+        ],
+        "duplicates": [],
+        "rejected": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "ink_coverage": 1.0,
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "f38c023631b60b407fabb730745eeb5fd2fafbd4ce18b96e1d28e8ab1a1c4683"
+      ],
+      "NEW": [
+        "0fa3b5a75b026d0dfeca90b5b802f80af1d7d6bc348630688ddffd1195c15bde"
+      ]
+    },
+    "image_index": {
+      "f38c023631b60b407fabb730745eeb5fd2fafbd4ce18b96e1d28e8ab1a1c4683": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/066-gt-141018.png",
+      "0fa3b5a75b026d0dfeca90b5b802f80af1d7d6bc348630688ddffd1195c15bde": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/0fa3b5a75b026d0dfeca90b5b802f80af1d7d6bc348630688ddffd1195c15bde.png"
+    },
+    "math_reference": true,
+    "texts": {
+      "A": "best. err = err",
+      "NEW": "best.err =err",
+      "PREV": "best.err =err"
+    },
+    "scores": {
+      "A": {
+        "errors": 7,
+        "reference_chars": 16,
+        "cer": 0.4375,
+        "exact": false,
+        "substitutions": 4,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "NEW": {
+        "errors": 5,
+        "reference_chars": 16,
+        "cer": 0.3125,
+        "exact": false,
+        "substitutions": 2,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "PREV": {
+        "errors": 5,
+        "reference_chars": 16,
+        "cer": 0.3125,
+        "exact": false,
+        "substitutions": 2,
+        "deletions": 3,
+        "insertions": 0
+      }
+    },
+    "failures": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "limits": {
+      "A": false,
+      "NEW": false,
+      "PREV": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "example_label": "개별 오류 감소: 전체 개선으로 해석하지 않음",
+    "example_id": "E08",
+    "example_assets": {
+      "original": "assets/f38c023631b60b407fabb730.png",
+      "overlay": "assets/E08-overlay.png",
+      "new_inputs": [
+        "assets/0fa3b5a75b026d0dfeca90b5.png"
+      ],
+      "previous_inputs": [
+        "assets/0fa3b5a75b026d0dfeca90b5.png"
+      ]
+    }
+  },
+  {
+    "id": "validation|hf-0155|hf-0155-line-0012",
+    "phase": "validation",
+    "dataset": "mixed",
+    "page_id": "hf-0155",
+    "region_id": "hf-0155-line-0012",
+    "scope": "validation",
+    "scope_kind": "native_gt",
+    "unit": "text_line",
+    "bbox": [
+      433,
+      1455,
+      1259,
+      1553
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/processed/ocr_v2/originals/images/hf-0155.png",
+    "source_sha256": "2c0ba1ddad3c7040ec165c0ff79d8fd77dff860fa44d36a10d552e9ddfabf466",
+    "crop_path": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0012.png",
+    "crop_sha256": "cbcb5269f5aecfbfddd90f3b5d8413323adfbeeaaaffa64fa5b8bef65e28b8bb",
+    "original_reference": "Pesudo-ID consistency 좋음.",
+    "evaluation_reference": "Pesudo-ID consistency 좋음.",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "one_supported_region",
+        "boxes": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "version": "layout-guard-v2",
+        "parents": [
+          {
+            "bbox": [
+              0,
+              0,
+              826,
+              98
+            ],
+            "score": 0.8104840139547055,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                0,
+                826,
+                98
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 18,
+              "max_glyph_height": 72,
+              "span": 788,
+              "round_fraction": 0.5,
+              "repeated_small_dots": false,
+              "ink_pixels": 8536
+            }
+          }
+        ],
+        "rejected": [],
+        "duplicates": []
+      }
+    },
+    "variants": {
+      "A": [
+        "cbcb5269f5aecfbfddd90f3b5d8413323adfbeeaaaffa64fa5b8bef65e28b8bb"
+      ],
+      "I": [
+        "cbcb5269f5aecfbfddd90f3b5d8413323adfbeeaaaffa64fa5b8bef65e28b8bb"
+      ],
+      "P": [
+        "cbcb5269f5aecfbfddd90f3b5d8413323adfbeeaaaffa64fa5b8bef65e28b8bb"
+      ]
+    },
+    "image_index": {
+      "cbcb5269f5aecfbfddd90f3b5d8413323adfbeeaaaffa64fa5b8bef65e28b8bb": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0012.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "Pesudo-ID consistency 짧은",
+      "I": "Pesudo-ID consistency 짧은",
+      "P": "Pesudo-ID consistency 짧은"
+    },
+    "scores": {
+      "A": {
+        "errors": 3,
+        "reference_chars": 25,
+        "cer": 0.12,
+        "exact": false,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "I": {
+        "errors": 3,
+        "reference_chars": 25,
+        "cer": 0.12,
+        "exact": false,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "P": {
+        "errors": 3,
+        "reference_chars": 25,
+        "cer": 0.12,
+        "exact": false,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    "failures": {
+      "A": false,
+      "I": false,
+      "P": false
+    },
+    "limits": {
+      "A": false,
+      "I": false,
+      "P": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "I": [
+        0,
+        0
+      ],
+      "P": [
+        0,
+        0
+      ]
+    },
+    "example_label": "validation: 과도한 분리 억제 효과",
+    "example_id": "E09",
+    "example_assets": {
+      "original": "assets/cbcb5269f5aecfbfddd90f3b.png",
+      "overlay": "assets/E09-overlay.png",
+      "new_inputs": [
+        "assets/cbcb5269f5aecfbfddd90f3b.png"
+      ],
+      "previous_inputs": []
+    }
+  },
+  {
+    "id": "public_validation_gt|hdbpmn:ex06_writer0066|gt-11",
+    "phase": "validation",
+    "dataset": "hdbpmn",
+    "page_id": "hdbpmn:ex06_writer0066",
+    "region_id": "gt-11",
+    "scope": "validation",
+    "scope_kind": "native_gt",
+    "unit": "word",
+    "bbox": [
+      656,
+      711,
+      828,
+      770
+    ],
+    "coordinate_space": "original",
+    "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/val/ex06_writer0066.jpg",
+    "source_sha256": "7e4a57107d5f58da1b006afa335311f8d59db8674fb677ab79064a557e9f4d44",
+    "crop_path": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/validation-gt/19-gt-11.png",
+    "crop_sha256": "30cbcf510671cb28d25cfc365625e741e81305ab94a7a8d0162d6f227b476c85",
+    "original_reference": "received",
+    "evaluation_reference": "received",
+    "scope_risks": [],
+    "scope_clean": true,
+    "word_targets": [],
+    "plans": {
+      "2": {
+        "action": "split",
+        "reason": "hierarchical_text_regions",
+        "boxes": [
+          [
+            6,
+            2,
+            65,
+            32
+          ],
+          [
+            7,
+            32,
+            65,
+            55
+          ],
+          [
+            71,
+            5,
+            172,
+            55
+          ]
+        ],
+        "regions": [
+          {
+            "bbox": [
+              6,
+              2,
+              65,
+              32
+            ],
+            "score": 0.7943088895894185,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              7,
+              32,
+              65,
+              55
+            ],
+            "score": 0.7943088895894185,
+            "parent": 0
+          },
+          {
+            "bbox": [
+              71,
+              5,
+              172,
+              55
+            ],
+            "score": 0.7943088895894185,
+            "parent": 0
+          }
+        ],
+        "parents": [
+          {
+            "bbox": [
+              0,
+              0,
+              172,
+              59
+            ],
+            "score": 0.7943088895894185,
+            "parent": 0,
+            "children": [
+              [
+                6,
+                2,
+                65,
+                32
+              ],
+              [
+                7,
+                32,
+                65,
+                55
+              ],
+              [
+                71,
+                5,
+                172,
+                55
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 18,
+              "max_glyph_height": 28,
+              "span": 165,
+              "round_fraction": 0.6666666666666666,
+              "repeated_small_dots": false,
+              "ink_pixels": 1579
+            }
+          }
+        ],
+        "duplicates": [],
+        "rejected": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "ink_coverage": 1.0,
+        "version": "layout-guard-v2"
+      }
+    },
+    "variants": {
+      "A": [
+        "30cbcf510671cb28d25cfc365625e741e81305ab94a7a8d0162d6f227b476c85"
+      ],
+      "I": [
+        "43150eeb8c2a5689ee7d4428d13eb460e51adf8a65515f8b7939b65d2c21abf0",
+        "512f7541ac033950a3ea0d53671af5ce461eda214742aca32287f1d186bf7dad",
+        "7a4fb5640c0a221dec1b966711a60781aa7ef5afd989cf71211fd4fc083bedc5"
+      ],
+      "P": [
+        "2150ac162b667be7d671b87c58218ae16ef12c954e8a87c7ed6e727d80430baf"
+      ]
+    },
+    "image_index": {
+      "30cbcf510671cb28d25cfc365625e741e81305ab94a7a8d0162d6f227b476c85": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/validation-gt/19-gt-11.png",
+      "43150eeb8c2a5689ee7d4428d13eb460e51adf8a65515f8b7939b65d2c21abf0": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/43150eeb8c2a5689ee7d4428d13eb460e51adf8a65515f8b7939b65d2c21abf0.png",
+      "512f7541ac033950a3ea0d53671af5ce461eda214742aca32287f1d186bf7dad": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/512f7541ac033950a3ea0d53671af5ce461eda214742aca32287f1d186bf7dad.png",
+      "7a4fb5640c0a221dec1b966711a60781aa7ef5afd989cf71211fd4fc083bedc5": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/7a4fb5640c0a221dec1b966711a60781aa7ef5afd989cf71211fd4fc083bedc5.png",
+      "2150ac162b667be7d671b87c58218ae16ef12c954e8a87c7ed6e727d80430baf": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01/variants/2150ac162b667be7d671b87c58218ae16ef12c954e8a87c7ed6e727d80430baf.png"
+    },
+    "math_reference": false,
+    "texts": {
+      "A": "Received",
+      "I": "Lpi\n9\neive",
+      "P": "Pr give"
+    },
+    "scores": {
+      "A": {
+        "errors": 1,
+        "reference_chars": 8,
+        "cer": 0.125,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "I": {
+        "errors": 7,
+        "reference_chars": 8,
+        "cer": 0.875,
+        "exact": false,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 3
+      },
+      "P": {
+        "errors": 5,
+        "reference_chars": 8,
+        "cer": 0.625,
+        "exact": false,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    "failures": {
+      "A": false,
+      "I": false,
+      "P": false
+    },
+    "limits": {
+      "A": false,
+      "I": false,
+      "P": false
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "I": [
+        0,
+        0
+      ],
+      "P": [
+        0,
+        0
+      ]
+    },
+    "example_label": "validation: 최종 후보에도 남은 회귀",
+    "example_id": "E10",
+    "example_assets": {
+      "original": "assets/30cbcf510671cb28d25cfc36.png",
+      "overlay": "assets/E10-overlay.png",
+      "new_inputs": [
+        "assets/2150ac162b667be7d671b87c.png"
+      ],
+      "previous_inputs": []
+    }
+  }
+]

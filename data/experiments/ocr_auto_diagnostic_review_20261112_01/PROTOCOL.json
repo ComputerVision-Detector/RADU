@@ -1,0 +1,44 @@
+{
+  "purpose": "저장된 출력의 읽기 전용 진단",
+  "new_model_calls": 0,
+  "optimizer_steps": 0,
+  "original_gt_edits": 0,
+  "normalization": "NFC; collapse whitespace; strip; preserve punctuation and case; display raw GT/output",
+  "categories": {
+    "A": "GT 범위·공통 불일치",
+    "B": "crop 경계 신호",
+    "C": "LoRA 퇴행·누락",
+    "D": "식별자·문자권 변화",
+    "E": "표기·직렬화 차이",
+    "F": "미검출 의심",
+    "G": "분할·병합·순서 의심",
+    "H": "GT 미연결 검출",
+    "I": "지표 개선 후 잔여 오류"
+  },
+  "queue_max_per_type": 6,
+  "first_pass_per_type": 2,
+  "selection": "deterministic; one primary type per unique crop; dataset/page diversity; known two diagnostic anchors allowed",
+  "thresholds": {
+    "GT_to_det_coverage": 0.5,
+    "neighbor_crop_overlap_of_neighbor": 0.1,
+    "LoRA_regression": "base exact and worse, or error delta >=2; deletion delta>=2",
+    "common_disagreement": "same outputs, errors>=max(2,0.2*reference_chars), not case-only",
+    "residual_after_improvement": "improvement>=max(5,0.25*reference_chars), remaining errors>0",
+    "boundary": "Otsu polarity from border median; connected component >=max(8,0.0005*pixels), span>=4 touches outer edge"
+  },
+  "interpretation": [
+    "flags are questions, not adjudications",
+    "GT absent is N/A, never an empty transcription",
+    "do not pool word, region and line denominators",
+    "GT crop predictions are not missed-detection outputs",
+    "public raw page path differs from RADU preprocessing",
+    "app two-page comparison mixes crop and preprocessing",
+    "word-to-line merge can be valid; spatial order is a diagnostic, not certified reading GT",
+    "exploratory reused tests, not independent writer/generalization evidence"
+  ],
+  "human_decisions": "separate review notes only; no GT replacement field or model update",
+  "anchors": {
+    "mixed|hf-0013|hf-0013-line-0019": "A",
+    "mixed|hf-0008|hf-0008-line-0010": "D"
+  }
+}

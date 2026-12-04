@@ -1,0 +1,48 @@
+{
+  "training_rows": 11875,
+  "counts": {
+    "fc_a|0": 1593,
+    "hdbpmn|0": 8327,
+    "mixed|0": 555,
+    "mixed|1": 1400
+  },
+  "old_labeled_train": 1955,
+  "held_excluded": 386,
+  "GT_edits": 0,
+  "LoRA_steps": 0,
+  "experts_frozen": {
+    "base_model": "/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6",
+    "base_model_weights_sha256": {
+      "model.safetensors": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db"
+    },
+    "selected_adapter": "/home/data/ocr_radu_dual_route_20261113_01/epoch-2-adapter",
+    "selected_adapter_sha256": "9e786e53c6502c8a37f90b4614c1d568a90d8beda164968fc7f48cd4130b0f05",
+    "selected_on": "new public-only continuation checkpoint+policy validation only",
+    "parent_adapter": "/home/user/Desktop/RADU/data/experiments/ocr_v2_vl_lora/train/best-adapter",
+    "parent_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+    "inference": {
+      "model": "/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6",
+      "device": "cuda:0",
+      "prompt": "OCR:",
+      "min_pixels": 112896,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "max_new_tokens": 128,
+      "generation_batch_size": 1,
+      "seed": 42
+    },
+    "do_sample": false,
+    "num_beams": 1,
+    "merged_weights": false,
+    "production_backend_changed": false,
+    "test_reselection": false,
+    "adoption_validation_pass": true
+  },
+  "previous_policy": {
+    "enabled": true,
+    "threshold": 1.7188157048604304e-06,
+    "epoch": 8,
+    "adoption_qualified": false,
+    "purpose": "validation-selected new candidate, fixed before test"
+  }
+}

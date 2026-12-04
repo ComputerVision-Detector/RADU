@@ -1,0 +1,92 @@
+{
+  "dataset": "hakuuung/HybridOCR_CustomNotes",
+  "split": "train",
+  "seed": 42,
+  "requested_samples": 3,
+  "sample_count": 3,
+  "labels_available": false,
+  "engines": [
+    "paddleocrv6",
+    "paddleocrvl16"
+  ],
+  "samples": [
+    {
+      "sample_index": 1,
+      "source_id": "sample-001",
+      "image_column": "image",
+      "image_width": 3024,
+      "image_height": 4032,
+      "results": [
+        {
+          "engine": "paddleocrvl16",
+          "latency_seconds": 4.426,
+          "text": "year month day ()\n\n- Adagrad :\n\n- 이전 그래이어인트를 낙적한 정보를 이용하여 학습훈률을\n\n적용적으로 완성하는 법.\n\n- RMS prop :\n\n- 이전 강아شی를 수적할 때 오래된 길의 영향을 줄이는 점택을\n\nAbigail Abigail 를 개선한 법.\n\n- Adam\n\n- RMS prop oil 모벤딩을 적용하여 RMS prop를 개선한 기법.\n\n- 옵티아이저 (optimizel)\n\n- SGD\n\n- Moneh tun SGD\n\n- Abgrad\n\n- RMS prop\n\n- A dam\n\n- RMS prop 의\n\nhyper parameter 'rho' is greater gradient of 영향을\n\n줄이는 역할, 줄이 작을 수록 영향력이 줄어든다.\n\n- 접착하며 하이턴 배제뉴스 퇴직화를 제대로 누면 사진이 많이 길하는 이유.\n\n1. 데이터 셋 크기 (백금)\n\n2. 하이팅 패털 변수 계산 (아궁 활용)\n\nKeun Young Co.",
+          "line_count": 22,
+          "error": null,
+          "visualization": "data/benchmark/hf_visual/01_sample-001_paddleocrvl16.png"
+        },
+        {
+          "engine": "paddleocrv6",
+          "latency_seconds": 2.458,
+          "text": "year month day(\nAdagrad :\n- 22  否  \n8列3.\nRMS prop:\n- ghaiet      \nAAdagrad 州\n0 Adam\n- RMs prop oll  ta Rhs prop H \nEpHoR (optimizet)\nSGD\nMomen tum SGD\nAlagrad\nRMS prop\nA dam\n RMs prop of hypetr Parameter tho't gas! gradient of go\n到 时  今强  d.\n\n1.   (语)\n2.  电气 ()\nKeun Young Co.",
+          "line_count": 21,
+          "error": null,
+          "visualization": "data/benchmark/hf_visual/01_sample-001_paddleocrv6.png"
+        }
+      ],
+      "comparison_image": "data/benchmark/hf_visual/01_sample-001_comparison.png"
+    },
+    {
+      "sample_index": 2,
+      "source_id": "sample-002",
+      "image_column": "image",
+      "image_width": 3024,
+      "image_height": 4032,
+      "results": [
+        {
+          "engine": "paddleocrvl16",
+          "latency_seconds": 2.527,
+          "text": "year month day ( )\n\n- 점 연산\n\n- 녹 핀셀의 잡을 주변 핀셀과 둥짐적으로 변환하는 연산\n\n- 참가 보장, 하소녕 평론화가 아예 해당.\n\n- 영역 연산\n\n- 이동 화소 틀 측이 꼬레해 샘으로 잡을 잘림\n\n-주로 권분 득서를 통해 이주임.\n\n- CUN의 권분폭선은 영상 켜라이시 서용하던 영역센서이 권분폭선 연산을\n\n상황의 밝은 구조에 가져져 것.",
+          "line_count": 9,
+          "error": null,
+          "visualization": "data/benchmark/hf_visual/02_sample-002_paddleocrvl16.png"
+        },
+        {
+          "engine": "paddleocrv6",
+          "latency_seconds": 0.581,
+          "text": "year month day (\n。址\n\n-  ll \n\n-言   是\n\n-      \n  \n",
+          "line_count": 10,
+          "error": null,
+          "visualization": "data/benchmark/hf_visual/02_sample-002_paddleocrv6.png"
+        }
+      ],
+      "comparison_image": "data/benchmark/hf_visual/02_sample-002_comparison.png"
+    },
+    {
+      "sample_index": 3,
+      "source_id": "sample-003",
+      "image_column": "image",
+      "image_width": 3024,
+      "image_height": 4032,
+      "results": [
+        {
+          "engine": "paddleocrvl16",
+          "latency_seconds": 6.063,
+          "text": "NO.\n\nyear month day ()\n\n$\\downarrow$\n\n에득대 제반\n\n평균곱 보수 (MSE)\n\n오차지률철 (SRE)\n\n피차 연도례 (Cross Ethnology)\n\n↓\n\n역전파\n\n↓\n\n손실을 착 챙겼 이날\n\n↓\n\nGradiot 제산\n\n-제신된 화학인하틀 이용범책 -제책\n\n优化后的代码结构\n\n↓\n\n흡터바이즈\n\n편찬은 폐절에 엄격히 살아드는 참지\n\n폭탄한 솔끄증\n\n황준경 경사하십방 (SGD)\n\nAdam\n\nRMS prop\n\n↓\n\n가중지 업데이트.\n\nKeun Young Co.",
+          "line_count": 25,
+          "error": null,
+          "visualization": "data/benchmark/hf_visual/03_sample-003_paddleocrvl16.png"
+        },
+        {
+          "engine": "paddleocrv6",
+          "latency_seconds": 0.489,
+          "text": "NO.\nyear month day(\n补对\nJ\n本\n(MSE)\n(SE)\n亚外理 ((ross Etithopy)\n\n↓\n铃气杰将波喂\nGradient >A\noptimizer()\n gradicht l 外\n\n\n\n势  (SGD)\nAdam\nRMS prop\n格 ao.\nKeun Young Co.",
+          "line_count": 22,
+          "error": null,
+          "visualization": "data/benchmark/hf_visual/03_sample-003_paddleocrv6.png"
+        }
+      ],
+      "comparison_image": "data/benchmark/hf_visual/03_sample-003_comparison.png"
+    }
+  ]
+}

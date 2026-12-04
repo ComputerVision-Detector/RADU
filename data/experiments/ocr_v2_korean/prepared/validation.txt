@@ -1,0 +1,273 @@
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0003.png	ein sum → [2,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0004.png	Residual
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0006.png	+ [2,2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0008.png	[2,2000]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0010.png	Final RMS Norm [2, 2880]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0012.png	Unembedding
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0014.png	Linear 2880 → 201088
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0015.png	Logits [2, 201088]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0017.png	Token Generator
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0019.png	logits [-1] [2,201088] → [201088]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0020.png	두 번째 토큰 "hip"에 대한 다음 토큰 예측에 사용
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0022.png	Argmax [201088]
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0023.png	0이면 위를 실행
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0025.png	0이 아니면 아래를 실행
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0026.png	스칼라 토큰 ID
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0006-0027.png	Temperature ≠ 0
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0007-0001.png	· 이제 Transformer 첫 번째 순회에서 Attention Block에 RUSNorm
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0001.png	SVN: 서포트 벡터를 이용하는
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0002.png	머신러닝 방법론의 큰 틀
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0003.png	· 결정 경계를 정하는 문제에서 고려할 사항
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0004.png	1. 대부분의 데이터가 선형 분류가 불가능
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0005.png	→ 비선형 분류기가 필요
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0006.png	2. 과적합/과잉적합을 피해야 함.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0007.png	SUM, 신경망 등...
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0008.png	- 과적합으로 훈련집합에 정확도는 높지만
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0009.png	테스트 집합에 대한 정확도는 떨어지는 현상
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0010.png	→ ex 아웃라이어에 의한 과적합.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0011.png	→ 아웃라이어를 맞추기 위해 과도하게 복잡한 결정 경계를 만든 경우
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0012.png	· SUM에서 두 부류 까지의 거리 = 여백 (margin)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0013.png	· SUM 학습 알고리즘
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0014.png	- 여백을 최대화화는 결정경계릉 찾는 것.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0015.png	- 선형 분류 한계를 벗어나기 위해 커널 트릭을 사용.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0016.png	- SUM에서 사용하는 커널 함수
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0017.png	polynomial
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0018.png	radial basis
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0019.png	sigmoid
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0020.png	- 여백에 크기와 잘못 분류한 샘플의 수는 트레이드 오프 관계
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0021.png	- SUM에는 여백의 크기와 잘못 분류한 샘플의 수 사이에서
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0022.png	둘을 조정하는 하이퍼 매개변수가 있음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0023.png	→ C를 ↑ 여백 ↓, C ↓ 여백 ↑ 잘못 분류한 샘플 ↑
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0024.png	SVM Support Vector Machine
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0025.png	SVC (Support Vector Classification)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0027.png	SVR (Support Vector Regression)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0029.png	→커널 함수를 사용해 선형 공간을
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0018-0030.png	비선형 공간으로 확장.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0001.png	- C를 크게 하면 잘못 분류한 샘플의 수는 적은데 여백이 작아짐
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0002.png	C를 작게 하면 여백은 큰데 잘못 분류한 샘플이 많아짐.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0003.png	C를 크게 : 장학률(훈련 집합에 대한)은 높지만 인반화는 떨엊;ㅁ
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0004.png	C를 작게 : 훈련 접합에 정확률은 낮아짐. 일반화 능력은 커짐.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0005.png	· 폰 노이만 컴퓨터 구조
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0006.png	- 현재 우리가 사용하고 있는 컴퓨터의 구조
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0007.png	- 메모리는 프로그램(명령어 집합)과 데이터를 저장
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0008.png	CPU는 에모리에서 명령어를 하나씩 꺼내 수행 후 결과를 메모리에 저장
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0009.png	CPY (중앙처리장치)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0010.png	↕ 버스
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0011.png	메모리
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0012.png	· 퍼셉트론
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0013.png	- 업력층과 출력층으로 구성
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0014.png	특정 벡터: X=(x_1, x_2, x_3…x_d)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0015.png	- 입력층에는 d+1 개의 노드가 있으며.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0016.png	d는 특징 백터의 차원 (iris의 d는 ↑/화소를 특징으로 하는 경우 화소개수)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0017.png	(8x8)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0018.png	- 에지(edge): 입력층의 i번째 노드와 출력층의 노드를 잇는
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0019.png	가중치 w_i를 갖는 것
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0021.png	w_i 출력층노드
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0022.png	편향임.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0023.png	입력층 노드
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0024.png	바이어스 노드(bias node) : 0번째 노드의 입력 x_0 이며 항상 1을 가짐
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0019-0025.png	뉴런의 입력값이 0일 때도 출력이 기준점을 조절할 수 있기 위해서 필요.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0002.png	- 미니배치
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0003.png	- 기울기 계산
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0004.png	- 매개변수 갱신
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0005.png	반복
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0007.png	- 매개변수를 그 기울기와 반대 방향으로 갱신하여 손실을 줄이는 것
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0008.png	- 확률적 경사하강법 (SGD)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0009.png	L '확률적'은 무작위로 선택된 데이터에 대한 기울기를 이용한다는 뜻
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0010.png	(미니배치)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0012.png	- 학습 단위로써, 1에폭은 학습 데이터를 모두 '살펴본'시점
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0014.png	- 학습이 끝난 신경망이 입력값을 어떤 규칙으로 분류하는지 보여주는 경계
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0015.png	- NLP (자연어 처리)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0016.png	- 자연어를 처리하는 분야
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0018.png	- 유의어 사전으로 뜻이 같은 단어(동의어)나 뜻이 비슷한 단어가 한 그룹으로 분류되어 있다.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0019.png	- 시대 변화에 대응하기 어려움.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0020.png	사람을 사용하기에 비용이 크다
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0055-0021.png	단어의 미묘한 차이를 표현할 수 없다
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0001.png	※ 순환 신경망은 맥락이 아무리 길더라도 맥락의 정보를 기억하는 매커니즘을 갖추고 있음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0002.png	· 하이퍼파라미터 (Hyperparameter)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0003.png	- 모델의 학습이 시작되기 전에 사람이 설정하거나 탐색하는 값으로,
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0004.png	학습과정에서 데이터로부터 직접 학습되는 매개변수와 구분됨.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0005.png	- ex) word2vec의 윈도우 크기
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0006.png	CNN의 필터 크기, 스트라이드, 패딩, 배치 사이즈, 에폭도
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0007.png	재귀 신경망이라는 트리 구조의
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0008.png	데이터를 처리하기 위한 신경망도 있음
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0009.png	순환 신경망과는 다름
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0010.png	· RNN (순환 신경망 : Recurrent Neural Network).
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0011.png	- 특징: 순환하는 경로(닫힌 경로)가 있음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0012.png	이 순환 경로를 따라 데이터는 끊임없이 순환
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0013.png	그렇기에 (순환되기에) 과거의 정보를 기억하는 동시에 최신 데이터로 갱신 가능.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0014.png	- RNN계층에서 출력이 2개로 분기되고 출력중 하나가 자기 자신에 입력됨
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0016.png	시계열 데이터라는 시간 방향으로
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0017.png	데이터가 나열됨.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0018.png	따라서 시계열 데이터의 인덱스를
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0019.png	가리킬 때는 '시각'이라는 용어를 사용.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0020.png	- 각 시각의 RNN 계층은 그 계층으로의
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0021.png	입력과 1개 전의 RNN 계층으로부터의
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0022.png	출력을 받음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0023.png	그리고 이 두 정보를 바탕으로
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0024.png	현 시각의 출력을 계산
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0066-0032.png	- RNN계층을 '상태를 가지는 계층' 혹은 '메모리(기억력)가 있는 계층'이라고도 함.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0001.png	· 어파인 변환
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0002.png	- 변환 행렬은 아무리 여러개를 곱해도 직선은 직선으로 평행인 선은
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0003.png	평행을 유지
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0005.png	이런 성질을 가진 변환을 그렇지 않은 변환과 구분 하려고 어파인 변환(affine)이라 함.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0006.png	- 영상의 좌표를 변환
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0007.png	- 기하 연산의 Affine → 이미지의 공간 좌표를 변환
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0008.png	CNN의 Affine → 이미지에서 추출된 특징값(feature)을 변환
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0009.png	추출한 특징들을 어떻게 조합해서 다음 출력으로 만들 것인가.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0010.png	- 투영(Projection)은 멀리 있는 물체가 작게 보이기 때문에 평행을 유지하지 못하는
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0011.png	변환으로 어파인 변환이 아님.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0012.png	· 에일리어싱
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0013.png	- 영상 처리에서 시각적으로 불쾌스러운 현상
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0014.png	· 안티 에일리어싱
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0015.png	- 에일리어싱을 누그러뜨리는 방법.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0016.png	· 에일리어싱을 방지하기 위해 변환 영상이 원래 영상의 해당 화소를 찾는
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0075-0017.png	후방 변환을 사용
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0001.png	· 허프 변환 (Haugh transform)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0002.png	- Sobel / Canny 가 에지를 찾아내는 단계라면 허프는 그 에지들이 어떤 기하학적
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0003.png	모양을 이루는지 찾아 내는 단계
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0004.png	- 끊긴 에지를 모아 선분 또는 원 등을 검출
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0006.png	를 그린 다음 이를 직선이 만나는 점 (a, b)를 찾아 a를 기울기,
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0007.png	b를 y절편으로 취한다. 만나는 점은 투표로 알아낸다.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0008.png	- 실제 구현시 고려할 사항
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0009.png	① 현실에서는 많은 점이 있고 점들이 확실히 일직선을 이루지 못함.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0010.png	→ (a,b) 공간을 이산화 하여 해결
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0011.png	② 투표가 이루어진 누적 배열에 잡음이 많음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0012.png	→ 비최대 억제(NMS))를 사용
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0013.png	L 지역 최대 점을 주점(extreme popint)라 부름).
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0014.png	→보통 극점과 임계값을 같이 적용.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0015.png	③ 직선 방정식 y=ax+b를 사용하면 기울기 a가 무한대인 경우 투표가 불가능
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0016.png	→ 극좌표에서 직선의 방정식을 표현하는 식을 도입해 해결
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0017.png	- 허프 변환에서 양 끝점을 알아 내려면 비최대 억제 과정에서
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0019.png	극점을 형성한 화소를 찾아 가장 먼 곳에 있는 두 화소를
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0020.png	계산하는 추가인 과정이 필요
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0080-0021.png	- 허프 변환은 이론적으로 직선 뿐 아니라 어떤 도형도 검출 가능.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0001.png	* 소액투자의 원칙
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0004.png	일자리 창출 계획
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0005.png	공공기관 기전 가능성 여부 check.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0006.png	대기업 이전 가능성 check.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0007.png	· 저평가 구분 방법
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0008.png	저평가 지역 check - 교통망 정보수집 - 네이버부동산 / 아실에서 정보확인기능
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0009.png	② 레버리지를 활용하라
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0010.png	- 투자와 거주를 구분하라 (주택담보대출, 반전세 이동 등...)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0011.png	- 전세를 안고 투자하는 범법
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0012.png	- 담보대출 활용 → 주담보. 마이너스 대출. 보험약관대출.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0013.png	③ 타이밍 중요.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0014.png	타이밍 맞추는 방법 - 수요공급 파악. 몇년후의 수·공도 확인가능 → 부동산지인
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0015.png	옥석가리기 -재건축. 재개발. 완화지역 살피기. ex) 1기신도시.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0016.png	* 사이트활용
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0017.png	· 아실 → APT 실거래가 및 갭투자. 공급예상 불량등: 다양한 정보 수집가능
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0018.png	· 부동산지인 → APT 수요공급 확인가능, 몇년후의 수요·공급도 확인가능. 미분양 확인.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0019.png	· 혁신도시 → 산업단지등 개발의 호재 확인가능.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0020.png	· 한국부동산원 → 매매가격지수 / 그래프로 chek 가능.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0021.png	· 국토교통부 → 인허가 건수 확인 : 주택물량공급의 선지표가 될 수 있다.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0022.png	* 혁신도시 투자 방법 → 장기적 안정적 투자 가능.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0023.png	· 지방의 혁신도시 일수록 일자리가 중요.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0024.png	· 지방 공공기관 이전이 될수록 좋음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0025.png	· 혁신도시주변 비규제지역이 저렴
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0026.png	→ 혁신도시에 새 아파트가 많아서 비싸면 혁신도시에서 밀려나는 사람들이
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0027.png	몰릴주변 지역에 투자하라.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0095-0028.png	입주물량확인
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0001.png	2021.03.23
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0002.png	CSS
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0003.png	@ charset. "utf-8"
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0005.png	margin; 0 auto;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0006.png	padding; 0;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0007.png	font-family: "맑은 고딕";
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0008.png	light-style: none;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0009.png	a{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0010.png	text-decoration: none;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0011.png	color: inherit;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0013.png	.wrap{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0014.png	width: 1000px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0015.png	margin-top: 20px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0017.png	#image slide{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0018.png	height: 400px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0019.png	width: 1000px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0020.png	Position: relative;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0021.png	overflow: hidden;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0023.png	.imgs{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0024.png	width: 3000px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0025.png	Position: relative;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0027.png	.slideimg{
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0028.png	width: 1000px;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0029.png	Position: relative;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0106-0030.png	float: left;
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0001.png	<li><a href="#">서브메뉴2</a></li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0002.png	<li><a href="#">서브메뉴3</a><li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0003.png	<li><a href="#">서브메뉴4</a></li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0004.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0005.png	</li>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0006.png	</ul>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0114-0007.png	</nav>
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0117-0001.png	2021.04.13
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0117-0002.png	웹디자인기능사실기 메뉴슬라이드(아래로)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0117-0003.png	Java Script.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0117-0004.png	jQuery (document), ready (function() {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0117-0007.png	}).mouseout (function() {
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0126-0001.png	CUI, GUI, NUI 표
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0126-0002.png	CUI
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0126-0003.png	GUI
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0126-0004.png	NUI
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0001.png	10 강 ---
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0002.png	--- Neural network example
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0003.png	: 층의 갯수를 셀 때, 가중치가 있는 층으로 묶어서 셈 (예를 들어 pool 층은 가중치가 없으므로 conv층에 묶임)
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0004.png	Input
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0005.png	CONV1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0006.png	POOL 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0007.png	CONV2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0008.png	pool2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0009.png	7
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0011.png	maxpooling
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0013.png	32 x 32 x 3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0015.png	28 x 28 x 6
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0021.png	layer 1
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0022.png	Layer 2
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0023.png	FC3
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0024.png	FC4
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0147-0025.png	> 연속적인 숫자드을 0~1 사이의 확률값으로
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0001.png	· A to C 검증 point.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0002.png	- Mask가 사람을 충분히 덮는가?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0003.png	- " 주변 배경을 너무 침범하지 않는가?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0005.png	· C to B
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0006.png	- C에서 B로 전달하는 것: Original & Diffusion Image.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0007.png	- 이로써 얻고자 하는 것 ① 가명화한 사람을 보고 원본 사람이 어떤 사람인지 찾을 수 있는가?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0008.png	②가명처리된 PID001을 다른 카메라에서도 PID001로 알아볼 수 있는가?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0009.png	①: D → O Rank - 1 ↓, D → O mAP ↓
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0010.png	Original identity 제거 성공.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0011.png	②: D → D Rank-1↑, D → D mAP ↑
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0012.png	Pesudo-ID consistency 좋음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0013.png	· C to D
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0014.png	- 전달해야 할 정보: diffusion-quality, generation-failure, runtime, consistency_ summary
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0016.png	· Quality 평가
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0017.png	· SSIM: 이미지의 구조적 유사성 matrix. (이미지 구조 보존 정도) 평가해야 함!!
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0018.png	· LPIPS: Deep Network feature 를 이용해 두 이미지 사이의 perceptual similarity를 측정,
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0019.png	· Generate failure Rate.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0020.png	· Inference time
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0021.png	· GPU mamory
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0023.png	위 두 개를 모두 만족하는 것이
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0155-0024.png	본 연구의 이상적인 상태임.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0001.png	Control Net
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0002.png	· Control Net 이 필요한 이유. : Inpointing 시, 형태가 변하는 문제가 발생할 수 있기 때문.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0003.png	∴ pose를 강제 조건으로 넣을 필요가 있음.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0004.png	· Control Net 핵심 개념: SD를 처음부터 학습 시키는 게 아니라, 기존 pretrained
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0005.png	diffusion model
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0006.png	- 대표조건: Canny Edge, Depth, Segmentation, Normal Map, Human Pose...
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0008.png	⇒ 기존 U-Net에 Pose 정보를 보조 입력으로 넣게 되는 것임.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0009.png	· Pose Image 란?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0010.png	- 프레임에서 검출된 사람이 있다면, [ Original Image → Pose Estimator → Keypoints] 순으로
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0011.png	keypoints 가 도출됨.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0012.png	해당 keypoint 들을 skeleton으로 렌더링. → 이렇게 생성된 Image가 Control Net 에
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0013.png	들어가는 Pose Control Image가 되는 것.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0014.png	· Pose Estimator와 Control Net의 차이.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0015.png	· Pose Estimator: Image에서 사람의 관절을 찾음. ⇒ Pose 추출
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0016.png	Control Net: Pose 구조를 조건으로 사용해서 Diffusion 생성 결과의 자세를 제시함. ⇒ pose를 생성
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0017.png	조건으로 사용.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0018.png	· Control Net 이 U-Net 과 어떻게 연결되는가?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0019.png	: Control Net이 Pose를 처리하며, feature를 만듦. → 이를 U-Net의 여러 Black에
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0020.png	residual 형태로 주입.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0021.png	· Zero Convolution 이 왜 나오는가?
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0022.png	- Zero Convolution: 처음 weight가 전부 O으로 초기화된 convolution layer임.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0024.png	기존의 pretrained SD의 성능을 망칠 수도 있기 때문.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0026.png	의미있는 Residual feature를 학습하게 됨에 따라서.
+/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0157-0027.png	"기존 model의 능력을 유지하며, 새로운 조건을 추가"할 수 있게 됨.

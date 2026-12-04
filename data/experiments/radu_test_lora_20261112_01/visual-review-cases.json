@@ -1,0 +1,230 @@
+[
+  {
+    "page_id": "fc_a:writer23_7",
+    "dataset": "fc_a",
+    "region_id": "gt-108015",
+    "bbox": [
+      589,
+      449,
+      841,
+      522
+    ],
+    "reference": "i<=length(A)-2",
+    "base": "\\(u \\leq \\operatorname{length}(A) > 2\\)",
+    "lora": "i<=length(A)>2",
+    "base_errors": 29,
+    "lora_errors": 1,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "improvement"
+  },
+  {
+    "page_id": "fc_a:writer13_9",
+    "dataset": "fc_a",
+    "region_id": "gt-232012",
+    "bbox": [
+      495,
+      910,
+      691,
+      1064
+    ],
+    "reference": "B=A A=T",
+    "base": "\\(\\frac{13}{A}=\\frac{A}{T}\\)",
+    "lora": "13 = A\nA = T",
+    "base_errors": 25,
+    "lora_errors": 6,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "improvement"
+  },
+  {
+    "page_id": "fc_a:writer6_7b",
+    "dataset": "fc_a",
+    "region_id": "gt-168025",
+    "bbox": [
+      852,
+      991,
+      1095,
+      1052
+    ],
+    "reference": "swap(T[i],T[i+1])",
+    "base": "\\( \\text{sum}([T_{i}][T_{j}]) \\)",
+    "lora": "SuaP(T[i])T[dH])",
+    "base_errors": 24,
+    "lora_errors": 7,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "improvement"
+  },
+  {
+    "page_id": "fc_a:writer21_12",
+    "dataset": "fc_a",
+    "region_id": "gt-246004",
+    "bbox": [
+      530,
+      60,
+      729,
+      247
+    ],
+    "reference": "T[1]=1 T[2]=1 i=3",
+    "base": "T[1]=1\nT[2]=1\ni=3",
+    "lora": "T[1] = 1\nT[2] = 1\ni = 3",
+    "base_errors": 0,
+    "lora_errors": 6,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "regression"
+  },
+  {
+    "page_id": "fc_a:writer30_12",
+    "dataset": "fc_a",
+    "region_id": "gt-235006",
+    "bbox": [
+      632,
+      106,
+      803,
+      271
+    ],
+    "reference": "T[1]=1 T[2]=1 i=3",
+    "base": "T[1]=1\nT[2]=1\ni=3",
+    "lora": "T[1] = 1\nT[2] = 1\ni = 3",
+    "base_errors": 0,
+    "lora_errors": 6,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "regression"
+  },
+  {
+    "page_id": "fc_a:writer30_7",
+    "dataset": "fc_a",
+    "region_id": "gt-95004",
+    "bbox": [
+      387,
+      210,
+      624,
+      298
+    ],
+    "reference": "i=0 swapped=false",
+    "base": "i=0\nswapped=false",
+    "lora": "swapped = false",
+    "base_errors": 0,
+    "lora_errors": 6,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "regression"
+  },
+  {
+    "page_id": "hdbpmn:ex01_writer0094",
+    "dataset": "hdbpmn",
+    "region_id": "gt-20",
+    "bbox": [
+      1434,
+      22,
+      1535,
+      87
+    ],
+    "reference": "out",
+    "base": "\\(\\overrightarrow{a}\\bot\\overrightarrow{b}\\)",
+    "lora": "α",
+    "base_errors": 42,
+    "lora_errors": 3,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "improvement"
+  },
+  {
+    "page_id": "hdbpmn:ex08_writer0096",
+    "dataset": "hdbpmn",
+    "region_id": "gt-77",
+    "bbox": [
+      1028,
+      109,
+      1123,
+      137
+    ],
+    "reference": "priority",
+    "base": "\\(p_{1}\\) \\(p_{2}\\) \\(q_{1}\\) \\(q_{2}\\)",
+    "lora": "pr1ov4",
+    "base_errors": 38,
+    "lora_errors": 5,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "improvement"
+  },
+  {
+    "page_id": "hdbpmn:ex06_writer0088",
+    "dataset": "hdbpmn",
+    "region_id": "gt-20",
+    "bbox": [
+      1021,
+      1366,
+      1123,
+      1400
+    ],
+    "reference": "Pinboard",
+    "base": "P_{a}b=a_{c}b\n\\(P_{a}b=a_{c}b-d\\)",
+    "lora": "Pmball",
+    "base_errors": 29,
+    "lora_errors": 5,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "improvement"
+  },
+  {
+    "page_id": "hdbpmn:ex00_writer0094",
+    "dataset": "hdbpmn",
+    "region_id": "gt-21",
+    "bbox": [
+      783,
+      971,
+      986,
+      1033
+    ],
+    "reference": "evaluate",
+    "base": "evaluate",
+    "lora": "introduce",
+    "base_errors": 0,
+    "lora_errors": 8,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "regression"
+  },
+  {
+    "page_id": "hdbpmn:ex06_writer0105",
+    "dataset": "hdbpmn",
+    "region_id": "gt-20",
+    "bbox": [
+      2027,
+      521,
+      2240,
+      580
+    ],
+    "reference": "order",
+    "base": "Ora!",
+    "lora": "Oscillation",
+    "base_errors": 4,
+    "lora_errors": 11,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "regression"
+  },
+  {
+    "page_id": "hdbpmn:ex07_writer0095",
+    "dataset": "hdbpmn",
+    "region_id": "gt-36",
+    "bbox": [
+      475,
+      407,
+      617,
+      482
+    ],
+    "reference": "required",
+    "base": "required",
+    "lora": "sequential",
+    "base_errors": 0,
+    "lora_errors": 7,
+    "error": null,
+    "direction": "lr",
+    "review_reason": "regression"
+  }
+]

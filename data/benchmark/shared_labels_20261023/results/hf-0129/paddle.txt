@@ -1,0 +1,33 @@
+$\Sigma$-cord: prompt $\gamma$ 回図 $\Sigma$ 彼.
+$\Sigma$-uncord: prompt $\gamma$ 回図 $\Sigma$ 彼.
+- 채용 투개 값의 차로 사용하는 것이 CFG이 된다.
+CFG: Classifier - Free Guidance, $\Rightarrow$ Guidance 를 역할 분류기 (Classifier)를 사용하기 않는다는 뜻.
+$\Rightarrow$ prompt가 있는 법으로 U-Net 헤츠 학습이 Guidance를 얻는다.
+Reverse Diffusion Architecture.
+\( x_t \)
+Null Propt
+Text Propt
+self-attention
+U-Net
+U-Net
+Query, Key, Value: Image
+$\Sigma$ uncord
+$\downarrow$
+$\Sigma$ cord
+cross-attention
+$\Gamma_{\text{guidance}} = \sum_{\text{uncord}} + W(\sum_{\text{uncord}} - \Sigma \text{cond})$
+$\rightarrow$ Query: Image
+Reverse Diffusion - 긴장.
+Key, Value: Text.
+U-Net w/u/e
+Transformer. (self $\rightarrow$ Cross $\rightarrow$ HLP)
+prinopt가 않는데도 복구하고 Cross attention 부류 수정하지 않는 이유?
+$\Rightarrow$ future Map well token론은 서로의 의미를 모르기 때문에 A321 익숙한
+- 길가 위치 self attention를 연접적으로 수행.
+$\therefore$ 이미의 씨뿌리 문명을 떠올려 이번 자신인 것.
+cross attention: self attention을 둘레 만들어진 문명 위패 prompt를 입히는 장려.
+*
+Query = 0(1021), key, value = 팩치트인 •막는?
+$\Rightarrow$ Image를 prompt이 있게 변경하자 하는 것이 떠돼져,
+Image? prompt 이씨 지닌와 관련있는 정보를 참고가 하기 어렵다.
+MLP(Feel Fold Networks) 를 통해, prompt가 반영된 feature를 귀신했던 것이다.

@@ -1,0 +1,139 @@
+{
+  "text": "Ch.3",
+  "lines": [
+    {
+      "text": "Ch.3",
+      "bbox": [
+        [
+          379.28999999999996,
+          37.884
+        ],
+        [
+          535.3100000000001,
+          37.884
+        ],
+        [
+          535.3100000000001,
+          137.76
+        ],
+        [
+          379.28999999999996,
+          137.76
+        ]
+      ],
+      "id": "ocr-text-0001"
+    }
+  ],
+  "image": {
+    "width": 2690,
+    "height": 3444
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 3.325,
+    "inference_seconds": 15.297,
+    "adapter_wall_seconds": 20.462170785991475
+  },
+  "layout": [
+    {
+      "type": "Arrow",
+      "bbox": [
+        1123.61,
+        516.6,
+        1235.53,
+        520.9
+      ],
+      "start": [
+        1233.38,
+        518.75
+      ],
+      "end": [
+        1125.76,
+        518.75
+      ],
+      "path": [
+        [
+          1233.38,
+          518.75
+        ],
+        [
+          1125.76,
+          518.75
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        1491.68,
+        3304.09,
+        1590.7,
+        3308.39
+      ],
+      "start": [
+        1493.84,
+        3306.24
+      ],
+      "end": [
+        1588.54,
+        3306.24
+      ],
+      "path": [
+        [
+          1493.84,
+          3306.24
+        ],
+        [
+          1588.54,
+          3306.24
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0002",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    }
+  ]
+}

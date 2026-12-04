@@ -1,0 +1,112 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 18516.55it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "selected-reload", "done": 8, "total": 8, "failures": 0, "seconds": 0.7757040476426482}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 19854.08it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "test-parent", "done": 100, "total": 4851, "failures": 0, "seconds": 12.932147863786668}
+{"stage": "test-parent", "done": 200, "total": 4851, "failures": 0, "seconds": 29.604515824001282}
+{"stage": "test-parent", "done": 300, "total": 4851, "failures": 0, "seconds": 35.413478513713926}
+{"stage": "test-parent", "done": 400, "total": 4851, "failures": 0, "seconds": 40.08348344499245}
+{"stage": "test-parent", "done": 500, "total": 4851, "failures": 0, "seconds": 44.88440006971359}
+{"stage": "test-parent", "done": 600, "total": 4851, "failures": 0, "seconds": 49.611690416932106}
+{"stage": "test-parent", "done": 700, "total": 4851, "failures": 0, "seconds": 54.33125022100285}
+{"stage": "test-parent", "done": 800, "total": 4851, "failures": 0, "seconds": 58.85238495003432}
+{"stage": "test-parent", "done": 900, "total": 4851, "failures": 0, "seconds": 63.79759046295658}
+{"stage": "test-parent", "done": 1000, "total": 4851, "failures": 0, "seconds": 67.25953256292269}
+{"stage": "test-parent", "done": 1100, "total": 4851, "failures": 0, "seconds": 70.50136968074366}
+{"stage": "test-parent", "done": 1200, "total": 4851, "failures": 0, "seconds": 73.6333217700012}
+{"stage": "test-parent", "done": 1300, "total": 4851, "failures": 0, "seconds": 76.86257647396997}
+{"stage": "test-parent", "done": 1400, "total": 4851, "failures": 0, "seconds": 80.19282813882455}
+{"stage": "test-parent", "done": 1500, "total": 4851, "failures": 0, "seconds": 83.51892679091543}
+{"stage": "test-parent", "done": 1600, "total": 4851, "failures": 0, "seconds": 87.20689580077305}
+{"stage": "test-parent", "done": 1700, "total": 4851, "failures": 0, "seconds": 90.62159400805831}
+{"stage": "test-parent", "done": 1800, "total": 4851, "failures": 0, "seconds": 94.0069112549536}
+{"stage": "test-parent", "done": 1900, "total": 4851, "failures": 0, "seconds": 97.4832814517431}
+{"stage": "test-parent", "done": 2000, "total": 4851, "failures": 0, "seconds": 101.10546129476279}
+{"stage": "test-parent", "done": 2100, "total": 4851, "failures": 0, "seconds": 104.47283433610573}
+{"stage": "test-parent", "done": 2200, "total": 4851, "failures": 0, "seconds": 107.870577306021}
+{"stage": "test-parent", "done": 2300, "total": 4851, "failures": 0, "seconds": 111.14602974569425}
+{"stage": "test-parent", "done": 2400, "total": 4851, "failures": 0, "seconds": 114.53430785611272}
+{"stage": "test-parent", "done": 2500, "total": 4851, "failures": 0, "seconds": 117.81773147266358}
+{"stage": "test-parent", "done": 2600, "total": 4851, "failures": 0, "seconds": 121.1907486259006}
+{"stage": "test-parent", "done": 2700, "total": 4851, "failures": 0, "seconds": 124.38989428989589}
+{"stage": "test-parent", "done": 2800, "total": 4851, "failures": 0, "seconds": 127.5506220087409}
+{"stage": "test-parent", "done": 2900, "total": 4851, "failures": 0, "seconds": 131.0275485208258}
+{"stage": "test-parent", "done": 3000, "total": 4851, "failures": 0, "seconds": 134.4109276928939}
+{"stage": "test-parent", "done": 3100, "total": 4851, "failures": 0, "seconds": 137.94152757711709}
+{"stage": "test-parent", "done": 3200, "total": 4851, "failures": 0, "seconds": 141.2441939408891}
+{"stage": "test-parent", "done": 3300, "total": 4851, "failures": 0, "seconds": 144.55558595666662}
+{"stage": "test-parent", "done": 3400, "total": 4851, "failures": 0, "seconds": 147.87419688608497}
+{"stage": "test-parent", "done": 3500, "total": 4851, "failures": 0, "seconds": 151.46967413509265}
+{"stage": "test-parent", "done": 3600, "total": 4851, "failures": 0, "seconds": 154.9936619377695}
+{"stage": "test-parent", "done": 3700, "total": 4851, "failures": 0, "seconds": 158.34646476991475}
+{"stage": "test-parent", "done": 3800, "total": 4851, "failures": 0, "seconds": 161.697843587026}
+{"stage": "test-parent", "done": 3900, "total": 4851, "failures": 0, "seconds": 165.13988707773387}
+{"stage": "test-parent", "done": 4000, "total": 4851, "failures": 0, "seconds": 168.44782568700612}
+{"stage": "test-parent", "done": 4100, "total": 4851, "failures": 0, "seconds": 172.008694563061}
+{"stage": "test-parent", "done": 4200, "total": 4851, "failures": 0, "seconds": 175.31365666398779}
+{"stage": "test-parent", "done": 4300, "total": 4851, "failures": 0, "seconds": 178.77098981570452}
+{"stage": "test-parent", "done": 4400, "total": 4851, "failures": 0, "seconds": 182.56778247002512}
+{"stage": "test-parent", "done": 4500, "total": 4851, "failures": 0, "seconds": 186.48513566004112}
+{"stage": "test-parent", "done": 4600, "total": 4851, "failures": 0, "seconds": 190.1470896396786}
+{"stage": "test-parent", "done": 4700, "total": 4851, "failures": 0, "seconds": 193.82646654406562}
+{"stage": "test-parent", "done": 4800, "total": 4851, "failures": 0, "seconds": 197.21462077274919}
+{"stage": "test-parent", "done": 4851, "total": 4851, "failures": 0, "seconds": 199.18517977371812}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 18348.55it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "test-chosen", "done": 100, "total": 4851, "failures": 0, "seconds": 12.82124240277335}
+{"stage": "test-chosen", "done": 200, "total": 4851, "failures": 0, "seconds": 29.491000643000007}
+{"stage": "test-chosen", "done": 300, "total": 4851, "failures": 0, "seconds": 35.255650056060404}
+{"stage": "test-chosen", "done": 400, "total": 4851, "failures": 0, "seconds": 39.75352947693318}
+{"stage": "test-chosen", "done": 500, "total": 4851, "failures": 0, "seconds": 44.28582041012123}
+{"stage": "test-chosen", "done": 600, "total": 4851, "failures": 0, "seconds": 48.63575278874487}
+{"stage": "test-chosen", "done": 700, "total": 4851, "failures": 0, "seconds": 53.073711157776415}
+{"stage": "test-chosen", "done": 800, "total": 4851, "failures": 0, "seconds": 57.31947102304548}
+{"stage": "test-chosen", "done": 900, "total": 4851, "failures": 0, "seconds": 61.92706524487585}
+{"stage": "test-chosen", "done": 1000, "total": 4851, "failures": 0, "seconds": 65.27846047794446}
+{"stage": "test-chosen", "done": 1100, "total": 4851, "failures": 0, "seconds": 68.29963528271765}
+{"stage": "test-chosen", "done": 1200, "total": 4851, "failures": 0, "seconds": 71.29143150895834}
+{"stage": "test-chosen", "done": 1300, "total": 4851, "failures": 0, "seconds": 74.3482438987121}
+{"stage": "test-chosen", "done": 1400, "total": 4851, "failures": 0, "seconds": 77.542626646813}
+{"stage": "test-chosen", "done": 1500, "total": 4851, "failures": 0, "seconds": 80.63098602602258}
+{"stage": "test-chosen", "done": 1600, "total": 4851, "failures": 0, "seconds": 83.85516579682007}
+{"stage": "test-chosen", "done": 1700, "total": 4851, "failures": 0, "seconds": 87.08363724173978}
+{"stage": "test-chosen", "done": 1800, "total": 4851, "failures": 0, "seconds": 90.42185538681224}
+{"stage": "test-chosen", "done": 1900, "total": 4851, "failures": 0, "seconds": 93.69895739387721}
+{"stage": "test-chosen", "done": 2000, "total": 4851, "failures": 0, "seconds": 96.97528305184096}
+{"stage": "test-chosen", "done": 2100, "total": 4851, "failures": 0, "seconds": 100.07800746383145}
+{"stage": "test-chosen", "done": 2200, "total": 4851, "failures": 0, "seconds": 103.28159722080454}
+{"stage": "test-chosen", "done": 2300, "total": 4851, "failures": 0, "seconds": 106.5304358866997}
+{"stage": "test-chosen", "done": 2400, "total": 4851, "failures": 0, "seconds": 109.69828427582979}
+{"stage": "test-chosen", "done": 2500, "total": 4851, "failures": 0, "seconds": 112.85192400682718}
+{"stage": "test-chosen", "done": 2600, "total": 4851, "failures": 0, "seconds": 116.0777329900302}
+{"stage": "test-chosen", "done": 2700, "total": 4851, "failures": 0, "seconds": 119.15360815310851}
+{"stage": "test-chosen", "done": 2800, "total": 4851, "failures": 0, "seconds": 122.19026161683723}
+{"stage": "test-chosen", "done": 2900, "total": 4851, "failures": 0, "seconds": 125.37455788813531}
+{"stage": "test-chosen", "done": 3000, "total": 4851, "failures": 0, "seconds": 128.52765914378688}
+{"stage": "test-chosen", "done": 3100, "total": 4851, "failures": 0, "seconds": 131.66978516988456}
+{"stage": "test-chosen", "done": 3200, "total": 4851, "failures": 0, "seconds": 134.8636465300806}
+{"stage": "test-chosen", "done": 3300, "total": 4851, "failures": 0, "seconds": 138.0089328191243}
+{"stage": "test-chosen", "done": 3400, "total": 4851, "failures": 0, "seconds": 141.08327275281772}
+{"stage": "test-chosen", "done": 3500, "total": 4851, "failures": 0, "seconds": 144.3558848700486}
+{"stage": "test-chosen", "done": 3600, "total": 4851, "failures": 0, "seconds": 147.52753596100956}
+{"stage": "test-chosen", "done": 3700, "total": 4851, "failures": 0, "seconds": 150.69239629385993}
+{"stage": "test-chosen", "done": 3800, "total": 4851, "failures": 0, "seconds": 153.7892743437551}
+{"stage": "test-chosen", "done": 3900, "total": 4851, "failures": 0, "seconds": 157.0451977327466}
+{"stage": "test-chosen", "done": 4000, "total": 4851, "failures": 0, "seconds": 160.26596557814628}
+{"stage": "test-chosen", "done": 4100, "total": 4851, "failures": 0, "seconds": 163.53054552013054}
+{"stage": "test-chosen", "done": 4200, "total": 4851, "failures": 0, "seconds": 166.70294408593327}
+{"stage": "test-chosen", "done": 4300, "total": 4851, "failures": 0, "seconds": 169.88062946405262}
+{"stage": "test-chosen", "done": 4400, "total": 4851, "failures": 0, "seconds": 173.16179712675512}
+{"stage": "test-chosen", "done": 4500, "total": 4851, "failures": 0, "seconds": 176.5871101259254}
+{"stage": "test-chosen", "done": 4600, "total": 4851, "failures": 0, "seconds": 179.82396191777661}
+{"stage": "test-chosen", "done": 4700, "total": 4851, "failures": 0, "seconds": 183.0113504147157}
+{"stage": "test-chosen", "done": 4800, "total": 4851, "failures": 0, "seconds": 186.18906563706696}
+{"stage": "test-chosen", "done": 4851, "total": 4851, "failures": 0, "seconds": 187.93547098198906}

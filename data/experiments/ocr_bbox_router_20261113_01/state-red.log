@@ -1,0 +1,14 @@
+test_paired_modes_keep_independent_adapter_state (test_router.RouterTests) ... ERROR
+
+======================================================================
+ERROR: test_paired_modes_keep_independent_adapter_state (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 31, in test_paired_modes_keep_independent_adapter_state
+    engine=Engine();states=r.ModeStates()
+AttributeError: module 'router' has no attribute 'ModeStates'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

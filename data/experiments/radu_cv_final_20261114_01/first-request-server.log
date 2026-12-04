@@ -1,0 +1,15 @@
+INFO:     Started server process [343875]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://100.116.246.125:8860 (Press CTRL+C to quit)
+INFO:     100.116.246.125:59678 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56190 - "GET / HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56192 - "GET /static/editor-model.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56190 - "GET /static/app.css HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56204 - "GET /static/editor-tools.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56220 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56220 - "GET / HTTP/1.1" 200 OK
+[RADU worker:4fbca32741e649d1831677ad4298f0f1] [RADU] analysis_start session=4fbca32741e649d1831677ad4298f0f1 engine=paddleocrvl16routed requested_device=gpu:0 input=2573x3449
+[RADU] ocr_success session=4fbca32741e649d1831677ad4298f0f1 engine=paddleocrvl16routed model=PaddleOCR-VL-1.6 + bbox-routed LoRA device=cuda:0 lines=83 valid_boxes=83 sample_lines=[{"text": "\ud504\ub85c\uc81d\ud2b8 name: \uc2e4\uc6a9#1(202504187)", "bbox": [1118.0, 29.0, 1930.0, 97.0]}, {"text": "\uc2e4\uc2b5#1.", "bbox": [99.0, 72.0, 442.0, 176.0]}, {"text": "(\ub9bc\ud480)", "bbox": [519.0, 83.0, 735.0, 176.0]}]
+INFO:     100.116.246.125:56220 - "POST /api/analyze?ocr_engine=paddleocrvl16routed&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56220 - "GET /api/sessions/4fbca32741e649d1831677ad4298f0f1/processed-image HTTP/1.1" 200 OK

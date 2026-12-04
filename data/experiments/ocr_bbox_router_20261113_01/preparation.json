@@ -1,0 +1,44 @@
+{
+  "train": 11875,
+  "counts": {
+    "validation": {
+      "native|fc_a": 457,
+      "native|hdbpmn": 4038,
+      "native|mixed": 244,
+      "detected|fc_a": 182,
+      "detected|hdbpmn": 585
+    },
+    "test": {
+      "native|mixed": 235,
+      "native|fc_a": 693,
+      "native|hdbpmn": 3923,
+      "detected|fc_a": 915,
+      "detected|hdbpmn": 3578,
+      "detected|mixed": 57
+    }
+  },
+  "cache": {
+    "validation": {
+      "available": {
+        "parent": 5559,
+        "diagram": 4739
+      },
+      "missing": {
+        "diagram": 767
+      }
+    },
+    "test": {
+      "available": {
+        "parent": 9401,
+        "diagram": 4851
+      },
+      "missing": {
+        "diagram": 4550
+      }
+    }
+  },
+  "GT_edits": 0,
+  "LoRA_steps": 0,
+  "new_crop_generation": 0,
+  "seconds": 4.213918775320053
+}

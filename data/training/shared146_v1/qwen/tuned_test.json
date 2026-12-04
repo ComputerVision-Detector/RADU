@@ -1,0 +1,868 @@
+{
+  "kind": "qwen",
+  "condition": "tuned",
+  "split_sha256": "59d8d3f2fd815a8026335f7d242dec0b0340342c02499b908f43f42030ca495b",
+  "source_sha256": "90f7fed7c4ea6a9f69272929e3cbdc14032d9ac4bf03ca0189106e207f934f61",
+  "prompt": "이미지의 한국어·영어 손글씨를 읽는 순서대로 그대로 전사하세요. 요약·해설·번역은 하지 마세요. 수식은 LaTeX로 표현하고 원문의 줄바꿈을 유지하세요. 전사 텍스트만 출력하세요.",
+  "samples": [
+    {
+      "id": "hf-0015",
+      "status": "ok",
+      "prediction": "·모델 선택\n- 데이터에 가장 알맞은 모델을 찾아내는 작업.\n\n·일반화 능력 측정\n- 새로운 데이터로 성능을 측정하는 일.\n  - 테스트 집합 사용\n  - 교차 검증\n\n·혼동 행렬\n- 부류별로 옳은 분류와 틀린 분류의 개수를 기록한 행렬.\n\n·참/거짓 예측에 대한 (긍정 → 부정 : 긍정을 부정으로 예측한 경우)\n긍정 → 긍정\t충정정(TP)\t진양성\n긍정 → 부정\t거짓 부정(FN)\t위음성\n부정 → 긍정\t거짓 긍정(FP)\t외양성\n부정 → 부정\t참 부정(TN)\t진음성\n\nT\t예측값\n\n·정확률(accuracy)\n- 가장 널리 쓰이는 성능 측정 기준\n정확률 = \\frac{맞힌 샘플 수}{전체 샘플 수} = \\frac{TP + TN}{전체 샘플 수}",
+      "score": {
+        "cer": 0.13910761154855644,
+        "cer_no_space": 0.14695340501792115,
+        "wer": 0.27184466019417475,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 11,
+          "deletions": 36,
+          "insertions": 6,
+          "errors": 53,
+          "reference_units": 381
+        },
+        "characters_no_space": {
+          "substitutions": 11,
+          "deletions": 25,
+          "insertions": 5,
+          "errors": 41,
+          "reference_units": 279
+        },
+        "words": {
+          "substitutions": 16,
+          "deletions": 11,
+          "insertions": 1,
+          "errors": 28,
+          "reference_units": 103
+        }
+      },
+      "generated_tokens": 264,
+      "seconds": 6.225147564080544,
+      "peak_allocated_mib": 6483.05029296875
+    },
+    {
+      "id": "hf-0016",
+      "status": "ok",
+      "prediction": "·특이도와 민감도\n- 의료 진단처럼 한쪽 클래스가 중요한 분류 문제에서 특히 유용한 성능 지표.\n특이도 = \\(\\frac{TN}{TN+FP}\\)\n민감도 = \\(\\frac{TP}{TP+FN}\\)\n- 특이도는 앞에 민감도의 보조지표로 사용.\n- 여기 교수님이 안보셨다 하셨.\n\n·정밀도와 재현율\n- 웹에서 정보 검색을 실행하거나 영상에서 물체 검출을 하는 경우\n- 정밀도 : 내가 positive라고 예측한 것 중 실제 positive가 얼마나 되는가?\n정밀도 = \\(\\frac{TP}{TP+FP}\\) → 모델이 그이라고 한 것 중에서 실제로 맞춘 것.\n\n- 재현율 : 실제 positive 중에서 내가 얼마나 찾아냈는가?\n재현율 = \\(\\frac{TP}{TP+FN}\\) → 실제로 그 인 것 중에서 모델이 알아내 맞추었나.\n\n- 정밀도와 재현율은 반비례(트레이드오프) 관계.\n\n·훈련 집합, 검증 집합, 테스트 집합.\n훈련 단계\n테스트 단계\n\n·성능 평가에서 데이터는 역할에 따라 훈련/검증/테스트 집합으로 나눌 수 있음\n교차 검증은 훈련/검증에 사용할 데이터를 여러번 나누어 학습과 검증을\n반복하는 평가 방법.\n\n·k-겹 교차 검증(k-fold cross validation)\n- 훈련 집합을 k개의 방정합 k개로 나눔.\n같은",
+      "score": {
+        "cer": 0.11021069692058347,
+        "cer_no_space": 0.11814345991561181,
+        "wer": 0.3125,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 39,
+          "deletions": 11,
+          "insertions": 18,
+          "errors": 68,
+          "reference_units": 617
+        },
+        "characters_no_space": {
+          "substitutions": 39,
+          "deletions": 2,
+          "insertions": 15,
+          "errors": 56,
+          "reference_units": 474
+        },
+        "words": {
+          "substitutions": 35,
+          "deletions": 8,
+          "insertions": 2,
+          "errors": 45,
+          "reference_units": 144
+        }
+      },
+      "generated_tokens": 380,
+      "seconds": 8.260829290025868,
+      "peak_allocated_mib": 6483.06884765625
+    },
+    {
+      "id": "hf-0017",
+      "status": "ok",
+      "prediction": "- 교차 검증은 성능 측정 결과에 대한 신뢰도를 높일 목적으로 수행.\n- K를 크게 하면 매번 더 큰 흔연집합 사용, 더 많은 수의 성능 평균 → 신뢰도 상승.\n→ 실행 시간이 더 길음.(보통 5~10)\n\n· 인식 알고리즘\n- 특징 공간 변환과 특징 공간 분할로 분류 문제를 품.\n- 입력 데이터를 분석해서 해당 데이터가 어떤 블류에 속하는지 판단하는 알고리즘.\n- 인식알고리즘\n→ KNN, SVM, 결정 트리 ... etc.\n\n· 선형 분리 불가능\n- 선형 모델, 즉 직선으로 100% 정확률을 달성할 수 없는 상황.\n\n· 특징 공간 (Feature Space)\n- 데이터의 특징들을 각각 좌표축으로 만들어서, 데이터를 점으로 표현해 놓은 공간.\n\n· 결정 경계\n- 특징 공간에서 서로 다른 클래스를 나누는 경계선.\n→ 2차원 : 결정 직선\n→ 3차원 : 결정 평면\n→ n차원 : 초평면 (wTx + b = 0)\n\n· 특징 학습 / 표현 학습\n- 딥러닝에서 좋은 특징을 찾는 일\n- 딥러닝이 높은 성능을 보장하는 이유 ≠ 하나\n→ 좋은 특징 공간을 찾아 내는 능력 때문.",
+      "score": {
+        "cer": 0.09195402298850575,
+        "cer_no_space": 0.09549071618037135,
+        "wer": 0.2808219178082192,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 23,
+          "deletions": 4,
+          "insertions": 21,
+          "errors": 48,
+          "reference_units": 522
+        },
+        "characters_no_space": {
+          "substitutions": 21,
+          "deletions": 4,
+          "insertions": 11,
+          "errors": 36,
+          "reference_units": 377
+        },
+        "words": {
+          "substitutions": 29,
+          "deletions": 1,
+          "insertions": 11,
+          "errors": 41,
+          "reference_units": 146
+        }
+      },
+      "generated_tokens": 347,
+      "seconds": 7.569186756038107,
+      "peak_allocated_mib": 6483.0693359375
+    },
+    {
+      "id": "hf-0018",
+      "status": "ok",
+      "prediction": "SVM : 서포트 벡터를 이용하는\n머신러닝 방법론의 근간\n\n·결정 경계를 정하는 문제에서 고려할 사항\n1. 계획부분의 데이터가 선형 분류가 불가능\n→ 비선형 분류가 필요\nSUM, 신경망 등...\n2. 과적합 / 과잉적합을 피해야 함.\n→ ex) 아웃라이어에 의한 과적합.\n아웃라이어를 잊추기 위해 과도하게 복잡한 결정 경계를 만드는 경우\n\n·SVM에서 두 부류 끼치의 거리 = 여백 (margin)\n\nSVM (Support Vector Machine)\nSVC (Support Vector Classification)\n분류 (클래스 분류)\nSVR (Support Vector Regression)\n회귀 (연속적인 값 예측)\n\n·SVM 학습 알고리즘\n- 여백을 최대화하는 결정경계를 찾는 것.\n- 선형 분류 문제를 벗어나기 위해 커널 트리를 사용.\n커널 함수를 사용해 선형 공간을\n비선형 공간으로 확장.\n\n- SVM에서 사용하는 커널 함수\npolynomial\nradial basis\nsigmoid\n\n- 여백에 크기와 잘못 분류한 샘플의 수는 트레이드 오프 관계\n- SVM에는 여백의 크기와 잘못 분류한 샘플의 수 사이에서\n물을 조정하는 하이퍼 매개변수가 있음.\nC를 ↑ 여백↑, C를 ↓ 여백↓ 잘못 분류 샘플 ↑",
+      "score": {
+        "cer": 0.4391304347826087,
+        "cer_no_space": 0.4809384164222874,
+        "wer": 0.5666666666666667,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 21,
+          "deletions": 13,
+          "insertions": 168,
+          "errors": 202,
+          "reference_units": 460
+        },
+        "characters_no_space": {
+          "substitutions": 20,
+          "deletions": 6,
+          "insertions": 138,
+          "errors": 164,
+          "reference_units": 341
+        },
+        "words": {
+          "substitutions": 33,
+          "deletions": 6,
+          "insertions": 29,
+          "errors": 68,
+          "reference_units": 120
+        }
+      },
+      "generated_tokens": 359,
+      "seconds": 7.800672800978646,
+      "peak_allocated_mib": 6483.0693359375
+    },
+    {
+      "id": "hf-0019",
+      "status": "ok",
+      "prediction": "- C를 크게하면 잘못 분류한 샘플의 수는 적은데 백백이 착실.\n- C를 작게하면 여러분 큰데 잘못 분류한 샘플이 많아짐.\n→ C를 크게 : 정확률(훈련 집합에 대한)은 높지만 일반화는 떨어짐.\nC를 작게 : 훈련 집합에 정확률은 낮아짐, 일반화 능력은 커짐.\n\n·폰 노이만 컴퓨터 구조\n- 현재 우리가 사용하고 있는 컴퓨터의 구조\n- 메모리는 프로그램(명령어 집합)과 데이터를 저장\nCPU는 메모리에서 명령어를 하나씩 꺼내 수행 후 결과를 메모리에 저장\n\nCPU(중앙처리장치)\n↓ 버스\n메모리\n\n·퍼셉트론\n- 입력층과 출력층으로 구성\n- 입력층에는 d+1개의 노드가 있으며\nd는 특징 벡터 차원 (iris의 d는 4/화소를 특징으로 하는 경우 화소매수\nex. 폴키 이미지셋 d=8x8x3의 경우 d=8x9)\n(d x d)\n- 에지(edge) : 입력층의 i번째 노드와 출력층의 노드를 잇는\n가중치 w_{ij}를 갖는 점\no → 에지(edge)\no → w_{ij} → 출력층노드\n입력층노드\n편향임.\n\n바이어스 노드(bias node) : o번째 노드의 입력 X_0이며 항상 1을 가짐.\n뉴런의 입력값이 0일 때도 출력이 기준점을 조절할 수 있기 위해서 필요.",
+      "score": {
+        "cer": 0.16819012797074953,
+        "cer_no_space": 0.17892156862745098,
+        "wer": 0.32857142857142857,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 37,
+          "deletions": 7,
+          "insertions": 48,
+          "errors": 92,
+          "reference_units": 547
+        },
+        "characters_no_space": {
+          "substitutions": 31,
+          "deletions": 3,
+          "insertions": 39,
+          "errors": 73,
+          "reference_units": 408
+        },
+        "words": {
+          "substitutions": 33,
+          "deletions": 4,
+          "insertions": 9,
+          "errors": 46,
+          "reference_units": 140
+        }
+      },
+      "generated_tokens": 395,
+      "seconds": 8.517685158993118,
+      "peak_allocated_mib": 6483.0693359375
+    },
+    {
+      "id": "hf-0065",
+      "status": "ok",
+      "prediction": "·퍼드포워드 (feed forward : 앞먹이)\n- 흐름이 한 방향인 신경망\n- 입력 신호가 다층층(중간층)으로 전달 전달 전달 ...\n- 단점: 자체별 데이터를 잘 다루지 못함\n\n·언어모델 (Language Model)\n- 언어 나열에 확률 부여.\n\n·확률의 곱셈정리\n- P(A, B) = P(A|B)P(B)\n- A와 B가 모두 일어날 확률 P(A,B)는 B가 일어날 확률 PCB와 B가 일어난 후\nA가 일어날 확률 P(A|B)를 곱한 값과 같다.\nP(A,B) = P(B|A)P(A) 3도 표시 가능.\n\n·조건부 언어 모델 (Conditional Language Model)\nP(w_t | w_{t-1}, ..., w_{r-1})을 나타내는 모델.\n→ 이것을 언어 모델이라 하는 경우도 있음.\n\n·마르코프 연쇄 (마르코프 모델)\n- 미래의 상태가 현재 상태에만 의존해 결정되는 것\n이상의 확률이 그 직전 N개의 사전에만 의존할 때, 이를 N층 마르코프 연쇄라고 함.\n\n·신경 확률론적 언어 모델 (Neural Probabilistic Language Model)\n- 맥락의 언어 벡터를 왼쪽에서 연결하는 방식.",
+      "score": {
+        "cer": 0.20153846153846153,
+        "cer_no_space": 0.20784313725490197,
+        "wer": 0.36879432624113473,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 19,
+          "deletions": 100,
+          "insertions": 12,
+          "errors": 131,
+          "reference_units": 650
+        },
+        "characters_no_space": {
+          "substitutions": 24,
+          "deletions": 78,
+          "insertions": 4,
+          "errors": 106,
+          "reference_units": 510
+        },
+        "words": {
+          "substitutions": 28,
+          "deletions": 19,
+          "insertions": 5,
+          "errors": 52,
+          "reference_units": 141
+        }
+      },
+      "generated_tokens": 337,
+      "seconds": 7.364692753064446,
+      "peak_allocated_mib": 6483.06982421875
+    },
+    {
+      "id": "hf-0066",
+      "status": "ok",
+      "prediction": "순환 신경망은 맥락이 아무리 깊더라도 맥락의 정보를 기억하는 매개변수를 갖추고 있음.\n· 하이퍼파라미터 (Hyperparameter)\n- 모델의 학습이 시작되기 전에 사전이 설정하거나 탐색하는 값으로,\n학습 과정에서 데이터로부터 직접 학습되는 매개변수와 구분됨.\n- ex) word2vec의 윈도우 크기\n\nCNN의 필터 크기, 스트라이드, 패딩, 배치 사이즈, 에폭과 같이 신경망이라는 트리 구조의 데이터를 처리하기 위한 상징도 있음\n순환 신경망과는 다름\n\n· RNN(순환 신경망 : Recurrent Neural Network).\n- 특징: 순환하는 경로(닫힌 경로)가 있음.\n이 순환 경로를 따라 데이터는 끊임없이 순환.\n그렇기에 (순환화에) 과거의 정보를 기억하는 동시에 회신 데이터도 생성 가능.\n\n- RNN 계층에서 출력이 대로 1이고 출력 중 하나가 자기 자신에 입력됨.\n\n- 각 측의 RNN 계층은 그 계층으로의\n입력과 1개 전의 RNN 계층으로부터의\n출력을 받음.\n\n그리고 이 두 정보를 바탕으로\n현 측의 출력을 계산\n\n\\(h_t = \\tanh(h_{t-1}W_h + X_tW_x + b)\\)\n\n\\(W_x\\) : 입력 \\(X\\)를 출력 \\(h\\)로 변환하기 위한 가중치\n\\(W_h\\) : RNN 출력을 다음 측의 출력으로 변환하기 위한 가중치\n\\(b\\) : 편향\n\n\\(h_{t-1}\\)과 \\(X_t\\)는 행 벡터\n\n행렬 곱을 계산 후 그 합을 \\(\\tanh\\) 함수(쌍곡탄젠트 함수)를 이용해 변환\n\n그 결과가 시각 \\(t\\)의 출력 \\(h_t\\)가 됨.\n\n- RNN 계층을 '상태를 가지는 계층' 혹은 '메모리(역력)'가 있는 계층이라고도 함.\n- 출력 \\(h_t\\)를 은닉 상태 혹은 익 상태 벡터라고 함.",
+      "score": {
+        "cer": 0.12128712871287128,
+        "cer_no_space": 0.12759170653907495,
+        "wer": 0.23076923076923078,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 26,
+          "deletions": 19,
+          "insertions": 53,
+          "errors": 98,
+          "reference_units": 808
+        },
+        "characters_no_space": {
+          "substitutions": 26,
+          "deletions": 15,
+          "insertions": 39,
+          "errors": 80,
+          "reference_units": 627
+        },
+        "words": {
+          "substitutions": 24,
+          "deletions": 4,
+          "insertions": 14,
+          "errors": 42,
+          "reference_units": 182
+        }
+      },
+      "generated_tokens": 524,
+      "seconds": 11.19546391395852,
+      "peak_allocated_mib": 6483.0693359375
+    },
+    {
+      "id": "hf-0067",
+      "status": "ok",
+      "prediction": "·BPTT (Back Propagation Through Time)\n- 시간 방향으로 펼친 신경망의 오차역전파법.\n- 시계열 데이터가 길어짐에 따라 계산량과 메모리 사용량도 증가함.\n(BPTT를 이용해 기울기를 구하기 위해서는 매 시각 RNN 계층의 중간 데이터를\n메모리에 유지해야 하기 때문)\n\n·Truncated BPTT\n- 적당한 길이로 잘라낸 오차역전파법.\n- 시간축 방향으로 너무 길어진 신경망을 적당한 지점에서\n줄여내어 작은 신경망 여러개로 만드는 것.\n- 순전파의 흐름은 끊지 않고 역전파의 흐름만 끊음.\n- 미니배치 학습을 수행할 때는 단어를 무작위로 선택했지만\nTruncated BPTT를 수행할 때는 데이터를 순서대로 입력해야 함.",
+      "score": {
+        "cer": 0.024861878453038673,
+        "cer_no_space": 0.02127659574468085,
+        "wer": 0.1111111111111111,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 3,
+          "deletions": 3,
+          "insertions": 3,
+          "errors": 9,
+          "reference_units": 362
+        },
+        "characters_no_space": {
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 2,
+          "errors": 6,
+          "reference_units": 282
+        },
+        "words": {
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 0,
+          "errors": 9,
+          "reference_units": 81
+        }
+      },
+      "generated_tokens": 230,
+      "seconds": 5.193552859942429,
+      "peak_allocated_mib": 6483.07080078125
+    },
+    {
+      "id": "hf-0068",
+      "status": "ok",
+      "prediction": "· 넘버 크런처\n- 엄청난 양의 단순 계산을 반복하는 사람 또는 기계를 일컫음.\n\n· 비주얼 세보잉 (Visual Srevoing)\n- 로봇을 위해 컴퓨터 비전이 실시간으로 상황을 해석하는 일\n\n· OpenCV\n- 구성하는 함수를 쓰는 C, C++로 개발\n= 컴퓨터 비전 전용 라이브러리, 인텔에서 제작/공개\n\n· 텐서플로 (Tensor Flow)\n- 텐서링 라이브러리\n\n· C++은 알고리즘 구현 언어로, Python은 인터페이스 언어로 사용\n(Blue, Green, Red)\nOpenCV는 BGR로 3개의 채널 구성.\n영상에서 화소 위치는 행좌표(h)과 열좌표(c)를 이용해 (h,c)로 표기\n(정축) (x축)\n좌표를 쓸 때는 (y,x) 또는 (h,c)와 같이 y축 먼저 표기\n\n· 대체로 영상 좌표가 일반적인 표기와 다름\n- 원점이 왼쪽 위\n- (x,y) 대신 (y,x) 표기 사용.",
+      "score": {
+        "cer": 0.06651376146788991,
+        "cer_no_space": 0.07738095238095238,
+        "wer": 0.21782178217821782,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 21,
+          "deletions": 4,
+          "insertions": 4,
+          "errors": 29,
+          "reference_units": 436
+        },
+        "characters_no_space": {
+          "substitutions": 21,
+          "deletions": 4,
+          "insertions": 1,
+          "errors": 26,
+          "reference_units": 336
+        },
+        "words": {
+          "substitutions": 19,
+          "deletions": 0,
+          "insertions": 3,
+          "errors": 22,
+          "reference_units": 101
+        }
+      },
+      "generated_tokens": 286,
+      "seconds": 6.358450046973303,
+      "peak_allocated_mib": 6483.068359375
+    },
+    {
+      "id": "hf-0069",
+      "status": "ok",
+      "prediction": "·명암영상\n- 2차원 구조의 배열로 표현\n- 채널 하나\n\n·컬러영상\n- 3개 채널로 구성\n- 3차원 구조의 배열로 표현\n\n·웹캠 등 컬러 동영상\n- 4차원 구조의 배열로 표현\n\n·다분광/초분광/MR/CT영상\n- 5차원 구조의 배열로 표현\n- 단지 세번 째 축의 크기가 3에서 됨에 따라 2로 확장될 뿐\n\n·물체 지기지 측정한 영상\n- 거리를 값이 (depth) 또는 레인지(range)라고 부름\n- 거리를 표현한 영상은 '깊이 영상' 또는 '레인지 영상'이라 부름\n- 종류 : RGB-D, LiDAR 등\nRGB와 레인지 센서가 통합된 것.\n- 점 구름 영상으로 표현\n점마다 거리 d를 (x_i, y_i, z_i, d_i) 형식으로 저장.\n\n·HSV 컬러 모델\n-H: 색상, S: 채도, V: 명암",
+      "score": {
+        "cer": 0.14250614250614252,
+        "cer_no_space": 0.12627986348122866,
+        "wer": 0.3826086956521739,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 25,
+          "deletions": 28,
+          "insertions": 5,
+          "errors": 58,
+          "reference_units": 407
+        },
+        "characters_no_space": {
+          "substitutions": 24,
+          "deletions": 11,
+          "insertions": 2,
+          "errors": 37,
+          "reference_units": 293
+        },
+        "words": {
+          "substitutions": 24,
+          "deletions": 17,
+          "insertions": 3,
+          "errors": 44,
+          "reference_units": 115
+        }
+      },
+      "generated_tokens": 274,
+      "seconds": 6.090367942000739,
+      "peak_allocated_mib": 6483.06884765625
+    },
+    {
+      "id": "hf-0105",
+      "status": "ok",
+      "prediction": "2021.03.23 웹디자인기능사실기(좌우슬라이딩)\nHTML\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n<title>좌우슬라이딩</title>\n<link href=\"style.css\" type=\"text/css\" rel=\"stylesheet\">\n<script src=\"script.js\" defer=\"defer\" type=\"text/javascript\"></script>\n<script src=\"jquery-1.12.3.js\" type=\"text/javascript\"></script>\n</head>\n<body>\n<div id=\"imageslide\" class=\"wrap\">\n<div class=\"imgs\">\n<div class=\"slideimg\"><img src=\"image/imagec0.jpg\" alt=\"no\"></div>\n<div class=\"slideimg\"><img src=\"image/imagec2.jpg\" alt=\"no\"></div>\n<div class=\"slideimg\"><img src=\"image/imagec3.jpg\" alt=\"no\"></div>\n</div>\n</div>\n</body>\n</html>",
+      "score": {
+        "cer": 0.20623916811091855,
+        "cer_no_space": 0.2003780718336484,
+        "wer": 0.4897959183673469,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 11,
+          "deletions": 31,
+          "insertions": 77,
+          "errors": 119,
+          "reference_units": 577
+        },
+        "characters_no_space": {
+          "substitutions": 10,
+          "deletions": 22,
+          "insertions": 74,
+          "errors": 106,
+          "reference_units": 529
+        },
+        "words": {
+          "substitutions": 16,
+          "deletions": 7,
+          "insertions": 1,
+          "errors": 24,
+          "reference_units": 49
+        }
+      },
+      "generated_tokens": 206,
+      "seconds": 4.674986776080914,
+      "peak_allocated_mib": 6483.06884765625
+    },
+    {
+      "id": "hf-0106",
+      "status": "ok",
+      "prediction": "2021.08.23\t웹디자인기능사실기(좌우슬라이딩)\nCSS\n@ charset \"utf-8\";\n*{\nmargin: 0 auto;\npadding: 0;\nfont-family : \"맑은 고딕\";\nlist-style: none;\n}\na{\ntext-decoration : none;\ncolor: inherit;\n}\n.wrap{\nwidth: 1000px;\nmargin-top: 20px;\n}\n#image-slide{\nheight: 400px;\nwidth: 1000px;\nposition: relative;\noverflow: hidden;\n}\n.imgs{\nwidth: 3000px;\nposition: relative;\n}\n.slide img{\nwidth: 1000px;\nposition: relative;\nfloat: left;\n}",
+      "score": {
+        "cer": 0.07017543859649122,
+        "cer_no_space": 0.06358381502890173,
+        "wer": 0.2037037037037037,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 1,
+          "deletions": 12,
+          "insertions": 15,
+          "errors": 28,
+          "reference_units": 399
+        },
+        "characters_no_space": {
+          "substitutions": 0,
+          "deletions": 11,
+          "insertions": 11,
+          "errors": 22,
+          "reference_units": 346
+        },
+        "words": {
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 3,
+          "errors": 11,
+          "reference_units": 54
+        }
+      },
+      "generated_tokens": 165,
+      "seconds": 3.853096914011985,
+      "peak_allocated_mib": 6483.068359375
+    },
+    {
+      "id": "hf-0107",
+      "status": "ok",
+      "prediction": "2021.03.23\t웹디자인기능사실기(좌우슬라이딩)\nJava Script\n/*setInterval(function() { 3,3000); 3초마다 3초안에 내용을 반복*/\nsetInterval(function(){\n$('.img').animate({\nleft: '-1000px' /*.imgs를 왼쪽으로 -1000px 아니에이션 숨겨있을 줌*/\n},function(){\n$('.slideimg').eq(0).appendTo('.imgs');\n/*$('.slideimg').eq(0) eq(0) n번째에 .slideimg를*/\n$('.imgs').css({\nleft: '0' /*.imgs를 left:0으로 이동*/\n});\n});\n});\n3,3000;\n실행\n좌측화이미지\n오른쪽이미지\n오른쪽이미지\n이동\n이동\n이동",
+      "score": {
+        "cer": 0.23880597014925373,
+        "cer_no_space": 0.19799498746867167,
+        "wer": 0.7464788732394366,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 23,
+          "deletions": 81,
+          "insertions": 8,
+          "errors": 112,
+          "reference_units": 469
+        },
+        "characters_no_space": {
+          "substitutions": 23,
+          "deletions": 51,
+          "insertions": 5,
+          "errors": 79,
+          "reference_units": 399
+        },
+        "words": {
+          "substitutions": 24,
+          "deletions": 28,
+          "insertions": 1,
+          "errors": 53,
+          "reference_units": 71
+        }
+      },
+      "generated_tokens": 203,
+      "seconds": 4.613417599000968,
+      "peak_allocated_mib": 6483.06787109375
+    },
+    {
+      "id": "hf-0108",
+      "status": "ok",
+      "prediction": "2021.04.01 웹디자인기능사실기(메뉴슬라이드)\nHTML\n<html>\n<head>\n<meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/>\n<title>메뉴슬라이드</title>\n<link href=\"style.css\" type=\"text/css\" rel=\"stylesheet\">\n<script src=\"script.js\" defer=\"defer\" type=\"text/javascript\"></script>\n<script src=\"jquery-1,123.js\" type=\"text/javascript\"></script>\n</head>\n<body>\n<header class=\"wrap\">\n<nav>\n<ul class=\"menu\">\n<li><a href=\"#\">메뉴1</a>\n<ul class=\"submenu\">\n<li><a href=\"#\">서브메뉴1</a></li>\n<li><a href=\"#\">서브메뉴2</a></li>\n<li><a href=\"#\">서브메뉴3</a></li>\n</ul>\n</li>\n<li><a href=\"#\">메뉴2</a>\n<ul class=\"submenu\">\n<li><a href=\"#\">서브메뉴1</a></li>\n<li><a href=\"#\">서브메뉴2</a></li>\n<li><a href=\"#\">서브메뉴3</a></li>\n</ul>\n</li>\n<li><a href=\"#\">메뉴3</a>\n<ul class=\"submenu\">\n<li><a href=\"#\">서브메뉴1</a></li>\n<li><a href=\"#\">서브메뉴2</a></li>\n</ul>\n</li>\n</nav>\n</header>\n</body>\n</html>",
+      "score": {
+        "cer": 0.060075093867334166,
+        "cer_no_space": 0.05548037889039242,
+        "wer": 0.14754098360655737,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 45,
+          "errors": 48,
+          "reference_units": 799
+        },
+        "characters_no_space": {
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 39,
+          "errors": 41,
+          "reference_units": 739
+        },
+        "words": {
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 6,
+          "errors": 9,
+          "reference_units": 61
+        }
+      },
+      "generated_tokens": 327,
+      "seconds": 7.165240805014037,
+      "peak_allocated_mib": 6483.068359375
+    },
+    {
+      "id": "hf-0109",
+      "status": "ok",
+      "prediction": "<li><a href=\"#\">서브메뉴3</a></li>\n</ul>\n</li>\n<li><a href=\"#\">메뉴4</a>\n<ul class=\"submenu\">\n<li><a href=\"#\">서브메뉴1</a></li>\n<li><a href=\"#\">서브메뉴2</a></li>\n<li><a href=\"#\">서브메뉴3</a></li>\n</ul>\n</li>\n</ul>\n</nav>\n</header>\n</body>\n</html>",
+      "score": {
+        "cer": 0.008695652173913044,
+        "cer_no_space": 0.009523809523809525,
+        "wer": 0.09523809523809523,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "errors": 2,
+          "reference_units": 230
+        },
+        "characters_no_space": {
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "errors": 2,
+          "reference_units": 210
+        },
+        "words": {
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "errors": 2,
+          "reference_units": 21
+        }
+      },
+      "generated_tokens": 104,
+      "seconds": 2.6251022680662572,
+      "peak_allocated_mib": 6483.0693359375
+    },
+    {
+      "id": "hf-0120",
+      "status": "ok",
+      "prediction": "- npm을 쳤는데 에러가 난다면 powershell을 관리자 권한으로 실행\n→ Set-ExecutionPolicy RemoteSigned\n→ Y\n→ vs code 재시작\n서버 자동으로 켜진다는 라이브러리\n- npm install -g nodemon\n컴퓨터 모든 폴더에서도 실행가능하게 하도록.\n- nodemon server.js\n→ 에러가 뜨면 → 관리자 권한으로 powershell 실행\n→ executionPolicy → set-executionPolicy unrestricted\n→ Y\n- 저장한 해도 자동으로 서버를 켜준다.\n\n· Bootstrap\n- 쌍고정 없이 복붙으로 UI개발 가능한 HTML/CSS\n라이브러리.\n\n· 상단 메뉴바 : Navbar\n· 초기 설정\n- node.js 설치 → vs code 터미널 실행 → npm init 입력\n→ 엔터 칩 (entry point 가 뜰 때까지) → 자신이 원하는 서버.js 이름\n기입.(ex) server.js → 엔터 연속 → npm install express.\n→ 폴더가 생김 → server.js (entry point에서 된 이름.) 생성.\n\n· 서버끄는 법: Ctrl + C [터미널에서]\n- 다시 키기 : node server.js\n\n· npm 이란? → 노드 패키지 매니저의 약자.",
+      "score": {
+        "cer": 0.07633587786259542,
+        "cer_no_space": 0.0703125,
+        "wer": 0.2847222222222222,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 22,
+          "deletions": 20,
+          "insertions": 8,
+          "errors": 50,
+          "reference_units": 655
+        },
+        "characters_no_space": {
+          "substitutions": 21,
+          "deletions": 11,
+          "insertions": 4,
+          "errors": 36,
+          "reference_units": 512
+        },
+        "words": {
+          "substitutions": 30,
+          "deletions": 8,
+          "insertions": 3,
+          "errors": 41,
+          "reference_units": 144
+        }
+      },
+      "generated_tokens": 305,
+      "seconds": 6.73523702705279,
+      "peak_allocated_mib": 6483.0673828125
+    },
+    {
+      "id": "hf-0121",
+      "status": "ok",
+      "prediction": "JavaScript, React.js, Socket.IO, Node.js\n채팅사이트 만들기 (개발하는 절대기)\n· Vite 다운 (이전에 Node.js 다 되어 있는 상태).\n- 구글에 vite doc 검색 → Getting Started라고 쓰여 있는 사이트 접속\n→ 터미널에 해당 사이트에 있는 문장 붙여넣기\nnpm create vite @latest\n→ 프로젝트 이름 기입 → React 선택 → JavaScript 선택\n→ 해당폴더에 프로젝트 폴더 생성. → Vs code로 해당 폴더를 열음\n→ 터미널 실행 → npm install → npm run dev (사이드 뷴).\n→ socket.io 도구를에 검색 → Socket.io 들어감\n→ Server API → 워메뉴) → intallation → npm install socket.io\n붙여넣기 → Vs code 터미널에 붙여넣기",
+      "score": {
+        "cer": 0.12354312354312354,
+        "cer_no_space": 0.13293051359516617,
+        "wer": 0.31313131313131315,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 18,
+          "deletions": 10,
+          "insertions": 25,
+          "errors": 53,
+          "reference_units": 429
+        },
+        "characters_no_space": {
+          "substitutions": 17,
+          "deletions": 5,
+          "insertions": 22,
+          "errors": 44,
+          "reference_units": 331
+        },
+        "words": {
+          "substitutions": 23,
+          "deletions": 5,
+          "insertions": 3,
+          "errors": 31,
+          "reference_units": 99
+        }
+      },
+      "generated_tokens": 204,
+      "seconds": 4.6967565439408645,
+      "peak_allocated_mib": 6483.06884765625
+    },
+    {
+      "id": "hf-0122",
+      "status": "ok",
+      "prediction": "\\(f(x) = 2x^3 - 3x^2 - 12x + 5\\)\n\\(f'(x) = 6x^2 - 6x - 12\\)\n\\(f(-1) = -6 + 6 - 12\\)\n\\(= -12\\)\n\\(6(x^2 - x - 2) = 0\\)\n\\(6(x-2)(x+1) = 0\\)\n\\(f'(2) = 24 - 24 - 12 ?\\)\n\n\\(\\therefore\\) 잇계점 = 2, -1\n\n\\(f(2) = 16 - 12 - 24 + 5\\)\n\\(= -15 \\rightarrow\\) 극대\n\n\\(f(-1) = -2 - 3 + 12 + 5\\)\n\\(= 12 \\rightarrow\\) 극소\n\n\\(x < -1 = 0\\)\n\n\\(x \\cdots -1 \\cdots 2 \\cdots\\)\n\n\\(f(x)\\)\n\n\\(f'(x)\\)\n\n\\(f(x_1) - f(x_0) = \\frac{9-1}{3-1} = 4\\)\n\n요일 = 수요일\n요일 = 월요일\n요일 = 화요일\n요일 = 금요일\n\nTCS 입력\n\n| 요일 | 환불내역 | 화원 | 기대출격 | 실제출격 | 판정 | 비고 |\n|------|-----------|------|-----------|-----------|------|------|\n| TC#1 | 수요일    | -   | -         | 1000      | R    | CP:1 |\n| TC#2 | 월요일    | 60세 | -         | 1500      | P    | CP:2 |\n| TC#3 | 월요일    | 20세 | 화원O     | 1800      | P    | CP:3 |\n| TC#4 | 월요일    | 20세 | 화원X     | 2000      | P    | CP:4 |",
+      "score": {
+        "cer": 0.8881720430107527,
+        "cer_no_space": 0.7295285359801489,
+        "wer": 2.4285714285714284,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 113,
+          "deletions": 18,
+          "insertions": 282,
+          "errors": 413,
+          "reference_units": 465
+        },
+        "characters_no_space": {
+          "substitutions": 105,
+          "deletions": 23,
+          "insertions": 166,
+          "errors": 294,
+          "reference_units": 403
+        },
+        "words": {
+          "substitutions": 32,
+          "deletions": 0,
+          "insertions": 121,
+          "errors": 153,
+          "reference_units": 63
+        }
+      },
+      "generated_tokens": 486,
+      "seconds": 10.384272176073864,
+      "peak_allocated_mib": 6485.37060546875
+    },
+    {
+      "id": "hf-0124",
+      "status": "ok",
+      "prediction": "<IT 산트>\n정보화 사회 정보와 사회 경제 새로운 문명의 IT 통신기술 + 컴퓨터 기술 5대원.\nICT 정보 사회를 위한 모든 기술을 포함.(정보기호환경, 통신기술, 하드웨어, SW ...)\n정보화 시대 [컴퓨터 혁명]으로 시작됨 스마트폰, IoT, AI를 기반으로 모든 것이\nICT에 안착하지 못한 기업 연결되는 [소연결 사회]가 본격적으로 시작.\n소니, 라이브 등 1촌 관계에 너무 집착하여\nFacebook 등장과 동시에 밀림.\n\n· 1차 IT 빅뱅 개인용 컴퓨터 보급과 인터넷 대중화의 시대 정보처리 신속 정확 및 정보활용 분야 다양화.\n[무허의 법칙] 반도체의 마이크로칩 저장 용량이 2년마다 2배씩 증가하는 것.\n단점 비용의 한계 금리 인상 장벽으로 인해 불과둠 But 새로운 기술과 산업의 발전을 이룹\n\n· 2차 IT 빅뱅 닷컴 버블 붕괴로 회의감 발생 모바일 시대 탄생 / 3세대 이동통신 등장\n안드로이드 & iOS PC가 아닌 휴대폰으로도 인터넷 사용 가능\n\n· AI의 시대 ICT 산업의 경계는 사라짐 AI 시대로 변화 중\n\n· 3차 IT 빅뱅 스마트폰이 시대 서로 다른 영역을 융합하여 새로운 기회를 창출하는 시대 필요한 대응책 거울 위를 방지 양극화 일자리 잡소 등의 문제 해결 필요\n\n· 클라우드 시스템 인터넷으로 연결된 공용 저장공간에 데이터 응용프로그램을 저장하고 빠르게 처리 ex) AI 블록체인 IoT\n스마트 팩토리는 클라우드 시스템이 필수\n[엣지 컴퓨팅] 연산과 저장공간을 데이터 소스가 가까운 곳에 두는 '분산 컴퓨팅' 프레임워크?\n\n· 01.0 2.0 3.0 산업혁명 순서 및 키워드\n· 음악 아날로그 디지털 ex) 3차 산업혁명 땐 워가 중요 사건\n· TCP/IP 눈치\n· IPv4 IPv6 1G 5G에 대한 거\n· co.kr ac ICBIMSA\n· SaaS IaaS PaaS",
+      "score": {
+        "cer": 0.17412935323383086,
+        "cer_no_space": 0.18194070080862534,
+        "wer": 0.3977272727272727,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 49,
+          "deletions": 117,
+          "insertions": 9,
+          "errors": 175,
+          "reference_units": 1005
+        },
+        "characters_no_space": {
+          "substitutions": 43,
+          "deletions": 83,
+          "insertions": 9,
+          "errors": 135,
+          "reference_units": 742
+        },
+        "words": {
+          "substitutions": 67,
+          "deletions": 36,
+          "insertions": 2,
+          "errors": 105,
+          "reference_units": 264
+        }
+      },
+      "generated_tokens": 590,
+      "seconds": 13.216466938029043,
+      "peak_allocated_mib": 6470.244140625
+    },
+    {
+      "id": "hf-0155",
+      "status": "ok",
+      "prediction": "⑥ A to C 갑증 point.\n- Mask가 사람을 충분히 보는가?\n- \"구변 배경을 너무 침범하지 않는가?\n- Mask ↔ frame ↔ Person ID Mapping이 정확한가?\n\n⑥ C to B\n- C에서 B로 전달하는 것 : Original & Diffusion Image.\n- 이로써 얻고자 하는 것 : 가명화된 사람을 보고 원본 사람이 어떤 사람인지 찾을 수 있는가?\n 가명처리된 PID001을 다른 카메라에서도 PID001로 알아볼 수 있는가?\n ①: D→O Rank-1↑, D→O mAP↑ 위 두 개를 모두 만족하는 것이\n → original identity 제거 성공.\n ②: D→D Rank-1↑, D→D mAP↑ 본 연구의 이상적인 상태임.\n → Pseudo-ID consistency 좋음.\n\n⑥ C to D\n- 전달해야 할 정보 : diffusion quality, generation failure, runtime, consistency summary\n 배경 보존으로 인해 SSIM의 수치가 매우 높게 나올 수 있으므로,\n G Quality 평가 → '전체 frame, Mask내부, Mask 외부'에 대한 것을 종합적으로\n · SSIM : 이미지의 구조적 유사성 matrix (이미지 구조 보존 정도) 평가해야 함!!\n · LPIPS : Deep Network feature를 이용해 두 이미지 사이의 perceptual similarity를 측정.\n · Generate failure Rate.\n · Inference time\n · GPU memory",
+      "score": {
+        "cer": 0.27330173775671407,
+        "cer_no_space": 0.23107569721115537,
+        "wer": 0.6439393939393939,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 17,
+          "deletions": 14,
+          "insertions": 142,
+          "errors": 173,
+          "reference_units": 633
+        },
+        "characters_no_space": {
+          "substitutions": 13,
+          "deletions": 5,
+          "insertions": 98,
+          "errors": 116,
+          "reference_units": 502
+        },
+        "words": {
+          "substitutions": 44,
+          "deletions": 3,
+          "insertions": 38,
+          "errors": 85,
+          "reference_units": 132
+        }
+      },
+      "generated_tokens": 345,
+      "seconds": 7.773982167011127,
+      "peak_allocated_mib": 6479.12255859375
+    },
+    {
+      "id": "hf-0156",
+      "status": "ok",
+      "prediction": "\"SD 1.5 Inpainting Model.\"\n· Inpainting 이란?\n: 이미지 전체를 새로 생성하는 것이 아니라, 마스크로 지정한 특정 영역만 생성/수정하는 것.\n- Original Image와 Mask가 추가로 입력으로 작용하고,\n따라서 U-Net이 현재 이미지를 어떻게 유지해야 하는지를 알 수 있게 됨.\n- SD 1.5 Inpainting Model의 U-Net channel은 9개.\n1) Noisy Latent : 4 channel\n2) Mask : 1 channel\n3) Masked Image Latent : 4 channel.\nTotal : 9 channel\n⇒ 1)은 현재 생성 중인 이미지,\n2)는 어디를 수정해야 하는지 알려주는 역할,\n3)은 원본 이미지에서 남겨야 하는 context를 알려 줌.\nBut, 출력은 기존과 동일한 4 channel임. (Mask와 Masked Image Latent는 조건일 뿐이기 때문)\n\n- Mask Dailation이 필요할 수도 있음. (Mask가 너무 타이트하면 인물의 일부 정보를 놓칠 수도 있기 때문)\n그러나, 너무 많이 팽창 시키면 배경까지 수정되며 Utility가 손상될 수 있음.\n∴ Privacy와 Background Preservation은 trade-off 관계임.\n(이는 실험 변수의 후보로 작용할 가능성이 있음)\n\n- Strength\n: 원본 이미지에서 얼마나 뺏어날지를 결정하는 요소.\nStrength↓ ⇒ 좋은 품질 이미지만, Privacy 위험이 증가.\nStrength↑ ⇒ 자연스러움이 적어짐, Privacy는 증가할 가능성이 있음.\n∴ Strength 또한, Privacy와 Utility 사이의 trade-off를\n만드는 parameter로 작용할 가능성이 있음.\n\n* 같은 ID의 사람이 여러 frame에 등장하는 경우, 같은 모습으로 Inpainting 해야하기\n때문에 [Pose Control Net + Reforance Conditioning]이 필요함!!",
+      "score": {
+        "cer": 0.05956112852664577,
+        "cer_no_space": 0.04967320261437908,
+        "wer": 0.22797927461139897,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 14,
+          "deletions": 8,
+          "insertions": 35,
+          "errors": 57,
+          "reference_units": 957
+        },
+        "characters_no_space": {
+          "substitutions": 12,
+          "deletions": 2,
+          "insertions": 24,
+          "errors": 38,
+          "reference_units": 765
+        },
+        "words": {
+          "substitutions": 31,
+          "deletions": 4,
+          "insertions": 9,
+          "errors": 44,
+          "reference_units": 193
+        }
+      },
+      "generated_tokens": 439,
+      "seconds": 9.788091682014056,
+      "peak_allocated_mib": 6470.2431640625
+    },
+    {
+      "id": "hf-0157",
+      "status": "ok",
+      "prediction": "Control Net\n· Control Net이 필요한 이유 : Inpainting 시, 형태가 변하는 문제가 발생할 수 있기 때문.\n∴ pose를 강제 조건으로 넣을 필요가 있음.\n\n· Control Net 핵심 개요 : SD를 처음부터 학습 시키는 게 아니라, 기존 pretrained diffusion model\n- 대표 조건 : Canny Edge, Depth, Segmentation, Normal Map, Human Pose ...\n· 금번 연구에서는 [Human Pose Control Net]을 사용할 예정.\n⇒ 기존 U-Net에 Pose 정보를 보조 입력으로 넣게 되는 것임.\n\n· Pose Image란?\n- 프레임에서 검출된 사람이 있다면, [Original Image → Pose Estimator → Keypoints] 순으로\nKeypoints가 도출됨.\n해당 keypoint들을 skeleton으로 렌더링. → 이렇게 생성된 Image가 Control Net에\n들어가는 Pose Control Image가 되는 것.\n\n· Pose Estimator와 Control Net의 차이.\nPose Estimator : Image에서 사람의 관절을 찾음. ⇒ Pose 추출.\nControl Net : Pose 구조를 조건으로 사용해서 Diffusion 생성 결과의 지점을 제어함. ⇒ Pose를 생성\n조건으로 사용.\n\n· Control Net이 U-Net과 어떻게 연결되는가?\n: Control Net이 Pose를 처리하여, feature를 만듦. → 이를 U-Net의 여러 Block에\nresidual 형태로 주입.\n\n· Zero Convolution이 왜 나오는가?\n- Zero Convolution : 처음 weight가 전부 0으로 초기화된 convolution layer임.\n→ 이를 사용하는 이유 : 처음부터 Control Net이 강한 feature를 U-Net에 넣어버리면,\n기존의 pretrained SD의 성능을 망칠 수도 있기 때문.\n∴ 처음에는 [Control Net Output = 0]으로 두고, 학습이 진행되면서 점점 pose condition이\n의미있는 Residual feature를 학습하게 됨에 따라서.\n\"기존 model의 능력을 유지하며, 새로운 조건을 추가\" 할 수 있게 된.",
+      "score": {
+        "cer": 0.044326241134751775,
+        "cer_no_space": 0.041804180418041806,
+        "wer": 0.17727272727272728,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 22,
+          "deletions": 13,
+          "insertions": 15,
+          "errors": 50,
+          "reference_units": 1128
+        },
+        "characters_no_space": {
+          "substitutions": 22,
+          "deletions": 10,
+          "insertions": 6,
+          "errors": 38,
+          "reference_units": 909
+        },
+        "words": {
+          "substitutions": 27,
+          "deletions": 3,
+          "insertions": 9,
+          "errors": 39,
+          "reference_units": 220
+        }
+      },
+      "generated_tokens": 453,
+      "seconds": 10.108438295079395,
+      "peak_allocated_mib": 6478.46435546875
+    },
+    {
+      "id": "hf-0158",
+      "status": "ok",
+      "prediction": "· 이번 연구의 중요한 구조\nOriginal Image - 각 입력이 담당하는 역할.\nPerson Mask Pose Estimator 1) Original Image : 기준 장면 정보.\nMasked Image Pose Map 2) Mask : 어디를 비우지\nVAE Encoder Control Net 3) Masked Image : 주변 context\nMasked Latent 4) Prompt : 무엇을 생성할지\nNoisy Latent + Mask + Masked Latent 5) Pose : 어떤 자세로 생성할지\nInpainting U-Net 6) Seed : stochastic generation의 초기 상태.\ncontrol Net Residual 7) reference : ~처럼 보게 함.\n\n· Control Strength (Control Net에서 매우 중요한 parameter임)\nPose Influence\n낮은 값 : 모델이 자유롭게 생성. 높은 값 : Pose 구조를 강하게 따름.\n- 장점 : 자신스럽고 생성 자유도가 높음. - 장점 : 자세 유지, 행동 정보 보존\n- 단점 : 원본 자세가 방치될 수 있음. - 단점 : 생성 자유도가 감소하며,\n잘못된 pose estimation로 강제로\n반영될 수 있음\n\n· Control Strength는 실험 변수로 적용.\n- 측정 1) privacy : D → O\n2) consistency : D → D\n3) Utility : Yolo\n4) Quality : LPIPS / Failure Rate 를 비교.\n→ 이것이 곧, 본 연구의\n노벨티와 연결됨.",
+      "score": {
+        "cer": 0.4234354194407457,
+        "cer_no_space": 0.40197693574958815,
+        "wer": 0.7724137931034483,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 96,
+          "deletions": 90,
+          "insertions": 132,
+          "errors": 318,
+          "reference_units": 751
+        },
+        "characters_no_space": {
+          "substitutions": 70,
+          "deletions": 83,
+          "insertions": 91,
+          "errors": 244,
+          "reference_units": 607
+        },
+        "words": {
+          "substitutions": 42,
+          "deletions": 18,
+          "insertions": 52,
+          "errors": 112,
+          "reference_units": 145
+        }
+      },
+      "generated_tokens": 331,
+      "seconds": 7.4633834639098495,
+      "peak_allocated_mib": 6478.46435546875
+    },
+    {
+      "id": "hf-0159",
+      "status": "ok",
+      "prediction": "·pose는 신원 정보로 작용을 하는가?\n- 일반적으로 pose는 Non-Identity Information임.\n하지만, pose / gait / body proportion 등이 백분율로 나타나면 Identity cue가 될 수 있음.\nex) [키, 팔 길이, 다리 비율, 자세 습관]은 사람마다 다름에, 이러한 특징들이\n너무 보존되면 privacy 측면에서 되려 문제가 될 수 있음.\n∴ 우리 연구에서 실험을 통해 확인해야 하는 것\n[pose preservation → Utility 있. 하지만 Identity Leakage는?]\n\n·pose map에 포함되는 정보\n- skeleton pose는 RGB appearance가 포함되지 않음.\n∴ 얼굴, 옷색상, 피부색, 헤어스타일은 포함되지 않음.\n\n·여러 사람이 있는 경우.\n- C part에서는 특정 person mask를 기준으로 진행해야 함으로,\n아래 두 방식을 사용해야 함.(中1개 채택 필요)\n1) BBox\n↓\ntarget person crop\n↓\npose estimation\n2) full Image pose\n↓\nBBox와 겹치는 skeleton 선택.\n⇒ BBox와 Pose를 연결하는 방법.\n:전달 받은 BBox를 기준으로 pose estimation가 여러 skeleton을 찾고,\nBBox 내부 keypoint 비율이 가장 높은 skeleton을 매핑함.\n∴ [Person ID → BBox → Pose] → ID와 Pose\n\n★Control Net : pretrained Diffusion 모델의 생성 능력을 유지하며 추가 조건을 residual feature\n: 형태로 U-Net에 주입해 생성결과의 공간적 구조를 제어하는 네트워크\n\n→ 이를 본 연구에서는, 사람의 의상은 diffusion으로 변형되면서 원본 pose와\n행동 구조를 유지하기 위해 사용.",
+      "score": {
+        "cer": 0.12078346028291621,
+        "cer_no_space": 0.12016574585635359,
+        "wer": 0.2755102040816326,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 49,
+          "deletions": 35,
+          "insertions": 27,
+          "errors": 111,
+          "reference_units": 919
+        },
+        "characters_no_space": {
+          "substitutions": 46,
+          "deletions": 20,
+          "insertions": 21,
+          "errors": 87,
+          "reference_units": 724
+        },
+        "words": {
+          "substitutions": 25,
+          "deletions": 19,
+          "insertions": 10,
+          "errors": 54,
+          "reference_units": 196
+        }
+      },
+      "generated_tokens": 402,
+      "seconds": 9.049042716040276,
+      "peak_allocated_mib": 6483.0693359375
+    }
+  ],
+  "all_available_text_metrics": {
+    "samples": 24,
+    "exact_match_rate": 0.0,
+    "cer_micro": 0.1709571409009996,
+    "cer_macro": 0.17803666560747475,
+    "cer_errors": 2497,
+    "cer_reference_units": 14606,
+    "cer_no_space_micro": 0.16376127093173035,
+    "cer_no_space_macro": 0.16946620402264012,
+    "cer_no_space_errors": 1907,
+    "cer_no_space_reference_units": 11645,
+    "wer_micro": 0.38860971524288107,
+    "wer_macro": 0.42814729262534734,
+    "wer_errors": 1160,
+    "wer_reference_units": 2985
+  },
+  "status_counts": {
+    "ok": 24
+  }
+}

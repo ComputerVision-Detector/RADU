@@ -1,0 +1,31 @@
+Expert output [2.4,2000]
+Expert verbs: [2,4]
+ein sun -> [2,2000]
+Residual
+x [7,2000]
++ [2,2000]
+↓
+[2,2000]
+↓
+Final RMS Norm [3, 2000]
+↓
+Unembedding
+- Input [2,2000]
+Linear 2080 → 2010.08
+Logits [2, 2000]
+↓
+Tokeh Generator
+- 1984年，首次提出“互联网”概念。
+Logits [-1] [2,2000] → [2000]
+在“一带一路”倡议的推动下，全球贸易总额增长了约20%。
+Temperature = 0
+Argmax [20100]
+- 1984年- 2001年- 2010年- 2023年
+↓
+- 1984年- 2001年- 2010年- 2023年
+△ 544 ⊕ 544 ⊕ 544
+Temperature ≠ 0
+Softmax [20100]
+- multinomial sampling → 函数 E = I(D)
+- tokens, current (pred, red, token)
+Stop Token 344

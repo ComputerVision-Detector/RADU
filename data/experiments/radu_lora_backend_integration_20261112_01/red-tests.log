@@ -1,0 +1,95 @@
+/home/user/Desktop/RADU/.venv/lib/python3.10/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+FFFFFFFFFFF
+======================================================================
+FAIL: test_each_engine_gets_identical_pixels_even_if_first_mutates_its_copy (test_ocr_lora_backend.ComparisonTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 121, in test_each_engine_gets_identical_pixels_even_if_first_mutates_its_copy
+    self.assertIsNotNone(comparison,'comparison module is missing')
+AssertionError: unexpectedly None : comparison module is missing
+
+======================================================================
+FAIL: test_one_engine_failure_is_explicit_and_does_not_hide_other_result (test_ocr_lora_backend.ComparisonTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 133, in test_one_engine_failure_is_explicit_and_does_not_hide_other_result
+    self.assertIsNotNone(comparison,'comparison module is missing')
+AssertionError: unexpectedly None : comparison module is missing
+
+======================================================================
+FAIL: test_timeout_reaps_only_its_own_process_group (test_ocr_lora_backend.ComparisonTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 144, in test_timeout_reaps_only_its_own_process_group
+    self.assertIsNotNone(comparison,'comparison module is missing')
+AssertionError: unexpectedly None : comparison module is missing
+
+======================================================================
+FAIL: test_corrupt_or_missing_weights_are_rejected_before_loading_models (test_ocr_lora_backend.LoraAdapterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 86, in test_corrupt_or_missing_weights_are_rejected_before_loading_models
+    self.assertIsNotNone(adapter,'fixed LoRA adapter is missing')
+AssertionError: unexpectedly None : fixed LoRA adapter is missing
+
+======================================================================
+FAIL: test_empty_detection_does_not_load_torch_or_call_recognizer (test_ocr_lora_backend.LoraAdapterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 104, in test_empty_detection_does_not_load_torch_or_call_recognizer
+    self.assertIsNotNone(adapter,'fixed LoRA adapter is missing')
+AssertionError: unexpectedly None : fixed LoRA adapter is missing
+
+======================================================================
+FAIL: test_float_polygons_use_frozen_axis_aligned_crop_and_original_pixels (test_ocr_lora_backend.LoraAdapterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 94, in test_float_polygons_use_frozen_axis_aligned_crop_and_original_pixels
+    self.assertIsNotNone(worker,'LoRA worker is missing')
+AssertionError: unexpectedly None : LoRA worker is missing
+
+======================================================================
+FAIL: test_invalid_cpu_does_not_initialize_models (test_ocr_lora_backend.LoraAdapterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 114, in test_invalid_cpu_does_not_initialize_models
+    self.assertIsNotNone(adapter,'fixed LoRA adapter is missing')
+AssertionError: unexpectedly None : fixed LoRA adapter is missing
+
+======================================================================
+FAIL: test_compare_keeps_saved_document_byte_identical (test_ocr_lora_backend.LoraApiTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 72, in test_compare_keeps_saved_document_byte_identical
+    self.assertEqual(response.status_code,200,response.text)
+AssertionError: 404 != 200 : {"detail":"Not Found"}
+
+======================================================================
+FAIL: test_comparison_rejects_paid_engine_and_missing_source (test_ocr_lora_backend.LoraApiTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 79, in test_comparison_rejects_paid_engine_and_missing_source
+    self.assertEqual(response.status_code,400)
+AssertionError: 404 != 400
+
+======================================================================
+FAIL: test_lora_engine_is_selectable_without_changing_existing_default (test_ocr_lora_backend.LoraApiTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 47, in test_lora_engine_is_selectable_without_changing_existing_default
+    self.assertEqual(response.status_code, 200, response.text)
+AssertionError: 400 != 200 : {"detail":"Unsupported OCR engine: paddleocrvl16lora"}
+
+======================================================================
+FAIL: test_lora_rejects_unverified_cpu_before_creating_session_but_v6_keeps_cpu (test_ocr_lora_backend.LoraApiTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_lora_backend.py", line 58, in test_lora_rejects_unverified_cpu_before_creating_session_but_v6_keeps_cpu
+    self.assertIn('GPU', response.json()['detail'])
+AssertionError: 'GPU' not found in 'Unsupported OCR engine: paddleocrvl16lora'
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.018s
+
+FAILED (failures=11)

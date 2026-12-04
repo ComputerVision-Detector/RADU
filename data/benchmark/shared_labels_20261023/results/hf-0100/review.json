@@ -1,0 +1,107 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "printf(\"현재통장에 있는돈 : %d\", money) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "printf(\"입금하려면 1번, 출금하려면 2번을 입력해주세요, %n\") #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "scanf (\" %d\", & ch_mn) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "if (ch_mn == 1) {",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "printf(\"입금을선택하셨습니다, %n\") #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "printf(\"입금할돈을 입력해주세요, %n:\") #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "scanf(\" %d\", & in_mn) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "money = money + in_mn !=",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "printf(\" %d원을 입금하였고, 통장에는 %d원이 남았습니다, %n\", in_mn, money) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "Jul() # exit(0) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "else if (ch_mn == 2) {",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "printf(\"출금을 선택하셨습니다, %n\") #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "printf(\"출금할돈을 입력해주세요, %n:\") #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "scanf(\" %d\", out_mn) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "money = money - out_mn !=",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "printf(\" %d원을 출금하였습니다, %n\", out_mn, money) #",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "Jul() # exit(0) #",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.066513682017103,
+    "inference_seconds": 17.333571212016977,
+    "total_seconds": 19.659204169060104,
+    "input_tokens": 10078,
+    "generated_tokens": 791,
+    "peak_allocated_mib": 17804.54296875,
+    "peak_reserved_mib": 18306.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

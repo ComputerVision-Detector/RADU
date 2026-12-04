@@ -1,0 +1,32 @@
+test_default_delegates_current_without_loading_candidate (test_entrypoint.EntryTests) ... FAIL
+test_invalid_mode_is_rejected (test_entrypoint.EntryTests) ... FAIL
+test_worker_resolves_project_from_other_working_directory (test_entrypoint.EntryTests) ... FAIL
+
+======================================================================
+FAIL: test_default_delegates_current_without_loading_candidate (test_entrypoint.EntryTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_precision_20261113_01/test_entrypoint.py", line 6, in test_default_delegates_current_without_loading_candidate
+    self.assertIsNotNone(SPEC,'comparison callable is missing')
+AssertionError: unexpectedly None : comparison callable is missing
+
+======================================================================
+FAIL: test_invalid_mode_is_rejected (test_entrypoint.EntryTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_precision_20261113_01/test_entrypoint.py", line 13, in test_invalid_mode_is_rejected
+    self.assertIsNotNone(SPEC,'comparison callable is missing')
+AssertionError: unexpectedly None : comparison callable is missing
+
+======================================================================
+FAIL: test_worker_resolves_project_from_other_working_directory (test_entrypoint.EntryTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_precision_20261113_01/test_entrypoint.py", line 16, in test_worker_resolves_project_from_other_working_directory
+    script=pathlib.Path(__file__).resolve().parent/'page_worker.py';self.assertTrue(script.exists(),'page worker is missing')
+AssertionError: False is not true : page worker is missing
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+FAILED (failures=3)

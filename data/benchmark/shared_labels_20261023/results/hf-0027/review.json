@@ -1,0 +1,27 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "교차 엔트로피\n- 두 확률 분포가 다른 정도를 측정.\nex) 공정한 주사위 2개가 있을 때\n둘은 확률 분포가 같으므로 교차 엔트로피가 작음.\n공정한 주사위와 짜릿진 주사위로 교차 엔트로피를 계산하면 큰 값이 됨.\ne = - ∑_{i=1,c} y_i / log o_i\n- 복류의 개수\n숫자 인식의 경우 10.\n- 평균제곱 오차가 연고 있는 불공정성 문제를 해결함.\n→ 탑핑에서 주로 사용.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 3.1954904639860615,
+    "inference_seconds": 6.853366891038604,
+    "total_seconds": 10.308179310988635,
+    "input_tokens": 14384,
+    "generated_tokens": 228,
+    "peak_allocated_mib": 18624.26904296875,
+    "peak_reserved_mib": 19620.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

@@ -1,0 +1,1971 @@
+{
+  "pages": [
+    {
+      "input": "fc_a:writer10_10b",
+      "engine": "paddleocrvl16lora",
+      "HTTP": 200,
+      "seconds": 7.849961313884705,
+      "success": true,
+      "session_id": "7bcf794ae9ed487f9b49d9d3a35b1950",
+      "ocr_lines": 6,
+      "boxes": 5,
+      "warnings": [
+        {
+          "code": "proposal_detector",
+          "message": "OpenCV 후보 검출 결과입니다. 학습된 검출 가중치가 있으면 RADU_DETECTOR_WEIGHTS로 지정하세요."
+        },
+        {
+          "code": "ambiguous_text_attachment",
+          "element_id": "ocr-text-0004",
+          "message": "텍스트 ocr-text-0004의 도형 포함 관계를 확인하세요."
+        },
+        {
+          "code": "ambiguous_arrow_endpoint",
+          "element_id": "arrow-0002",
+          "message": "화살표 arrow-0002의 연결 대상을 확인하세요."
+        },
+        {
+          "code": "ambiguous_arrow_endpoint",
+          "element_id": "arrow-0005",
+          "message": "화살표 arrow-0005의 연결 대상을 확인하세요."
+        },
+        {
+          "code": "ambiguous_arrow_endpoint",
+          "element_id": "arrow-0006",
+          "message": "화살표 arrow-0006의 연결 대상을 확인하세요."
+        },
+        {
+          "code": "ambiguous_arrow_endpoint",
+          "element_id": "arrow-0007",
+          "message": "화살표 arrow-0007의 연결 대상을 확인하세요."
+        },
+        {
+          "code": "ambiguous_arrow_endpoint",
+          "element_id": "arrow-0009",
+          "message": "화살표 arrow-0009의 연결 대상을 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0001",
+          "message": "도형 box-0001에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0010",
+          "message": "도형 box-0010에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "cycle_review",
+          "element_id": "box-0003",
+          "message": "순환 연결에 포함된 box-0003를 원본과 대조하세요."
+        },
+        {
+          "code": "cycle_review",
+          "element_id": "box-0004",
+          "message": "순환 연결에 포함된 box-0004를 원본과 대조하세요."
+        },
+        {
+          "code": "cycle_review",
+          "element_id": "box-0008",
+          "message": "순환 연결에 포함된 box-0008를 원본과 대조하세요."
+        }
+      ],
+      "processed_size": [
+        414,
+        1333
+      ],
+      "original_size": [
+        null,
+        null
+      ]
+    },
+    {
+      "input": "hdbpmn:ex00_writer0088",
+      "engine": "paddleocrvl16lora",
+      "HTTP": 200,
+      "seconds": 10.933345715049654,
+      "success": true,
+      "session_id": "d24d767ce9fc40bc9853187711f310c5",
+      "ocr_lines": 20,
+      "boxes": 314,
+      "warnings": [
+        {
+          "code": "proposal_detector",
+          "message": "OpenCV 후보 검출 결과입니다. 학습된 검출 가중치가 있으면 RADU_DETECTOR_WEIGHTS로 지정하세요."
+        },
+        {
+          "code": "ambiguous_text_attachment",
+          "element_id": "ocr-text-0014",
+          "message": "텍스트 ocr-text-0014의 도형 포함 관계를 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0001",
+          "message": "도형 box-0001에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0002",
+          "message": "도형 box-0002에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0003",
+          "message": "도형 box-0003에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0004",
+          "message": "도형 box-0004에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0005",
+          "message": "도형 box-0005에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0006",
+          "message": "도형 box-0006에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0007",
+          "message": "도형 box-0007에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0008",
+          "message": "도형 box-0008에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0009",
+          "message": "도형 box-0009에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0010",
+          "message": "도형 box-0010에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0011",
+          "message": "도형 box-0011에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0012",
+          "message": "도형 box-0012에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0013",
+          "message": "도형 box-0013에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0014",
+          "message": "도형 box-0014에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0015",
+          "message": "도형 box-0015에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0016",
+          "message": "도형 box-0016에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0017",
+          "message": "도형 box-0017에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0018",
+          "message": "도형 box-0018에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0019",
+          "message": "도형 box-0019에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0020",
+          "message": "도형 box-0020에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0021",
+          "message": "도형 box-0021에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0022",
+          "message": "도형 box-0022에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0023",
+          "message": "도형 box-0023에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0024",
+          "message": "도형 box-0024에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0025",
+          "message": "도형 box-0025에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0026",
+          "message": "도형 box-0026에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0027",
+          "message": "도형 box-0027에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0028",
+          "message": "도형 box-0028에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0029",
+          "message": "도형 box-0029에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0030",
+          "message": "도형 box-0030에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0031",
+          "message": "도형 box-0031에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0032",
+          "message": "도형 box-0032에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0033",
+          "message": "도형 box-0033에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0034",
+          "message": "도형 box-0034에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0035",
+          "message": "도형 box-0035에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0036",
+          "message": "도형 box-0036에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0037",
+          "message": "도형 box-0037에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0038",
+          "message": "도형 box-0038에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0039",
+          "message": "도형 box-0039에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0040",
+          "message": "도형 box-0040에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0041",
+          "message": "도형 box-0041에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0042",
+          "message": "도형 box-0042에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0043",
+          "message": "도형 box-0043에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0044",
+          "message": "도형 box-0044에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0045",
+          "message": "도형 box-0045에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0046",
+          "message": "도형 box-0046에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0047",
+          "message": "도형 box-0047에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0048",
+          "message": "도형 box-0048에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0049",
+          "message": "도형 box-0049에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0050",
+          "message": "도형 box-0050에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0051",
+          "message": "도형 box-0051에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0052",
+          "message": "도형 box-0052에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0053",
+          "message": "도형 box-0053에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0054",
+          "message": "도형 box-0054에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0055",
+          "message": "도형 box-0055에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0056",
+          "message": "도형 box-0056에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0057",
+          "message": "도형 box-0057에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0058",
+          "message": "도형 box-0058에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0059",
+          "message": "도형 box-0059에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0060",
+          "message": "도형 box-0060에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0061",
+          "message": "도형 box-0061에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0062",
+          "message": "도형 box-0062에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0063",
+          "message": "도형 box-0063에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0064",
+          "message": "도형 box-0064에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0065",
+          "message": "도형 box-0065에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0066",
+          "message": "도형 box-0066에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0067",
+          "message": "도형 box-0067에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0068",
+          "message": "도형 box-0068에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0069",
+          "message": "도형 box-0069에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0070",
+          "message": "도형 box-0070에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0071",
+          "message": "도형 box-0071에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0072",
+          "message": "도형 box-0072에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0073",
+          "message": "도형 box-0073에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0074",
+          "message": "도형 box-0074에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0075",
+          "message": "도형 box-0075에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0076",
+          "message": "도형 box-0076에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0077",
+          "message": "도형 box-0077에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0078",
+          "message": "도형 box-0078에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0079",
+          "message": "도형 box-0079에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0080",
+          "message": "도형 box-0080에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0081",
+          "message": "도형 box-0081에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0082",
+          "message": "도형 box-0082에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0083",
+          "message": "도형 box-0083에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0084",
+          "message": "도형 box-0084에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0085",
+          "message": "도형 box-0085에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0086",
+          "message": "도형 box-0086에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0087",
+          "message": "도형 box-0087에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0088",
+          "message": "도형 box-0088에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0089",
+          "message": "도형 box-0089에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0090",
+          "message": "도형 box-0090에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0091",
+          "message": "도형 box-0091에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0092",
+          "message": "도형 box-0092에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0093",
+          "message": "도형 box-0093에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0094",
+          "message": "도형 box-0094에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0095",
+          "message": "도형 box-0095에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0096",
+          "message": "도형 box-0096에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0097",
+          "message": "도형 box-0097에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0098",
+          "message": "도형 box-0098에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0099",
+          "message": "도형 box-0099에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0100",
+          "message": "도형 box-0100에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0101",
+          "message": "도형 box-0101에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0102",
+          "message": "도형 box-0102에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0103",
+          "message": "도형 box-0103에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0104",
+          "message": "도형 box-0104에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0105",
+          "message": "도형 box-0105에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0106",
+          "message": "도형 box-0106에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0107",
+          "message": "도형 box-0107에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0108",
+          "message": "도형 box-0108에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0109",
+          "message": "도형 box-0109에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0110",
+          "message": "도형 box-0110에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0111",
+          "message": "도형 box-0111에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0112",
+          "message": "도형 box-0112에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0113",
+          "message": "도형 box-0113에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0114",
+          "message": "도형 box-0114에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0115",
+          "message": "도형 box-0115에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0116",
+          "message": "도형 box-0116에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0117",
+          "message": "도형 box-0117에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0118",
+          "message": "도형 box-0118에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0119",
+          "message": "도형 box-0119에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0120",
+          "message": "도형 box-0120에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0121",
+          "message": "도형 box-0121에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0122",
+          "message": "도형 box-0122에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0123",
+          "message": "도형 box-0123에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0124",
+          "message": "도형 box-0124에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0125",
+          "message": "도형 box-0125에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0126",
+          "message": "도형 box-0126에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0127",
+          "message": "도형 box-0127에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0128",
+          "message": "도형 box-0128에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0129",
+          "message": "도형 box-0129에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0130",
+          "message": "도형 box-0130에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0131",
+          "message": "도형 box-0131에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0132",
+          "message": "도형 box-0132에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0133",
+          "message": "도형 box-0133에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0134",
+          "message": "도형 box-0134에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0135",
+          "message": "도형 box-0135에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0136",
+          "message": "도형 box-0136에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0137",
+          "message": "도형 box-0137에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0138",
+          "message": "도형 box-0138에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0139",
+          "message": "도형 box-0139에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0140",
+          "message": "도형 box-0140에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0141",
+          "message": "도형 box-0141에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0142",
+          "message": "도형 box-0142에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0143",
+          "message": "도형 box-0143에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0144",
+          "message": "도형 box-0144에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0145",
+          "message": "도형 box-0145에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0146",
+          "message": "도형 box-0146에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0147",
+          "message": "도형 box-0147에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0148",
+          "message": "도형 box-0148에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0149",
+          "message": "도형 box-0149에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0150",
+          "message": "도형 box-0150에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0151",
+          "message": "도형 box-0151에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0152",
+          "message": "도형 box-0152에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0153",
+          "message": "도형 box-0153에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0154",
+          "message": "도형 box-0154에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0155",
+          "message": "도형 box-0155에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0156",
+          "message": "도형 box-0156에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0157",
+          "message": "도형 box-0157에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0158",
+          "message": "도형 box-0158에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0159",
+          "message": "도형 box-0159에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0160",
+          "message": "도형 box-0160에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0161",
+          "message": "도형 box-0161에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0162",
+          "message": "도형 box-0162에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0163",
+          "message": "도형 box-0163에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0164",
+          "message": "도형 box-0164에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0165",
+          "message": "도형 box-0165에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0166",
+          "message": "도형 box-0166에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0167",
+          "message": "도형 box-0167에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0168",
+          "message": "도형 box-0168에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0169",
+          "message": "도형 box-0169에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0170",
+          "message": "도형 box-0170에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0171",
+          "message": "도형 box-0171에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0172",
+          "message": "도형 box-0172에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0173",
+          "message": "도형 box-0173에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0174",
+          "message": "도형 box-0174에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0175",
+          "message": "도형 box-0175에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0176",
+          "message": "도형 box-0176에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0177",
+          "message": "도형 box-0177에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0178",
+          "message": "도형 box-0178에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0179",
+          "message": "도형 box-0179에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0180",
+          "message": "도형 box-0180에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0181",
+          "message": "도형 box-0181에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0182",
+          "message": "도형 box-0182에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0183",
+          "message": "도형 box-0183에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0184",
+          "message": "도형 box-0184에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0185",
+          "message": "도형 box-0185에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0186",
+          "message": "도형 box-0186에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0187",
+          "message": "도형 box-0187에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0188",
+          "message": "도형 box-0188에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0189",
+          "message": "도형 box-0189에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0190",
+          "message": "도형 box-0190에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0191",
+          "message": "도형 box-0191에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0192",
+          "message": "도형 box-0192에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0193",
+          "message": "도형 box-0193에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0194",
+          "message": "도형 box-0194에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0195",
+          "message": "도형 box-0195에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0196",
+          "message": "도형 box-0196에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0197",
+          "message": "도형 box-0197에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0198",
+          "message": "도형 box-0198에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0199",
+          "message": "도형 box-0199에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0200",
+          "message": "도형 box-0200에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0201",
+          "message": "도형 box-0201에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0202",
+          "message": "도형 box-0202에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0203",
+          "message": "도형 box-0203에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0204",
+          "message": "도형 box-0204에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0205",
+          "message": "도형 box-0205에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0206",
+          "message": "도형 box-0206에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0207",
+          "message": "도형 box-0207에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0208",
+          "message": "도형 box-0208에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0209",
+          "message": "도형 box-0209에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0210",
+          "message": "도형 box-0210에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0211",
+          "message": "도형 box-0211에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0212",
+          "message": "도형 box-0212에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0213",
+          "message": "도형 box-0213에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0214",
+          "message": "도형 box-0214에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0215",
+          "message": "도형 box-0215에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0216",
+          "message": "도형 box-0216에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0217",
+          "message": "도형 box-0217에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0218",
+          "message": "도형 box-0218에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0219",
+          "message": "도형 box-0219에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0220",
+          "message": "도형 box-0220에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0221",
+          "message": "도형 box-0221에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0222",
+          "message": "도형 box-0222에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0223",
+          "message": "도형 box-0223에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0224",
+          "message": "도형 box-0224에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0225",
+          "message": "도형 box-0225에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0226",
+          "message": "도형 box-0226에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0227",
+          "message": "도형 box-0227에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0228",
+          "message": "도형 box-0228에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0229",
+          "message": "도형 box-0229에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0230",
+          "message": "도형 box-0230에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0231",
+          "message": "도형 box-0231에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0232",
+          "message": "도형 box-0232에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0233",
+          "message": "도형 box-0233에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0234",
+          "message": "도형 box-0234에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0235",
+          "message": "도형 box-0235에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0236",
+          "message": "도형 box-0236에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0237",
+          "message": "도형 box-0237에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0238",
+          "message": "도형 box-0238에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0239",
+          "message": "도형 box-0239에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0240",
+          "message": "도형 box-0240에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0241",
+          "message": "도형 box-0241에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0242",
+          "message": "도형 box-0242에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0243",
+          "message": "도형 box-0243에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0244",
+          "message": "도형 box-0244에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0245",
+          "message": "도형 box-0245에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0246",
+          "message": "도형 box-0246에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0247",
+          "message": "도형 box-0247에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0248",
+          "message": "도형 box-0248에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0249",
+          "message": "도형 box-0249에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0250",
+          "message": "도형 box-0250에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0251",
+          "message": "도형 box-0251에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0252",
+          "message": "도형 box-0252에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0253",
+          "message": "도형 box-0253에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0254",
+          "message": "도형 box-0254에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0255",
+          "message": "도형 box-0255에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0256",
+          "message": "도형 box-0256에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0257",
+          "message": "도형 box-0257에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0258",
+          "message": "도형 box-0258에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0259",
+          "message": "도형 box-0259에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0260",
+          "message": "도형 box-0260에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0261",
+          "message": "도형 box-0261에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0262",
+          "message": "도형 box-0262에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0263",
+          "message": "도형 box-0263에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0264",
+          "message": "도형 box-0264에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0265",
+          "message": "도형 box-0265에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0266",
+          "message": "도형 box-0266에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0267",
+          "message": "도형 box-0267에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0268",
+          "message": "도형 box-0268에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0269",
+          "message": "도형 box-0269에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0270",
+          "message": "도형 box-0270에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0271",
+          "message": "도형 box-0271에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0272",
+          "message": "도형 box-0272에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0273",
+          "message": "도형 box-0273에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0274",
+          "message": "도형 box-0274에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0275",
+          "message": "도형 box-0275에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0276",
+          "message": "도형 box-0276에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0277",
+          "message": "도형 box-0277에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0278",
+          "message": "도형 box-0278에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0279",
+          "message": "도형 box-0279에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0280",
+          "message": "도형 box-0280에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0281",
+          "message": "도형 box-0281에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0282",
+          "message": "도형 box-0282에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0283",
+          "message": "도형 box-0283에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0284",
+          "message": "도형 box-0284에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0285",
+          "message": "도형 box-0285에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0286",
+          "message": "도형 box-0286에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0287",
+          "message": "도형 box-0287에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0288",
+          "message": "도형 box-0288에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0289",
+          "message": "도형 box-0289에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0290",
+          "message": "도형 box-0290에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0291",
+          "message": "도형 box-0291에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0292",
+          "message": "도형 box-0292에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0293",
+          "message": "도형 box-0293에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0294",
+          "message": "도형 box-0294에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0295",
+          "message": "도형 box-0295에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0296",
+          "message": "도형 box-0296에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0297",
+          "message": "도형 box-0297에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0298",
+          "message": "도형 box-0298에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0299",
+          "message": "도형 box-0299에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0300",
+          "message": "도형 box-0300에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0301",
+          "message": "도형 box-0301에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0302",
+          "message": "도형 box-0302에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0303",
+          "message": "도형 box-0303에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0304",
+          "message": "도형 box-0304에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0305",
+          "message": "도형 box-0305에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0306",
+          "message": "도형 box-0306에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0307",
+          "message": "도형 box-0307에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0308",
+          "message": "도형 box-0308에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0309",
+          "message": "도형 box-0309에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0310",
+          "message": "도형 box-0310에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0311",
+          "message": "도형 box-0311에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0312",
+          "message": "도형 box-0312에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0313",
+          "message": "도형 box-0313에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0314",
+          "message": "도형 box-0314에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        }
+      ],
+      "processed_size": [
+        1960,
+        1844
+      ],
+      "original_size": [
+        null,
+        null
+      ]
+    },
+    {
+      "input": "fc_a:writer10_13b",
+      "engine": "paddleocrvl16lora",
+      "HTTP": 200,
+      "seconds": 4.0171416299417615,
+      "success": true,
+      "session_id": "dbeea273cb634ee9923b4d7d80b0b6c2",
+      "ocr_lines": 0,
+      "boxes": 6,
+      "warnings": [
+        {
+          "code": "proposal_detector",
+          "message": "OpenCV 후보 검출 결과입니다. 학습된 검출 가중치가 있으면 RADU_DETECTOR_WEIGHTS로 지정하세요."
+        },
+        {
+          "code": "ambiguous_arrow_endpoint",
+          "element_id": "arrow-0007",
+          "message": "화살표 arrow-0007의 연결 대상을 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0001",
+          "message": "도형 box-0001에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0002",
+          "message": "도형 box-0002에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0003",
+          "message": "도형 box-0003에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0004",
+          "message": "도형 box-0004에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0005",
+          "message": "도형 box-0005에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "cycle_review",
+          "element_id": "box-0006",
+          "message": "순환 연결에 포함된 box-0006를 원본과 대조하세요."
+        }
+      ],
+      "processed_size": [
+        633,
+        1333
+      ],
+      "original_size": [
+        null,
+        null
+      ]
+    },
+    {
+      "input": "hf-0008",
+      "engine": "paddleocrvl16lora",
+      "HTTP": 200,
+      "seconds": 26.2756328699179,
+      "success": true,
+      "session_id": "69948c2e4844443cb2b4f604e9cf8eb9",
+      "ocr_lines": 30,
+      "boxes": 12,
+      "warnings": [
+        {
+          "code": "proposal_detector",
+          "message": "OpenCV 후보 검출 결과입니다. 학습된 검출 가중치가 있으면 RADU_DETECTOR_WEIGHTS로 지정하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0001",
+          "message": "도형 box-0001에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0002",
+          "message": "도형 box-0002에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0003",
+          "message": "도형 box-0003에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0004",
+          "message": "도형 box-0004에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0005",
+          "message": "도형 box-0005에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0006",
+          "message": "도형 box-0006에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0007",
+          "message": "도형 box-0007에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0008",
+          "message": "도형 box-0008에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0009",
+          "message": "도형 box-0009에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0010",
+          "message": "도형 box-0010에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0011",
+          "message": "도형 box-0011에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0012",
+          "message": "도형 box-0012에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        }
+      ],
+      "processed_size": [
+        3024,
+        4032
+      ],
+      "original_size": [
+        null,
+        null
+      ]
+    },
+    {
+      "input": "hf-0013",
+      "engine": "paddleocrvl16lora",
+      "HTTP": 200,
+      "seconds": 24.84824983915314,
+      "success": true,
+      "session_id": "d256ca62248747d5a56ae0e8aaa32c47",
+      "ocr_lines": 27,
+      "boxes": 24,
+      "warnings": [
+        {
+          "code": "proposal_detector",
+          "message": "OpenCV 후보 검출 결과입니다. 학습된 검출 가중치가 있으면 RADU_DETECTOR_WEIGHTS로 지정하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0001",
+          "message": "도형 box-0001에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0002",
+          "message": "도형 box-0002에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0003",
+          "message": "도형 box-0003에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0004",
+          "message": "도형 box-0004에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0005",
+          "message": "도형 box-0005에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0006",
+          "message": "도형 box-0006에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0007",
+          "message": "도형 box-0007에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0008",
+          "message": "도형 box-0008에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0009",
+          "message": "도형 box-0009에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0010",
+          "message": "도형 box-0010에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0011",
+          "message": "도형 box-0011에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0012",
+          "message": "도형 box-0012에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0013",
+          "message": "도형 box-0013에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0014",
+          "message": "도형 box-0014에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0015",
+          "message": "도형 box-0015에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0016",
+          "message": "도형 box-0016에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0017",
+          "message": "도형 box-0017에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0018",
+          "message": "도형 box-0018에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0019",
+          "message": "도형 box-0019에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0020",
+          "message": "도형 box-0020에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0021",
+          "message": "도형 box-0021에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0022",
+          "message": "도형 box-0022에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0023",
+          "message": "도형 box-0023에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        },
+        {
+          "code": "isolated_element",
+          "element_id": "box-0024",
+          "message": "도형 box-0024에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+        }
+      ],
+      "processed_size": [
+        3024,
+        4032
+      ],
+      "original_size": [
+        null,
+        null
+      ]
+    }
+  ],
+  "comparison_requests": 3,
+  "saved_documents_unchanged": true
+}

@@ -1,0 +1,54 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 18673.84it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "parent-validation", "done": 100, "total": 4739, "failures": 0, "seconds": 4.982200877740979}
+{"stage": "parent-validation", "done": 200, "total": 4739, "failures": 0, "seconds": 9.33412949508056}
+{"stage": "parent-validation", "done": 300, "total": 4739, "failures": 0, "seconds": 14.362386868800968}
+{"stage": "parent-validation", "done": 400, "total": 4739, "failures": 0, "seconds": 18.86756519600749}
+{"stage": "parent-validation", "done": 500, "total": 4739, "failures": 0, "seconds": 23.051674439106137}
+{"stage": "parent-validation", "done": 600, "total": 4739, "failures": 0, "seconds": 26.338088348973542}
+{"stage": "parent-validation", "done": 700, "total": 4739, "failures": 0, "seconds": 29.569674380123615}
+{"stage": "parent-validation", "done": 800, "total": 4739, "failures": 0, "seconds": 32.73869151994586}
+{"stage": "parent-validation", "done": 900, "total": 4739, "failures": 0, "seconds": 36.06387706892565}
+{"stage": "parent-validation", "done": 1000, "total": 4739, "failures": 0, "seconds": 39.61030162777752}
+{"stage": "parent-validation", "done": 1100, "total": 4739, "failures": 0, "seconds": 42.9142725081183}
+{"stage": "parent-validation", "done": 1200, "total": 4739, "failures": 0, "seconds": 46.16483751684427}
+{"stage": "parent-validation", "done": 1300, "total": 4739, "failures": 0, "seconds": 49.432315475773066}
+{"stage": "parent-validation", "done": 1400, "total": 4739, "failures": 0, "seconds": 53.143347763922065}
+{"stage": "parent-validation", "done": 1500, "total": 4739, "failures": 0, "seconds": 56.714763247873634}
+{"stage": "parent-validation", "done": 1600, "total": 4739, "failures": 0, "seconds": 60.164739231113344}
+{"stage": "parent-validation", "done": 1700, "total": 4739, "failures": 0, "seconds": 63.579277713783085}
+{"stage": "parent-validation", "done": 1800, "total": 4739, "failures": 0, "seconds": 67.14224050100893}
+{"stage": "parent-validation", "done": 1900, "total": 4739, "failures": 0, "seconds": 70.46840029675514}
+{"stage": "parent-validation", "done": 2000, "total": 4739, "failures": 0, "seconds": 74.01939972070977}
+{"stage": "parent-validation", "done": 2100, "total": 4739, "failures": 0, "seconds": 77.41509839287028}
+{"stage": "parent-validation", "done": 2200, "total": 4739, "failures": 0, "seconds": 80.81697080470622}
+{"stage": "parent-validation", "done": 2300, "total": 4739, "failures": 0, "seconds": 84.11276211589575}
+{"stage": "parent-validation", "done": 2400, "total": 4739, "failures": 0, "seconds": 87.70158381806687}
+{"stage": "parent-validation", "done": 2500, "total": 4739, "failures": 0, "seconds": 91.1626375070773}
+{"stage": "parent-validation", "done": 2600, "total": 4739, "failures": 0, "seconds": 94.40699980407953}
+{"stage": "parent-validation", "done": 2700, "total": 4739, "failures": 0, "seconds": 97.83981629973277}
+{"stage": "parent-validation", "done": 2800, "total": 4739, "failures": 0, "seconds": 101.44407143583521}
+{"stage": "parent-validation", "done": 2900, "total": 4739, "failures": 0, "seconds": 104.90376646909863}
+{"stage": "parent-validation", "done": 3000, "total": 4739, "failures": 0, "seconds": 108.27565981307998}
+{"stage": "parent-validation", "done": 3100, "total": 4739, "failures": 0, "seconds": 111.38602602900937}
+{"stage": "parent-validation", "done": 3200, "total": 4739, "failures": 0, "seconds": 114.60387656092644}
+{"stage": "parent-validation", "done": 3300, "total": 4739, "failures": 0, "seconds": 117.99174083210528}
+{"stage": "parent-validation", "done": 3400, "total": 4739, "failures": 0, "seconds": 121.94248232105747}
+{"stage": "parent-validation", "done": 3500, "total": 4739, "failures": 0, "seconds": 125.28704826394096}
+{"stage": "parent-validation", "done": 3600, "total": 4739, "failures": 0, "seconds": 128.89793828083202}
+{"stage": "parent-validation", "done": 3700, "total": 4739, "failures": 0, "seconds": 132.21305661601946}
+{"stage": "parent-validation", "done": 3800, "total": 4739, "failures": 0, "seconds": 135.44875835906714}
+{"stage": "parent-validation", "done": 3900, "total": 4739, "failures": 0, "seconds": 138.7328513097018}
+{"stage": "parent-validation", "done": 4000, "total": 4739, "failures": 0, "seconds": 142.26475087786093}
+{"stage": "parent-validation", "done": 4100, "total": 4739, "failures": 0, "seconds": 145.5151228569448}
+{"stage": "parent-validation", "done": 4200, "total": 4739, "failures": 0, "seconds": 148.95643250690773}
+{"stage": "parent-validation", "done": 4300, "total": 4739, "failures": 0, "seconds": 152.28568837605417}
+{"stage": "parent-validation", "done": 4400, "total": 4739, "failures": 0, "seconds": 155.82257060380653}
+{"stage": "parent-validation", "done": 4500, "total": 4739, "failures": 0, "seconds": 159.57068499084562}
+{"stage": "parent-validation", "done": 4600, "total": 4739, "failures": 0, "seconds": 175.5451586949639}
+{"stage": "parent-validation", "done": 4700, "total": 4739, "failures": 0, "seconds": 188.76339219976217}
+{"stage": "parent-validation", "done": 4739, "total": 4739, "failures": 0, "seconds": 195.04587754281238}
+{"stage": "parent-repeat", "done": 8, "total": 8, "failures": 0, "seconds": 0.5002028667367995}

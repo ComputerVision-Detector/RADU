@@ -1,0 +1,2389 @@
+{
+  "predictions": [
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0000",
+      "text": "output Projection",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0001",
+      "text": "_input [2,40016]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0002",
+      "text": "Linear \\(40\\% \\rightarrow 28\\%\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0003",
+      "text": "[2,280]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0004",
+      "text": "Residual",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0005",
+      "text": "××",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0006",
+      "text": "[2,2∞∞]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0007",
+      "text": "attn out [2,2080]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0008",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0009",
+      "text": "[2,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0010",
+      "text": "MLPBlock (MoE)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0011",
+      "text": "- RMS Norm [2, 2f80]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0012",
+      "text": "Router",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0013",
+      "text": "Linear \\(2880 \\rightarrow 32\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0014",
+      "text": "Lg [2,32]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0015",
+      "text": "ToP-K Expert Selection",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0016",
+      "text": "L_Top-4 [2,32] \\rightarrow [2,4]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0017",
+      "text": "Expert weight Softmax [2,4]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0018",
+      "text": "Expert MLP",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0019",
+      "text": "MCP#1",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0020",
+      "text": "[32,5760,2800]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0021",
+      "text": "- Top-4 往[2,4,5760,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0022",
+      "text": "einsum \\(\\rightarrow\\) [2,4,5760]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0023",
+      "text": "SiwigLU",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0024",
+      "text": "[2,4,5760]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0025",
+      "text": "아지막 차원 5760 \\(\\rightarrow\\) 2880 + 2880",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0026",
+      "text": "望外[2,4,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0027",
+      "text": "ln4#2",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0028",
+      "text": "[Weight [32, 2880, 2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0029",
+      "text": "Top4 包扎 \\(\\rightarrow\\) [z,4,2880,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0030",
+      "text": "einSunn \\(\\rightarrow\\) [2,4,2∞∞]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0031",
+      "text": "Distributed All-reduce [2,4,2,2,20]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0032",
+      "text": "HLP #2 Bias [2,4,2dfo]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0005",
+      "region_id": "det-0033",
+      "text": "Expert weight Sum",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0000",
+      "text": "GPT-099 - 206.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0001",
+      "text": "hugging face modeling_gpt_055",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0002",
+      "text": "GPT-033s For Causa| LM",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0003",
+      "text": "GPT-055 Model",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0004",
+      "text": "Token IDs",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0005",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0006",
+      "text": "Embedding",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0008",
+      "text": "Position / RoPE 게산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0010",
+      "text": "-inhv-freq",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0011",
+      "text": "Position_25",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0016",
+      "text": "Attention Mask",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0021",
+      "text": "Transformer Block x24.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0008",
+      "region_id": "det-0022",
+      "text": "Gpt-loss Decoder layer",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0000",
+      "text": "NO.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0001",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0002",
+      "text": "파이썬으로 만드는 인공지능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0003",
+      "text": "에이전드 (agent)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0005",
+      "text": "- AI (인공지능 : Artificial intelligence)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0006",
+      "text": "- 지능적으로 행동하는 계산 에어컨트를 만들고 분석하는 학문 분야",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0008",
+      "text": "-약한 인공지능 : 한 가지 일에 특화된 인공지능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0009",
+      "text": "- 강한 인공지능 (AGI): 인간 지능에 필적하는 인공지능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0011",
+      "text": "○ 告封告合",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0012",
+      "text": "-상태가 변하는 상황에서 개선에게 유리한 행동을 찾아가도록 학습하는 기법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0013",
+      "text": "・ヨク ノルト お母を",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0014",
+      "text": "-인간이 사용하는 규칙을 수첩하고 프로그래밍해 인공차능을 안드는 방식",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0015",
+      "text": "(x) 의료 진단용 전문가 시스템 아이신",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0016",
+      "text": "체학습의 목적은 새로운 데이터가 들어왔을 때",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0017",
+      "text": "어제 할습 방법은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0018",
+      "text": "정확히 논의하는 것",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0019",
+      "text": "정확히 논득하는 것\n즉, 일반화 낭격을 극대화",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0022",
+      "text": "옷이 숫자 인식를 만들 때 전표나 우편물 등에서 다양한 많은 샘플을 수집해 데이터로 활용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0023",
+      "text": "(어절 (Feature))",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0024",
+      "text": "-계학습에가 각 특집",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0025",
+      "text": "샘플 하나의 여러개의 특징이 있으면 특징 벡터",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0013",
+      "region_id": "det-0026",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0000",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0001",
+      "text": "Adagrad:",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0002",
+      "text": "- 이전 그래이디언트를 낙적한 정보를 이용하여 학습률을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0003",
+      "text": "적응적으로 손잡이는 기법.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0005",
+      "text": "- 이전 gadi이나 를 누적할 때 오래된 것이 영양을 줄이는 점책을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0006",
+      "text": "사용하여 Adgrad를 개선한 기법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0008",
+      "text": "- RMS prop 에 모벤텀을 적용하여 RMS prop를 개선한 기법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0009",
+      "text": "- 돌티아이저 (optimize et)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0010",
+      "text": "-SGD",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0011",
+      "text": "Momeh tum SGD",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0012",
+      "text": "A nagrad",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0013",
+      "text": "RMS Drop",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0014",
+      "text": "A dam",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0015",
+      "text": "RMSprop of hyper parameter 'tho'는 새로운 gradient의 영향을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0016",
+      "text": "줄이는 역할, 잡이 작을 수록 영향력이 줄어든다.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0018",
+      "text": "1. 데이터셋 크기 (빅큼)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0019",
+      "text": "2. 하이버 매개변수 계속 (아궁 송음)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0029",
+      "region_id": "det-0020",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0000",
+      "text": "37",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0001",
+      "text": "7",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0002",
+      "text": "0",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0003",
+      "text": "\\(^{*}\\)！",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0004",
+      "text": "시간이는 날씨",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0007",
+      "text": "て,자연상수",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0008",
+      "text": "0 계산함수와 시그로이드 함수는 비산등급 학수",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0009",
+      "text": "0 계한형수와\n-선형형수 :\n입력의 충수배번충 변한는 날수. (척산1.개로 그릴 수 있음)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0010",
+      "text": "O배선향선수：흥길선 1개는 그릴 스릴날 날짜.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0011",
+      "text": "○ 선향함수를 선정낭에 이용하지 않는 이유.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0012",
+      "text": "- 층을 아무리 깊게 해도 '온닉증이 없는 네트워크'로도",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0013",
+      "text": "쪽논개를 잘 쓰 있음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0014",
+      "text": "○ A 潜虫 形线 B 蛀叶 松",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0015",
+      "text": "A얼의 개수와 B행의 개수가 같아야 계산가능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0025",
+      "text": "胡개쇼：3개",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0026",
+      "text": "얼굴수：크개",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0027",
+      "text": "-이렇게 계산하면 결과 C행렬은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0028",
+      "text": "A행렬의 행수와 B행렬의 열수가 됨",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0029",
+      "text": "꿈을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0030",
+      "text": "-데이터가 아닐 클래스에 속하나",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0031",
+      "text": "0 171",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0032",
+      "text": "- 잡녁 데이터에서 얻 손적인 슈퍼를 대뜩대를 살고",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0033",
+      "region_id": "det-0033",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0000",
+      "text": "NO.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0001",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0003",
+      "text": "협력 데이터 크기 (H, W)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0005",
+      "text": "필터 371 (FH, FW)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0008",
+      "text": "출력 크기 (OH, OW)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0009",
+      "text": "패딩 P",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0012",
+      "text": "스트라이드 S",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0015",
+      "text": "※ 정수로 떨어져야 함. (행렬의 크기에 때문).",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0017",
+      "text": "- 축취벌 입력 데이터는 각 필터 와반 계산 (1번은 1번 필터와 2번은 2번 필터와)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0018",
+      "text": "계산된 각 채널 갑은 더함.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0019",
+      "text": "그것이 홀럭 행렬 중 하나의 갑이 됨",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0021",
+      "text": "-세도·조방향의 여산을 공간을 줄이는 연산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0022",
+      "text": "- 최대 돌릿 : 영역에서 가장 큰 원소 하나를 개범",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0023",
+      "text": "계산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0024",
+      "text": "- 평균 풀림 : 영역에서 평균을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0025",
+      "text": "-대부분 이미 분야에서는 죄로 좌대 풀릿을 사용.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0026",
+      "text": "-특징 ① 학습해야 할 매개변수가 없다.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0027",
+      "text": "② 채널 쓰가 변하지 않는다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0028",
+      "text": "③ 압력의 변화에 영향을 적게 받는다(강진하다)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0048",
+      "region_id": "det-0029",
+      "text": "Keun Young Co",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0052",
+      "region_id": "det-0000",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0052",
+      "region_id": "det-0002",
+      "text": "- 소포트 앰스 와 교차 엔트코피 뇌차를 접합한 계층",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0052",
+      "region_id": "det-0004",
+      "text": "- 원가 평소 날하는 언어를 컴퓨터가 이해하도록 난도 기술",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0000",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0002",
+      "text": "-단어의 의망은 주변 단어에 의해 형 성된다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0003",
+      "text": "-단어 겨체에는 의마가 없고, 그 한마가 사용된 ‘맥각’이 의미를 형성한다.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0004",
+      "text": "L 예곽에간 특정 언어를 중심에 둔 그 주변 단어",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0006",
+      "text": "- 액각의 크기(주변 단어를 열 쳐나 포함할지.)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0007",
+      "text": "L(Nno에서인도옥(필터)와 개념은 같은데 답는 것이 다를 뿐",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0009",
+      "text": "-어떤 한어에 극복했을 때,그 즉변에 어떤 단어가 몇 번이나 등장하는지를",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0010",
+      "text": "세어 졸데하는 방법 - 환점: 멀룻가 꺼지면 넥믹 거배해짐",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0013",
+      "text": "- 액악에서 모든 단어에 대해 동시 발생하는 단어를 표에 정리한 것.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0014",
+      "text": "ㄴ 동시발생 행렬을 이용하 단어를 벡터로 44벌 수 있음",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0016",
+      "text": "-단어 베트리 휴사도를 나타낼 때 가주 이용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0017",
+      "text": "- 분자에는 벨터의 내적, 분포에는 벨터의 노름이 등장",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0018",
+      "text": "T L2 上를 개산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0019",
+      "text": "-두벽가 걷는 방양에 얼마나 비슷한가",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0020",
+      "text": "L 두 방향이 완전히 같다면 1, 다르다면 (반대다면) -1 이럴",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0021",
+      "text": "코사인유사호가",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0022",
+      "text": "-코드 7현 새는 제로 벨라 들어 오게 되면 O으로 4누기 오류가 발상해서",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0023",
+      "text": "이논 왜이 봐야\nePS(엡셜론)의 작은 잡을 더감.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0057",
+      "region_id": "det-0024",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0001",
+      "text": "NO.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0002",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0004",
+      "text": "h",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0006",
+      "text": "o에지 검출 (edge detection)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0007",
+      "text": "-에지를 검찰해 둘제이 경계를 폐목선으로 나타내는길.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0008",
+      "text": "-에지 검출 알고짐은 물체 배척의 명암이 서서히 변하고 물체",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0009",
+      "text": "정계는 명암이 급격히 변하는 특성을 활용함",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0010",
+      "text": "-에지연산자:",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0011",
+      "text": "L 예지를 검총하기 위해 사용하는 연산 방법도는 2 연산에 사용되는 필터(커널)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0012",
+      "text": "-권불은은 계싼방법 에지연 산자(에지 필터)는 2계산에 넣어주는 숫자 배열",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0013",
+      "text": "ex.간단하게 뒷원 영상이 있음",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0014",
+      "text": "[10, 10, 10, 100, 100, 100]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0015",
+      "text": "에지 필터는 [-1, 0, 1]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0016",
+      "text": "영상위를 한 칸씩 움직이며 컨블루션을 진행.(컵쳐있는 갑거대 끝하고 전녁 여하기)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0017",
+      "text": "[10, 10, 10, 100, 100, 100]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0018",
+      "text": "\\(10(-1)+10(0)+10(1)=-10+10=0\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0019",
+      "text": "아라서 첫번째 결과는 0",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0020",
+      "text": "그러면 여시에서 줄녓 에미 영상 f'은 (0, 90, 90, 0] 이 듬",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0021",
+      "text": "- 팬프 에지 (ramp edge)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0022",
+      "text": "L 명암이 열 화소에 걸려 변하는 헌상",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0023",
+      "text": "(여러 화소에 걸쳐 잠진적으로 번하는 에지)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0024",
+      "text": "- 亚补（zero crossing）",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0025",
+      "text": "L 완쪽과 오른쪽에 박호가 여돈 반응이 나타나고 자신은 잊을 갖는 위치",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0026",
+      "text": "- 가장 널리 쓰이는 옛에지 연산자의 필터 (프레윗 양소비인 연산자)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0027",
+      "text": "-에지길을 묶져",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0028",
+      "text": "에지 연산자: 어지를 검출해 위한 연산 방법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0029",
+      "text": "프레윗/소비일연산자:대표적인에지연산자",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0030",
+      "text": "프레윗 / 소벨 떨터 : 해양 연산자에서 사용하는 구체적인 필터",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0077",
+      "region_id": "det-0031",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0000",
+      "text": "·최소 평균 제품 오차 (LMSE)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0001",
+      "text": "- 모든 점을 대상으로 오류를 제신하고 최소 오류를 범하는 질선을 찾는 얼굴리증",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0002",
+      "text": "6 허프 번환 과 최소평균제품 요는 돌 다 아웃라이어에",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0003",
+      "text": "민감한 궁인하지만은 개범",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0004",
+      "text": "강안한 측정",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0005",
+      "text": "-아웃라이어를 길래내는 파정을 가진 콕정 기법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0006",
+      "text": "RA N SAC",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0007",
+      "text": "-인다이어와 야운라이어가 섞여 있는 상호상에서 인다이어를 찾아",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0008",
+      "text": "회적 근사하는 기법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0009",
+      "text": "-어미 영상에서 선분을 특징하는 문제에서 적용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0010",
+      "text": "헌담하게 득 접을 선택하고 득 검을 지내는 길선을 계산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0011",
+      "text": "일정한 양의 오차 t를 허용해 긱선에 일치하는 점의 개수를 센",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0012",
+      "text": "개속가 임계갑을 넘지 못하면 가능성이 없다 보고 버릭",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0013",
+      "text": "척선에 일차하는 청이 임계갑을 넘으면 점을 가지고 최적 직선을 측정",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0014",
+      "text": "측정 오류가 합계객보다 작으면 핸군에 축가 그렇지 안중으면 버릴",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0015",
+      "text": "(e)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0016",
+      "text": "에너",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0017",
+      "text": "아닐 번복 흑 번복을 아두 면 효성균 좌적을 장아 출력",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0018",
+      "text": "·에지어서 곡선",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0019",
+      "text": "-연곡선:쌀검과 끝점이 다른 곡선",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0020",
+      "text": "-단힌곡선(패곡선):어지가 한 버킬 돌아서 처음 위치로 연결되는 곡선",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0081",
+      "region_id": "det-0021",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0000",
+      "text": "매칭",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0005",
+      "text": "간주하는 과정 임계갚 방법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0007",
+      "text": "2.최근접 이웃",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0010",
+      "text": "3.최근접이웃기리비율",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0015",
+      "text": "· Kd E21",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0016",
+      "text": "- 이진 밤색 트리를 특칭점 매칭에 건합하게 개조한 것",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0017",
+      "text": "0. 특영변환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0018",
+      "text": "- 3차원 절이 2차원 평면으로 변환되는 가하 관계",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0019",
+      "text": "·평면 화로그치리 (화로그대 되)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0020",
+      "text": "-사로 다른 득 이야기에서 존은 평면이 어떻게 위치 방향 끼가",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0021",
+      "text": "살라져 보이는지를 하나의 행태로 표현한 것",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0022",
+      "text": "-저한퇴 상황에서 아직어지는 특엽 변환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0087",
+      "region_id": "det-0023",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0088",
+      "region_id": "det-0000",
+      "text": "· 강인한 호모그래피 특정",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0088",
+      "region_id": "det-0001",
+      "text": "- 잘망종 사용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0088",
+      "region_id": "det-0002",
+      "text": "-RANSAC 사후.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0088",
+      "region_id": "det-0003",
+      "text": "RANSAC 사통.\nL 샘플에 석여있는 아웃라이어를 회피하면서 최적해를 걷하는 일반 개업",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0088",
+      "region_id": "det-0004",
+      "text": "-PROSAC : RANSAC 를 개선한 것",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0088",
+      "region_id": "det-0005",
+      "text": "Keun Young",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0090",
+      "region_id": "det-0001",
+      "text": "\\(V=0, u=-1\\) \\(f(5,2)=0\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0090",
+      "region_id": "det-0016",
+      "text": "같은 좌표를 가리키고",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0090",
+      "region_id": "det-0017",
+      "text": "이놈이",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0090",
+      "region_id": "det-0018",
+      "text": "여와",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0090",
+      "region_id": "det-0032",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0000",
+      "text": "Page.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0001",
+      "text": "Date.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0002",
+      "text": "⑨거리사례 비교법 (APT. 빌리에 창용)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0003",
+      "text": "문의 송가 동일 살긋",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0004",
+      "text": "- 물건이 많아야 함. (2)개로는 바로 많음 충족",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0005",
+      "text": "창신 물건 (평화 6개월)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0006",
+      "text": "창문",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0007",
+      "text": "12층 밑줄돛 1층은 10% 배척",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0008",
+      "text": "\\(40\\div\\frac{6}{61}=50\\div61\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0009",
+      "text": "35% 11 11 25% (배점",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0010",
+      "text": "식은 떠수는 구도가능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0011",
+      "text": "홍인춘향사후소염식 → 판매액액기를 늘어났",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0012",
+      "text": "'꽃의 쑥쑥 빛나는 얼굴 잘맞이 짜릿한 꽃새기'",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0013",
+      "text": "· 윤리의 논리 봉한 움직임 참의의의 제의",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0014",
+      "text": "2~ 某时间 >73% (05:17)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0015",
+      "text": "② 송일환원법 (쌍) 브라스텔 (널) APT)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0016",
+      "text": "1.0102",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0017",
+      "text": "\\(2\\frac{2}{5}\\left(\\frac{1}{5}9\\right)\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0018",
+      "text": "=10% 10%",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0019",
+      "text": "(×) 105",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0020",
+      "text": "수익률 = 희자량",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0021",
+      "text": "C52非1352.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0022",
+      "text": "(×) \\(10\\% \\rightarrow 10\\%\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0023",
+      "text": "103~303 \\(\\rightarrow\\) 8~9%",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0024",
+      "text": "\\(5^{03} \\sim 10^{03} \\rightarrow 6 \\sim 11\\%\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0025",
+      "text": "\\(100\\%\\) \\(\\rightarrow\\) 5%",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0026",
+      "text": "3003 … → 4%",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0027",
+      "text": "曾是风雪",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0028",
+      "text": "=2\\frac{1}{2}×123",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0029",
+      "text": "무사수욕을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0030",
+      "text": "(2) \\(\\tan\\frac{10\\frac{1}{2}}{3\\frac{1}{2}}\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0094",
+      "region_id": "det-0031",
+      "text": "www.kumhongfan",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0000",
+      "text": "year month day (",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0002",
+      "text": "손님이야 할 얘를",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0003",
+      "text": "데야 할 애를 안다는 것은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0004",
+      "text": "슬픈 일이다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0005",
+      "text": "잊어야 할 때를 안하는 것은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0006",
+      "text": "슬픈 일이다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0007",
+      "text": "내가 나를 안다는 것은 더욱",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0008",
+      "text": "슬픈 일이다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0009",
+      "text": "우리는 잠시 세상에",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0010",
+      "text": "매물가가는 사람들",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0011",
+      "text": "네가 보고 있는 것은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0012",
+      "text": "나의 흰구름",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0013",
+      "text": "나가 보고 있는 것은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0014",
+      "text": "나의 환경을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0015",
+      "text": "누군가 개구쟁이 화가가 있어",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0016",
+      "text": "원들 봇으로 날쯤히 자운 뒤",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0017",
+      "text": "엉뚱한 곳에 다시 붙잠히 그러봄어 줄 수는",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0018",
+      "text": "얇는 일일까?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0019",
+      "text": "예야 할 사람을 예나보내지 못하는 것은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0020",
+      "text": "안타까운 일이다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0021",
+      "text": "잊어야 할 사람을 잊지 못하는 것은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0022",
+      "text": "안타까운 일이다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0023",
+      "text": "그러한 나를 넘가 안대는 것은 더더욱",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0024",
+      "text": "안타까운 일이다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0098",
+      "region_id": "det-0025",
+      "text": "Keun Young Co.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0000",
+      "text": "float; left;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0001",
+      "text": "Padding: SPx 0;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0002",
+      "text": "than Sition; all 0.45 g",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0003",
+      "text": "carsoft: Pointer;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0004",
+      "text": "position: relative;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0005",
+      "text": "menu>li :hover",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0006",
+      "text": "background - color: #333335;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0007",
+      "text": "(0|0|:#fff;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0009",
+      "text": ". submenu",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0010",
+      "text": "with: 100%;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0011",
+      "text": "margin-top: 5px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0012",
+      "text": "display in one;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0013",
+      "text": "position: absolute;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0014",
+      "text": "2-index: 1;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0015",
+      "text": "background- (dori #33335;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0017",
+      "text": ".submehu>li≤",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0018",
+      "text": "with th;100%;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0019",
+      "text": "padding: 5px 0;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0020",
+      "text": "tran sition: all 0,45;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0021",
+      "text": "float: left;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0023",
+      "text": "。submenu > li : hover {",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0024",
+      "text": "background - color#fffff0",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0111",
+      "region_id": "det-0025",
+      "text": "(dor: #0009)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0000",
+      "text": "프로젝트 name: 실습 #1(202504187",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0001",
+      "text": "坐台#1.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0002",
+      "text": "(힘쓸)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0003",
+      "text": "* 클루J에서 기입해야 할 주석을 기입",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0004",
+      "text": "んっこーない",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0005",
+      "text": "흔하겠지",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0006",
+      "text": "1112",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0007",
+      "text": "hint: \\((i+1)\\times10t\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0008",
+      "text": "10",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0009",
+      "text": "Ragged Array 작성.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0010",
+      "text": "20",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0011",
+      "text": "21",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0012",
+      "text": "32",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0013",
+      "text": "31",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0014",
+      "text": "30",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0015",
+      "text": "40",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0016",
+      "text": "41",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0017",
+      "text": "* 4개의 메소드 & main 메소드 작성",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0018",
+      "text": "- make Array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0019",
+      "text": "*",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0020",
+      "text": "<문제>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0021",
+      "text": "- initialize Array: \\((\\overline{i}+1) * 10 + \\overline{j} \\geq 0\\) ~ (整0)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0022",
+      "text": "얻는이",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0023",
+      "text": "\\(2\\frac{1}{2}\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0024",
+      "text": "다음 그림과 같은 kaggel Array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0025",
+      "text": "향의 합을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0026",
+      "text": "- print Array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0027",
+      "text": "잦을 초기화하고,풀려한 후에 가",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0028",
+      "text": "- sumRowData (4번 반목하여 초촌 - mainout)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0029",
+      "text": "70201 즐겁니서요.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0030",
+      "text": "* main 메소드에서 빈복문을 사용할 겹, for-each 문 사용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0031",
+      "text": "(length \\times)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0032",
+      "text": "$e\\rightarrow3$단계의 작업",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0033",
+      "text": "빈들고 초기화하고 줄려",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0034",
+      "text": "시작",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0035",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0036",
+      "text": "RA 생성→make Array()사용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0037",
+      "text": "대상 배열",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0038",
+      "text": "For each element in",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0039",
+      "text": "4번 난복",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0040",
+      "text": "Initialize Array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0041",
+      "text": "S",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0042",
+      "text": "Sum Row Pata (?)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0043",
+      "text": "RA 跡 圣 7101",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0044",
+      "text": "主音",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0045",
+      "text": "파라미터 자리",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0046",
+      "text": "RA 흘러",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0047",
+      "text": "한복",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0048",
+      "text": "핀모",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0049",
+      "text": "C>For-each",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0050",
+      "text": "곧",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0051",
+      "text": "Row data 赴 查 跌",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0052",
+      "text": "A",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0053",
+      "text": "",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0054",
+      "text": "public static int[72] makeAnray()",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0055",
+      "text": "print Array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0056",
+      "text": "initialize Array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0057",
+      "text": "\\(T=0\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0058",
+      "text": "makeArray",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0059",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0060",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0061",
+      "text": "干",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0062",
+      "text": "\\(T=0\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0063",
+      "text": "i < array.length",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0064",
+      "text": "int[C]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0065",
+      "text": "ragged Array = new int [number Of Row]};",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0066",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0067",
+      "text": "丁",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0068",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0069",
+      "text": "F",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0070",
+      "text": "i < array.length",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0071",
+      "text": "raggedArray[0] = heun int[3]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0072",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0073",
+      "text": "\\(j+1\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0074",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0075",
+      "text": "return array",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0076",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0077",
+      "text": "2,1,2,3",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0078",
+      "text": "6",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0079",
+      "text": "return",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0080",
+      "text": "↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0081",
+      "text": "\\(a\\sqrt{a}x\\sqrt{x}+1\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0082",
+      "text": "for each element in",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0083",
+      "text": "++",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0084",
+      "text": "array [i]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0085",
+      "text": ">",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0086",
+      "text": "array[7]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0087",
+      "text": "眠止立竟死",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0088",
+      "text": "\\(=(\\sqrt{1}+1)\\times10+\\sqrt{1}\\)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0137",
+      "region_id": "det-0089",
+      "text": "\\(J=0\\)",
+      "hit_generation_limit": false
+    }
+  ],
+  "failures": [],
+  "seconds": 18.470294882077724,
+  "complete": true
+}

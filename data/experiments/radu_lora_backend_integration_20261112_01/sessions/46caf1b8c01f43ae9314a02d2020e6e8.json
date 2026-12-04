@@ -1,0 +1,514 @@
+{
+  "version": "1.0",
+  "image": {
+    "width": 414,
+    "height": 1333,
+    "source_url": "/api/sessions/46caf1b8c01f43ae9314a02d2020e6e8/image",
+    "processed_source_url": "/api/sessions/46caf1b8c01f43ae9314a02d2020e6e8/processed-image",
+    "source_file": "writer10_10b.png"
+  },
+  "elements": [
+    {
+      "id": "arrow-0002",
+      "type": "Arrow",
+      "bbox": [
+        208,
+        454,
+        219,
+        527
+      ],
+      "confidence": 0.35,
+      "source": "opencv-arrowhead-proposal",
+      "start": [
+        218,
+        454
+      ],
+      "end": [
+        208,
+        526
+      ],
+      "arrowhead_detected": true
+    },
+    {
+      "id": "arrow-0005",
+      "type": "Arrow",
+      "bbox": [
+        177,
+        862,
+        207,
+        908
+      ],
+      "confidence": 0.35,
+      "source": "opencv-arrowhead-proposal",
+      "start": [
+        206,
+        862
+      ],
+      "end": [
+        177,
+        907
+      ],
+      "arrowhead_detected": true
+    },
+    {
+      "id": "arrow-0006",
+      "type": "Arrow",
+      "bbox": [
+        373,
+        906,
+        397,
+        958
+      ],
+      "confidence": 0.35,
+      "source": "opencv-arrowhead-proposal",
+      "start": [
+        373,
+        957
+      ],
+      "end": [
+        396,
+        906
+      ],
+      "arrowhead_detected": true
+    },
+    {
+      "id": "arrow-0007",
+      "type": "Arrow",
+      "bbox": [
+        346,
+        907,
+        398,
+        908
+      ],
+      "confidence": 0.35,
+      "source": "opencv-arrowhead-proposal",
+      "start": [
+        346,
+        907
+      ],
+      "end": [
+        397,
+        907
+      ],
+      "arrowhead_detected": true
+    },
+    {
+      "id": "arrow-0009",
+      "type": "Arrow",
+      "bbox": [
+        23,
+        1190,
+        93,
+        1220
+      ],
+      "confidence": 0.35,
+      "source": "opencv-arrowhead-proposal",
+      "start": [
+        92,
+        1190
+      ],
+      "end": [
+        23,
+        1219
+      ],
+      "arrowhead_detected": true
+    },
+    {
+      "id": "box-0001",
+      "type": "Box",
+      "bbox": [
+        146,
+        10,
+        399,
+        129
+      ],
+      "confidence": 0.35,
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "box-0003",
+      "type": "Box",
+      "bbox": [
+        228,
+        592,
+        256,
+        625
+      ],
+      "confidence": 0.35,
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "box-0004",
+      "type": "Box",
+      "bbox": [
+        292,
+        797,
+        330,
+        851
+      ],
+      "confidence": 0.35,
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "box-0008",
+      "type": "Box",
+      "bbox": [
+        12,
+        1184,
+        272,
+        1322
+      ],
+      "confidence": 0.35,
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "box-0010",
+      "type": "Box",
+      "bbox": [
+        132,
+        1206,
+        182,
+        1287
+      ],
+      "confidence": 0.35,
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "ocr-text-0001",
+      "type": "Text",
+      "bbox": [
+        186.0,
+        16.0,
+        391.0,
+        126.0
+      ],
+      "text": "start",
+      "original_text": "start",
+      "confidence": null,
+      "source": "paddleocrvl16lora"
+    },
+    {
+      "id": "ocr-text-0002",
+      "type": "Text",
+      "bbox": [
+        66.0,
+        266.0,
+        338.0,
+        386.0
+      ],
+      "text": "Input V",
+      "original_text": "Input V",
+      "confidence": null,
+      "source": "paddleocrvl16lora"
+    },
+    {
+      "id": "ocr-text-0003",
+      "type": "Text",
+      "bbox": [
+        125.0,
+        571.0,
+        269.0,
+        642.0
+      ],
+      "text": "V>0",
+      "original_text": "V>0",
+      "confidence": null,
+      "source": "paddleocrvl16lora"
+    },
+    {
+      "id": "ocr-text-0004",
+      "type": "Text",
+      "bbox": [
+        179.0,
+        756.0,
+        347.0,
+        885.0
+      ],
+      "text": "True",
+      "original_text": "True",
+      "confidence": null,
+      "source": "paddleocrvl16lora"
+    },
+    {
+      "id": "ocr-text-0005",
+      "type": "Text",
+      "bbox": [
+        36.0,
+        922.0,
+        341.0,
+        1036.0
+      ],
+      "text": "output V",
+      "original_text": "output V",
+      "confidence": null,
+      "source": "paddleocrvl16lora"
+    },
+    {
+      "id": "ocr-text-0006",
+      "type": "Text",
+      "bbox": [
+        45.0,
+        1196.0,
+        197.0,
+        1304.0
+      ],
+      "text": "end",
+      "original_text": "end",
+      "confidence": null,
+      "source": "paddleocrvl16lora"
+    }
+  ],
+  "relations": [
+    {
+      "id": "contains-box-0001-ocr-text-0001",
+      "type": "contains",
+      "source": "box-0001",
+      "target": "ocr-text-0001",
+      "status": "inferred"
+    },
+    {
+      "id": "near-box-0004-ocr-text-0004",
+      "type": "near_text",
+      "source": "box-0004",
+      "target": "ocr-text-0004",
+      "status": "review"
+    },
+    {
+      "id": "contains-box-0008-ocr-text-0006",
+      "type": "contains",
+      "source": "box-0008",
+      "target": "ocr-text-0006",
+      "status": "inferred"
+    },
+    {
+      "id": "edge-arrow-0002",
+      "type": "flows_to",
+      "source": "box-0003",
+      "target": "box-0003",
+      "arrow_id": "arrow-0002",
+      "direction": "right",
+      "endpoint_method": "explicit",
+      "status": "review"
+    },
+    {
+      "id": "edge-arrow-0005",
+      "type": "flows_to",
+      "source": "box-0004",
+      "target": "box-0004",
+      "arrow_id": "arrow-0005",
+      "direction": "right",
+      "endpoint_method": "explicit",
+      "status": "review"
+    },
+    {
+      "id": "edge-arrow-0006",
+      "type": "flows_to",
+      "source": "box-0004",
+      "target": "box-0004",
+      "arrow_id": "arrow-0006",
+      "direction": "right",
+      "endpoint_method": "explicit",
+      "status": "review"
+    },
+    {
+      "id": "edge-arrow-0007",
+      "type": "flows_to",
+      "source": "box-0004",
+      "target": "box-0004",
+      "arrow_id": "arrow-0007",
+      "direction": "right",
+      "endpoint_method": "explicit",
+      "status": "review"
+    },
+    {
+      "id": "edge-arrow-0009",
+      "type": "flows_to",
+      "source": "box-0008",
+      "target": "box-0008",
+      "arrow_id": "arrow-0009",
+      "direction": "right",
+      "endpoint_method": "explicit",
+      "status": "review"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "proposal_detector",
+      "message": "OpenCV 후보 검출 결과입니다. 학습된 검출 가중치가 있으면 RADU_DETECTOR_WEIGHTS로 지정하세요."
+    },
+    {
+      "code": "ambiguous_text_attachment",
+      "element_id": "ocr-text-0004",
+      "message": "텍스트 ocr-text-0004의 도형 포함 관계를 확인하세요."
+    },
+    {
+      "code": "ambiguous_arrow_endpoint",
+      "element_id": "arrow-0002",
+      "message": "화살표 arrow-0002의 연결 대상을 확인하세요."
+    },
+    {
+      "code": "ambiguous_arrow_endpoint",
+      "element_id": "arrow-0005",
+      "message": "화살표 arrow-0005의 연결 대상을 확인하세요."
+    },
+    {
+      "code": "ambiguous_arrow_endpoint",
+      "element_id": "arrow-0006",
+      "message": "화살표 arrow-0006의 연결 대상을 확인하세요."
+    },
+    {
+      "code": "ambiguous_arrow_endpoint",
+      "element_id": "arrow-0007",
+      "message": "화살표 arrow-0007의 연결 대상을 확인하세요."
+    },
+    {
+      "code": "ambiguous_arrow_endpoint",
+      "element_id": "arrow-0009",
+      "message": "화살표 arrow-0009의 연결 대상을 확인하세요."
+    },
+    {
+      "code": "isolated_element",
+      "element_id": "box-0001",
+      "message": "도형 box-0001에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+    },
+    {
+      "code": "isolated_element",
+      "element_id": "box-0010",
+      "message": "도형 box-0010에 연결된 화살표가 없습니다. 원본의 고립 요소인지 확인하세요."
+    },
+    {
+      "code": "cycle_review",
+      "element_id": "box-0003",
+      "message": "순환 연결에 포함된 box-0003를 원본과 대조하세요."
+    },
+    {
+      "code": "cycle_review",
+      "element_id": "box-0004",
+      "message": "순환 연결에 포함된 box-0004를 원본과 대조하세요."
+    },
+    {
+      "code": "cycle_review",
+      "element_id": "box-0008",
+      "message": "순환 연결에 포함된 box-0008를 원본과 대조하세요."
+    }
+  ],
+  "ocr": {
+    "engine": "paddleocrvl16lora",
+    "text": "start\nInput V\nV>0\nTrue\noutput V\nend",
+    "lines": [
+      {
+        "id": "det-0000",
+        "text": "start",
+        "bbox": [
+          186,
+          16,
+          391,
+          126
+        ],
+        "crop_sha256": "77f669dd5294648fdc75fc2f5eddb408152c1bbe09b14deea5c63fe88d7a8484",
+        "confidence": null
+      },
+      {
+        "id": "det-0001",
+        "text": "Input V",
+        "bbox": [
+          66,
+          266,
+          338,
+          386
+        ],
+        "crop_sha256": "764ad8395f25a579cf5b086b77ec1ad6e369e98d121e0526bd50f4b9d404b054",
+        "confidence": null
+      },
+      {
+        "id": "det-0002",
+        "text": "V>0",
+        "bbox": [
+          125,
+          571,
+          269,
+          642
+        ],
+        "crop_sha256": "975f8ae6c53f3c1221ea739c68c6c17cf48bda2653b8ed84a4f9b0beb9ac35d7",
+        "confidence": null
+      },
+      {
+        "id": "det-0003",
+        "text": "True",
+        "bbox": [
+          179,
+          756,
+          347,
+          885
+        ],
+        "crop_sha256": "dfff4c4a9667cfc23dde27dc2986d433b7e9de6fedf74b3449995509eb222b72",
+        "confidence": null
+      },
+      {
+        "id": "det-0004",
+        "text": "output V",
+        "bbox": [
+          36,
+          922,
+          341,
+          1036
+        ],
+        "crop_sha256": "45b1d6e31a42f35e1d4f5401f428f856f4e1d3c2ce24612dd34bd9b40558d9c0",
+        "confidence": null
+      },
+      {
+        "id": "det-0005",
+        "text": "end",
+        "bbox": [
+          45,
+          1196,
+          197,
+          1304
+        ],
+        "crop_sha256": "35dd34c476756e7823c0348137b2fad268d46fc858d3624d359d021a2301d22c",
+        "confidence": null
+      }
+    ],
+    "metadata": {
+      "device": "cuda:0",
+      "recognizer_called": true,
+      "config": {
+        "attention": "sdpa",
+        "do_sample": false,
+        "dtype": "bfloat16",
+        "generation_batch_size": 1,
+        "max_new_tokens": 128,
+        "max_pixels": 200704,
+        "max_sequence": 768,
+        "min_pixels": 112896,
+        "num_beams": 1,
+        "padding_side": "left",
+        "prompt": "OCR:",
+        "seed": 42
+      },
+      "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+      "generation_limit_regions": [],
+      "recognizer_seconds": 1.2606899091042578,
+      "peak_gpu_bytes": 1878036480,
+      "strict_loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+      "adapter_config_sha256": "f68fe0b7694f220dee10845075cbabfaed88cab46906a5ce58bab5304b5f729d",
+      "model": "PaddleOCR-VL-1.6 + fixed LoRA",
+      "detector": "PP-OCRv6_medium_det",
+      "detector_seconds": 1.5288977208547294,
+      "detection_count": 6,
+      "input_sha256": "b164ff8848981020ad1fa51da9aa19fec47ac61f0ebcb7e29349e20e40f0fdfc",
+      "width": 414,
+      "height": 1333,
+      "total_seconds": 9.170302520040423,
+      "engine_path": "PP-OCRv6 detection + fixed crop + LoRA OCR"
+    }
+  },
+  "session_id": "46caf1b8c01f43ae9314a02d2020e6e8",
+  "created_at": "2026-11-12T11:25:58.434888+00:00"
+}

@@ -1,0 +1,104 @@
+{
+  "lines": [
+    {
+      "id": "hf-0088-line-0001",
+      "text": "· 강인한 회로그래머 측정",
+      "bbox": [
+        130,
+        262,
+        781,
+        396
+      ],
+      "crop_sha256": "d94ddb86a44ec3150b5c1d6772f0283659c1f0bbd5afe6f043f6c07a00ce12ef",
+      "confidence": null
+    },
+    {
+      "id": "hf-0088-line-0002",
+      "text": "- 긍약 잡 사용",
+      "bbox": [
+        178,
+        411,
+        626,
+        533
+      ],
+      "crop_sha256": "e3e17c8da926df4364769683741fb9bd1bb9c55ca399bfb6ddfe0fbba9b51658",
+      "confidence": null
+    },
+    {
+      "id": "hf-0088-line-0003",
+      "text": "- RANSAC 사옴.",
+      "bbox": [
+        178,
+        532,
+        766,
+        662
+      ],
+      "crop_sha256": "f1795edcc717e007e42facc42eddc15e5f17fa58ea91a996836db6b4b1559802",
+      "confidence": null
+    },
+    {
+      "id": "hf-0088-line-0004",
+      "text": "L 샘플에 섞여있는 아웃라이어를 회피하면서 최적해를 구하는 일반 개업",
+      "bbox": [
+        290,
+        552,
+        2429,
+        807
+      ],
+      "crop_sha256": "14eb879cb0d0d37feacecee37e8e838fafed6a8ca8793d338e5f06f0ed0be56a",
+      "confidence": null
+    },
+    {
+      "id": "hf-0088-line-0005",
+      "text": "- PROSAC : RANSAC를 기반한 것",
+      "bbox": [
+        169,
+        778,
+        1255,
+        940
+      ],
+      "crop_sha256": "22b28bb0c5b72da32469da98d2298febc76f010459539391429880f75ec1709d",
+      "confidence": null
+    },
+    {
+      "id": "hf-0088-line-0006",
+      "text": "Keun Young",
+      "bbox": [
+        2636,
+        3818,
+        3003,
+        3895
+      ],
+      "crop_sha256": "a2692a66353f70f5e010183c19d142c72622042f5629d944014746dc17e38db1",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 1.37336102174595,
+    "peak_gpu_bytes": 1882247680,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

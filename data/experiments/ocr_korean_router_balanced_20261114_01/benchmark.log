@@ -1,0 +1,14 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 14874.03it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"pages": 20, "total": 183, "calls": 1200, "seconds": 50.343478166963905}
+{"pages": 40, "total": 183, "calls": 2688, "seconds": 111.98425444122404}
+{"pages": 60, "total": 183, "calls": 4185, "seconds": 173.14543579006568}
+{"pages": 80, "total": 183, "calls": 5787, "seconds": 248.91332303127274}
+{"pages": 100, "total": 183, "calls": 6843, "seconds": 291.9246972021647}
+{"pages": 120, "total": 183, "calls": 8688, "seconds": 365.6431129463017}
+{"pages": 140, "total": 183, "calls": 10308, "seconds": 434.2695807572454}
+{"pages": 160, "total": 183, "calls": 12087, "seconds": 505.77392848115414}
+{"pages": 180, "total": 183, "calls": 13545, "seconds": 563.9348629661836}

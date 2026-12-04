@@ -1,0 +1,51 @@
+{
+  "tracked_files_before": 600,
+  "tracked_feature_changes": [
+    "src/cv/ocr_engine.py",
+    "src/web/backend/app.py",
+    "src/web/frontend/app.css",
+    "src/web/frontend/app.js",
+    "src/web/frontend/index.html"
+  ],
+  "unrelated_tracked_files_changed": [],
+  "other_tracked_files_preserved": 595,
+  "feature_files_installed": [
+    "configs/ocr_lora_backend.lock.json",
+    "src/cv/ocr_engine.py",
+    "src/cv/ocr_lora.py",
+    "src/cv/ocr_lora_worker.py",
+    "src/web/backend/app.py",
+    "src/web/backend/ocr_compare.py",
+    "src/web/frontend/app.css",
+    "src/web/frontend/app.js",
+    "src/web/frontend/index.html",
+    "tests/test_ocr_lora_backend.py"
+  ],
+  "adapter_SHA256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+  "frozen_binding_files_verified": 22,
+  "datasets_unchanged": true,
+  "selected_model_optimizer_steps": 0,
+  "new_behavior_tests_pass": 13,
+  "browser_tests_pass": 10,
+  "actual_API_pages_pass": 5,
+  "primary_engine_comparisons_pass": 3,
+  "whole_suite_tests": 236,
+  "pre_existing_failures_or_errors_unchanged": [
+    "ERROR: test_multipage_korean_pdf (test_hybrid.HybridTests)",
+    "ERROR: test_both_adapters_active_but_only_vision_updates (test_ocr_clean_vision.VisualAdaptationContract)",
+    "FAIL: test_upload_save_and_pdf_uses_human_edits (test_hybrid.HybridTests)",
+    "FAIL: test_avif_and_heif_uploads_normalize_to_png (test_image_upload.ImageUploadTests) (image_format='HEIF')"
+  ],
+  "recognition_replay_independent_DP_verified": true,
+  "gpu_after_tests": "pid, process_name, used_gpu_memory [MiB]\n1743, /usr/libexec/gnome-remote-desktop-daemon, 392 MiB\n",
+  "new_backend_document_export": {
+    "json": {
+      "HTTP": 200,
+      "bytes": 11738
+    },
+    "svg": {
+      "HTTP": 200,
+      "bytes": 3859
+    }
+  }
+}

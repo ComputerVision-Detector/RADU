@@ -1,0 +1,689 @@
+{
+  "scope": "CV only after user clarification; textual Qwen finetuning/correction excluded from ranking",
+  "cv_modules": [
+    {
+      "path": "src/cv/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/cv/detector.py",
+      "bytes": 10523,
+      "sha256": "9d3bc745f42f28f0e41d49bccb54ce53c7cad361f2a825f7ca6a44f6a03df5e2"
+    },
+    {
+      "path": "src/cv/exporter.py",
+      "bytes": 20057,
+      "sha256": "d00d9df0f14cd5a0c295bdc11a341bd54cc9e233ec2bc15191a7a0b3972a4a44"
+    },
+    {
+      "path": "src/cv/ocr_clean_vision_infer.py",
+      "bytes": 1851,
+      "sha256": "d0c44905ff91397d7337fd5d7c740e3a16cb4c7d8a6ae16f61632f7fd4748a7c"
+    },
+    {
+      "path": "src/cv/ocr_engine.py",
+      "bytes": 13331,
+      "sha256": "eff32bb69498c781b3f6d15fd8f76411da858dbed8ca65799c5f858e63973faa"
+    },
+    {
+      "path": "src/cv/ocr_research_infer.py",
+      "bytes": 3770,
+      "sha256": "ee5c053cb225f8b42b06f4364c2a8c1717b3238e63fb2997f84b4a781a88ace2"
+    },
+    {
+      "path": "src/cv/ocr_vl_lora_infer.py",
+      "bytes": 1309,
+      "sha256": "805d71518b1b6ee42d31fc03797a690879afb90bab46db7dc6fb60b2b1e54a11"
+    },
+    {
+      "path": "src/cv/preprocess.py",
+      "bytes": 3787,
+      "sha256": "7d9a696a5e42de0f49feabef2f5496ff4ca47112a280d6faa59c23fea4f670d2"
+    },
+    {
+      "path": "src/cv/relation.py",
+      "bytes": 8081,
+      "sha256": "66314a77f2aa97fc8498b93fd7aafc9ea2523603c700f510f533d35bc2790541"
+    },
+    {
+      "path": "src/cv/structure_rules.py",
+      "bytes": 13164,
+      "sha256": "8718585ba5b3783e5a6f6e8d65bfb751018396c4ce6b17b2e0831ab2be6ba210"
+    },
+    {
+      "path": "HybridOCR/src/cv/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HybridOCR/src/cv/detector.py",
+      "bytes": 10523,
+      "sha256": "9d3bc745f42f28f0e41d49bccb54ce53c7cad361f2a825f7ca6a44f6a03df5e2"
+    },
+    {
+      "path": "HybridOCR/src/cv/exporter.py",
+      "bytes": 20057,
+      "sha256": "d00d9df0f14cd5a0c295bdc11a341bd54cc9e233ec2bc15191a7a0b3972a4a44"
+    },
+    {
+      "path": "HybridOCR/src/cv/ocr_engine.py",
+      "bytes": 13331,
+      "sha256": "eff32bb69498c781b3f6d15fd8f76411da858dbed8ca65799c5f858e63973faa"
+    },
+    {
+      "path": "HybridOCR/src/cv/preprocess.py",
+      "bytes": 3787,
+      "sha256": "7d9a696a5e42de0f49feabef2f5496ff4ca47112a280d6faa59c23fea4f670d2"
+    },
+    {
+      "path": "HybridOCR/src/cv/relation.py",
+      "bytes": 8081,
+      "sha256": "66314a77f2aa97fc8498b93fd7aafc9ea2523603c700f510f533d35bc2790541"
+    },
+    {
+      "path": "HybridOCR/src/cv/structure_rules.py",
+      "bytes": 13164,
+      "sha256": "8718585ba5b3783e5a6f6e8d65bfb751018396c4ce6b17b2e0831ab2be6ba210"
+    },
+    {
+      "path": "radu-v2-production/src/cv/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "radu-v2-production/src/cv/detector.py",
+      "bytes": 10523,
+      "sha256": "9d3bc745f42f28f0e41d49bccb54ce53c7cad361f2a825f7ca6a44f6a03df5e2"
+    },
+    {
+      "path": "radu-v2-production/src/cv/exporter.py",
+      "bytes": 20057,
+      "sha256": "d00d9df0f14cd5a0c295bdc11a341bd54cc9e233ec2bc15191a7a0b3972a4a44"
+    },
+    {
+      "path": "radu-v2-production/src/cv/ocr_engine.py",
+      "bytes": 13331,
+      "sha256": "eff32bb69498c781b3f6d15fd8f76411da858dbed8ca65799c5f858e63973faa"
+    },
+    {
+      "path": "radu-v2-production/src/cv/preprocess.py",
+      "bytes": 3787,
+      "sha256": "7d9a696a5e42de0f49feabef2f5496ff4ca47112a280d6faa59c23fea4f670d2"
+    },
+    {
+      "path": "radu-v2-production/src/cv/relation.py",
+      "bytes": 8081,
+      "sha256": "66314a77f2aa97fc8498b93fd7aafc9ea2523603c700f510f533d35bc2790541"
+    },
+    {
+      "path": "radu-v2-production/src/cv/structure_rules.py",
+      "bytes": 13164,
+      "sha256": "8718585ba5b3783e5a6f6e8d65bfb751018396c4ce6b17b2e0831ab2be6ba210"
+    }
+  ],
+  "CV_content_duplicate_groups": [
+    [
+      "src/cv/__init__.py",
+      "HybridOCR/src/cv/__init__.py",
+      "radu-v2-production/src/cv/__init__.py"
+    ],
+    [
+      "src/cv/detector.py",
+      "HybridOCR/src/cv/detector.py",
+      "radu-v2-production/src/cv/detector.py"
+    ],
+    [
+      "src/cv/exporter.py",
+      "HybridOCR/src/cv/exporter.py",
+      "radu-v2-production/src/cv/exporter.py"
+    ],
+    [
+      "src/cv/ocr_clean_vision_infer.py"
+    ],
+    [
+      "src/cv/ocr_engine.py",
+      "HybridOCR/src/cv/ocr_engine.py",
+      "radu-v2-production/src/cv/ocr_engine.py"
+    ],
+    [
+      "src/cv/ocr_research_infer.py"
+    ],
+    [
+      "src/cv/ocr_vl_lora_infer.py"
+    ],
+    [
+      "src/cv/preprocess.py",
+      "HybridOCR/src/cv/preprocess.py",
+      "radu-v2-production/src/cv/preprocess.py"
+    ],
+    [
+      "src/cv/relation.py",
+      "HybridOCR/src/cv/relation.py",
+      "radu-v2-production/src/cv/relation.py"
+    ],
+    [
+      "src/cv/structure_rules.py",
+      "HybridOCR/src/cv/structure_rules.py",
+      "radu-v2-production/src/cv/structure_rules.py"
+    ]
+  ],
+  "branches": [
+    {
+      "ref": "refs/remotes/origin/RADU/labeling",
+      "locally_available_head": "4f9c75419d415c6222eb063bfa61a641dfd213cc",
+      "total_tracked_paths": 517,
+      "CV_and_related_paths": [
+        "docs/HYBRIDOCR_VALIDATION.md",
+        "docs/TABLE_ARROW_RULES.md",
+        "src/cv/__init__.py",
+        "src/cv/detector.py",
+        "src/cv/exporter.py",
+        "src/cv/ocr_engine.py",
+        "src/cv/preprocess.py",
+        "src/cv/relation.py",
+        "src/cv/structure_rules.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/RADU/labeling-data",
+      "locally_available_head": "50aca983da9885d9e7a965c1ef4b05055d47b252",
+      "total_tracked_paths": 428,
+      "CV_and_related_paths": [
+        "docs/HYBRIDOCR_VALIDATION.md",
+        "docs/TABLE_ARROW_RULES.md",
+        "src/cv/__init__.py",
+        "src/cv/detector.py",
+        "src/cv/exporter.py",
+        "src/cv/ocr_engine.py",
+        "src/cv/preprocess.py",
+        "src/cv/relation.py",
+        "src/cv/structure_rules.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/backup-before-rebuild",
+      "locally_available_head": "670d73fc1c78e60eae790e100ac34b987ca1bb4d",
+      "total_tracked_paths": 104,
+      "CV_and_related_paths": [
+        "src/cv/detection/detector.py",
+        "src/cv/ocr/IMG_2756.JPG",
+        "src/cv/ocr/KakaoTalk_20261011_022928686.jpg",
+        "src/cv/ocr/baseline_evaluator.py",
+        "src/cv/ocr/create_config.py",
+        "src/cv/ocr/custom_rec_korean.yml",
+        "src/cv/ocr/custom_rec_korean_real_eval.yml",
+        "src/cv/ocr/infer_custom.py",
+        "src/cv/ocr/ocr_result_official.jpg",
+        "src/cv/ocr/recognition_runtime.py",
+        "src/cv/ocr/test_PaddleOCR.py",
+        "src/cv/preprocessing/image_processor.py",
+        "src/cv/relation/spatial_analyzer.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/cv",
+      "locally_available_head": "a96488ab643e87a64672331efcf92b8d7710ef79",
+      "total_tracked_paths": 19,
+      "CV_and_related_paths": [
+        "src/cv/detection/detector.py",
+        "src/cv/ocr/baseline_evaluator.py",
+        "src/cv/ocr/test_PaddleOCR.py",
+        "src/cv/preprocessing/image_processor.py",
+        "src/cv/relation/spatial_analyzer.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/hybridocr",
+      "locally_available_head": "1fac7f09ed89429b8f209c76e9d6bcadcb84be61",
+      "total_tracked_paths": 268,
+      "CV_and_related_paths": [
+        "docs/HYBRIDOCR_VALIDATION.md",
+        "docs/TABLE_ARROW_RULES.md",
+        "src/cv/__init__.py",
+        "src/cv/detector.py",
+        "src/cv/exporter.py",
+        "src/cv/ocr_engine.py",
+        "src/cv/preprocess.py",
+        "src/cv/relation.py",
+        "src/cv/structure_rules.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/llm-vlm-pipeline",
+      "locally_available_head": "8c6738ad840f17c87267dbe9fd175c77e4fddfb0",
+      "total_tracked_paths": 86,
+      "CV_and_related_paths": [
+        "src/cv/detection/detector.py",
+        "src/cv/ocr/recognizer.py",
+        "src/cv/preprocessing/image_processor.py",
+        "src/cv/relation/spatial_analyzer.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/radu-lora-training",
+      "locally_available_head": "b3f65d9163cba05d584d108012edcb19b99b2d37",
+      "total_tracked_paths": 600,
+      "CV_and_related_paths": [
+        "docs/HYBRIDOCR_VALIDATION.md",
+        "docs/RADU_TRAINING_HANDOFF.md",
+        "docs/TABLE_ARROW_RULES.md",
+        "src/cv/__init__.py",
+        "src/cv/detector.py",
+        "src/cv/exporter.py",
+        "src/cv/ocr_engine.py",
+        "src/cv/preprocess.py",
+        "src/cv/relation.py",
+        "src/cv/structure_rules.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/main",
+      "locally_available_head": "faf832db96da4e880e143dfbbf9f8c213753904f",
+      "total_tracked_paths": 561,
+      "CV_and_related_paths": [
+        "docs/HYBRIDOCR_VALIDATION.md",
+        "docs/RADU_TRAINING_HANDOFF.md",
+        "docs/TABLE_ARROW_RULES.md",
+        "src/cv/__init__.py",
+        "src/cv/detector.py",
+        "src/cv/exporter.py",
+        "src/cv/ocr_engine.py",
+        "src/cv/preprocess.py",
+        "src/cv/relation.py",
+        "src/cv/structure_rules.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    },
+    {
+      "ref": "refs/remotes/origin/qwen",
+      "locally_available_head": "620d2ca1467a1591f303134a77f0eb7412eaf29b",
+      "total_tracked_paths": 41,
+      "CV_and_related_paths": [
+        "src/cv/__init__.py",
+        "src/cv/detector.py",
+        "src/cv/exporter.py",
+        "src/cv/ocr_engine.py",
+        "src/cv/preprocess.py",
+        "src/cv/relation.py"
+      ],
+      "note": "local cached branch tree; remote branch names checked via GitHub connector, no claim every remote file was manually read"
+    }
+  ],
+  "archives": [
+    {
+      "path": "hybridocr-benchmark-site.tar.gz",
+      "sha256": "22de53b25375eb09850cc4748681feb00acd9ecd154054ea3a4a6ba4e3669429",
+      "members": 160,
+      "report_manifest_entries": [
+        {
+          "path": "dist/manifest.json",
+          "bytes": 60297,
+          "sha256": "b153e901bf419a97b28d2da580683eed2da2ca3163a97dd6ea983ee0428b609d"
+        },
+        {
+          "path": "dist/REPORT.md",
+          "bytes": 9884,
+          "sha256": "3f9392b7b5c836d29d28160c100417f2436d960bf97d7e792a194848a2ec4e2d"
+        }
+      ]
+    },
+    {
+      "path": "hybridocr-finetune-site.tar.gz",
+      "sha256": "869d2f58aac835e6cfda1ed5e0576b9592af949092902d09693e04b7e165f488",
+      "members": 168,
+      "report_manifest_entries": [
+        {
+          "path": "dist/manifest.json",
+          "bytes": 60297,
+          "sha256": "b153e901bf419a97b28d2da580683eed2da2ca3163a97dd6ea983ee0428b609d"
+        },
+        {
+          "path": "dist/REPORT.md",
+          "bytes": 9884,
+          "sha256": "3f9392b7b5c836d29d28160c100417f2436d960bf97d7e792a194848a2ec4e2d"
+        },
+        {
+          "path": "dist/FINETUNE_REPORT.md",
+          "bytes": 8938,
+          "sha256": "1a87e312cf1087ae5f60f3b929d61a957399f59df8538290cb5c2126f73b9224"
+        }
+      ]
+    }
+  ],
+  "report_paths": [
+    {
+      "path": "docs/ANNOTATION_COLLABORATION.md",
+      "sha256": "6125f5725654828873360cb9e9be7bb012c77f6f2b01c6c19e1109ab07333f60",
+      "bytes": 6945
+    },
+    {
+      "path": "docs/HYBRIDOCR_VALIDATION.md",
+      "sha256": "5d817bf1196ef30c9b6ecb939bcfba84c51ec4fafed919293120f2c3b12f3b6a",
+      "bytes": 6060
+    },
+    {
+      "path": "docs/QWEN_ABLATION.md",
+      "sha256": "e4ba2c2dfc3b3b7f0dddff02b7d5dc700a0b25483dd9696d0fecb179cf9448be",
+      "bytes": 8322
+    },
+    {
+      "path": "docs/WEB_IMPLEMENTED_FEATURES.md",
+      "sha256": "27552f13331ace7180c37b32a7d381676de47e8e407effece73d007c12fb4af5",
+      "bytes": 22983
+    },
+    {
+      "path": "docs/OCR_SCOPE_RECOVERY_RESULTS.md",
+      "sha256": "28760ab84a4b0ab9394d81930e13188bf9a448c31c700faaf4cd2e693ab158cf",
+      "bytes": 15755
+    },
+    {
+      "path": "docs/OCR_BOUNDARY_RESULTS.md",
+      "sha256": "80e139585ad4ead22e65ccc239d9091cbdab6c83bb23fbe7a5e2af0f97264153",
+      "bytes": 16927
+    },
+    {
+      "path": "docs/QWEN_ABLATION_PILOT_RESULTS.md",
+      "sha256": "400f9a1e7ee4bde0ee98e05b3530f1e909728362daa6f036db0398f235827820",
+      "bytes": 4366
+    },
+    {
+      "path": "docs/OCR_EXPERIMENTS_PROGRESS.md",
+      "sha256": "bcae5c1a1811a18fe441e9c2f280a468f1a2595611925a3d2758da0049e56fb9",
+      "bytes": 15708
+    },
+    {
+      "path": "docs/OCR_V2_PIPELINE.md",
+      "sha256": "b5baa439c18cf95881ec72f3018697fa61f08cd61ba0b22ce3597b3cf86d82ca",
+      "bytes": 12609
+    },
+    {
+      "path": "docs/OCR_EXPERIMENTS_SUMMARY_2026-11-10.md",
+      "sha256": "ec4d3192c38f15415124e4f518e22cf0d255758eb8e2b04616bc425ef09f0e08",
+      "bytes": 32366
+    },
+    {
+      "path": "docs/OCR_PAGE_AUDIT_RESULTS.md",
+      "sha256": "6369af7fee7117c661b29db051d7ea2009f6d2ac85c15e7b2624b1d1fd3e0a47",
+      "bytes": 22463
+    },
+    {
+      "path": "docs/QWEN_ABLATION_LABELLED_RESULTS.md",
+      "sha256": "3922d291764a28eff42c7b983c62ce31f48b9f0614b60d7dec788bbd82feb9a9",
+      "bytes": 6092
+    },
+    {
+      "path": "docs/OCR_V2_VL_LORA_RESULTS.md",
+      "sha256": "4166cc894dddd27fd06184c163fdf6ce74fcd7bf92d0cd9a0f7dbcc936a3e8f1",
+      "bytes": 14720
+    },
+    {
+      "path": "docs/STRUCTURE_RULES_IMPLEMENTED.md",
+      "sha256": "e0dcd1120815b6cdd640e010d4b10dd5f61cce6610e7b572169bf9418dfd9db4",
+      "bytes": 6674
+    },
+    {
+      "path": "docs/RADU_TRAINING_HANDOFF.md",
+      "sha256": "a8ca3a44f01fb583fa1591143358be2655c7fc1b014416cc38c59a9d544b236c",
+      "bytes": 67542
+    },
+    {
+      "path": "docs/OCR_LORA_ROUND2_RESULTS.md",
+      "sha256": "b532010cc65087e2d507a39c327163ccca37181e41995de62c93561dacb097f1",
+      "bytes": 14601
+    },
+    {
+      "path": "docs/TABLE_ARROW_RULES.md",
+      "sha256": "0e85656ebfeaca0b2a4e9f3933e6b01aefa47ba5cfc3ce96a516b24981b4d823",
+      "bytes": 4144
+    },
+    {
+      "path": "docs/OCR_CLEAN_VISION_RESULTS.md",
+      "sha256": "98f8ab6273a4701096d5818a167609b44cb0fad0545b14cabb8545f70ff87fa4",
+      "bytes": 14162
+    },
+    {
+      "path": "docs/WEB_UX_AUDIT_2026-10-19.md",
+      "sha256": "9e132c8e883c4322a56d58ac6abf25d88690c1f1e6e4ab3182e512564a30b29b",
+      "bytes": 8381
+    },
+    {
+      "path": "docs/OCR_V2_FINETUNE_RESULTS.md",
+      "sha256": "d99b7b0edd67f6319bcb9a4624e4674c9cab943d0e5c1b852fc2f0ebf5d94fed",
+      "bytes": 20466
+    },
+    {
+      "path": "docs/ocr_v2/RESULTS.md",
+      "sha256": "a53e48074b9db9031a07ef483eab84ae7f62ff36220905ec46bef4b161768696",
+      "bytes": 7697
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-25-line-bbox-labeling-design.md",
+      "sha256": "cbc7c0f8072de7ad08a519f1d9d69136e2e83f3cbe51f4a3f669a6086dd3e6dc",
+      "bytes": 9382
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-25-line-bbox-labeling.md",
+      "sha256": "529a16203330cd322542a2d763096a9263e35d645fa1441e7b7f81e53db67591",
+      "bytes": 11802
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-ocr-page-audit.md",
+      "sha256": "d82ecdb008067e58126ddc1a8a4d4324b402530389c5f59426f0ef6f61a7beb6",
+      "bytes": 2628
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-ocr-scope-recovery.md",
+      "sha256": "734f7ea089b536b39f0da32958190a228f123797db5298a6c970eaf9060525bc",
+      "bytes": 3311
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-09-ocr-v2-finetune.md",
+      "sha256": "e50fdc16d195ac82b86b8aee1d68dfab2f128a4f01969e6a8768422efbf20267",
+      "bytes": 1898
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-ocr-clean-vision.md",
+      "sha256": "17a23f4eda15e0c1bd16cc20a5264daf11ef828d94396138bbdfdd86499b14c2",
+      "bytes": 2436
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-ocr-boundary.md",
+      "sha256": "2a1eb7d37741a29e51c498b4c85351136df05f1e2a761ba74b1960c8c01afe57",
+      "bytes": 3461
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-ocr-lora-round2.md",
+      "sha256": "d31e17a1e76d2dca22a7db751c2d31c00e697f357861770c8290d95b6b25f845",
+      "bytes": 3277
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-09-ocr-v2-pipeline.md",
+      "sha256": "e28149783f205bbe9bfff47de0124d01b66add35a7ddac0766d756827a24ccc3",
+      "bytes": 3884
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-ocr-vl-lora.md",
+      "sha256": "ddaed1f19c188ae94988b0a5728d025b171aa11d9d7ccb9201a8d9f9a8119bcf",
+      "bytes": 2060
+    },
+    {
+      "path": "HybridOCR/docs/ANNOTATION_COLLABORATION.md",
+      "sha256": "6125f5725654828873360cb9e9be7bb012c77f6f2b01c6c19e1109ab07333f60",
+      "bytes": 6945
+    },
+    {
+      "path": "HybridOCR/docs/HYBRIDOCR_VALIDATION.md",
+      "sha256": "5d817bf1196ef30c9b6ecb939bcfba84c51ec4fafed919293120f2c3b12f3b6a",
+      "bytes": 6060
+    },
+    {
+      "path": "HybridOCR/docs/QWEN_ABLATION.md",
+      "sha256": "e4ba2c2dfc3b3b7f0dddff02b7d5dc700a0b25483dd9696d0fecb179cf9448be",
+      "bytes": 8322
+    },
+    {
+      "path": "HybridOCR/docs/REGION_ANNOTATION_GUIDE.md",
+      "sha256": "71e56d5e4495a9fcb970c30e51483fdea60796cc6ce0d0653a8cd57de64a2c84",
+      "bytes": 4546
+    },
+    {
+      "path": "HybridOCR/docs/WEB_IMPLEMENTED_FEATURES.md",
+      "sha256": "27552f13331ace7180c37b32a7d381676de47e8e407effece73d007c12fb4af5",
+      "bytes": 22983
+    },
+    {
+      "path": "HybridOCR/docs/QWEN_ABLATION_PILOT_RESULTS.md",
+      "sha256": "400f9a1e7ee4bde0ee98e05b3530f1e909728362daa6f036db0398f235827820",
+      "bytes": 4366
+    },
+    {
+      "path": "HybridOCR/docs/QWEN_ABLATION_LABELLED_RESULTS.md",
+      "sha256": "3922d291764a28eff42c7b983c62ce31f48b9f0614b60d7dec788bbd82feb9a9",
+      "bytes": 6092
+    },
+    {
+      "path": "HybridOCR/docs/STRUCTURE_RULES_IMPLEMENTED.md",
+      "sha256": "e0dcd1120815b6cdd640e010d4b10dd5f61cce6610e7b572169bf9418dfd9db4",
+      "bytes": 6674
+    },
+    {
+      "path": "HybridOCR/docs/TABLE_ARROW_RULES.md",
+      "sha256": "0e85656ebfeaca0b2a4e9f3933e6b01aefa47ba5cfc3ce96a516b24981b4d823",
+      "bytes": 4144
+    },
+    {
+      "path": "HybridOCR/docs/FINETUNE_EXPERIMENT_PROTOCOL.md",
+      "sha256": "e6d5ec92a018c15c3701bd0afd75e75f19a384d7d46b6684570212f004b3191f",
+      "bytes": 4110
+    },
+    {
+      "path": "HybridOCR/docs/HYBRIDOCR_REGIONS_2026-10-25.md",
+      "sha256": "90bc75ad36876f291a291a3df444d2366428d240017d0e2b4ea7b5721a44e59a",
+      "bytes": 8260
+    },
+    {
+      "path": "HybridOCR/docs/WEB_UX_AUDIT_2026-10-19.md",
+      "sha256": "9e132c8e883c4322a56d58ac6abf25d88690c1f1e6e4ab3182e512564a30b29b",
+      "bytes": 8381
+    },
+    {
+      "path": "HybridOCR/docs/HYBRIDOCR_SHARED_BENCHMARK_2026-10-24.md",
+      "sha256": "3f9392b7b5c836d29d28160c100417f2436d960bf97d7e792a194848a2ec4e2d",
+      "bytes": 9884
+    },
+    {
+      "path": "HybridOCR/docs/HYBRIDOCR_FINETUNE_2026-10-24.md",
+      "sha256": "1a87e312cf1087ae5f60f3b929d61a957399f59df8538290cb5c2126f73b9224",
+      "bytes": 8938
+    },
+    {
+      "path": "radu-v2-production/docs/ANNOTATION_COLLABORATION.md",
+      "sha256": "6125f5725654828873360cb9e9be7bb012c77f6f2b01c6c19e1109ab07333f60",
+      "bytes": 6945
+    },
+    {
+      "path": "radu-v2-production/docs/HYBRIDOCR_VALIDATION.md",
+      "sha256": "5d817bf1196ef30c9b6ecb939bcfba84c51ec4fafed919293120f2c3b12f3b6a",
+      "bytes": 6060
+    },
+    {
+      "path": "radu-v2-production/docs/QWEN_ABLATION.md",
+      "sha256": "e4ba2c2dfc3b3b7f0dddff02b7d5dc700a0b25483dd9696d0fecb179cf9448be",
+      "bytes": 8322
+    },
+    {
+      "path": "radu-v2-production/docs/WEB_IMPLEMENTED_FEATURES.md",
+      "sha256": "27552f13331ace7180c37b32a7d381676de47e8e407effece73d007c12fb4af5",
+      "bytes": 22983
+    },
+    {
+      "path": "radu-v2-production/docs/QWEN_ABLATION_PILOT_RESULTS.md",
+      "sha256": "400f9a1e7ee4bde0ee98e05b3530f1e909728362daa6f036db0398f235827820",
+      "bytes": 4366
+    },
+    {
+      "path": "radu-v2-production/docs/QWEN_ABLATION_LABELLED_RESULTS.md",
+      "sha256": "3922d291764a28eff42c7b983c62ce31f48b9f0614b60d7dec788bbd82feb9a9",
+      "bytes": 6092
+    },
+    {
+      "path": "radu-v2-production/docs/STRUCTURE_RULES_IMPLEMENTED.md",
+      "sha256": "e0dcd1120815b6cdd640e010d4b10dd5f61cce6610e7b572169bf9418dfd9db4",
+      "bytes": 6674
+    },
+    {
+      "path": "radu-v2-production/docs/TABLE_ARROW_RULES.md",
+      "sha256": "0e85656ebfeaca0b2a4e9f3933e6b01aefa47ba5cfc3ce96a516b24981b4d823",
+      "bytes": 4144
+    },
+    {
+      "path": "radu-v2-production/docs/WEB_UX_AUDIT_2026-10-19.md",
+      "sha256": "9e132c8e883c4322a56d58ac6abf25d88690c1f1e6e4ab3182e512564a30b29b",
+      "bytes": 8381
+    },
+    {
+      "path": "radu-v2-production/docs/superpowers/specs/2026-10-25-line-bbox-labeling-design.md",
+      "sha256": "cbc7c0f8072de7ad08a519f1d9d69136e2e83f3cbe51f4a3f669a6086dd3e6dc",
+      "bytes": 9382
+    },
+    {
+      "path": "radu-v2-production/docs/superpowers/plans/2026-10-25-line-bbox-labeling.md",
+      "sha256": "529a16203330cd322542a2d763096a9263e35d645fa1441e7b7f81e53db67591",
+      "bytes": 11802
+    },
+    {
+      "path": "data/experiments/ocr_review_batch_20261111/REPORT.md",
+      "sha256": "dbf89427925e765568d444942919ea7d4639c6dbb5794ccf28c3a6d108c54846",
+      "bytes": 18729
+    },
+    {
+      "path": "data/experiments/ocr_review_batch_20261111/INFERENCE_CONTRACT.md",
+      "sha256": "75948f7c42a51551c73a244fda1e48a40412edeb686c909f9033be94a6fe5d1d",
+      "bytes": 3515
+    },
+    {
+      "path": "data/experiments/ocr_review_batch_20261111/review/GUIDE.md",
+      "sha256": "40f1da0ee45814ceaa035afec7b4dc46a91ebaa1c3d7b0c04aadd1f2672be97c",
+      "bytes": 4475
+    },
+    {
+      "path": "hybridocr-comparison-site/dist/REPORT.md",
+      "sha256": "3f9392b7b5c836d29d28160c100417f2436d960bf97d7e792a194848a2ec4e2d",
+      "bytes": 9884
+    },
+    {
+      "path": "hybridocr-comparison-site/dist/REGION_REPORT.md",
+      "sha256": "90bc75ad36876f291a291a3df444d2366428d240017d0e2b4ea7b5721a44e59a",
+      "bytes": 8260
+    },
+    {
+      "path": "hybridocr-comparison-site/dist/FINETUNE_REPORT.md",
+      "sha256": "1a87e312cf1087ae5f60f3b929d61a957399f59df8538290cb5c2126f73b9224",
+      "bytes": 8938
+    },
+    {
+      "path": "hybridocr-comparison-site-publish/dist/REPORT.md",
+      "sha256": "3f9392b7b5c836d29d28160c100417f2436d960bf97d7e792a194848a2ec4e2d",
+      "bytes": 9884
+    },
+    {
+      "path": "hybridocr-comparison-site-publish/dist/REGION_REPORT.md",
+      "sha256": "90bc75ad36876f291a291a3df444d2366428d240017d0e2b4ea7b5721a44e59a",
+      "bytes": 8260
+    },
+    {
+      "path": "hybridocr-comparison-site-publish/dist/FINETUNE_REPORT.md",
+      "sha256": "1a87e312cf1087ae5f60f3b929d61a957399f59df8538290cb5c2126f73b9224",
+      "bytes": 8938
+    }
+  ],
+  "reading_limit": "Source/data/report paths discovered globally; CV-relevant implementations and principal experiment reports read, binary model weights not interpreted as source and not all non-CV files reviewed"
+}

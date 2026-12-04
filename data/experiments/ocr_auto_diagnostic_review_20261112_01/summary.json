@@ -1,0 +1,275 @@
+{
+  "gt_cases": 4851,
+  "detector_cases": 4550,
+  "source_pages": 201,
+  "detection_evaluated_pages": 186,
+  "new_model_calls": 0,
+  "optimizer_steps": 0,
+  "gt_edits": 0,
+  "aggregates": {
+    "fc_a": {
+      "samples": 693,
+      "pages": 78,
+      "unit": "text_region",
+      "base": {
+        "errors": 1615,
+        "reference_chars": 4727,
+        "cer": 0.34165432621112757,
+        "exact": 303
+      },
+      "lora": {
+        "errors": 1198,
+        "reference_chars": 4727,
+        "cer": 0.25343769832874974,
+        "exact": 327
+      },
+      "improved": 149,
+      "regressed": 87,
+      "same_error_count": 457,
+      "exact_gained": 59,
+      "exact_lost": 35,
+      "lora_remaining_error": 366,
+      "lora_spacing_case_only": 176
+    },
+    "hdbpmn": {
+      "samples": 3923,
+      "pages": 92,
+      "unit": "word",
+      "base": {
+        "errors": 5271,
+        "reference_chars": 23640,
+        "cer": 0.22296954314720813,
+        "exact": 2336
+      },
+      "lora": {
+        "errors": 4424,
+        "reference_chars": 23640,
+        "cer": 0.1871404399323181,
+        "exact": 2303
+      },
+      "improved": 502,
+      "regressed": 435,
+      "same_error_count": 2986,
+      "exact_gained": 169,
+      "exact_lost": 202,
+      "lora_remaining_error": 1620,
+      "lora_spacing_case_only": 193
+    },
+    "mixed": {
+      "samples": 235,
+      "pages": 17,
+      "unit": "text_line",
+      "base": {
+        "errors": 940,
+        "reference_chars": 4401,
+        "cer": 0.21358782094978415,
+        "exact": 32
+      },
+      "lora": {
+        "errors": 675,
+        "reference_chars": 4401,
+        "cer": 0.15337423312883436,
+        "exact": 45
+      },
+      "improved": 113,
+      "regressed": 42,
+      "same_error_count": 80,
+      "exact_gained": 19,
+      "exact_lost": 6,
+      "lora_remaining_error": 190,
+      "lora_spacing_case_only": 9
+    }
+  },
+  "crop_impact_common_subset": {
+    "fc_a": {
+      "matched_single_GT_cases": 644,
+      "reference_chars": 4319,
+      "gt_crop_lora_CER": 0.2509840240796481,
+      "det_crop_lora_CER": 0.3042370919194258,
+      "det_crop_worse": 132,
+      "det_crop_better": 74,
+      "same_error_count": 438,
+      "scope": "same GT subset; misses, multi-GT crops and unmatched excluded; app includes preprocessing difference"
+    },
+    "hdbpmn": {
+      "matched_single_GT_cases": 1962,
+      "reference_chars": 13381,
+      "gt_crop_lora_CER": 0.16433749346087737,
+      "det_crop_lora_CER": 0.17054031836185637,
+      "det_crop_worse": 234,
+      "det_crop_better": 251,
+      "same_error_count": 1477,
+      "scope": "same GT subset; misses, multi-GT crops and unmatched excluded; app includes preprocessing difference"
+    },
+    "mixed": {
+      "matched_single_GT_cases": 47,
+      "reference_chars": 939,
+      "gt_crop_lora_CER": 0.16932907348242812,
+      "det_crop_lora_CER": 0.18210862619808307,
+      "det_crop_worse": 15,
+      "det_crop_better": 11,
+      "same_error_count": 21,
+      "scope": "same GT subset; misses, multi-GT crops and unmatched excluded; app includes preprocessing difference"
+    }
+  },
+  "categories": {
+    "A": {
+      "label": "GT 범위·공통 불일치",
+      "flagged_cases": 596,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "B": {
+      "label": "crop 경계 신호",
+      "flagged_cases": 5342,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "C": {
+      "label": "LoRA 퇴행·누락",
+      "flagged_cases": 701,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "D": {
+      "label": "식별자·문자권 변화",
+      "flagged_cases": 221,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "E": {
+      "label": "표기·직렬화 차이",
+      "flagged_cases": 953,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "F": {
+      "label": "미검출 의심",
+      "flagged_cases": 192,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "G": {
+      "label": "분할·병합·순서 의심",
+      "flagged_cases": 559,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "H": {
+      "label": "GT 미연결 검출",
+      "flagged_cases": 1072,
+      "selected": 6,
+      "first_pass": 2
+    },
+    "I": {
+      "label": "지표 개선 후 잔여 오류",
+      "flagged_cases": 204,
+      "selected": 6,
+      "first_pass": 2
+    }
+  },
+  "flagged_unique_cases": 6643,
+  "review_cases": 54,
+  "first_pass_cases": 18,
+  "selected_source_pages": 39,
+  "coverage_by_dataset": {
+    "fc_a": {
+      "eligible_gt": 693,
+      "detections": 915,
+      "covered_gt": 664,
+      "missing_gt": 29,
+      "unmatched_detections": 263,
+      "merged_detections": 8
+    },
+    "hdbpmn": {
+      "eligible_gt": 3923,
+      "detections": 3578,
+      "covered_gt": 3763,
+      "missing_gt": 160,
+      "unmatched_detections": 800,
+      "merged_detections": 816
+    },
+    "mixed": {
+      "eligible_gt": 52,
+      "detections": 57,
+      "covered_gt": 49,
+      "missing_gt": 3,
+      "unmatched_detections": 9,
+      "merged_detections": 1
+    }
+  },
+  "mixed_pages_without_detection": 15,
+  "reading_order": [
+    {
+      "page_id": "hf-0008",
+      "gt_order_pair_inversions": 0,
+      "eligible_gt": 27,
+      "one_to_one_subset": 24,
+      "reference": "GPT-oss - Zob hugging face modeling gpt_oss Gptoss For Causal LM GPtoss Model Taken IDs Embedding position / RoPE 계산 └ GPtoss Rostary Embedding _inv_freq - Position_ids ├ freq 계산 Attention mask 생성 └ GptOssMoedl, forword () ├ create_causal_mask() └ create_sliding_window_causal_mask() Transformer Block X24 GptOssDecoder layer ├ Input RMSNorm ├ self - Attention ├ Q projection ├ K projection ├ V projection ├ Q/K/V Reshape ├ KV cache update └ Attention Inter face",
+      "lora_serialized_in_stored_gt_order": "hugging face Modeling_GPT_055 GP+OSS For Causal LM GPT-OSS Model Token IDs Embedding Position / Role 계산 L GPT-033 Rostary Embedding inv-freq Position_ids 참다원기자 Attention Mask 생성 Gpt+OssModel, forward(1) Create_Causal_mask() create sliding_window_causal_mask() Transformer Block x24. GPT-Oss De coder layer Input RUSNorm self-Attention Q Projection KProjection UPProjection Q/K/V Reshape K U Cache Update Attention Inter face",
+      "lora_serialized_in_detector_order": "hugging face Modeling_GPT_055 GP+OSS For Causal LM GPT-OSS Model Token IDs Embedding Position / Role 계산 L GPT-033 Rostary Embedding inv-freq Position_ids 참다원기자 Attention Mask 생성 Gpt+OssModel, forward(1) Create_Causal_mask() create sliding_window_causal_mask() Transformer Block x24. GPT-Oss De coder layer Input RUSNorm self-Attention Q Projection KProjection UPProjection Q/K/V Reshape K U Cache Update Attention Inter face",
+      "stored_gt_order_metrics": {
+        "errors": 106,
+        "reference_chars": 462,
+        "cer": 0.22943722943722944,
+        "exact": false,
+        "substitutions": 54,
+        "deletions": 45,
+        "insertions": 7
+      },
+      "detector_order_metrics": {
+        "errors": 106,
+        "reference_chars": 462,
+        "cer": 0.22943722943722944,
+        "exact": false,
+        "substitutions": 54,
+        "deletions": 45,
+        "insertions": 7
+      },
+      "unchanged_ocr_strings": true,
+      "warning": "Two saved app pages; fixed common one-to-one subset only; uses recorded GT order, not human-confirmed reading truth or full-page CER"
+    },
+    {
+      "page_id": "hf-0013",
+      "gt_order_pair_inversions": 26,
+      "eligible_gt": 25,
+      "one_to_one_subset": 23,
+      "reference": "파이썬으로 만드는 인공지능. ─ 주어진 환경에서 주어진 목표를 향해 행동하는 것. · AI (인공지능: Artificial intelligence) - 지능적으로 행동하는 계산 에어컨트를 만들고 분석하는 학문 분야 └'컴퓨터와 관련된 ','컴퓨터를이용하여 만드는' - 악한 인공지능: 한 가지 일에 특화된 인공지능 - 강한 인공지능 (AGI): 인간 지능에 필적하는 인공지능 └인공일반지능(범용인공지능). · 강화학습 · 규칙 기반 방법론 - 인간이 사용하는 규칙을 수집하고 프로그래밍해 인공지능을 만드는 방식 ex) 의료 진단용 전문가 시스템 마이신 · 기계 학습 방법론 기계 학습의 목적은 새로운 데이터가 들어왔을 때 ─ 이전에 발생한 경험을 활용한다. 정확히 분류하는 것 즉, 일반화 능력을 극대화 └ 데이터 ex) 숫자 인식기를 만들 때 전표나 우편물 등에서 다양한 많은 삶들을 수집해 데이터로 활용 · 특징 (Feature) - 기계학습에서 각 특징 - 샘플 하나의 여러개의 특징이 있으면 특징 벡터 · 에이전트(agent)",
+      "lora_serialized_in_stored_gt_order": "파이썬으로 만드는 인공지능 - 직어진 환정에서 크어진 목표를 향해 행동하는 것. · AI (인공지능 : Artificial Intelligence) 지능적으로 행동하는 계산 에이컨트를 만들고 분석하는 학문 분야 L '정류터와 관련된'. 검류터를 이용하여 만드 - 약한 인공지능 : 한 가지 일에 특화된 인공지능 - 강한 인공지능 (AGI): 안간 지냥에 필적하는 인공지능 - 인공일반지능 (법용인공지능). · 강화학 · 규칙 기반 방법은 - 인간이 사용하는 구획을 수집하고 프로그래밍해 인공지능을 만드는 방식 @) 의료 진단용 전문가 시스템 가이신 어제학습 방법은 계 학습의 목적은 새로운 데이터가 들어왔을 때 · 이전에 방식한 경험을 활용한다. 장학이 담듯하는 것 즉, 일반화 농력을 극대화 데이터 ex) 숫자 인식를 만들 때 전표나 우편물 등에서 다양한 많은 샘플을 수집해 데이터로 활용 ◦특징 (Feature) - 계획학습에 가 특징 - 샘플 하나의 여러개의 특징이 있으면 특징 벡터 · 에이전트 (agent)",
+      "lora_serialized_in_detector_order": "파이썬으로 만드는 인공지능 · 에이전트 (agent) - 직어진 환정에서 크어진 목표를 향해 행동하는 것. · AI (인공지능 : Artificial Intelligence) 지능적으로 행동하는 계산 에이컨트를 만들고 분석하는 학문 분야 L '정류터와 관련된'. 검류터를 이용하여 만드 - 약한 인공지능 : 한 가지 일에 특화된 인공지능 - 강한 인공지능 (AGI): 안간 지냥에 필적하는 인공지능 - 인공일반지능 (법용인공지능). · 강화학 · 규칙 기반 방법은 - 인간이 사용하는 구획을 수집하고 프로그래밍해 인공지능을 만드는 방식 @) 의료 진단용 전문가 시스템 가이신 계 학습의 목적은 새로운 데이터가 들어왔을 때 어제학습 방법은 장학이 담듯하는 것 즉, 일반화 농력을 극대화 · 이전에 방식한 경험을 활용한다. 데이터 ex) 숫자 인식를 만들 때 전표나 우편물 등에서 다양한 많은 샘플을 수집해 데이터로 활용 ◦특징 (Feature) - 계획학습에 가 특징 - 샘플 하나의 여러개의 특징이 있으면 특징 벡터",
+      "stored_gt_order_metrics": {
+        "errors": 65,
+        "reference_chars": 522,
+        "cer": 0.12452107279693486,
+        "exact": false,
+        "substitutions": 41,
+        "deletions": 17,
+        "insertions": 7
+      },
+      "detector_order_metrics": {
+        "errors": 130,
+        "reference_chars": 522,
+        "cer": 0.24904214559386972,
+        "exact": false,
+        "substitutions": 66,
+        "deletions": 37,
+        "insertions": 27
+      },
+      "unchanged_ocr_strings": true,
+      "warning": "Two saved app pages; fixed common one-to-one subset only; uses recorded GT order, not human-confirmed reading truth or full-page CER"
+    }
+  ],
+  "crop_pixel_checks": {
+    "checked": 4851,
+    "exact": 4851,
+    "mismatch": 0
+  },
+  "caveats": [
+    "nonexclusive heuristic counts; no human confirmed GT/FP yet",
+    "different native units never pooled into one CER",
+    "only existing exploratory test subsets; no independent test or writer claim",
+    "no new LoRA, GT, or application change",
+    "single-GT association is geometric, not proof of equal semantic crop scope"
+  ],
+  "seconds_before_final_verification": 33.87
+}

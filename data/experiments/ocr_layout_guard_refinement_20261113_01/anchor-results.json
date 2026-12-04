@@ -1,0 +1,194 @@
+{
+  "i=0": {
+    "case_id": "gt|fc_a:writer30_7|gt-95004",
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "one_text_level",
+        "boxes": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "version": "layout-guard-v2",
+        "parents": [
+          {
+            "bbox": [
+              0,
+              25,
+              237,
+              88
+            ],
+            "score": 0.8066171489830689,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                20,
+                237,
+                88
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 16,
+              "max_glyph_height": 53,
+              "span": 236,
+              "round_fraction": 0.3125,
+              "repeated_small_dots": false,
+              "ink_pixels": 3254
+            }
+          },
+          {
+            "bbox": [
+              63,
+              0,
+              162,
+              39
+            ],
+            "score": 0.773619045092851,
+            "parent": 1,
+            "children": [
+              [
+                60,
+                0,
+                165,
+                42
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 5,
+              "max_glyph_height": 22,
+              "span": 76,
+              "round_fraction": 0.2,
+              "repeated_small_dots": false,
+              "ink_pixels": 443
+            }
+          }
+        ],
+        "rejected": [],
+        "duplicates": []
+      }
+    },
+    "texts": {
+      "A": "swapped = false",
+      "NEW": "swapped = false",
+      "PREV": "i = 0 swapped = false"
+    },
+    "word_presence": {
+      "A": [
+        0,
+        0
+      ],
+      "NEW": [
+        0,
+        0
+      ],
+      "PREV": [
+        0,
+        0
+      ]
+    },
+    "intervention": false,
+    "expected_content_present": false
+  },
+  "until in time": {
+    "case_id": "det|hdbpmn:ex07_writer0096|det-0017",
+    "plans": {
+      "2": {
+        "action": "whole",
+        "reason": "one_text_level",
+        "boxes": [],
+        "math_guard": {
+          "protected": false,
+          "bars": []
+        },
+        "version": "layout-guard-v2",
+        "parents": [
+          {
+            "bbox": [
+              0,
+              6,
+              182,
+              46
+            ],
+            "score": 0.7183477838088607,
+            "parent": 0,
+            "children": [
+              [
+                0,
+                3,
+                185,
+                48
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 9,
+              "max_glyph_height": 38,
+              "span": 182,
+              "round_fraction": 0.3333333333333333,
+              "repeated_small_dots": false,
+              "ink_pixels": 1583
+            }
+          },
+          {
+            "bbox": [
+              157,
+              2,
+              278,
+              41
+            ],
+            "score": 0.6533881478575483,
+            "parent": 1,
+            "children": [
+              [
+                154,
+                0,
+                279,
+                44
+              ]
+            ],
+            "support": {
+              "text_like": true,
+              "reason": "supported_text",
+              "components": 13,
+              "max_glyph_height": 25,
+              "span": 116,
+              "round_fraction": 0.6153846153846154,
+              "repeated_small_dots": false,
+              "ink_pixels": 1085
+            }
+          }
+        ],
+        "rejected": [],
+        "duplicates": []
+      }
+    },
+    "texts": {
+      "A": "asks external response",
+      "NEW": "asks external response",
+      "PREV": "asks external response"
+    },
+    "word_presence": {
+      "A": [
+        3,
+        6
+      ],
+      "NEW": [
+        3,
+        6
+      ],
+      "PREV": [
+        3,
+        6
+      ]
+    },
+    "intervention": false,
+    "expected_content_present": false
+  }
+}

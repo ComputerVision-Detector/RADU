@@ -1,0 +1,35 @@
+```json
+{
+    "markdown": "",
+    "vector_edits": [
+        {
+            "id": "ocr-text-0001",
+            "text": "네트워크 흐름\n- 여러 지점을 지치는 물이나 전기 흐름을 그래프로 표현하고 병목 지점을 찾아 흐름을 개선하는 문제\n- 사항이 분절한 것을 기반으로 물체와 배경을 나누어 각각 히스토그램을 만들.\n나머지 영역들은 (나머지 화소) 두 히스토그램과 유사성을 따져 물체 영역과 배경 영역을 구분함.\n영역이 거의 변하지 않으면 수렴한 것으로 간주하고 멈춤.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0002",
+            "text": "불변성 (invariant)\n- 변환을 해도 특징의 값이 변하지 않는다면 불변성이 있다.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0003",
+            "text": "등변성 (equivariant)\n- 불변성과 반대 개념. 특징이 어떤 변화에 대해 따라 변한다면 등변이다.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0004",
+            "text": "텍스트\n- 일정한 패턴의 반복.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0005",
+            "text": "LBP (Local Binary Pattern)\n- 중심 화소와 주위 화소의 영상값을 비교해서 텍스트를 구함.\n- 주위 8개 화소와 값을 비교하여 회색 화소보다 큰 화소는 1, 작은 화소는 0으로 표시\n영역에 모든 화소를 조사후 256개 값에 대한 발생 비율을 센 히스토그램을 구함.\n이렇게 구한 LBP는 256차원의 특징 벡터가 됨",
+            "uncertain": false
+        }
+    ],
+    "regions": [],
+    "changes": [],
+    "uncertainties": []
+}
+```

@@ -1,0 +1,32 @@
+/home/user/Desktop/RADU/.venv/lib/python3.10/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_baseline_gpu_model_is_released_before_lora_starts (test_ocr_lora_backend.ComparisonTests) ... ok
+test_each_engine_gets_identical_pixels_even_if_first_mutates_its_copy (test_ocr_lora_backend.ComparisonTests) ... /home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1113 21:25:00.720645 2175814 gpu_resources.cc:114] Please NOTE: device: 0, GPU Compute Capability: 8.9, Driver API Version: 13.0, Runtime API Version: 12.6
+ok
+test_failed_baseline_releases_gpu_before_lora_starts (test_ocr_lora_backend.ComparisonTests) ... ok
+test_one_engine_failure_is_explicit_and_does_not_hide_other_result (test_ocr_lora_backend.ComparisonTests) ... ok
+test_timeout_reaps_only_its_own_process_group (test_ocr_lora_backend.ComparisonTests) ... ok
+test_corrupt_or_missing_weights_are_rejected_before_loading_models (test_ocr_lora_backend.LoraAdapterTests) ... ok
+test_empty_detection_does_not_load_torch_or_call_recognizer (test_ocr_lora_backend.LoraAdapterTests) ... ok
+test_float_polygons_use_frozen_axis_aligned_crop_and_original_pixels (test_ocr_lora_backend.LoraAdapterTests) ... ok
+test_invalid_cpu_does_not_initialize_models (test_ocr_lora_backend.LoraAdapterTests) ... ok
+test_compare_keeps_saved_document_byte_identical (test_ocr_lora_backend.LoraApiTests) ... ok
+test_comparison_rejects_paid_engine_and_missing_source (test_ocr_lora_backend.LoraApiTests) ... ok
+test_lora_engine_is_selectable_without_changing_existing_default (test_ocr_lora_backend.LoraApiTests) ... ok
+test_lora_rejects_unverified_cpu_before_creating_session_but_v6_keeps_cpu (test_ocr_lora_backend.LoraApiTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.114s
+
+OK
+test_only_language_attention_is_adapted (test_ocr_vl_lora.LoRAContract) ... ok
+test_padded_completed_generation_is_not_truncated (test_ocr_vl_lora.LoRAContract) ... ok
+test_prefix_mismatch_cannot_train (test_ocr_vl_lora.LoRAContract) ... ok
+test_prompt_and_padding_are_not_supervised_eos_is (test_ocr_vl_lora.LoRAContract) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

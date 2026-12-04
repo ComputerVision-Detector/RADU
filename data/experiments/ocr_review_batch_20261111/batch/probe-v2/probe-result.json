@@ -1,0 +1,97 @@
+{
+  "target": "hf-0106/hf-0106-line-0011",
+  "module_names": {
+    "visual.vision_model.embeddings": "base_model.model.model.visual.vision_model.embeddings",
+    "visual.vision_model.encoder.layers.0": "base_model.model.model.visual.vision_model.encoder.layers.0",
+    "visual": "base_model.model.model.visual",
+    "mlp_AR": null,
+    "model.layers.0": null
+  },
+  "module_implementation": {
+    "visual.vision_model.embeddings": {
+      "class_name": "PaddleOCRVisionEmbeddings",
+      "file": "/home/user/Desktop/RADU/.cache/venvs/train/lib/python3.11/site-packages/transformers/models/paddleocr_vl/modeling_paddleocr_vl.py"
+    },
+    "visual.vision_model.encoder.layers.0": {
+      "class_name": "PaddleOCRVisionEncoderLayer",
+      "file": "/home/user/Desktop/RADU/.cache/venvs/train/lib/python3.11/site-packages/transformers/models/paddleocr_vl/modeling_paddleocr_vl.py"
+    },
+    "visual": {
+      "class_name": "PaddleOCRVisionModel",
+      "file": "/home/user/Desktop/RADU/.cache/venvs/train/lib/python3.11/site-packages/transformers/models/paddleocr_vl/modeling_paddleocr_vl.py"
+    }
+  },
+  "stages": {
+    "first_logits": {
+      "shape0": [
+        103424
+      ],
+      "shape1": [
+        103424
+      ],
+      "finite0": true,
+      "finite1": true,
+      "equal": false,
+      "max_abs": 0.283203125,
+      "rms": 0.07359153032302856,
+      "hash0": "bec62c4bb9275c0e12c5c5762a040c387e69d2bf29e983d837bd6b6957c06da6",
+      "hash1": "0c8edaa82de3767637e604f2713e844e4005c946ab656382958b2fe796c16e73"
+    },
+    "visual": {
+      "shape0": [
+        624,
+        1152
+      ],
+      "shape1": [
+        624,
+        1152
+      ],
+      "finite0": true,
+      "finite1": true,
+      "equal": false,
+      "max_abs": 28.5,
+      "rms": 0.08478225767612457,
+      "hash0": "3d0eeda9ad8b927e930e2b9b21646934fdcb77dc0e6506f21cba28e875a5023e",
+      "hash1": "6359b9ad3eeefbf7ebc9bed37b3b53ba0b0cf18d0908c5f723d6d0706d34c3f8"
+    },
+    "visual.vision_model.embeddings": {
+      "shape0": [
+        624,
+        1152
+      ],
+      "shape1": [
+        624,
+        1152
+      ],
+      "finite0": true,
+      "finite1": true,
+      "equal": true,
+      "max_abs": 0.0,
+      "rms": 0.0,
+      "hash0": "948c0edd1d8eac3528c7c9be6184701b5589c981796b03b19eb899a6d179a390",
+      "hash1": "948c0edd1d8eac3528c7c9be6184701b5589c981796b03b19eb899a6d179a390"
+    },
+    "visual.vision_model.encoder.layers.0": {
+      "shape0": [
+        624,
+        1152
+      ],
+      "shape1": [
+        624,
+        1152
+      ],
+      "finite0": true,
+      "finite1": true,
+      "equal": false,
+      "max_abs": 0.0625,
+      "rms": 0.0018682939698919654,
+      "hash0": "9a174370dab978915e8dcb433e787e96742262f4547b8e08c63dd492e77b43cd",
+      "hash1": "0067170075accffa07532e39498dccc8e9713d2f0681f611c8c5805d5ea3836d"
+    }
+  },
+  "processed_crops": 8,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "model_frozen": true,
+  "settings_changed": false
+}

@@ -1,0 +1,207 @@
+{
+  "text": "",
+  "lines": [],
+  "image": {
+    "width": 3024,
+    "height": 4032
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 3.3212,
+    "inference_seconds": 15.6031,
+    "adapter_wall_seconds": 21.332166451960802
+  },
+  "layout": [
+    {
+      "id": "layout-0001",
+      "type": "Box",
+      "bbox": [
+        2603.1600000000003,
+        47.88,
+        2774.52,
+        103.32000000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0002",
+      "type": "Box",
+      "bbox": [
+        808.9200000000001,
+        55.440000000000005,
+        2799.7200000000003,
+        476.28000000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0003",
+      "type": "Box",
+      "bbox": [
+        2877.84,
+        632.52,
+        2986.2000000000003,
+        738.36
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0004",
+      "type": "Box",
+      "bbox": [
+        2870.28,
+        781.2,
+        2955.96,
+        866.88
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0005",
+      "type": "Box",
+      "bbox": [
+        2840.04,
+        1232.28,
+        2933.28,
+        1323.0
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0006",
+      "type": "Box",
+      "bbox": [
+        2814.84,
+        1363.3200000000002,
+        2948.4,
+        1466.64
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0007",
+      "type": "Box",
+      "bbox": [
+        2799.7200000000003,
+        1789.2,
+        2908.0800000000004,
+        1890.0
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2782.08,
+        2605.68,
+        2943.36,
+        2751.84
+      ],
+      "start": [
+        2940.84,
+        2749.32
+      ],
+      "end": [
+        2784.6,
+        2608.2
+      ],
+      "path": [
+        [
+          2940.84,
+          2749.32
+        ],
+        [
+          2784.6,
+          2608.2
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2837.52,
+        2096.64,
+        2892.96,
+        2210.04
+      ],
+      "start": [
+        2840.04,
+        2099.16
+      ],
+      "end": [
+        2890.44,
+        2207.52
+      ],
+      "path": [
+        [
+          2840.04,
+          2099.16
+        ],
+        [
+          2890.44,
+          2207.52
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0002",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    }
+  ]
+}

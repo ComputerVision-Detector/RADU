@@ -1,0 +1,87 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- 두 기술자 A와 B의 거리가 임계값보다 작으면 매칭되었다고 간주하는 방법",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- L T (임계값)를 너무 작게 하거나 너무 크게 하면 거짓 긍정이 많이 발생",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "- 최근접 이웃",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- a_i는 B에서 가장 작은 b_j를 찾고 a_i와 b_j가 d(a_i, b_j) < T를 만족하면 매칭 쌍으로 취함.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "- a_i는 B에서 가장 큰 b_j와 두 번째 가까운 bk를 찾음",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "- b_j와 bk가 d(a_i, b_j) / d(a_i, bk) < T를 만족하면 a_i와 b_j는 매칭 쌍",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "- Kd 트리",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "- 이진 풍색 트리를 특정점 매칭에 적합하게 개조한 것",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "- 특형 변환",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "- 3차원 점이 2차원 평면으로 변환되는 기하 관계",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "- 평면 회로 회피 (회로 회피)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- 서로 다른 두 이차에서 좁은 평면이 어떻게 위의 방향 크기가 달라져 보이는지를 하나의 행렬로 표현한 것",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "- 제한된 상황에서 이루어지는 특형 변환",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.074719102936797,
+    "inference_seconds": 14.900337114930153,
+    "total_seconds": 17.231943554012105,
+    "input_tokens": 8354,
+    "generated_tokens": 691,
+    "peak_allocated_mib": 17472.13818359375,
+    "peak_reserved_mib": 17922.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

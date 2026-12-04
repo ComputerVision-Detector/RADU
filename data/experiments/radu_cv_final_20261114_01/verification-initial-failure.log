@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/data/radu_cv_final_20261114_01/verify_final.py", line 36, in <module>
+    if __name__=='__main__':main()
+  File "/home/data/radu_cv_final_20261114_01/verify_final.py", line 13, in main
+    from src.cv.ocr_dual_route_worker import verify_deployment,FROZEN_DEPLOYMENT_SHA256
+ModuleNotFoundError: No module named 'src'

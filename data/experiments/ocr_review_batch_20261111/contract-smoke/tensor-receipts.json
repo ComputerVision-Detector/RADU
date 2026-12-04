@@ -1,0 +1,98 @@
+[
+  {
+    "page_id": "hf-0055",
+    "region_id": "hf-0055-line-0007",
+    "tensors": {
+      "input_ids": {
+        "shape": [
+          1,
+          169
+        ],
+        "dtype": "torch.int64",
+        "sha256": "4cf42de3e7f7722a966e7f9588ae70cb9fb7647b7a1ee6302b66a93d5ad8c521"
+      },
+      "attention_mask": {
+        "shape": [
+          1,
+          169
+        ],
+        "dtype": "torch.int64",
+        "sha256": "02f18fbc0a912029b9d681e09331173a5dbe23919f44241c9bfd48a39fcbda8d"
+      },
+      "mm_token_type_ids": {
+        "shape": [
+          1,
+          169
+        ],
+        "dtype": "torch.int64",
+        "sha256": "e95b8d5d2dab568d4a5e759a75bdb938ac8f00cd67e4103a410c6092ebdad7ed"
+      },
+      "pixel_values": {
+        "shape": [
+          624,
+          3,
+          14,
+          14
+        ],
+        "dtype": "torch.float32",
+        "sha256": "c87039202134574e39e44867583ca7a0ea7ee47838a1ef072adbea8993ad6051"
+      },
+      "image_grid_thw": {
+        "shape": [
+          1,
+          3
+        ],
+        "dtype": "torch.int64",
+        "sha256": "636a139a1eb1134fd9292a14d26fd527b9b3aacad4785684e049101bd56bda2e"
+      }
+    }
+  },
+  {
+    "page_id": "hf-0147",
+    "region_id": "hf-0147-line-0007",
+    "tensors": {
+      "input_ids": {
+        "shape": [
+          1,
+          165
+        ],
+        "dtype": "torch.int64",
+        "sha256": "0d653dc7ce2f1e0856cfc0b002e1f6c2c891e0fea65a45af76d5e0b18498b90e"
+      },
+      "attention_mask": {
+        "shape": [
+          1,
+          165
+        ],
+        "dtype": "torch.int64",
+        "sha256": "d629718bb6f46c9fdbd05f2116164944f0d2a6730803e37d1032338c7fc8431a"
+      },
+      "mm_token_type_ids": {
+        "shape": [
+          1,
+          165
+        ],
+        "dtype": "torch.int64",
+        "sha256": "b9eefa0431095ca949676a9d1903d8276ec12c7d6e6bf43f58add24362004f9a"
+      },
+      "pixel_values": {
+        "shape": [
+          608,
+          3,
+          14,
+          14
+        ],
+        "dtype": "torch.float32",
+        "sha256": "907afc1278e8bafab54d268515b013b0ee2fe84e961073f601846e2f0e1dd7f1"
+      },
+      "image_grid_thw": {
+        "shape": [
+          1,
+          3
+        ],
+        "dtype": "torch.int64",
+        "sha256": "1eb1ccc5ba9f8407cc66882f2f039ea0ff8f9048d5dd664147e27904e9a2ab9f"
+      }
+    }
+  }
+]

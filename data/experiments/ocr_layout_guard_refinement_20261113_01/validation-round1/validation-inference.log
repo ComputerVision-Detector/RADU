@@ -1,0 +1,39 @@
+{"phase": "validation", "jobs": 3038, "sentinels": 8, "GPU_before": "1743, /usr/libexec/gnome-remote-desktop-daemon, 392 MiB\n"}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 22727.48it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"phase": "validation", "completed": 1, "total": 3038, "actual_calls": 9, "failures": 0, "wall_seconds": 0.991, "peak_gpu_bytes": 1876574208}
+{"phase": "validation", "completed": 100, "total": 3038, "actual_calls": 108, "failures": 0, "wall_seconds": 5.412, "peak_gpu_bytes": 1881370624}
+{"phase": "validation", "completed": 200, "total": 3038, "actual_calls": 208, "failures": 0, "wall_seconds": 10.646, "peak_gpu_bytes": 1883079680}
+{"phase": "validation", "completed": 300, "total": 3038, "actual_calls": 308, "failures": 0, "wall_seconds": 17.891, "peak_gpu_bytes": 1883079680}
+{"phase": "validation", "completed": 400, "total": 3038, "actual_calls": 408, "failures": 0, "wall_seconds": 22.953, "peak_gpu_bytes": 1883079680}
+{"phase": "validation", "completed": 500, "total": 3038, "actual_calls": 508, "failures": 0, "wall_seconds": 29.12, "peak_gpu_bytes": 1883079680}
+{"phase": "validation", "completed": 600, "total": 3038, "actual_calls": 608, "failures": 0, "wall_seconds": 33.822, "peak_gpu_bytes": 1883079680}
+{"phase": "validation", "completed": 700, "total": 3038, "actual_calls": 708, "failures": 0, "wall_seconds": 39.119, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 800, "total": 3038, "actual_calls": 808, "failures": 0, "wall_seconds": 44.487, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 900, "total": 3038, "actual_calls": 908, "failures": 0, "wall_seconds": 48.809, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1000, "total": 3038, "actual_calls": 1008, "failures": 0, "wall_seconds": 53.23, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1100, "total": 3038, "actual_calls": 1108, "failures": 0, "wall_seconds": 60.251, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1200, "total": 3038, "actual_calls": 1208, "failures": 0, "wall_seconds": 65.924, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1300, "total": 3038, "actual_calls": 1308, "failures": 0, "wall_seconds": 71.443, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1400, "total": 3038, "actual_calls": 1408, "failures": 0, "wall_seconds": 76.762, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1500, "total": 3038, "actual_calls": 1508, "failures": 0, "wall_seconds": 82.307, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1600, "total": 3038, "actual_calls": 1608, "failures": 0, "wall_seconds": 86.762, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1700, "total": 3038, "actual_calls": 1708, "failures": 0, "wall_seconds": 91.409, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1800, "total": 3038, "actual_calls": 1808, "failures": 0, "wall_seconds": 99.145, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 1900, "total": 3038, "actual_calls": 1908, "failures": 0, "wall_seconds": 104.372, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2000, "total": 3038, "actual_calls": 2008, "failures": 0, "wall_seconds": 109.214, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2100, "total": 3038, "actual_calls": 2108, "failures": 0, "wall_seconds": 114.318, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2200, "total": 3038, "actual_calls": 2208, "failures": 0, "wall_seconds": 119.58, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2300, "total": 3038, "actual_calls": 2308, "failures": 0, "wall_seconds": 125.733, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2400, "total": 3038, "actual_calls": 2408, "failures": 0, "wall_seconds": 130.728, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2500, "total": 3038, "actual_calls": 2508, "failures": 0, "wall_seconds": 136.113, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2600, "total": 3038, "actual_calls": 2608, "failures": 0, "wall_seconds": 140.892, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2700, "total": 3038, "actual_calls": 2708, "failures": 0, "wall_seconds": 146.171, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2800, "total": 3038, "actual_calls": 2808, "failures": 0, "wall_seconds": 150.289, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 2900, "total": 3038, "actual_calls": 2908, "failures": 0, "wall_seconds": 155.469, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 3000, "total": 3038, "actual_calls": 3008, "failures": 0, "wall_seconds": 160.198, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "completed": 3038, "total": 3038, "actual_calls": 3046, "failures": 0, "wall_seconds": 161.701, "peak_gpu_bytes": 1884213760}
+{"phase": "validation", "actual_calls": 3046, "jobs": 3038, "sentinel_calls": 8, "failures": 0, "load_seconds": 0.7055733879096806, "inference_seconds": 161.70153849199414, "peak_gpu_bytes": 1884213760, "strict_loading": {"missing_keys": [], "unexpected_keys": [], "mismatched_keys": [], "error_msgs": []}, "trainable_parameters": 0, "optimizer_steps": 0, "config": {"attention": "sdpa", "do_sample": false, "dtype": "bfloat16", "generation_batch_size": 1, "max_new_tokens": 128, "max_pixels": 200704, "max_sequence": 768, "min_pixels": 112896, "num_beams": 1, "padding_side": "left", "prompt": "OCR:", "seed": 42, "model": "/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6", "dataset": "/home/user/Desktop/RADU/data/experiments/ocr_layout_guard_refinement_20261113_01", "device": "cuda:0"}, "resources_before": "1743, /usr/libexec/gnome-remote-desktop-daemon, 392 MiB\n", "versions": {"torch": "2.14.1+cu126", "transformers": "5.22.1", "peft": "0.21.2"}}

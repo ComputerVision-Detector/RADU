@@ -1,0 +1,417 @@
+{
+  "mixed": {
+    "all": {
+      "cases": 244,
+      "chars": 5613,
+      "methods": {
+        "parent": {
+          "errors": 739,
+          "cer": 0.13165864956351328,
+          "exact": 53,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 738,
+          "cer": 0.13148049171566006,
+          "exact": 59,
+          "improved": 44,
+          "regressed": 46,
+          "delta_cer": -0.00017815784785319794,
+          "bootstrap": {
+            "low": -0.0071288784161887275,
+            "high": 0.005945303780683918,
+            "groups": 14,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 737,
+          "cer": 0.13130233386780688,
+          "exact": 61,
+          "improved": 49,
+          "regressed": 45,
+          "delta_cer": -0.0003563156957063959,
+          "bootstrap": {
+            "low": -0.00911377481961714,
+            "high": 0.008177924530441878,
+            "groups": 14,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    },
+    "clean": {
+      "cases": 200,
+      "chars": 4385,
+      "methods": {
+        "parent": {
+          "errors": 581,
+          "cer": 0.13249714937286203,
+          "exact": 49,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 573,
+          "cer": 0.130672748004561,
+          "exact": 56,
+          "improved": 36,
+          "regressed": 34,
+          "delta_cer": -0.0018244013683010262,
+          "bootstrap": {
+            "low": -0.009719600245811201,
+            "high": 0.005131266489065233,
+            "groups": 14,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 572,
+          "cer": 0.1304446978335234,
+          "exact": 58,
+          "improved": 38,
+          "regressed": 35,
+          "delta_cer": -0.0020524515393386543,
+          "bootstrap": {
+            "low": -0.011719564419067475,
+            "high": 0.008191811336084036,
+            "groups": 14,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    },
+    "risk": {
+      "cases": 44,
+      "chars": 1228,
+      "methods": {
+        "parent": {
+          "errors": 158,
+          "cer": 0.12866449511400652,
+          "exact": 4,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 165,
+          "cer": 0.13436482084690554,
+          "exact": 3,
+          "improved": 8,
+          "regressed": 12,
+          "delta_cer": 0.005700325732899023,
+          "bootstrap": {
+            "low": -0.00842358604091456,
+            "high": 0.013452914798206279,
+            "groups": 5,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 165,
+          "cer": 0.13436482084690554,
+          "exact": 3,
+          "improved": 11,
+          "regressed": 10,
+          "delta_cer": 0.005700325732899023,
+          "bootstrap": {
+            "low": -0.00842358604091456,
+            "high": 0.024154589371980676,
+            "groups": 5,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    }
+  },
+  "fc_a": {
+    "all": {
+      "cases": 457,
+      "chars": 3196,
+      "methods": {
+        "parent": {
+          "errors": 971,
+          "cer": 0.30381727158948685,
+          "exact": 177,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 624,
+          "cer": 0.19524405506883605,
+          "exact": 246,
+          "improved": 151,
+          "regressed": 18,
+          "delta_cer": -0.10857321652065081,
+          "bootstrap": {
+            "low": -0.13650306748466257,
+            "high": -0.07336871682797377,
+            "groups": 5,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 533,
+          "cer": 0.1667709637046308,
+          "exact": 268,
+          "improved": 167,
+          "regressed": 15,
+          "delta_cer": -0.13704630788485608,
+          "bootstrap": {
+            "low": -0.15950920245398773,
+            "high": -0.11028192371475953,
+            "groups": 5,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    },
+    "clean": {
+      "cases": 457,
+      "chars": 3196,
+      "methods": {
+        "parent": {
+          "errors": 971,
+          "cer": 0.30381727158948685,
+          "exact": 177,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 624,
+          "cer": 0.19524405506883605,
+          "exact": 246,
+          "improved": 151,
+          "regressed": 18,
+          "delta_cer": -0.10857321652065081,
+          "bootstrap": {
+            "low": -0.13650306748466257,
+            "high": -0.07336871682797377,
+            "groups": 5,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 533,
+          "cer": 0.1667709637046308,
+          "exact": 268,
+          "improved": 167,
+          "regressed": 15,
+          "delta_cer": -0.13704630788485608,
+          "bootstrap": {
+            "low": -0.15950920245398773,
+            "high": -0.11028192371475953,
+            "groups": 5,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    },
+    "risk": {
+      "cases": 0,
+      "chars": 0,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": null,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": null,
+          "bootstrap": null
+        },
+        "epoch2": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": null,
+          "bootstrap": null
+        }
+      }
+    }
+  },
+  "hdbpmn": {
+    "all": {
+      "cases": 4038,
+      "chars": 24533,
+      "methods": {
+        "parent": {
+          "errors": 4727,
+          "cer": 0.1926792483593527,
+          "exact": 2271,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 3494,
+          "cer": 0.14242041332083316,
+          "exact": 2790,
+          "improved": 880,
+          "regressed": 302,
+          "delta_cer": -0.05025883503851954,
+          "bootstrap": {
+            "low": -0.06365022442162092,
+            "high": -0.039202309028749494,
+            "groups": 21,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 3462,
+          "cer": 0.1411160477723882,
+          "exact": 2813,
+          "improved": 900,
+          "regressed": 302,
+          "delta_cer": -0.051563200586964494,
+          "bootstrap": {
+            "low": -0.06517982441413225,
+            "high": -0.040373151585870376,
+            "groups": 21,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    },
+    "clean": {
+      "cases": 2443,
+      "chars": 13844,
+      "methods": {
+        "parent": {
+          "errors": 2676,
+          "cer": 0.19329673504767408,
+          "exact": 1397,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 1986,
+          "cer": 0.14345564865645768,
+          "exact": 1710,
+          "improved": 518,
+          "regressed": 182,
+          "delta_cer": -0.04984108639121641,
+          "bootstrap": {
+            "low": -0.06740731526188268,
+            "high": -0.03726932535879272,
+            "groups": 21,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 1961,
+          "cer": 0.1416498121930078,
+          "exact": 1729,
+          "improved": 532,
+          "regressed": 177,
+          "delta_cer": -0.05164692285466628,
+          "bootstrap": {
+            "low": -0.07009138026291349,
+            "high": -0.03839058970416936,
+            "groups": 21,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    },
+    "risk": {
+      "cases": 1595,
+      "chars": 10689,
+      "methods": {
+        "parent": {
+          "errors": 2051,
+          "cer": 0.19187950229207595,
+          "exact": 874,
+          "improved": 0,
+          "regressed": 0,
+          "delta_cer": 0.0,
+          "bootstrap": null
+        },
+        "epoch1": {
+          "errors": 1508,
+          "cer": 0.14107961455702123,
+          "exact": 1080,
+          "improved": 362,
+          "regressed": 120,
+          "delta_cer": -0.05079988773505473,
+          "bootstrap": {
+            "low": -0.06521501873493164,
+            "high": -0.036135784424657175,
+            "groups": 21,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        },
+        "epoch2": {
+          "errors": 1501,
+          "cer": 0.140424735709608,
+          "exact": 1084,
+          "improved": 368,
+          "regressed": 125,
+          "delta_cer": -0.051454766582467955,
+          "bootstrap": {
+            "low": -0.06501389335516859,
+            "high": -0.037684421992846245,
+            "groups": 21,
+            "replicates": 5000,
+            "unit": "provided writer group for public data; original page for mixed",
+            "delta": "candidate CER minus parent CER"
+          }
+        }
+      }
+    }
+  }
+}

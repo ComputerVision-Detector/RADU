@@ -1,0 +1,440 @@
+[
+  {
+    "page_id": "hf-0008",
+    "domain": "mixed",
+    "mode": "parent",
+    "boxes": 30,
+    "process_wall_seconds": 7.722399684134871,
+    "load": {
+      "seconds": 0.717260736040771,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "parent",
+      "boxes": 30,
+      "seconds": 2.171696729026735,
+      "hash_seconds": 0.001360607799142599,
+      "classifier_seconds": 1.7886050045490265e-06,
+      "switch_seconds": 0.0023278463631868362,
+      "generation_seconds": 2.167675240430981,
+      "diagram_choices": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/0-parent.json"
+  },
+  {
+    "page_id": "hf-0008",
+    "domain": "mixed",
+    "mode": "router",
+    "boxes": 30,
+    "process_wall_seconds": 7.909046264365315,
+    "load": {
+      "seconds": 0.8208728232420981,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent",
+        "diagram"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "router",
+      "boxes": 30,
+      "seconds": 2.2447502156719565,
+      "hash_seconds": 0.0013418300077319145,
+      "classifier_seconds": 0.06950791692361236,
+      "switch_seconds": 0.007671260740607977,
+      "generation_seconds": 2.1658672466874123,
+      "diagram_choices": 4,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/0-router.json"
+  },
+  {
+    "page_id": "hf-0013",
+    "domain": "mixed",
+    "mode": "router",
+    "boxes": 27,
+    "process_wall_seconds": 10.368863380979747,
+    "load": {
+      "seconds": 0.8280049976892769,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent",
+        "diagram"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "router",
+      "boxes": 27,
+      "seconds": 4.700561536010355,
+      "hash_seconds": 0.0026365448720753193,
+      "classifier_seconds": 0.09842359414324164,
+      "switch_seconds": 0.007834575604647398,
+      "generation_seconds": 4.591313402634114,
+      "diagram_choices": 1,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/1-router.json"
+  },
+  {
+    "page_id": "hf-0013",
+    "domain": "mixed",
+    "mode": "parent",
+    "boxes": 27,
+    "process_wall_seconds": 10.147769149858505,
+    "load": {
+      "seconds": 0.7099494151771069,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "parent",
+      "boxes": 27,
+      "seconds": 4.596669223159552,
+      "hash_seconds": 0.002685102168470621,
+      "classifier_seconds": 1.7792917788028717e-06,
+      "switch_seconds": 0.00231880322098732,
+      "generation_seconds": 4.591351707465947,
+      "diagram_choices": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/1-parent.json"
+  },
+  {
+    "page_id": "fc_a:writer13_3",
+    "domain": "fc_a",
+    "mode": "parent",
+    "boxes": 7,
+    "process_wall_seconds": 6.148188896942884,
+    "load": {
+      "seconds": 0.7075184416025877,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "parent",
+      "boxes": 7,
+      "seconds": 0.6012043678201735,
+      "hash_seconds": 0.00010935310274362564,
+      "classifier_seconds": 9.667128324508667e-07,
+      "switch_seconds": 0.0022575771436095238,
+      "generation_seconds": 0.5987370144575834,
+      "diagram_choices": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/2-parent.json"
+  },
+  {
+    "page_id": "fc_a:writer13_3",
+    "domain": "fc_a",
+    "mode": "router",
+    "boxes": 7,
+    "process_wall_seconds": 6.328383196145296,
+    "load": {
+      "seconds": 0.8631893689744174,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent",
+        "diagram"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "router",
+      "boxes": 7,
+      "seconds": 0.6186221176758409,
+      "hash_seconds": 0.00010676169767975807,
+      "classifier_seconds": 0.01572515396401286,
+      "switch_seconds": 0.007172264624387026,
+      "generation_seconds": 0.5954962824471295,
+      "diagram_choices": 6,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/2-router.json"
+  },
+  {
+    "page_id": "fc_a:writer13_13",
+    "domain": "fc_a",
+    "mode": "router",
+    "boxes": 1,
+    "process_wall_seconds": 6.018793428782374,
+    "load": {
+      "seconds": 0.8351665153168142,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent",
+        "diagram"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "router",
+      "boxes": 1,
+      "seconds": 0.35409631580114365,
+      "hash_seconds": 2.9607675969600677e-05,
+      "classifier_seconds": 0.006203746888786554,
+      "switch_seconds": 0.004566756077110767,
+      "generation_seconds": 0.3432535408064723,
+      "diagram_choices": 1,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/3-router.json"
+  },
+  {
+    "page_id": "fc_a:writer13_13",
+    "domain": "fc_a",
+    "mode": "parent",
+    "boxes": 1,
+    "process_wall_seconds": 5.97610887279734,
+    "load": {
+      "seconds": 0.7300573657266796,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "parent",
+      "boxes": 1,
+      "seconds": 0.3667352716438472,
+      "hash_seconds": 3.561703488230705e-05,
+      "classifier_seconds": 8.028000593185425e-07,
+      "switch_seconds": 0.0022193738259375095,
+      "generation_seconds": 0.3644399968907237,
+      "diagram_choices": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/3-parent.json"
+  },
+  {
+    "page_id": "hdbpmn:ex06_writer0102",
+    "domain": "hdbpmn",
+    "mode": "parent",
+    "boxes": 26,
+    "process_wall_seconds": 7.268242474645376,
+    "load": {
+      "seconds": 0.7160871238447726,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "parent",
+      "boxes": 26,
+      "seconds": 1.3668007347732782,
+      "hash_seconds": 0.0009279269725084305,
+      "classifier_seconds": 1.6451813280582428e-06,
+      "switch_seconds": 0.0021996707655489445,
+      "generation_seconds": 1.3633805196732283,
+      "diagram_choices": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/4-parent.json"
+  },
+  {
+    "page_id": "hdbpmn:ex06_writer0102",
+    "domain": "hdbpmn",
+    "mode": "router",
+    "boxes": 26,
+    "process_wall_seconds": 6.990935796871781,
+    "load": {
+      "seconds": 0.8328745728358626,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent",
+        "diagram"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "router",
+      "boxes": 26,
+      "seconds": 1.3443913469091058,
+      "hash_seconds": 0.0009523867629468441,
+      "classifier_seconds": 0.05929046915844083,
+      "switch_seconds": 0.007624014746397734,
+      "generation_seconds": 1.2762012495659292,
+      "diagram_choices": 22,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/4-router.json"
+  },
+  {
+    "page_id": "hdbpmn:ex06_writer0095",
+    "domain": "hdbpmn",
+    "mode": "router",
+    "boxes": 48,
+    "process_wall_seconds": 7.779966505710036,
+    "load": {
+      "seconds": 0.8257763059809804,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent",
+        "diagram"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "router",
+      "boxes": 48,
+      "seconds": 2.120364838745445,
+      "hash_seconds": 0.0006341510452330112,
+      "classifier_seconds": 0.05590625526383519,
+      "switch_seconds": 0.0076424237340688705,
+      "generation_seconds": 2.055681181140244,
+      "diagram_choices": 45,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/5-router.json"
+  },
+  {
+    "page_id": "hdbpmn:ex06_writer0095",
+    "domain": "hdbpmn",
+    "mode": "parent",
+    "boxes": 48,
+    "process_wall_seconds": 7.7128120311535895,
+    "load": {
+      "seconds": 0.7140397918410599,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "adapters": [
+        "parent"
+      ],
+      "trainable_parameters": 0,
+      "torch": "2.14.1+cu126",
+      "peft": "0.21.2",
+      "transformers": "5.22.1"
+    },
+    "timing": {
+      "mode": "parent",
+      "boxes": 48,
+      "seconds": 2.175700476858765,
+      "hash_seconds": 0.0006432072259485722,
+      "classifier_seconds": 2.4819746613502502e-06,
+      "switch_seconds": 0.0022552800364792347,
+      "generation_seconds": 2.1723209423944354,
+      "diagram_choices": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "output": "cold/5-parent.json"
+  }
+]

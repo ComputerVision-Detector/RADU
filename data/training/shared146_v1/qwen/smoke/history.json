@@ -1,0 +1,63 @@
+{
+  "kind": "qwen",
+  "split_sha256": "59d8d3f2fd815a8026335f7d242dec0b0340342c02499b908f43f42030ca495b",
+  "protocol": {
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "vision_encoder": "frozen",
+    "paddle_precision": "bfloat16 LoRA",
+    "qwen_precision": "NF4 double-quantized QLoRA, BF16 compute",
+    "paddle_max_pixels": 602112,
+    "qwen_max_pixels": 1605632,
+    "max_new_tokens": 3072,
+    "checkpoint_selection": "minimum validation teacher-forced token NLL across epochs; never test CER",
+    "prompts": {
+      "paddle": "OCR:",
+      "qwen": "이미지의 한국어·영어 손글씨를 읽는 순서대로 그대로 전사하세요. 요약·해설·번역은 하지 마세요. 수식은 LaTeX로 표현하고 원문의 줄바꿈을 유지하세요. 전사 텍스트만 출력하세요."
+    },
+    "test_decoding": "greedy, do_sample=False; same prompt/resolution/precision before and after per model"
+  },
+  "source_sha256": "90f7fed7c4ea6a9f69272929e3cbdc14032d9ac4bf03ca0189106e207f934f61",
+  "model_config_sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": []
+  },
+  "train_samples": 1,
+  "validation_samples": 1,
+  "trainable_parameters": 40370176,
+  "packages": {
+    "torch": "2.7.1",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss_page_mean": 0.40254223346710205,
+      "validation_token_nll": 0.47479957342147827
+    }
+  ],
+  "optimizer_steps": [
+    {
+      "step": 1,
+      "epoch": 1,
+      "seen": 1,
+      "loss": 0.40254223346710205,
+      "grad_norm": 0.3947139084339142,
+      "lr": 0.0001
+    }
+  ],
+  "best_epoch": 1,
+  "best_validation_token_nll": 0.47479957342147827,
+  "wall_seconds": 5.6195690339664,
+  "peak_allocated_mib": 15029.046875
+}

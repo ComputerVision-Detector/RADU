@@ -1,0 +1,477 @@
+{
+  "id": "hf-0081",
+  "image_sha256": "259862374eee4c11cc4e5fbcb5027c90a8974081fd5e6312b6013e335b61c7c2",
+  "width": 3024,
+  "height": 4032,
+  "detector_seconds": 0.21757981006521732,
+  "regions": [
+    {
+      "id": "hf-0081-region-001",
+      "bbox": [
+        225,
+        226,
+        2477,
+        469
+      ],
+      "kind": "text",
+      "order": 0,
+      "score": 0.7158704996109009,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-002",
+      "bbox": [
+        214,
+        557,
+        1805,
+        829
+      ],
+      "kind": "text",
+      "order": 1,
+      "score": 0.6217009425163269,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-003",
+      "bbox": [
+        205,
+        950,
+        1655,
+        1209
+      ],
+      "kind": "text",
+      "order": 2,
+      "score": 0.6114422678947449,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-004",
+      "bbox": [
+        170,
+        1377,
+        2098,
+        1731
+      ],
+      "kind": "text",
+      "order": 3,
+      "score": 0.3731062114238739,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-005",
+      "bbox": [
+        193,
+        1771,
+        2331,
+        2597
+      ],
+      "kind": "text",
+      "order": 4,
+      "score": 0.41083088517189026,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-006",
+      "bbox": [
+        304,
+        2666,
+        2111,
+        2842
+      ],
+      "kind": "text",
+      "order": 5,
+      "score": 0.6397207975387573,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-007",
+      "bbox": [
+        91,
+        2984,
+        504,
+        3080
+      ],
+      "kind": "text",
+      "order": 6,
+      "score": 0.513823926448822,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-008",
+      "bbox": [
+        152,
+        3129,
+        1219,
+        3240
+      ],
+      "kind": "text",
+      "order": 7,
+      "score": 0.5635775923728943,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-009",
+      "bbox": [
+        136,
+        3256,
+        1914,
+        3392
+      ],
+      "kind": "text",
+      "order": 8,
+      "score": 0.6341645121574402,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0081-region-010",
+      "bbox": [
+        2428,
+        3733,
+        2869,
+        3819
+      ],
+      "kind": "footer",
+      "order": 9,
+      "score": 0.7990463376045227,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    }
+  ],
+  "status": "draft",
+  "raw": {
+    "input_path": "/home/user/Desktop/RADU/HybridOCR/data/benchmark/qwen_ablation_pilot/images/hf-0081.png",
+    "page_index": null,
+    "boxes": [
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.7158704996109009,
+        "coordinate": [
+          225,
+          226,
+          2477,
+          469
+        ],
+        "order": 1,
+        "polygon_points": [
+          [
+            225.0,
+            226.0
+          ],
+          [
+            2477.0,
+            226.0
+          ],
+          [
+            2477.0,
+            469.0
+          ],
+          [
+            225.0,
+            469.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.6217009425163269,
+        "coordinate": [
+          214,
+          557,
+          1805,
+          829
+        ],
+        "order": 2,
+        "polygon_points": [
+          [
+            214.0,
+            557.0
+          ],
+          [
+            1805.0,
+            557.0
+          ],
+          [
+            1805.0,
+            829.0
+          ],
+          [
+            214.0,
+            829.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.6114422678947449,
+        "coordinate": [
+          205,
+          950,
+          1655,
+          1209
+        ],
+        "order": 3,
+        "polygon_points": [
+          [
+            205.0,
+            950.0
+          ],
+          [
+            1655.0,
+            950.0
+          ],
+          [
+            1655.0,
+            1209.0
+          ],
+          [
+            205.0,
+            1209.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.3731062114238739,
+        "coordinate": [
+          170,
+          1377,
+          2098,
+          1731
+        ],
+        "order": 4,
+        "polygon_points": [
+          [
+            170.0,
+            1377.0
+          ],
+          [
+            2098.0,
+            1377.0
+          ],
+          [
+            2098.0,
+            1731.0
+          ],
+          [
+            170.0,
+            1731.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.41083088517189026,
+        "coordinate": [
+          193,
+          1771,
+          2331,
+          2597
+        ],
+        "order": 5,
+        "polygon_points": [
+          [
+            193.0,
+            1771.0
+          ],
+          [
+            2331.0,
+            1771.0
+          ],
+          [
+            2331.0,
+            2597.0
+          ],
+          [
+            193.0,
+            2597.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.6397207975387573,
+        "coordinate": [
+          304,
+          2666,
+          2111,
+          2842
+        ],
+        "order": 6,
+        "polygon_points": [
+          [
+            304.0,
+            2666.0
+          ],
+          [
+            2111.0,
+            2666.0
+          ],
+          [
+            2111.0,
+            2842.0
+          ],
+          [
+            304.0,
+            2842.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.513823926448822,
+        "coordinate": [
+          91,
+          2984,
+          504,
+          3080
+        ],
+        "order": 7,
+        "polygon_points": [
+          [
+            91.0,
+            2984.0
+          ],
+          [
+            504.0,
+            2984.0
+          ],
+          [
+            504.0,
+            3080.0
+          ],
+          [
+            91.0,
+            3080.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.5635775923728943,
+        "coordinate": [
+          152,
+          3129,
+          1219,
+          3240
+        ],
+        "order": 8,
+        "polygon_points": [
+          [
+            152.0,
+            3129.0
+          ],
+          [
+            1219.0,
+            3129.0
+          ],
+          [
+            1219.0,
+            3240.0
+          ],
+          [
+            152.0,
+            3240.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.6341645121574402,
+        "coordinate": [
+          136,
+          3256,
+          1914,
+          3392
+        ],
+        "order": 9,
+        "polygon_points": [
+          [
+            136.0,
+            3256.0
+          ],
+          [
+            1914.0,
+            3256.0
+          ],
+          [
+            1914.0,
+            3392.0
+          ],
+          [
+            136.0,
+            3392.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 8,
+        "label": "footer",
+        "score": 0.7990463376045227,
+        "coordinate": [
+          2428,
+          3733,
+          2869,
+          3819
+        ],
+        "order": null,
+        "polygon_points": [
+          [
+            2428.0,
+            3733.0
+          ],
+          [
+            2869.0,
+            3733.0
+          ],
+          [
+            2869.0,
+            3819.0
+          ],
+          [
+            2428.0,
+            3819.0
+          ]
+        ]
+      }
+    ]
+  },
+  "execution_source_sha256": "be5246438dee356ffb9eff00b940a516a78cb53d0f0021c2ce704174a12c1a85"
+}

@@ -1,0 +1,35 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "height: 40px;\n\nwidth: 180px;\n\nline-height: 40px;\n\nfont-size: 16px;\n\nfont-weight: bold;\n\nbackground-color: #666666;\n\ncolor: #FFFFFF;\n\nfloat: left;",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "3",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [
+    "height: 40px;\n\nwidth: 180px;\n\nline-height: 40px;\n\nfont-size: 16px;\n\nfont-weight: bold;\n\nbackground-color: #666666;\n\ncolor: #FFFFFF;\n\nfloat: left;",
+    "3"
+  ],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.0606525079347193,
+    "inference_seconds": 6.090458703925833,
+    "total_seconds": 8.392623216030188,
+    "input_tokens": 7828,
+    "generated_tokens": 248,
+    "peak_allocated_mib": 17370.4345703125,
+    "peak_reserved_mib": 17832.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

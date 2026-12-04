@@ -1,0 +1,27 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0005",
+      "text": "- 에지 검출 (Edge detection)\n- 에지를 검출해 물체의 경계선으로 나타내는 것.\n- 에지 검출 알고리즘은 물체 변부의 명암이 사색히 변하고 물체\n경계는 명암이 급격히 변하는 특성을 활용함.\n- 에지 연산자:\n  - 에지를 검출하기 위해 사용하는 연산 방법 또는 그 연산에 사용되는 필터 (커널)",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.094862163066864,
+    "inference_seconds": 4.71657833608333,
+    "total_seconds": 7.072079585050233,
+    "input_tokens": 8338,
+    "generated_tokens": 172,
+    "peak_allocated_mib": 17469.0400390625,
+    "peak_reserved_mib": 17920.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

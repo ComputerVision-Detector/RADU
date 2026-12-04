@@ -1,0 +1,486 @@
+{
+  "phase": "validation",
+  "groups": {
+    "mixed": {
+      "native_all": {
+        "cases": 297,
+        "reference_chars": 6865,
+        "pages": 16,
+        "A": {
+          "errors": 993,
+          "cer": 0.14464675892206846,
+          "exact": 57,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "N1": {
+          "errors": 1017,
+          "cer": 0.1481427530954115,
+          "exact": 57,
+          "improved": 0,
+          "regressed": 3,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0034959941733430444,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.010635939499565534,
+            "pages": 16,
+            "samples": 5000
+          }
+        },
+        "N2": {
+          "errors": 1003,
+          "cer": 0.1461034231609614,
+          "exact": 57,
+          "improved": 1,
+          "regressed": 2,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0014566642388929353,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.004249976479335835,
+            "pages": 16,
+            "samples": 5000
+          }
+        },
+        "N3": {
+          "errors": 1034,
+          "cer": 0.1506190823015295,
+          "exact": 57,
+          "improved": 0,
+          "regressed": 5,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0059723233794610345,
+          "page_bootstrap_95": {
+            "low": 0.0002685961524228789,
+            "high": 0.013418626255593376,
+            "pages": 16,
+            "samples": 5000
+          }
+        },
+        "N4": {
+          "errors": 1034,
+          "cer": 0.1506190823015295,
+          "exact": 57,
+          "improved": 2,
+          "regressed": 3,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0059723233794610345,
+          "page_bootstrap_95": {
+            "low": -0.00018854585657459056,
+            "high": 0.01575048714831074,
+            "pages": 16,
+            "samples": 5000
+          }
+        }
+      },
+      "native_clean": {
+        "cases": 228,
+        "reference_chars": 4809,
+        "pages": 16,
+        "A": {
+          "errors": 668,
+          "cer": 0.1389062175088376,
+          "exact": 51,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "N1": {
+          "errors": 668,
+          "cer": 0.1389062175088376,
+          "exact": 51,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 16,
+            "samples": 5000
+          }
+        },
+        "N2": {
+          "errors": 668,
+          "cer": 0.1389062175088376,
+          "exact": 51,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 16,
+            "samples": 5000
+          }
+        },
+        "N3": {
+          "errors": 670,
+          "cer": 0.13932210438760656,
+          "exact": 51,
+          "improved": 0,
+          "regressed": 1,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0004158868787689748,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.001450872120631622,
+            "pages": 16,
+            "samples": 5000
+          }
+        },
+        "N4": {
+          "errors": 667,
+          "cer": 0.13869827406945312,
+          "exact": 51,
+          "improved": 1,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": -0.0002079434393844874,
+          "page_bootstrap_95": {
+            "low": -0.0007254360603158111,
+            "high": 0.0,
+            "pages": 16,
+            "samples": 5000
+          }
+        }
+      },
+      "native_risk": {
+        "cases": 69,
+        "reference_chars": 2056,
+        "pages": 7,
+        "A": {
+          "errors": 325,
+          "cer": 0.1580739299610895,
+          "exact": 6,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "N1": {
+          "errors": 349,
+          "cer": 0.16974708171206226,
+          "exact": 6,
+          "improved": 0,
+          "regressed": 3,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.011673151750972763,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.02890718330158378,
+            "pages": 7,
+            "samples": 5000
+          }
+        },
+        "N2": {
+          "errors": 335,
+          "cer": 0.16293774319066148,
+          "exact": 6,
+          "improved": 1,
+          "regressed": 2,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0048638132295719845,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.011387840514846356,
+            "pages": 7,
+            "samples": 5000
+          }
+        },
+        "N3": {
+          "errors": 364,
+          "cer": 0.17704280155642024,
+          "exact": 6,
+          "improved": 0,
+          "regressed": 4,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.018968871595330738,
+          "page_bootstrap_95": {
+            "low": 0.0005892751915144372,
+            "high": 0.038,
+            "pages": 7,
+            "samples": 5000
+          }
+        },
+        "N4": {
+          "errors": 367,
+          "cer": 0.17850194552529183,
+          "exact": 6,
+          "improved": 1,
+          "regressed": 3,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.020428015564202335,
+          "page_bootstrap_95": {
+            "low": 0.0005892751915144372,
+            "high": 0.058301647655259824,
+            "pages": 7,
+            "samples": 5000
+          }
+        }
+      },
+      "native_clean_intervened": {
+        "cases": 1,
+        "reference_chars": 24,
+        "pages": 1,
+        "A": {
+          "errors": 2,
+          "cer": 0.08333333333333333,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "N1": {
+          "errors": 2,
+          "cer": 0.08333333333333333,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 1,
+            "samples": 5000
+          }
+        },
+        "N2": {
+          "errors": 2,
+          "cer": 0.08333333333333333,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 1,
+            "samples": 5000
+          }
+        },
+        "N3": {
+          "errors": 4,
+          "cer": 0.16666666666666666,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 1,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.08333333333333333,
+          "page_bootstrap_95": {
+            "low": 0.08333333333333333,
+            "high": 0.08333333333333333,
+            "pages": 1,
+            "samples": 5000
+          }
+        },
+        "N4": {
+          "errors": 1,
+          "cer": 0.041666666666666664,
+          "exact": 0,
+          "improved": 1,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": -0.041666666666666664,
+          "page_bootstrap_95": {
+            "low": -0.041666666666666664,
+            "high": -0.041666666666666664,
+            "pages": 1,
+            "samples": 5000
+          }
+        }
+      },
+      "detector_complete_single": {
+        "cases": 0,
+        "reference_chars": 0,
+        "pages": 0,
+        "A": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null
+        },
+        "N1": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null,
+          "page_bootstrap_95": null
+        },
+        "N2": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null,
+          "page_bootstrap_95": null
+        },
+        "N3": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null,
+          "page_bootstrap_95": null
+        },
+        "N4": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null,
+          "page_bootstrap_95": null
+        }
+      }
+    }
+  },
+  "word_presence": {
+    "crops": 0,
+    "reference_word_observations": 0,
+    "methods": {
+      "A": {
+        "found": 0,
+        "recall": null
+      },
+      "N1": {
+        "found": 0,
+        "recall": null
+      },
+      "N2": {
+        "found": 0,
+        "recall": null
+      },
+      "N3": {
+        "found": 0,
+        "recall": null
+      },
+      "N4": {
+        "found": 0,
+        "recall": null
+      }
+    }
+  },
+  "scorable_cases": 297,
+  "methods": {
+    "A": {
+      "interventions": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "N1": {
+      "interventions": 3,
+      "failures": 0,
+      "limits": 0
+    },
+    "N2": {
+      "interventions": 3,
+      "failures": 0,
+      "limits": 0
+    },
+    "N3": {
+      "interventions": 5,
+      "failures": 0,
+      "limits": 0
+    },
+    "N4": {
+      "interventions": 5,
+      "failures": 0,
+      "limits": 0
+    }
+  }
+}

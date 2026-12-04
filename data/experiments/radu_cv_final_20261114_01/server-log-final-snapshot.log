@@ -1,0 +1,52 @@
+INFO:     Started server process [343875]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://100.116.246.125:8860 (Press CTRL+C to quit)
+INFO:     100.116.246.125:59678 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56190 - "GET / HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56192 - "GET /static/editor-model.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56190 - "GET /static/app.css HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56204 - "GET /static/editor-tools.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56220 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56220 - "GET / HTTP/1.1" 200 OK
+[RADU worker:4fbca32741e649d1831677ad4298f0f1] [RADU] analysis_start session=4fbca32741e649d1831677ad4298f0f1 engine=paddleocrvl16routed requested_device=gpu:0 input=2573x3449
+[RADU] ocr_success session=4fbca32741e649d1831677ad4298f0f1 engine=paddleocrvl16routed model=PaddleOCR-VL-1.6 + bbox-routed LoRA device=cuda:0 lines=83 valid_boxes=83 sample_lines=[{"text": "\ud504\ub85c\uc81d\ud2b8 name: \uc2e4\uc6a9#1(202504187)", "bbox": [1118.0, 29.0, 1930.0, 97.0]}, {"text": "\uc2e4\uc2b5#1.", "bbox": [99.0, 72.0, 442.0, 176.0]}, {"text": "(\ub9bc\ud480)", "bbox": [519.0, 83.0, 735.0, 176.0]}]
+INFO:     100.116.246.125:56220 - "POST /api/analyze?ocr_engine=paddleocrvl16routed&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:56220 - "GET /api/sessions/4fbca32741e649d1831677ad4298f0f1/processed-image HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42706 - "GET / HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42706 - "GET /static/app.css HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42718 - "GET /static/editor-model.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42732 - "GET /static/editor-tools.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /?session=4fbca32741e649d1831677ad4298f0f1 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /api/sessions/4fbca32741e649d1831677ad4298f0f1 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /api/sessions/4fbca32741e649d1831677ad4298f0f1/processed-image HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42738 - "GET /api/sessions/4fbca32741e649d1831677ad4298f0f1 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "POST /api/save HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42744 - "GET /api/sessions/4fbca32741e649d1831677ad4298f0f1 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET / HTTP/1.1" 200 OK
+[RADU worker:9e972ebac1b643fa9339fe6c726e1b82] [RADU] analysis_start session=9e972ebac1b643fa9339fe6c726e1b82 engine=paddleocrvl16lora requested_device=gpu:0 input=2573x3449
+[RADU] ocr_success session=9e972ebac1b643fa9339fe6c726e1b82 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=83 valid_boxes=83 sample_lines=[{"text": "\ud504\ub85c\uc81d\ud2b8 name: \uc2e4\uc6a9#1(202504187)", "bbox": [1118.0, 29.0, 1930.0, 97.0]}, {"text": "\uc2e4\uc2b5#1.", "bbox": [99.0, 72.0, 442.0, 176.0]}, {"text": "(\ub9bc\ud480)", "bbox": [519.0, 83.0, 735.0, 176.0]}]
+INFO:     100.116.246.125:42736 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /api/sessions/9e972ebac1b643fa9339fe6c726e1b82/processed-image HTTP/1.1" 200 OK
+INFO:     100.116.246.125:43772 - "GET /api/sessions/9e972ebac1b643fa9339fe6c726e1b82 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "POST /api/save HTTP/1.1" 200 OK
+INFO:     100.116.246.125:43780 - "GET /api/sessions/9e972ebac1b643fa9339fe6c726e1b82 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET / HTTP/1.1" 200 OK
+[RADU worker:8b6120f94f1a4d878c98b61354199220] [RADU] analysis_start session=8b6120f94f1a4d878c98b61354199220 engine=paddleocrvl16routed requested_device=gpu:0 input=1292x2660
+[RADU] ocr_success session=8b6120f94f1a4d878c98b61354199220 engine=paddleocrvl16routed model=PaddleOCR-VL-1.6 + bbox-routed LoRA device=cuda:0 lines=20 valid_boxes=20 sample_lines=[{"text": "QA Department", "bbox": [134.0, 1050.0, 189.0, 1339.0]}, {"text": "QASpeciality", "bbox": [188.0, 1089.0, 237.0, 1333.0]}, {"text": "interview", "bbox": [463.0, 1150.0, 563.0, 1186.0]}]
+INFO:     100.116.246.125:42736 - "POST /api/analyze?ocr_engine=paddleocrvl16routed&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /api/sessions/8b6120f94f1a4d878c98b61354199220/processed-image HTTP/1.1" 200 OK
+INFO:     100.116.246.125:38062 - "GET /api/sessions/8b6120f94f1a4d878c98b61354199220 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "POST /api/save HTTP/1.1" 200 OK
+INFO:     100.116.246.125:38074 - "GET /api/sessions/8b6120f94f1a4d878c98b61354199220 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET / HTTP/1.1" 200 OK
+[RADU worker:09f72a877dd540c8ad3aa18a022d5470] [RADU] analysis_start session=09f72a877dd540c8ad3aa18a022d5470 engine=paddleocrvl16lora requested_device=gpu:0 input=1292x2660
+[RADU] ocr_success session=09f72a877dd540c8ad3aa18a022d5470 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=20 valid_boxes=20 sample_lines=[{"text": "QA Department", "bbox": [134.0, 1050.0, 189.0, 1339.0]}, {"text": "QASpeciality", "bbox": [188.0, 1089.0, 237.0, 1333.0]}, {"text": "interview", "bbox": [463.0, 1150.0, 563.0, 1186.0]}]
+INFO:     100.116.246.125:42736 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "GET /api/sessions/09f72a877dd540c8ad3aa18a022d5470/processed-image HTTP/1.1" 200 OK
+INFO:     100.116.246.125:57742 - "GET /api/sessions/09f72a877dd540c8ad3aa18a022d5470 HTTP/1.1" 200 OK
+INFO:     100.116.246.125:42736 - "POST /api/save HTTP/1.1" 200 OK
+INFO:     100.116.246.125:57754 - "GET /api/sessions/09f72a877dd540c8ad3aa18a022d5470 HTTP/1.1" 200 OK
+INFO:     100.94.53.100:60367 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     100.116.246.125:49780 - "GET /api/health HTTP/1.1" 200 OK

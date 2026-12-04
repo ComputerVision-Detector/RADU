@@ -1,0 +1,54 @@
+{
+  "outputs": [
+    {
+      "id": "detected|det|fc_a:writer13_13|det-0000",
+      "crop_sha256": "2810ba82e9e27f4810fb0ec66a4b5cbaa2296dbd8540658b5243456d1f8f95a0",
+      "text": "→ 0",
+      "limit": false,
+      "tokens": 4,
+      "error": null,
+      "seconds": 0.3432535408064723,
+      "expert": "diagram",
+      "score": 0.9685617409388031
+    }
+  ],
+  "timing": {
+    "mode": "router",
+    "boxes": 1,
+    "seconds": 0.35409631580114365,
+    "hash_seconds": 2.9607675969600677e-05,
+    "classifier_seconds": 0.006203746888786554,
+    "switch_seconds": 0.004566756077110767,
+    "generation_seconds": 0.3432535408064723,
+    "diagram_choices": 1,
+    "failures": 0,
+    "limits": 0
+  },
+  "load": {
+    "seconds": 0.8351665153168142,
+    "strict_load": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "adapters": [
+      "parent",
+      "diagram"
+    ],
+    "trainable_parameters": 0,
+    "torch": "2.14.1+cu126",
+    "peft": "0.21.2",
+    "transformers": "5.22.1"
+  },
+  "resource": {
+    "peak_allocated": 1872518144,
+    "peak_reserved": 1904214016,
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   41661792 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86685007\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84976608\n",
+    "disk_free_GiB": 967.1696624755859
+  }
+}

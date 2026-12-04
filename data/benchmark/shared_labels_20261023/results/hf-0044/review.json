@@ -1,0 +1,102 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- 각 종이 활성화를 적당히 퍼뜨리도록 강제",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- 학습 진행 바름, 훈련 값에 크게 의존하지 않음, 과대적합 억제",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "- 데이터 분포를 정규화하는 '배치 정규화 계층'을 신경망에 삽입",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- 미니배치를 단위로 정규화",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "- 신경망이 훈련 데이터에만 재빠르게 적응되는 것.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "- 과대적합이 일어나는 경우",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "1. 매개 변수가 많고 표현력이 높은 모델",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "2. 훈련 데이터가 적음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "- 뉴런을 랜덤으로 소거하면서 학습하는 방법.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "- 하이퍼 파라미터 (ex. 각 층의 뉴런 수, 배치 크기, 매개 변수 개선시의 학습률과 최적치 감소 등)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "- 하이퍼 파라미터 조정용 데이터",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- 사용 이유: 훈련 데이터를 사용하여 하이퍼 파라미터를 조정하면 하이퍼 파라미터 값이",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "시험 데이터에 과적합 되기 때문.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "- 훈련 데이터: 매개 변수 학습",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "- 검증데이터: 하이퍼파라미터 성능평가",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "- 시험 데이터: 신경망의 범용 성능 평가",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.1426642049336806,
+    "inference_seconds": 16.43060903996229,
+    "total_seconds": 18.827106997952797,
+    "input_tokens": 5119,
+    "generated_tokens": 814,
+    "peak_allocated_mib": 16852.49462890625,
+    "peak_reserved_mib": 17160.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

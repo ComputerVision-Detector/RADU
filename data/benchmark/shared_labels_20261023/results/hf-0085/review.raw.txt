@@ -1,0 +1,95 @@
+```json
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0003",
+      "text": "- LTP (Local) Ternary Pattern) ↓122",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- 체납 T=10 이하면 중상 화소값 기준으로 122-10 보다 작은 좌소에는 -1,",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "122+10 보다 큰 좌소에는 1. 그렇게 읽은 좌소에는 0을 부여해",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "3진 코드를 얻는다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "3진 코드를 이번 코드 2개로 변환 → 각종 삼진수로 변환",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "각종에 대해 히스토그램을 구하면",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "칸이 256 개인 히스토그램 개개를 얻음",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "결국 512 차원 LTP 특징 벡터를 얻음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "- 대응형 문제",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- 이동한 영상에 나타난 같은 물체의 같은 곳을 쌍으로 묶어주는 일.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "- 지역 특징의 편",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "- 빠짐상",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "- 블랙격: 물체의 다른 곳에 드러난 특징과 두드러져 날카로움하다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "- 지역성: 작은 영역을 중심으로 특정 벡터를 추출해야 물체에 가깝게 발생해도 매칭이 안정적",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "- 경향한 양: 물체를 추적하려면 볼 거야 대응장한 있으면 된다.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "- 계산 효율: 계산 시간이 매우 중요한 응용이 많음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "- 조건들은 상호 관계에 있음.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": []
+}
+```

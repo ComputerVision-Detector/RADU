@@ -1,0 +1,117 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "데이터 참복 최소화 : DBMS를 이용해 공유하기 때문에 중복 가능성 ↓",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "데이터 일관성 유지 : 중복 데이터 제거로 일관성이 유지됨",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "데이터 독립성 유지 : 데이터 정의와 프로그램 간의 독립성을 유지할 수 있음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "관리 기능 제공 : 데이터 복구, 보안, 관리 기능 등을 수행.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "프로그램 개발 생산성 향상 : 짧은 시간에 큰 프로그램을 개발할 수 있음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "기타 : 데이터 무결성 유지, 데이터 표준 준수가 용이함.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "데이터 정의 : 데이터를 구조를 정의하는데 사용.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "데이터 조작 : 데이터를 검색, 삭제, 삽입, 수정하는데 사용.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "데이터 제어 : 데이터의 사용 권한을 관리하는데 사용.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "일반 사용자 : 프로그램을 이용하여, DB에 접근 (은행 참구, 관광 효과) …7",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "응용 프로그래머 : 일반 사용자가 사용할 수 있도록 프로그램을 만드는 사람.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "SQL 사용자 : 응용 프로그램을 이용해 구성되지 않은 단위를 SQL로 통해 처리.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "데이터베이스 관리자 : 데이터베이스 시스템을 총괄하는 사람.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "데이터 정의, 데이터 조작, 데이터 추출, 데이터 제어 $\\Rightarrow$ 각 가능별 특징 알기.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "개념 스케마, 내부 스케마, 외부 스케마가 존재.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "-> 개념 스케마 : 무조건 1개임.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "-> 내부 스케마 : 물리적 DB의 갯수가 n개이면, 스케마 갯수가 n개가 될 수 있음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "데이터 참복 : 외부 단계와 개념 단계 사이의 독립성.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "데이터 독립성: 개념 단계와 내부 단계 사이의 독립성.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.4975333110196516,
+    "inference_seconds": 22.791198468999937,
+    "total_seconds": 25.547453698003665,
+    "input_tokens": 12325,
+    "generated_tokens": 1011,
+    "peak_allocated_mib": 18232.4970703125,
+    "peak_reserved_mib": 18720.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

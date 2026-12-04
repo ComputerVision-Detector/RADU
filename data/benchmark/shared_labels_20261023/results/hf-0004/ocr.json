@@ -1,0 +1,1071 @@
+{
+  "text": "k[7,8,64] \\rightarrow [2,8,44]\n\nU[2,8,64] \\rightarrow [2,8,64]\n\nkdi vdi 等题 9_mul (a multiPlate 驱动)\n\n与48. 地址 a multiPlate address\n\nSink Resgate / Expand\n\n- S [64]\n\n- reshape [R,R,1,1]\n\nexpand [R,R,7,1]\n\n- Causal Mask 484 [2, 2]",
+  "lines": [
+    {
+      "text": "k[7,8,64] \\rightarrow [2,8,44]",
+      "bbox": [
+        [
+          1197.5040000000001,
+          225.792
+        ],
+        [
+          1998.864,
+          181.44
+        ],
+        [
+          2004.912,
+          274.17600000000004
+        ],
+        [
+          1200.528,
+          318.528
+        ]
+      ],
+      "id": "ocr-text-0001"
+    },
+    {
+      "text": "U[2,8,64] \\rightarrow [2,8,64]",
+      "bbox": [
+        [
+          1297.296,
+          342.72
+        ],
+        [
+          1968.624,
+          294.33599999999996
+        ],
+        [
+          1974.672,
+          374.976
+        ],
+        [
+          1303.344,
+          423.35999999999996
+        ]
+      ],
+      "id": "ocr-text-0002"
+    },
+    {
+      "text": "kdi vdi 等题 9_mul (a multiPlate 驱动)",
+      "bbox": [
+        [
+          1291.248,
+          447.552
+        ],
+        [
+          2340.576,
+          374.976
+        ],
+        [
+          2346.6240000000003,
+          459.648
+        ],
+        [
+          1297.296,
+          532.224
+        ]
+      ],
+      "id": "ocr-text-0003"
+    },
+    {
+      "text": "与48. 地址 a multiPlate address",
+      "bbox": [
+        [
+          1309.392,
+          556.416
+        ],
+        [
+          1989.7920000000001,
+          504.0
+        ],
+        [
+          1995.8400000000001,
+          580.608
+        ],
+        [
+          1315.44,
+          633.024
+        ]
+      ],
+      "id": "ocr-text-0004"
+    },
+    {
+      "text": "Sink Resgate / Expand",
+      "bbox": [
+        [
+          970.7040000000001,
+          685.44
+        ],
+        [
+          1551.3120000000001,
+          645.12
+        ],
+        [
+          1554.336,
+          729.792
+        ],
+        [
+          976.7520000000001,
+          770.112
+        ]
+      ],
+      "id": "ocr-text-0005"
+    },
+    {
+      "text": "- S [64]",
+      "bbox": [
+        [
+          1127.952,
+          782.208
+        ],
+        [
+          1418.2559999999999,
+          770.112
+        ],
+        [
+          1421.28,
+          858.816
+        ],
+        [
+          1130.9759999999999,
+          870.912
+        ]
+      ],
+      "id": "ocr-text-0006"
+    },
+    {
+      "text": "- reshape [R,R,1,1]",
+      "bbox": [
+        [
+          1130.9759999999999,
+          891.072
+        ],
+        [
+          1629.9360000000001,
+          858.816
+        ],
+        [
+          1635.9840000000002,
+          943.488
+        ],
+        [
+          1137.0240000000001,
+          975.7439999999999
+        ]
+      ],
+      "id": "ocr-text-0007"
+    },
+    {
+      "text": "expand [R,R,7,1]",
+      "bbox": [
+        [
+          1239.84,
+          991.872
+        ],
+        [
+          1635.9840000000002,
+          959.616
+        ],
+        [
+          1642.0320000000002,
+          1036.224
+        ],
+        [
+          1245.888,
+          1068.48
+        ]
+      ],
+      "id": "ocr-text-0008"
+    },
+    {
+      "text": "- Causal Mask 484 [2, 2]",
+      "bbox": [
+        [
+          970.7040000000001,
+          1108.8000000000002
+        ],
+        [
+          1620.864,
+          1060.416
+        ],
+        [
+          1626.912,
+          1145.088
+        ],
+        [
+          976.7520000000001,
+          1193.472
+        ]
+      ],
+      "id": "ocr-text-0009"
+    }
+  ],
+  "image": {
+    "width": 3024,
+    "height": 4032
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 3.5691,
+    "inference_seconds": 16.284,
+    "adapter_wall_seconds": 22.30010161898099
+  },
+  "layout": [
+    {
+      "id": "layout-0001",
+      "type": "Box",
+      "bbox": [
+        0,
+        0,
+        720.72,
+        201.60000000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0002",
+      "type": "Box",
+      "bbox": [
+        0,
+        0,
+        156.24,
+        126.0
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0003",
+      "type": "Box",
+      "bbox": [
+        859.32,
+        264.6,
+        965.1600000000001,
+        375.48
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0004",
+      "type": "Box",
+      "bbox": [
+        861.84,
+        365.40000000000003,
+        967.6800000000001,
+        481.32000000000005
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0005",
+      "type": "Box",
+      "bbox": [
+        866.88,
+        471.24,
+        972.72,
+        587.1600000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0006",
+      "type": "Box",
+      "bbox": [
+        869.4000000000001,
+        577.08,
+        972.72,
+        690.48
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0007",
+      "type": "Box",
+      "bbox": [
+        871.9200000000001,
+        682.9200000000001,
+        975.24,
+        793.8000000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0008",
+      "type": "Box",
+      "bbox": [
+        2557.8,
+        725.76,
+        2673.7200000000003,
+        773.64
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0009",
+      "type": "Box",
+      "bbox": [
+        874.44,
+        786.24,
+        977.7600000000001,
+        897.12
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0010",
+      "type": "Box",
+      "bbox": [
+        977.7600000000001,
+        874.44,
+        1189.44,
+        995.4000000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0011",
+      "type": "Box",
+      "bbox": [
+        874.44,
+        889.5600000000001,
+        977.7600000000001,
+        1000.44
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0012",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        992.8800000000001,
+        980.2800000000001,
+        1106.28
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0013",
+      "type": "Box",
+      "bbox": [
+        2618.28,
+        1065.96,
+        2706.48,
+        1113.8400000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0014",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        1096.2,
+        980.2800000000001,
+        1209.6000000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0015",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        1202.04,
+        982.8000000000001,
+        1312.92
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0016",
+      "type": "Box",
+      "bbox": [
+        882.0,
+        1305.3600000000001,
+        982.8000000000001,
+        1416.24
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0017",
+      "type": "Box",
+      "bbox": [
+        882.0,
+        1411.2,
+        982.8000000000001,
+        1522.0800000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0018",
+      "type": "Box",
+      "bbox": [
+        980.2800000000001,
+        1506.96,
+        1136.52,
+        1620.3600000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0019",
+      "type": "Box",
+      "bbox": [
+        882.0,
+        1514.52,
+        982.8000000000001,
+        1627.92
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0020",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        1620.3600000000001,
+        980.2800000000001,
+        1733.76
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0021",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        1726.2,
+        982.8000000000001,
+        1842.1200000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0022",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        1834.5600000000002,
+        982.8000000000001,
+        1950.48
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0023",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        1942.92,
+        990.36,
+        2061.36
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0024",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        2053.8,
+        992.8800000000001,
+        2172.2400000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0025",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        2164.6800000000003,
+        995.4000000000001,
+        2283.1200000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0026",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        2275.56,
+        995.4000000000001,
+        2394.0
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0027",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        2386.44,
+        992.8800000000001,
+        2507.4
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0028",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        2499.84,
+        992.8800000000001,
+        2620.8
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0029",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        2615.76,
+        992.8800000000001,
+        2736.7200000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0030",
+      "type": "Box",
+      "bbox": [
+        874.44,
+        2731.6800000000003,
+        992.8800000000001,
+        2852.6400000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0031",
+      "type": "Box",
+      "bbox": [
+        874.44,
+        2847.6000000000004,
+        995.4000000000001,
+        2968.56
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0032",
+      "type": "Box",
+      "bbox": [
+        874.44,
+        2963.52,
+        995.4000000000001,
+        3087.0
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0033",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        3081.96,
+        997.9200000000001,
+        3202.92
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0034",
+      "type": "Box",
+      "bbox": [
+        876.96,
+        3197.88,
+        997.9200000000001,
+        3321.36
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0035",
+      "type": "Box",
+      "bbox": [
+        997.9200000000001,
+        3308.76,
+        1272.6000000000001,
+        3439.8
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0036",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        3316.32,
+        1000.44,
+        3439.8
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0037",
+      "type": "Box",
+      "bbox": [
+        2804.76,
+        3379.32,
+        2940.84,
+        3434.76
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0038",
+      "type": "Box",
+      "bbox": [
+        879.48,
+        3437.28,
+        1002.96,
+        3560.76
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0039",
+      "type": "Box",
+      "bbox": [
+        2744.28,
+        3926.1600000000003,
+        2857.6800000000003,
+        3991.6800000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "type": "Table",
+      "bbox": [
+        2686.32,
+        2222.64,
+        2714.04,
+        2394.0
+      ],
+      "rows": 5,
+      "cols": 1,
+      "cells": [
+        {
+          "bbox": [
+            2686.32,
+            2222.64,
+            2714.04,
+            2235.24
+          ],
+          "row": 0,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0001"
+        },
+        {
+          "bbox": [
+            2686.32,
+            2235.24,
+            2714.04,
+            2257.92
+          ],
+          "row": 1,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0002"
+        },
+        {
+          "bbox": [
+            2686.32,
+            2257.92,
+            2714.04,
+            2270.52
+          ],
+          "row": 2,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0003"
+        },
+        {
+          "bbox": [
+            2686.32,
+            2270.52,
+            2714.04,
+            2353.68
+          ],
+          "row": 3,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0004"
+        },
+        {
+          "bbox": [
+            2686.32,
+            2353.68,
+            2714.04,
+            2394.0
+          ],
+          "row": 4,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0005"
+        }
+      ],
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "outer_support": 0.778,
+        "ambiguous_boundary": false
+      },
+      "id": "rule-table-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      }
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2502.36,
+        1524.6,
+        2764.44,
+        1552.32
+      ],
+      "start": [
+        2504.88,
+        1549.8
+      ],
+      "end": [
+        2761.92,
+        1527.12
+      ],
+      "path": [
+        [
+          2504.88,
+          1549.8
+        ],
+        [
+          2761.92,
+          1527.12
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2472.12,
+        1053.36,
+        2726.64,
+        1088.64
+      ],
+      "start": [
+        2724.12,
+        1055.88
+      ],
+      "end": [
+        2474.64,
+        1086.12
+      ],
+      "path": [
+        [
+          2724.12,
+          1055.88
+        ],
+        [
+          2474.64,
+          1086.12
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0002",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2580.48,
+        372.96,
+        2646.0,
+        504.0
+      ],
+      "start": [
+        2643.48,
+        501.48
+      ],
+      "end": [
+        2583.0,
+        375.48
+      ],
+      "path": [
+        [
+          2643.48,
+          501.48
+        ],
+        [
+          2583.0,
+          375.48
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0003",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2517.48,
+        231.84,
+        2585.52,
+        350.28
+      ],
+      "start": [
+        2520.0,
+        234.36
+      ],
+      "end": [
+        2583.0,
+        347.76
+      ],
+      "path": [
+        [
+          2520.0,
+          234.36
+        ],
+        [
+          2583.0,
+          347.76
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0004",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2802.24,
+        3681.72,
+        2885.4,
+        3759.84
+      ],
+      "start": [
+        2804.76,
+        3684.24
+      ],
+      "end": [
+        2882.88,
+        3757.32
+      ],
+      "path": [
+        [
+          2804.76,
+          3684.24
+        ],
+        [
+          2882.88,
+          3757.32
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0005",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    }
+  ]
+}

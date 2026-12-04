@@ -1,0 +1,192 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "GPT - OSS-20B model.py 700.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "08 a/e Tensor Shape Exam",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "↓",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "Torem IDs",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "[N] N=입력 토큰 개수",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "↓",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "Embedding - Embedding Matrix [2010.01.28.00]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "↓",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "Transformer Block x 24",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "Attention Block",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "RMS-Norm [N, 200]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- q2u Projection [N, 200] → [N, 512]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "output",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "Q/K/V 421 [N, 40%], [N, 512], [N, 512]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "Q/K/V Reshape [N, 8, 64], [N, 8, 64], [N, 8, 64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "ROPE [N, 8, 64], [N, 8, 64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "SDPA",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "K/V Extend [N, 8, 64], [N, 8, 64]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "- sink Reshape / Expand [4], [20,11], [20,N]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "(cosN) Nwk [N, N]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "staling window [N,N]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "- αkT [θ,θ,N,N]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "SGling [θ,θ,N,N]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "Mask 248 [δ,δ,N,N]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "Sink 344 [δ,δ,N,N+1]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0026",
+      "text": "Softmax [δ,δ,N,N+1]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0027",
+      "text": "Attention x V [δ,δ,N,N], [N,N] [δ,δ,4]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0028",
+      "text": "output Projection [N, 200] [N, 200]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0029",
+      "text": "Residual [N,200] reduce [N,20,64] → [N,4026]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0030",
+      "text": "MLP Block (NoE)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0031",
+      "text": "RMS-Norm [N,200]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0032",
+      "text": "Router [N, 32] Linear 2000 → 32",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0033",
+      "text": "Top-4 [N, 32 → N, 4]",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0034",
+      "text": "Expot MLP",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 11.435201721964404,
+    "inference_seconds": 32.59062589099631,
+    "total_seconds": 44.309209491009824,
+    "input_tokens": 11860,
+    "generated_tokens": 1467,
+    "peak_allocated_mib": 18142.10546875,
+    "peak_reserved_mib": 18800.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

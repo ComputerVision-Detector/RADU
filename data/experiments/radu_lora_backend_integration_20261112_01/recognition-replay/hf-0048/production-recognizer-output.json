@@ -1,0 +1,260 @@
+{
+  "lines": [
+    {
+      "id": "hf-0048-line-0003",
+      "text": "· 출력 데이터 크기를 구할 수 있는 공식.",
+      "bbox": [
+        208,
+        229,
+        1334,
+        343
+      ],
+      "crop_sha256": "3a4cde41062c331f4b0651e518a8b8df7da050158c5f6c2aef7a8f3d157a0289",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0005",
+      "text": "입력 데이터 크기 (H, W)",
+      "bbox": [
+        1465,
+        326,
+        2148,
+        452
+      ],
+      "crop_sha256": "03df66e6b7fe1ce3c757be07a5a1806c4d15af93be21f6d5a3fc69c2e1694373",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0006",
+      "text": "필터 371 (FH, FW)",
+      "bbox": [
+        1475,
+        467,
+        2099,
+        585
+      ],
+      "crop_sha256": "1ffefcb886e12d1d60d3c0f2c21d129e22ba5658e64f6d7acb8e7cfdb2b3449b",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0007",
+      "text": "출력 크기 (OH, OW)",
+      "bbox": [
+        1499,
+        592,
+        2129,
+        706
+      ],
+      "crop_sha256": "50b9c8f9acddb7492e9b67a80ae61665b4ac7ef3db19bed6fc84bb789965c846",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0010",
+      "text": "스트라이드 S",
+      "bbox": [
+        1515,
+        850,
+        1948,
+        956
+      ],
+      "crop_sha256": "fbf03e136e4b3603237dcf6bbd32eb7bc4e615b9adfed166a7b56461786c1034",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0011",
+      "text": "패딩 P",
+      "bbox": [
+        1524,
+        721,
+        1806,
+        835
+      ],
+      "crop_sha256": "1cdd0a571e03f81dbcead124f372240659f38dda7e8602e2b8c415ab48cf5246",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0012",
+      "text": "· 정수로 떨어져야 함. (행렬의 크기에) 때문).",
+      "bbox": [
+        208,
+        1088,
+        1449,
+        1242
+      ],
+      "crop_sha256": "06ea28654b32f517f6118a6bf7d3d7fe29ac90f2248224cd5308cc5ddc60b717",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0013",
+      "text": "· 3차원 데이터 합성곱 연산",
+      "bbox": [
+        199,
+        1387,
+        877,
+        1512
+      ],
+      "crop_sha256": "439dd96bcb94b930cd4c7ba603009e2e7a73f3302e9cf4f381344f2da03bd555",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0014",
+      "text": "- 잘 채널 입력 데이터는 각 필터와만 계산 (1번은 1번 필터와 2번은 2번 필터와)",
+      "bbox": [
+        214,
+        1459,
+        2547,
+        1646
+      ],
+      "crop_sha256": "d9ef0facd69915713a46683613053b0acfe8da4b9d1ce51c684bcd678c85d799",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0015",
+      "text": "계산원 각 채널 값은 더함.",
+      "bbox": [
+        341,
+        1628,
+        1192,
+        1771
+      ],
+      "crop_sha256": "a4c8500db004c21172a0e1ee6895d259ec1e69d3d020690699f83cb502221a70",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0016",
+      "text": "그것이 줄렸 행렬 중 해나의 값이 됨.",
+      "bbox": [
+        374,
+        1766,
+        1440,
+        1892
+      ],
+      "crop_sha256": "67750fbd1ca05c1d62ac5e86856759c4b2af73f5b63a209e3acafffe636a6739",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0017",
+      "text": "· 풀딩 계층.",
+      "bbox": [
+        199,
+        2056,
+        509,
+        2178
+      ],
+      "crop_sha256": "c23f917b1559613562b3a76dbe8562d748cdddd4a6bc7c304a8a5ced798759d6",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0018",
+      "text": "- 세로·가로 방향의 여사를 공간을 줄이는 연산",
+      "bbox": [
+        272,
+        2149,
+        1621,
+        2315
+      ],
+      "crop_sha256": "6d5df6d10afca2471e995717cf3fd65df49b4444a2b520df3fcad84368d62cbe",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0019",
+      "text": "- 최대 풀링 : 영역에서 가장 큰 원소 하나를 거냄",
+      "bbox": [
+        281,
+        2282,
+        1676,
+        2452
+      ],
+      "crop_sha256": "eb732ea7a8cc2d48a55a02eafa80ad85bfdca8b6260419c62b5cdbfa69d1a98b",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0020",
+      "text": "- 평균 풀링 : 영역에서 평균을 계산.",
+      "bbox": [
+        290,
+        2427,
+        1379,
+        2585
+      ],
+      "crop_sha256": "9336d25521a958c461cafa1248efe4a844f4b2cda2dd02b47dc9df027faf841b",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0021",
+      "text": "- 대부분 이미지 분야에서는 주로 좌대 풀링을 사용.",
+      "bbox": [
+        302,
+        2560,
+        1730,
+        2730
+      ],
+      "crop_sha256": "dced484f2f8c93999517b9fe82670dbf14f80287235bfc709be01b40eaeb38de",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0022",
+      "text": "- 특징 ① 함습해야 할 매개변수가 없다.",
+      "bbox": [
+        314,
+        2713,
+        1519,
+        2879
+      ],
+      "crop_sha256": "3a85baedddfc830ca223d4a42dbe961f3c5ea3e55f96aa40b1ab25ede9d4b25a",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0023",
+      "text": "② 채널 수가 변하지 않는다",
+      "bbox": [
+        526,
+        2866,
+        1331,
+        3016
+      ],
+      "crop_sha256": "68e5524a3d5a7ab4279499fde61a72c8a1c825a2a45a22eefe5f1c260aa3051a",
+      "confidence": null
+    },
+    {
+      "id": "hf-0048-line-0024",
+      "text": "③ 입력의 변화에 영향을 적게 받는다 (강건하다)",
+      "bbox": [
+        532,
+        2983,
+        1875,
+        3154
+      ],
+      "crop_sha256": "808d5d70c1fa218f6fd9c907727fdc97a2a7656ed3c5d0d8fbe06bb01fbbef20",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 3.8724001958034933,
+    "peak_gpu_bytes": 1881979904,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

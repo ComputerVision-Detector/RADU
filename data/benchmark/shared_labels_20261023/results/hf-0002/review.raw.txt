@@ -1,0 +1,15 @@
+```json
+{
+    "markdown": "",
+    "vector_edits": [
+        {
+            "id": "ocr-text-0001",
+            "text": "- 1984년\n\n- 토큰 12톤 숫자 밝힌 밝게 낮다\n\n- 임배님 협력\n\n- 모든 표현 12톤 대응하는 벡터를 한꺼번에 저장해놓은 협력.\n\nGPT-053-20b 섹션이\n\nVocab_Size = 201280\n\nhidden_size = 2020\n\n비트로 임배성 밝혔던 [201280, 2020]\n\n구조는 토큰 0 → [2020 차원벡터]\n\n토큰 1 → 1\n\n오늘 웨어가 2492, 1617 2504 토론 20170 못고\n\n핵 2000 차원 벡터를 가정 다면\n\nC++로 표현 하면 (이해 쉽게)\n\n- - -\n\n토론 2 → \"\n\nStyle: std::vector<std::vector<float>> embeddings(2,\n\n토론 201207 → [2020차원 벡터]\n\nstd::vector<float> (2020);\n\n증 봉(Fou) → 토큰 244\n\n의 구조를 가지게됨\n\n이런 메시지를 들면 접근\n\n열 (col) → 그 토큰 2020차 feature.\n\nembeedings[0][2079]\n\nembeedings[1][2763]\n\n- Vocalsize = 201000\n\n파송이 가능\n\n토론의 종류가 20100000, 토론 ID는 0 ~ 20100000.\n\nomax_position = 131072.\n\n- 한 번에 처리할 수 있는 단위수, 최대. 입력 sequence 길이가 131,072 토큰.\n\n- 즉 토큰 시퀀스 여럿 있고 거기에 토큰이 201000개가 적게 되어 있음\n\ntokenizer.json.\n\n(서울 \"hello\"는 24912임. 즉 hello하면 여기에 24912 번의 ID가 붙게 됨.\n\n하지만 동독되지 않은 단어이면 더욱 조건이 ex) 'he' + 'llo'와 같이\n\n여러 ID가 붙어질 수 있음.\n\n홍보학원\n\n- 컴퓨터에서는 토큰 하나에 대해 2000차원 벡터들 생성.",
+            "uncertain": false
+        }
+    ],
+    "regions": [],
+    "changes": [],
+    "uncertainties": []
+}
+```

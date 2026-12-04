@@ -1,0 +1,180 @@
+```json
+{
+    "markdown": "",
+    "vector_edits": [
+        {
+            "id": "ocr-text-0001",
+            "text": "이번 연구의 중요한 구조",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0002",
+            "text": "Original Image",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0003",
+            "text": "- 잘 입력이 앞당기는 역할.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0004",
+            "text": "1) Original Image : 기존 정면 정보.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0005",
+            "text": "Person Mask",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0006",
+            "text": "Pose Estimator",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0007",
+            "text": "2) Mask: 어디를 바꿀지",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0008",
+            "text": "Masked Image",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0009",
+            "text": "Pose Map",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0010",
+            "text": "3) Masked Image: 주변 context",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0011",
+            "text": "VAE Encoder",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0012",
+            "text": "Control Net",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0013",
+            "text": "4) Prompt: 무엇을 생성하자",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0014",
+            "text": "5) Pose: 어떤 자세로 생성할지",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0015",
+            "text": "Masked Latent",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0016",
+            "text": "(1) Seed: stochastic generation의 초기 상태.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0017",
+            "text": "9) reference: ~처리로 보게 한.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0018",
+            "text": "Noisy Latent + Mask + Masked Latent",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0019",
+            "text": "Inpainting U-Net",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0020",
+            "text": "control Net Residual",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0021",
+            "text": "Noise Prediction",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0022",
+            "text": "- Control Strength (control Net에서 매우 중요한 parameter)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0023",
+            "text": "Pore Influence",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0024",
+            "text": "넓은 값: 모델이 자유롭게 생성.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0025",
+            "text": "- 장점: 자체 유지, 행동 정보 보존",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0026",
+            "text": "단점: 원본 자세가 바뀔 수 있음.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0027",
+            "text": "단점: 생명 자료가 감소하며,",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0028",
+            "text": "갑작스럽게 pose estimation도 강제로",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0029",
+            "text": "... Control Strength는 실질 변호로 적용.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0030",
+            "text": "변별될 수 없음",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0031",
+            "text": "- 측정 (1) privacy: D→O",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0032",
+            "text": "2) consistency: D→D",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0033",
+            "text": "3) Utility: Yolo",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0034",
+            "text": "4) Quality: LPIPS / Failure Rate",
+            "uncertain": false
+        }
+    ],
+    "regions": [],
+    "changes": [],
+    "uncertainties": []
+}
+```

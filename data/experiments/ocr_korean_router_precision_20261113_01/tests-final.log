@@ -1,0 +1,19 @@
+test_eligible_choice_minimizes_false_protection (test_protocol.ProtocolTests.test_eligible_choice_minimizes_false_protection) ... ok
+test_hard_negative_and_short_positive_get_extra_weight (test_protocol.ProtocolTests.test_hard_negative_and_short_positive_get_extra_weight) ... ok
+test_selection_prioritizes_korean_protection_before_false_positives (test_protocol.ProtocolTests.test_selection_prioritizes_korean_protection_before_false_positives) ... ok
+test_train_weight_rejects_heldout_and_missing_transcription (test_protocol.ProtocolTests.test_train_weight_rejects_heldout_and_missing_transcription) ... ok
+test_unknown_is_conservative_and_parent_is_never_promoted (test_protocol.ProtocolTests.test_unknown_is_conservative_and_parent_is_never_promoted) ... ok
+test_context_features_add_trainable_spatial_information (test_guard.GuardTests.test_context_features_add_trainable_spatial_information) ... ok
+test_convolution_warmstart_preserves_old_logit_with_zero_context (test_guard.GuardTests.test_convolution_warmstart_preserves_old_logit_with_zero_context) ... ok
+test_mil_preserves_full_bbox_labels_and_order (test_guard.GuardTests.test_mil_preserves_full_bbox_labels_and_order) ... ok
+test_tiling_keeps_end_and_overflow_remains_unknown (test_guard.GuardTests.test_tiling_keeps_end_and_overflow_remains_unknown) ... ok
+test_korean_escape_remains_disqualifying (test_scope.ScopeTests.test_korean_escape_remains_disqualifying) ... ok
+test_non_korean_error_in_mixed_source_does_not_mean_korean_escape (test_scope.ScopeTests.test_non_korean_error_in_mixed_source_does_not_mean_korean_escape) ... ok
+test_default_delegates_current_without_loading_candidate (test_entrypoint.EntryTests.test_default_delegates_current_without_loading_candidate) ... ok
+test_invalid_mode_is_rejected (test_entrypoint.EntryTests.test_invalid_mode_is_rejected) ... ok
+test_worker_resolves_project_from_other_working_directory (test_entrypoint.EntryTests.test_worker_resolves_project_from_other_working_directory) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.641s
+
+OK

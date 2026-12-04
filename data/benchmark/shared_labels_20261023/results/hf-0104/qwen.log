@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 2/729 [00:00<00:51, 14.20it/s]Loading weights:   4%|▍         | 30/729 [00:00<00:04, 141.44it/s]Loading weights:   9%|▉         | 66/729 [00:00<00:02, 225.04it/s]Loading weights:  14%|█▍        | 101/729 [00:00<00:02, 268.18it/s]Loading weights:  19%|█▊        | 136/729 [00:00<00:02, 288.31it/s]Loading weights:  23%|██▎       | 166/729 [00:00<00:02, 280.01it/s]Loading weights:  27%|██▋       | 197/729 [00:00<00:01, 283.82it/s]Loading weights:  31%|███▏      | 228/729 [00:00<00:01, 290.09it/s]Loading weights:  35%|███▌      | 258/729 [00:01<00:01, 273.64it/s]Loading weights:  40%|████      | 293/729 [00:01<00:01, 289.55it/s]Loading weights:  44%|████▍     | 324/729 [00:01<00:01, 295.07it/s]Loading weights:  71%|███████   | 515/729 [00:01<00:00, 761.22it/s]Loading weights: 100%|██████████| 729/729 [00:01<00:00, 521.36it/s]
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/user/Desktop/RADU/HybridOCR/src/hybrid/pipeline.py", line 135, in <module>
+    review(args.image, args.directory / 'ocr.json', args.directory / 'review.json')
+  File "/home/user/Desktop/RADU/HybridOCR/src/hybrid/pipeline.py", line 90, in review
+    raise ValueError('Qwen output may be truncated; increase HYBRIDOCR_MAX_TOKENS')
+ValueError: Qwen output may be truncated; increase HYBRIDOCR_MAX_TOKENS

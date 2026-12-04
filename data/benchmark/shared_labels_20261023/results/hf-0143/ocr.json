@@ -1,0 +1,148 @@
+{
+  "text": "…… 대체 키 (alternate key) : 기본 키로 선정되지 않은 후보이.\n\n…… 외래 키 (foreign key) : 다른 림레이션의 key를 참조.\n\n무덤성 제약 조건 --",
+  "lines": [
+    {
+      "text": "…… 대체 키 (alternate key) : 기본 키로 선정되지 않은 후보이.",
+      "bbox": [
+        [
+          458.835,
+          73.33800000000001
+        ],
+        [
+          1515.9299999999998,
+          97.065
+        ],
+        [
+          1513.395,
+          170.403
+        ],
+        [
+          456.3,
+          146.67600000000002
+        ]
+      ],
+      "id": "ocr-text-0001"
+    },
+    {
+      "text": "…… 외래 키 (foreign key) : 다른 림레이션의 key를 참조.",
+      "bbox": [
+        [
+          456.3,
+          163.932
+        ],
+        [
+          1766.895,
+          198.444
+        ],
+        [
+          1764.36,
+          280.41
+        ],
+        [
+          453.765,
+          245.898
+        ]
+      ],
+      "id": "ocr-text-0002"
+    },
+    {
+      "text": "무덤성 제약 조건 --",
+      "bbox": [
+        [
+          2.535,
+          377.47499999999997
+        ],
+        [
+          403.065,
+          377.47499999999997
+        ],
+        [
+          403.065,
+          452.96999999999997
+        ],
+        [
+          2.535,
+          452.96999999999997
+        ]
+      ],
+      "id": "ocr-text-0003"
+    }
+  ],
+  "image": {
+    "width": 2535,
+    "height": 2157
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 4.4964,
+    "inference_seconds": 15.4085,
+    "adapter_wall_seconds": 21.398776557063684
+  },
+  "layout": [
+    {
+      "id": "layout-0001",
+      "type": "Box",
+      "bbox": [
+        898.340625,
+        205.96875,
+        969.6375,
+        258.253125
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        1200.96,
+        527.6,
+        1335.63,
+        530.77
+      ],
+      "start": [
+        1334.04,
+        529.18
+      ],
+      "end": [
+        1202.54,
+        529.18
+      ],
+      "path": [
+        [
+          1334.04,
+          529.18
+        ],
+        [
+          1202.54,
+          529.18
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    }
+  ]
+}

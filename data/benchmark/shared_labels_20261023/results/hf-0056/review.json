@@ -1,0 +1,27 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- WorldNet\n- 자연어 처리에서 가장 유명한 사례러스\n- (Corpus (발음치))\n- 자연어 처리 연관 애플리케이션을 염두에 두고 수집된 텍스트 데이터\n- 해석의 텍스트 데이터로부터 '단어의 의미'를 자동으로 추출하는 기법 개념\n- 통계 개념 개념\n- 추론 개념 개념.\n- 발음치 전처리\n- 텍스트 데이터를 단어로 분할하고 분할된 단어들을 단어 ID 목록으로 변환하는 일\n- 해상 책씨 사용하는 용어\n- corpus: 단어 ID 목록\n- word-to-id: 단어에서 단어 ID로의 매핑\n- id-to-word: 단어 ID에서 단어로의 변환\n- 단어의 분산 표현\n- '단어의 의미'를 정확하게 파악할 수 있는 벡터 표현\n- 단어를 고정 길이의 밀집 벡터 (dense vector)로\n- 둘째 향에서 분산은\n- 데이터가 평균에서 일찍나\n- 끝져 있는가\n- 밀집 벡터\n- 대부분의 원소가 0이 아닌 값인 벡터",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.104433486936614,
+    "inference_seconds": 8.16138933901675,
+    "total_seconds": 10.525456974981353,
+    "input_tokens": 7265,
+    "generated_tokens": 357,
+    "peak_allocated_mib": 17262.62353515625,
+    "peak_reserved_mib": 17468.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

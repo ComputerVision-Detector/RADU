@@ -1,0 +1,32 @@
+[
+  {
+    "epoch": 1,
+    "step": 1,
+    "mean_train_loss": 0.3676028745248914,
+    "validation": {
+      "samples": 4,
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 1,
+      "errors": 14,
+      "reference_units": 74,
+      "cer_micro": 0.1891891891891892,
+      "cer_no_space_micro": 0.2,
+      "exact_match_rate": 0.25,
+      "empty_reference_insertions": 0
+    },
+    "full_validation_diagnostic": {
+      "samples": 4,
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 1,
+      "errors": 14,
+      "reference_units": 74,
+      "cer_micro": 0.1891891891891892,
+      "cer_no_space_micro": 0.2,
+      "exact_match_rate": 0.25,
+      "empty_reference_insertions": 0
+    },
+    "seconds": 0.47196994395926595
+  }
+]

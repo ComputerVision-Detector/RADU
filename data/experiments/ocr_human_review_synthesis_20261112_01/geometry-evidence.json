@@ -1,0 +1,172 @@
+[
+  {
+    "review_id": "R002",
+    "page_id": "fc_a:writer6_14",
+    "gt_bbox": [
+      71,
+      1208,
+      305,
+      1305
+    ],
+    "detections": [
+      {
+        "id": "det|fc_a:writer6_14|det-0015",
+        "region_id": "det-0015",
+        "bbox": [
+          177,
+          1200,
+          307,
+          1272
+        ],
+        "base": "\\(6+\\sqrt{a}\\)",
+        "lora": "b + \\(\\sqrt{a}\\)",
+        "crop_sha256": "c43982621f7523f7efe1453ed2898434a991c81b6efe6bb59fd50d83188caf8e",
+        "asset": "assets/R002-det-0015.png",
+        "coverage_of_full_gt": 0.3609128557582166,
+        "byte_exact": true
+      },
+      {
+        "id": "det|fc_a:writer6_14|det-0017",
+        "region_id": "det-0017",
+        "bbox": [
+          52,
+          1211,
+          197,
+          1317
+        ],
+        "base": "Outport",
+        "lora": "Outport",
+        "crop_sha256": "8a85f8e7f9752fa6de91005fff2e51f256e626db9ccbf6f05e7460aafc431c1d",
+        "asset": "assets/R002-det-0017.png",
+        "coverage_of_full_gt": 0.5218080888183981,
+        "byte_exact": true
+      },
+      {
+        "id": "det|fc_a:writer6_14|det-0019",
+        "region_id": "det-0019",
+        "bbox": [
+          195,
+          1262,
+          273,
+          1312
+        ],
+        "base": "2a",
+        "lora": "2a",
+        "crop_sha256": "1579031f16f70a5d8876ed876051b12848b9b1fab2b120670895a24d64d044dd",
+        "asset": "assets/R002-det-0019.png",
+        "coverage_of_full_gt": 0.14776632302405499,
+        "byte_exact": true
+      }
+    ],
+    "overlay": "assets/R002-actual-detections.png",
+    "legend": "red: GT region; blue: actual saved detections; display 3x"
+  },
+  {
+    "review_id": "R031",
+    "page_id": "fc_a:writer30_14",
+    "gt_bbox": [
+      605,
+      1207,
+      859,
+      1306
+    ],
+    "detections": [
+      {
+        "id": "det|fc_a:writer30_14|det-0017",
+        "region_id": "det-0017",
+        "bbox": [
+          730,
+          1196,
+          866,
+          1265
+        ],
+        "base": "\\(-6-\\sqrt{2}\\)",
+        "lora": "-6-√Δ",
+        "crop_sha256": "f26113301188ab057247b8392dc56f009afd716a5750f336820ccdaa82c20360",
+        "asset": "assets/R031-det-0017.png",
+        "coverage_of_full_gt": 0.2975423526604629,
+        "byte_exact": true
+      },
+      {
+        "id": "det|fc_a:writer30_14|det-0019",
+        "region_id": "det-0019",
+        "bbox": [
+          587,
+          1210,
+          735,
+          1306
+        ],
+        "base": "Output",
+        "lora": "Output",
+        "crop_sha256": "e5d8f64b115c3dea7c98d4aec5f1fbd2d643ca9db210971f92dda3d90052c36d",
+        "asset": "assets/R031-det-0019.png",
+        "coverage_of_full_gt": 0.4963015986638034,
+        "byte_exact": true
+      },
+      {
+        "id": "det|fc_a:writer30_14|det-0021",
+        "region_id": "det-0021",
+        "bbox": [
+          756,
+          1262,
+          836,
+          1316
+        ],
+        "base": "2a",
+        "lora": "2q",
+        "crop_sha256": "c266fd2d10eeb75adfb6313921cb2af6202340e460f9f2fdf579be012607dab4",
+        "asset": "assets/R031-det-0021.png",
+        "coverage_of_full_gt": 0.1399825021872266,
+        "byte_exact": true
+      }
+    ],
+    "overlay": "assets/R031-actual-detections.png",
+    "legend": "red: GT region; blue: actual saved detections; display 3x"
+  },
+  {
+    "review_id": "R032",
+    "page_id": "hdbpmn:ex02_writer0088",
+    "gt_bbox": [
+      997,
+      1198,
+      1158,
+      1239
+    ],
+    "detections": [
+      {
+        "id": "det|hdbpmn:ex02_writer0088|det-0015",
+        "region_id": "det-0015",
+        "bbox": [
+          1098,
+          1208,
+          1146,
+          1228
+        ],
+        "base": "dành",
+        "lora": "dafir",
+        "crop_sha256": "ecc210bd24ceafde8a129bfe5fbdd703c07ac8d6802ec05030ef236c8dd30c31",
+        "asset": "assets/R032-det-0015.png",
+        "coverage_of_full_gt": 0.14543251022572337,
+        "byte_exact": true
+      },
+      {
+        "id": "det|hdbpmn:ex02_writer0088|det-0017",
+        "region_id": "det-0017",
+        "bbox": [
+          910,
+          1228,
+          1108,
+          1267
+        ],
+        "base": "back to claim/of/ca",
+        "lora": "back to claim109.ca",
+        "crop_sha256": "2435fb14c30fb3674b7208df9e09ecb9116e7774949e19cad7c4e064a312a898",
+        "asset": "assets/R032-det-0017.png",
+        "coverage_of_full_gt": 0.18497197394334192,
+        "byte_exact": true
+      }
+    ],
+    "overlay": "assets/R032-actual-detections.png",
+    "legend": "red: GT region; blue: actual saved detections; display 3x"
+  }
+]

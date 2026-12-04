@@ -1,0 +1,23 @@
+{
+  "seconds": 16.13301000604406,
+  "python": "3.11.15",
+  "test_command": [
+    "/home/user/Desktop/RADU/.cache/venvs/ocr-vl-lora/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_ocr_page_audit_replay",
+    "tests.test_ocr_page_audit",
+    "tests.test_ocr_clean_vision",
+    "tests.test_ocr_train_audit",
+    "tests.test_ocr_lora_round2",
+    "tests.test_ocr_vl_lora",
+    "tests.test_ocr_v2",
+    "tests.test_ocr_finetune",
+    "tests.test_ocr_finetune_page",
+    "-v"
+  ],
+  "test_exit_code": 0,
+  "git_head": "b3f65d9163cba05d584d108012edcb19b99b2d37",
+  "new_inference_inputs": 0,
+  "source_audit": "data/experiments/ocr_page_audit_v1"
+}

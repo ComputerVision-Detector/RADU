@@ -1,0 +1,28 @@
+{
+  "trigger": "all target unpadded inputs equal, logits differ; select first compact244 first-token divergence in frozen target order",
+  "target": "hf-0106/hf-0106-line-0011",
+  "schedules": [
+    {
+      "target": "hf-0106/hf-0106-line-0011",
+      "condition": "original297",
+      "members": [
+        "hf-0106/hf-0106-line-0010",
+        "hf-0106/hf-0106-line-0011",
+        "hf-0106/hf-0106-line-0013",
+        "hf-0106/hf-0106-line-0014"
+      ]
+    },
+    {
+      "target": "hf-0106/hf-0106-line-0011",
+      "condition": "compact244",
+      "members": [
+        "hf-0106/hf-0106-line-0011",
+        "hf-0106/hf-0106-line-0013",
+        "hf-0106/hf-0106-line-0014",
+        "hf-0106/hf-0106-line-0015"
+      ]
+    }
+  ],
+  "max_processed_crops": 8,
+  "settings": "unchanged; max_new_tokens=1 for first forward localization only; not accuracy comparison"
+}

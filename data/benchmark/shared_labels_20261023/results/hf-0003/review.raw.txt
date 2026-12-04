@@ -1,0 +1,195 @@
+```json
+{
+    "markdown": "",
+    "vector_edits": [
+        {
+            "id": "ocr-text-0001",
+            "text": "GPT - 005-20b 에 \"hip\", \"hello\" 를 넣은 경우",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0002",
+            "text": "Token IDs [24912, 2504] → shape = [2] → N=2",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0003",
+            "text": "↓",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0004",
+            "text": "hello",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0005",
+            "text": "hip",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0006",
+            "text": "Embedding.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0007",
+            "text": "Embedding Matrix [20108, 2880]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0008",
+            "text": "Token IDs [2]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0009",
+            "text": "24912 → Embedding Matrix의 24912 번째 행",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0010",
+            "text": "2504 → Embedding Matrix의 2504 번째 행",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0011",
+            "text": "×[2,2880]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0012",
+            "text": "Transformet Block × 24",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0013",
+            "text": "Attention Block",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0014",
+            "text": "RMSNorm [2,2880]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0015",
+            "text": "Q/K/V Projection",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0016",
+            "text": "head_dim x (num_attention_heads + 2 x num_key_value_heads)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0017",
+            "text": "= 64 x (64 + 2 x 8) = 64 x 80",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0018",
+            "text": "= 5120",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0019",
+            "text": "Input [2, 2880]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0020",
+            "text": "Q/K/V_dim 계산 →",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0021",
+            "text": "output [2, 5120]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0022",
+            "text": "- Q/K/V 분리",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0023",
+            "text": "- Q 64 x 64 = 4096 → [2, 4096]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0024",
+            "text": "- K 8 x 64 = 512 → [2, 512]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0025",
+            "text": "- V 8 x 64 = 512 → [2, 512]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0026",
+            "text": "- Q/K/V reshape",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0027",
+            "text": "- Q [2, 4096] → [2, 8, 64]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0028",
+            "text": "δ = KV Head",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0029",
+            "text": "δ = Q multiplier",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0030",
+            "text": "64 = Head Dimension",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0031",
+            "text": "- K [2, 512] → [2, 8, 64] δ = KV Head",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0032",
+            "text": "- V [2, 512] → [2, 8, 64] δ = KV Head",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0033",
+            "text": "- ROPE (QK)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0034",
+            "text": "- Q [2, 8, 64] → [2, 8, 64]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0035",
+            "text": "- K [2, 8, 64] → [2, 8, 64]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0036",
+            "text": "SDPA",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0037",
+            "text": "- K/U Expand",
+            "uncertain": false
+        }
+    ],
+    "regions": [],
+    "changes": [],
+    "uncertainties": []
+}
+```

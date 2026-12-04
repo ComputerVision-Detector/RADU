@@ -1,0 +1,95 @@
+{
+  "config": {
+    "parent_config": "configs/ocr_v2_vl_lora.json",
+    "parent_adapter": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+    "clean_train": "data/processed/ocr_v2/train-audit-round3/clean-train.json",
+    "clean_manifest": "data/processed/ocr_v2/train-audit-round3/clean-manifest.json",
+    "audit_decisions": "data/processed/ocr_v2/train-audit-round3/decisions.json",
+    "output": "data/experiments/ocr_v2_vl_lora_round3",
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "visual_last_layers": 4,
+    "batch_size": 2,
+    "accumulation": 4,
+    "quarantined_validation_pages": [
+      "hf-0019",
+      "hf-0095"
+    ],
+    "test_status": "exploratory reused test; no new test inference before validation-only selection",
+    "selection": "minimum validation244 micro CER among unchanged parent and both clean-train arms"
+  },
+  "effective": {
+    "model": "models/vision_language/PaddleOCR-VL-1.6",
+    "dataset": "data/processed/ocr_v2/pilot-v2",
+    "output": "data/experiments/ocr_v2_vl_lora",
+    "seed": 42,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "batch_size": 2,
+    "accumulation": 4,
+    "epochs": 3,
+    "min_pixels": 112896,
+    "max_pixels": 200704,
+    "max_sequence": 768,
+    "max_new_tokens": 128,
+    "generation_batch_size": 4,
+    "prompt": "OCR:",
+    "device": "cuda:0",
+    "test_status": "exploratory reused test; no new test inference before validation-only selection"
+  },
+  "arm": "vision",
+  "smoke": false,
+  "strict_load": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "source_sha256": "ed473f9a998a7c510775667a674ec149fd499a6991944b23d29e4fa61cf663e8",
+  "start_receipt_sha256": "1580bd44da5213431a6fb0035b369b196836c7a4602b9cf3f00d268243505e14",
+  "clean_train_sha256": "0862c4fbd2ab67c63a32dc0b58aeacef8e16391a15f71214ae1ed174d0185327",
+  "trainable_names": [
+    "base_model.model.model.visual.vision_model.encoder.layers.23.self_attn.v_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.23.self_attn.v_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.23.self_attn.q_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.23.self_attn.q_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.24.self_attn.v_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.24.self_attn.v_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.24.self_attn.q_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.24.self_attn.q_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.25.self_attn.v_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.25.self_attn.v_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.25.self_attn.q_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.25.self_attn.q_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.26.self_attn.v_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.26.self_attn.v_proj.lora_B.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.26.self_attn.q_proj.lora_A.vision.weight",
+    "base_model.model.model.visual.vision_model.encoder.layers.26.self_attn.q_proj.lora_B.vision.weight"
+  ],
+  "trainable_parameters": 147456,
+  "targets": [
+    "model.visual.vision_model.encoder.layers.23.self_attn.v_proj",
+    "model.visual.vision_model.encoder.layers.23.self_attn.q_proj",
+    "model.visual.vision_model.encoder.layers.24.self_attn.v_proj",
+    "model.visual.vision_model.encoder.layers.24.self_attn.q_proj",
+    "model.visual.vision_model.encoder.layers.25.self_attn.v_proj",
+    "model.visual.vision_model.encoder.layers.25.self_attn.q_proj",
+    "model.visual.vision_model.encoder.layers.26.self_attn.v_proj",
+    "model.visual.vision_model.encoder.layers.26.self_attn.q_proj"
+  ],
+  "active_adapters": [
+    "language",
+    "vision"
+  ],
+  "frozen_before": {
+    "sha256": "fe53d99909f500b3115bd7a6707171b69b228f27b3eb05213aa0a6f57b08c91d",
+    "parameters": 906855024
+  }
+}

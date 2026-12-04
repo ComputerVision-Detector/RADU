@@ -1,0 +1,170 @@
+{
+  "casefold_sensitivity": {
+    "fc_a": {
+      "base": {
+        "samples": 693,
+        "substitutions": 424,
+        "deletions": 140,
+        "insertions": 834,
+        "errors": 1398,
+        "reference_units": 4727,
+        "cer_micro": 0.29574783160566953,
+        "cer_no_space_micro": 0.2667557336896014,
+        "exact_match_rate": 0.5988455988455988,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 1398
+      },
+      "lora": {
+        "samples": 693,
+        "substitutions": 311,
+        "deletions": 277,
+        "insertions": 401,
+        "errors": 989,
+        "reference_units": 4727,
+        "cer_micro": 0.20922360905436851,
+        "cer_no_space_micro": 0.14117123135159207,
+        "exact_match_rate": 0.6233766233766234,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 989
+      }
+    },
+    "hdbpmn": {
+      "base": {
+        "samples": 3923,
+        "substitutions": 2463,
+        "deletions": 961,
+        "insertions": 1503,
+        "errors": 4927,
+        "reference_units": 23641,
+        "cer_micro": 0.2084091197495876,
+        "cer_no_space_micro": 0.19939934858931518,
+        "exact_match_rate": 0.6428753504970686,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 4927
+      },
+      "lora": {
+        "samples": 3923,
+        "substitutions": 2306,
+        "deletions": 1203,
+        "insertions": 534,
+        "errors": 4043,
+        "reference_units": 23641,
+        "cer_micro": 0.17101645446470115,
+        "cer_no_space_micro": 0.16746330527473458,
+        "exact_match_rate": 0.6319143512617894,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 4043
+      }
+    }
+  },
+  "paired_page_bootstrap": {
+    "fc_a": {
+      "bootstrap_pages": 92,
+      "replicates": 2000,
+      "seed": 42,
+      "delta_definition": "base CER minus LoRA CER; positive favors LoRA",
+      "percentile_95_interval": [
+        0.05950095969289827,
+        0.12190394141718716
+      ],
+      "scope": "paired page resampling, descriptive for these public test pages, not writer independence"
+    },
+    "hdbpmn": {
+      "bootstrap_pages": 92,
+      "replicates": 2000,
+      "seed": 42,
+      "delta_definition": "base CER minus LoRA CER; positive favors LoRA",
+      "percentile_95_interval": [
+        0.02373874639035162,
+        0.050015752993068686
+      ],
+      "scope": "paired page resampling, descriptive for these public test pages, not writer independence"
+    }
+  },
+  "region_changes": {
+    "fc_a": {
+      "improved": 149,
+      "worsened": 87,
+      "same_error_count": 457,
+      "different_output": 264
+    },
+    "hdbpmn": {
+      "improved": 502,
+      "worsened": 435,
+      "same_error_count": 2986,
+      "different_output": 1216
+    }
+  },
+  "hdbpmn_direction_strata": {
+    "horizontal": {
+      "base": {
+        "samples": 3589,
+        "substitutions": 2479,
+        "deletions": 851,
+        "insertions": 1334,
+        "errors": 4664,
+        "reference_units": 21359,
+        "cer_micro": 0.21836228287841192,
+        "cer_no_space_micro": 0.21021583407462896,
+        "exact_match_rate": 0.6001671774867651,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 4664
+      },
+      "lora": {
+        "samples": 3589,
+        "substitutions": 2404,
+        "deletions": 1063,
+        "insertions": 456,
+        "errors": 3923,
+        "reference_units": 21359,
+        "cer_micro": 0.1836696474554052,
+        "cer_no_space_micro": 0.1803455217940915,
+        "exact_match_rate": 0.5945945945945946,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 3923
+      }
+    },
+    "other_direction": {
+      "base": {
+        "samples": 334,
+        "substitutions": 327,
+        "deletions": 110,
+        "insertions": 170,
+        "errors": 607,
+        "reference_units": 2281,
+        "cer_micro": 0.2661113546690048,
+        "cer_no_space_micro": 0.2490135905304691,
+        "exact_match_rate": 0.5449101796407185,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 607
+      },
+      "lora": {
+        "samples": 334,
+        "substitutions": 284,
+        "deletions": 139,
+        "insertions": 78,
+        "errors": 501,
+        "reference_units": 2281,
+        "cer_micro": 0.21964050854888206,
+        "cer_no_space_micro": 0.21394125383603682,
+        "exact_match_rate": 0.5059880239520959,
+        "empty_reference_insertions": 0,
+        "independent_DP_errors": 501
+      }
+    }
+  },
+  "zero_text_gt_page_diagnostics": {
+    "base": {
+      "nonempty_regions": 17,
+      "pages_with_nonempty_output": 11,
+      "generated_characters": 29,
+      "scope": "14 pages with zero native text GT; outputs are candidates for review, not automatically confirmed false positives"
+    },
+    "lora": {
+      "nonempty_regions": 17,
+      "pages_with_nonempty_output": 11,
+      "generated_characters": 25,
+      "scope": "14 pages with zero native text GT; outputs are candidates for review, not automatically confirmed false positives"
+    }
+  }
+}

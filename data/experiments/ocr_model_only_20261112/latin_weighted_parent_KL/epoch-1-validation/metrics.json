@@ -1,0 +1,76 @@
+{
+  "all": {
+    "samples": 244,
+    "substitutions": 527,
+    "deletions": 96,
+    "insertions": 125,
+    "errors": 748,
+    "reference_units": 5613,
+    "cer_micro": 0.13326207019419206,
+    "cer_no_space_micro": 0.1374128919860627,
+    "exact_match_rate": 0.22131147540983606,
+    "empty_reference_insertions": 0
+  },
+  "strata": {
+    "korean": {
+      "samples": 82,
+      "substitutions": 189,
+      "deletions": 25,
+      "insertions": 35,
+      "errors": 249,
+      "reference_units": 1695,
+      "cer_micro": 0.14690265486725665,
+      "cer_no_space_micro": 0.16742424242424242,
+      "exact_match_rate": 0.15853658536585366,
+      "empty_reference_insertions": 0
+    },
+    "mixed": {
+      "samples": 79,
+      "substitutions": 256,
+      "deletions": 35,
+      "insertions": 67,
+      "errors": 358,
+      "reference_units": 2761,
+      "cer_micro": 0.12966316551973922,
+      "cer_no_space_micro": 0.1357142857142857,
+      "exact_match_rate": 0.06329113924050633,
+      "empty_reference_insertions": 0
+    },
+    "latin": {
+      "samples": 78,
+      "substitutions": 80,
+      "deletions": 36,
+      "insertions": 21,
+      "errors": 137,
+      "reference_units": 1118,
+      "cer_micro": 0.12254025044722719,
+      "cer_no_space_micro": 0.10462776659959759,
+      "exact_match_rate": 0.4358974358974359,
+      "empty_reference_insertions": 0
+    },
+    "other": {
+      "samples": 5,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 2,
+      "errors": 4,
+      "reference_units": 39,
+      "cer_micro": 0.10256410256410256,
+      "cer_no_space_micro": 0.05263157894736842,
+      "exact_match_rate": 0.4,
+      "empty_reference_insertions": 0
+    },
+    "latin_including_mixed": {
+      "samples": 157,
+      "substitutions": 336,
+      "deletions": 71,
+      "insertions": 88,
+      "errors": 495,
+      "reference_units": 3879,
+      "cer_micro": 0.12761020881670534,
+      "cer_no_space_micro": 0.1261595547309833,
+      "exact_match_rate": 0.2484076433121019,
+      "empty_reference_insertions": 0
+    }
+  }
+}

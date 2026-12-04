@@ -1,0 +1,23 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 17922.86it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "paired test", "pages": 10, "total": 183, "calls": 384, "seconds": 15.167066128924489}
+{"stage": "paired test", "pages": 20, "total": 183, "calls": 812, "seconds": 31.76535416394472}
+{"stage": "paired test", "pages": 30, "total": 183, "calls": 1206, "seconds": 48.176053285133094}
+{"stage": "paired test", "pages": 40, "total": 183, "calls": 1804, "seconds": 71.96394960395992}
+{"stage": "paired test", "pages": 50, "total": 183, "calls": 2372, "seconds": 96.76931075099856}
+{"stage": "paired test", "pages": 60, "total": 183, "calls": 2802, "seconds": 114.36021821107715}
+{"stage": "paired test", "pages": 70, "total": 183, "calls": 3510, "seconds": 141.7189116938971}
+{"stage": "paired test", "pages": 80, "total": 183, "calls": 3870, "seconds": 162.80592826288193}
+{"stage": "paired test", "pages": 90, "total": 183, "calls": 4166, "seconds": 175.20357448188588}
+{"stage": "paired test", "pages": 100, "total": 183, "calls": 4574, "seconds": 190.9007567539811}
+{"stage": "paired test", "pages": 110, "total": 183, "calls": 5228, "seconds": 215.59455520519987}
+{"stage": "paired test", "pages": 120, "total": 183, "calls": 5804, "seconds": 238.5905783898197}
+{"stage": "paired test", "pages": 130, "total": 183, "calls": 6234, "seconds": 256.47452882118523}
+{"stage": "paired test", "pages": 140, "total": 183, "calls": 6884, "seconds": 281.89902953011915}
+{"stage": "paired test", "pages": 150, "total": 183, "calls": 7496, "seconds": 306.54480371810496}
+{"stage": "paired test", "pages": 160, "total": 183, "calls": 8070, "seconds": 328.724745946005}
+{"stage": "paired test", "pages": 170, "total": 183, "calls": 8740, "seconds": 354.25191282015294}
+{"stage": "paired test", "pages": 180, "total": 183, "calls": 9042, "seconds": 366.84410251211375}

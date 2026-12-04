@@ -1,0 +1,869 @@
+{
+  "kind": "paddle",
+  "condition": "tuned",
+  "split_sha256": "59d8d3f2fd815a8026335f7d242dec0b0340342c02499b908f43f42030ca495b",
+  "source_sha256": "90f7fed7c4ea6a9f69272929e3cbdc14032d9ac4bf03ca0189106e207f934f61",
+  "prompt": "OCR:",
+  "samples": [
+    {
+      "id": "hf-0015",
+      "status": "ok",
+      "prediction": "·모델 신맥\n- 데이터에 창 쌍봉은 모델을 추대하는 작업\n\n·일반화 능력 추정\n- 세로윤 데이터로 심양을 확장하는 일\n\n·내용 행렬\n- 복류별로 옮은 분류와 들린 뉴딕의 계수를 곱한 행렬.\n\n·총/첫 예측에 챈(긍정 객정 : 긍정을 병Q으로 데룻할 경우)\n긍정 → 긍정 총궐(TP) 정렬\n긍정 → 긍정 채곱(FN) 위읍성\n긍정 → 긍정 채곱(FP) 특징\n긍정 → 긍정 총궐(TN) 진행\n\n·정확률(accuracy)\n- 창 넓이 쓰이는 섭취 측정 기준\n\n·정확률 = \\(\\frac{대치 섭족수}{진치 섭족수} = \\frac{TP or TN}{정치 섭족수}\\)",
+      "score": {
+        "cer": 0.4015748031496063,
+        "cer_no_space": 0.45161290322580644,
+        "wer": 0.6990291262135923,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 74,
+          "deletions": 77,
+          "insertions": 2,
+          "errors": 153,
+          "reference_units": 381
+        },
+        "characters_no_space": {
+          "substitutions": 74,
+          "deletions": 50,
+          "insertions": 2,
+          "errors": 126,
+          "reference_units": 279
+        },
+        "words": {
+          "substitutions": 45,
+          "deletions": 27,
+          "insertions": 0,
+          "errors": 72,
+          "reference_units": 103
+        }
+      },
+      "generated_tokens": 370,
+      "seconds": 3.632982944021933,
+      "peak_allocated_mib": 1886.81396484375
+    },
+    {
+      "id": "hf-0016",
+      "status": "ok",
+      "prediction": "· 특이와 인후도\n- 의료 헌텔널\n- N/T\n특이 = \\(\\frac{TN}{TN+FP}\\),\n\n· 정밀도와 저희률\n- 웹에서 캠프 광석을 설정하거나 영상에서 물리 값출을 하는 경우\n- 정밀도 : N/T positive 하고 에클릭 길 중 셀레이 Positive가 맞아나 되는가?\n- 정밀도 = \\(\\frac{TP}{TP+FP}\\)\n- 캠프 = \\(\\frac{TP}{TP+FP}\\)\n\n- 재현을 : 숫지 Positive 중에서 날아 맞아나 찾아봤는가?\n- 재현률 = \\(\\frac{TP}{TP+FN}\\)\n- 캠밀도와 재현률은 반대에 (슬레이도오프) 편겨.\n\n· 환전 참함, 감층 참함. 테스트 참함.\n- 환전 변계 테스트 변계\n- 샘농 평가에 더해야는 여전에 따라 환전/감층/테스트 참함으로 나눌 수 있음\n- 피귀 감층은 환전/감층에 수행할 데이터를 여기에 맞아날 때에 벽습과 감층을 반복하는 평가 방법.\n\n· K-검 교차 경송 (K-Fold Cross L�i's Action)\n- 출전 참함을 크기의 방법함 느끼로 나눌.\n- 같은",
+      "score": {
+        "cer": 0.5089141004862237,
+        "cer_no_space": 0.5717299578059072,
+        "wer": 0.8055555555555556,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 153,
+          "deletions": 131,
+          "insertions": 30,
+          "errors": 314,
+          "reference_units": 617
+        },
+        "characters_no_space": {
+          "substitutions": 150,
+          "deletions": 98,
+          "insertions": 23,
+          "errors": 271,
+          "reference_units": 474
+        },
+        "words": {
+          "substitutions": 78,
+          "deletions": 32,
+          "insertions": 6,
+          "errors": 116,
+          "reference_units": 144
+        }
+      },
+      "generated_tokens": 483,
+      "seconds": 4.369254754041322,
+      "peak_allocated_mib": 1886.82275390625
+    },
+    {
+      "id": "hf-0017",
+      "status": "ok",
+      "prediction": "· 교차 감춤은 상담 촬영 갈라에 벤처 빈곱도를 눈덜 묶먹으고 수행.\n- K를 크게 버텐 맥댄 더 큰 홈건갈할 사용. 더 많은 수의 성능 평균 → 신뢰도 상승.\nL는, 실행 시에 더 길름. (보통 5~10)\n\n· 인식 알파지중\n- 특징 공간 변환과 특징 공간 변환도 분류 문제를 꼽.\n- 맵닉 데이터를 분석해서 해상 데이터가 이번 부유에 속하는지 판단하는 알파지중.\n- 인식알파지중\nLkNN, SVM, 갱정 토리....etc.\n\n· 선형 농지 불가능\n- 신형 뜨릴. 직 경선으로 100% 정류률을 맞닿할 수 있는 상황.\n\n· 특징 공간 (Feature Force)\n- 미이티의 특징들을 추가 라프로그로 맙음에서, 데이터를 접으로 표현해 놓은 공간.\n\n· 결정 경계\n- 특징 공간에서 사도 다른 클래스를 막는 경계선.\nL2차원 : 결정 확인\n좌원 : 결정 평면\nM차원 : 조평면 ( \\(W^Tx + b = 0\\))\n\n· 특징 학습 / 표현 학습\n- 답제빙에서 좋은 특징을 갖는 일\n- 답제빙이 높은 성능을 보장하는 이유가 하나\n- 녹훈은 특징 공간을 찾아 내는 능력 때문",
+      "score": {
+        "cer": 0.2681992337164751,
+        "cer_no_space": 0.3421750663129973,
+        "wer": 0.5342465753424658,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 111,
+          "deletions": 7,
+          "insertions": 22,
+          "errors": 140,
+          "reference_units": 522
+        },
+        "characters_no_space": {
+          "substitutions": 113,
+          "deletions": 3,
+          "insertions": 13,
+          "errors": 129,
+          "reference_units": 377
+        },
+        "words": {
+          "substitutions": 69,
+          "deletions": 2,
+          "insertions": 7,
+          "errors": 78,
+          "reference_units": 146
+        }
+      },
+      "generated_tokens": 553,
+      "seconds": 7.918090711929835,
+      "peak_allocated_mib": 1886.82373046875
+    },
+    {
+      "id": "hf-0018",
+      "status": "ok",
+      "prediction": "· 옆정 경계를 정하는 문제에서 따라할 시는\n1. 체벡분의 태양가 선형 분류가 불가능\n→ 변경 분류가 필요\n2. 과정범 / 과정정합을 대해야 함.\n→ ex 아웃자이어에 의한 과정함.\n\n· 옆자리에서를 잊혀져 왜에 따르게 확인한 경정 경계를 먼두 경우\n\n· SUM에서 두 부유 기지의 거리 = 여비백 (margin)\n\n· SUM 학습 알고리즘\n- 예뻐을 최적화하는 결정경계를 갖는 것.\n- 선형 분주 학계를 벗어내기 위해 거널 트럼을 사용.\n\n· SUM에서 사용하는 거널 함수\n- polynomial\n- radial basis\n- sigmoid\n- 예뻐에 크기와 작동 늘림한 생풍력 수는 드레이트 오프 컨처\n- SUM에는 여벡의 여기로 작동 늘림한 생풍력 수 사이에서\n몰을 조정하는 하이퍼 배개변수가 있음.\n\n→ (즐수 여백↓, C↓ 여백↑, 초옷 넓은 산성률 ↑",
+      "score": {
+        "cer": 0.35,
+        "cer_no_space": 0.39882697947214074,
+        "wer": 0.725,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 98,
+          "deletions": 51,
+          "insertions": 12,
+          "errors": 161,
+          "reference_units": 460
+        },
+        "characters_no_space": {
+          "substitutions": 94,
+          "deletions": 36,
+          "insertions": 6,
+          "errors": 136,
+          "reference_units": 341
+        },
+        "words": {
+          "substitutions": 70,
+          "deletions": 13,
+          "insertions": 4,
+          "errors": 87,
+          "reference_units": 120
+        }
+      },
+      "generated_tokens": 385,
+      "seconds": 3.47607708000578,
+      "peak_allocated_mib": 1886.82421875
+    },
+    {
+      "id": "hf-0019",
+      "status": "ok",
+      "prediction": "- (를 깨끗면 갖맞 참을반 생돼의 수는 적은데 옛밖이 추억\nC을 깎게 하면 여행은 큰데 잘못 참을반 생돼이 많아짐.\n\n(2) 를 크게 : 장학률(충전 갑합에 대한)로 줄어만 인반화는 떡머딩\nC를 각기 : 충전 겸합에 정확률은 낮아짐, 일반화 능력은 가짐.\n\n- 뜬 오만 경폭터 구조\n- 한해 90가 생해고 있는 길유터의 구조\n- 메모리는 포럼객(명칭이 접합)과 데이터를 갱신\nCPU는 메모리에서 담당이를 하느릅 90개 수행 후 결과를 메모리에 자주\n\nCPU(중고처리)\n\n메모리\n\n- 퍼셉트론\n- 입력층과 출력층으로 구성\n- 입력층에는 0개 기억 노선가 있으며.\n  0는 특징 벡터에차원 (virs의 0는 4/ 화산돌 특징으로 하는 정익 화산씩\n  0. 폭기에다섯 잇. 15의 정익 d = 64\n(2x4)\n\n- 여지(edge): 입력층의 1번째 노선와 출력층의 노드를 잇는\n  가중지 \\(W_i\\)을 찾는 곳\n  0-빛 0 여지(edge)\n  0-빛 0 출력층노드\n  0-빛 출력층노드\n\n편향일.\n\n빛이어난 노드 (bias hole) : 0번째 노드의 입력 \\(T_0\\) 이며 활상 1을 가지\n누렸기 임무합치 이 0일 때도 출력이 기준점을 포질함 수 있기 위해서. 풀요.",
+      "score": {
+        "cer": 0.3875685557586837,
+        "cer_no_space": 0.47549019607843135,
+        "wer": 0.6642857142857143,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 136,
+          "deletions": 22,
+          "insertions": 54,
+          "errors": 212,
+          "reference_units": 547
+        },
+        "characters_no_space": {
+          "substitutions": 131,
+          "deletions": 19,
+          "insertions": 44,
+          "errors": 194,
+          "reference_units": 408
+        },
+        "words": {
+          "substitutions": 82,
+          "deletions": 2,
+          "insertions": 9,
+          "errors": 93,
+          "reference_units": 140
+        }
+      },
+      "generated_tokens": 642,
+      "seconds": 5.9007880199933425,
+      "peak_allocated_mib": 1886.8232421875
+    },
+    {
+      "id": "hf-0065",
+      "status": "ok",
+      "prediction": "·파드포르드 (feel forword : 앞의의)\n- 흐름이 한 방향인 선정망\n- 입각 선가 다음(중간층)으로 전달 직할 전개\n- 단점: 새계열 데이터를 잘 다뤄져 못함\n·언어모델 (Language Model)\n- (어 나옵에 확률 부여.\n\n· 확률의 곱성경의\n- \\(P(A,B) = P(A|B)P(B)\\)\n- \\(A\\)와 \\(B\\)가 모두 완밀 확률 \\(P(A|B)\\)는 \\(B\\)가 일찍 확률 \\(P(B\\)가 몰랐다 흑\n\\(A\\)가 일찍 확률 \\(P(A|B)\\)를 곱한 값과 같다.\n\\(P(A,B) = P(B|A)P(A)\\) 모두 표시 가능.\n\n·조건복 언어 모델 (conditional language model)\n\\(P(w_1|w_1,\\ldots,w_{r-1})\\)를 나타내는 모델.\n\n·이것을 언어 모델이라는 경우도 있음.\n\n·머드르맨 엔터 (머드르맨 모델)\n- 이래의 순화 현재 순댐에만 의존해 결정되는 것\n이수성의 확률이 그 직전 N개의 사전에만 의존할 때, 이를 N중아르코프 연대라고 함\n\n·산경 확률은적 언어 모델 (Neural Probabilistic Language Model)\n- 확률의 순어 벡터를 뭐줌에서 연결하는 방식",
+      "score": {
+        "cer": 0.2676923076923077,
+        "cer_no_space": 0.29215686274509806,
+        "wer": 0.5602836879432624,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 69,
+          "deletions": 88,
+          "insertions": 17,
+          "errors": 174,
+          "reference_units": 650
+        },
+        "characters_no_space": {
+          "substitutions": 67,
+          "deletions": 65,
+          "insertions": 17,
+          "errors": 149,
+          "reference_units": 510
+        },
+        "words": {
+          "substitutions": 54,
+          "deletions": 24,
+          "insertions": 1,
+          "errors": 79,
+          "reference_units": 141
+        }
+      },
+      "generated_tokens": 519,
+      "seconds": 4.720708018983714,
+      "peak_allocated_mib": 1886.8251953125
+    },
+    {
+      "id": "hf-0066",
+      "status": "ok",
+      "prediction": "* 순환 신경망은 맥락이 아뒀기 찾아가는 양식의 정보를 가지막한 매계곱을 갖추고 있음.\n· 하이퍼파처가의 (Hytarpanet)\n- 오랫묵 학습이 샘덕리 컨테이션에 성장하자 탑생하는 값으로,\n학습과정에서 데이터로부터 확장 학습으로 매개변수와 구별됨.\n- ex) word2vec의 친숙도 크기\nCNN의 필터 크기, 스타트링, 메리 사이트, 에폭그 \n채석 선명망 이차는 큰리 7조의\n데이터를 처리하기 위한 선정망으로움\n순환 선정망과는 다름\n\n• RNN (순환 선정망 : Recurrent Neural Network).\n- 특징 : 순환하는 경로 (순환 정리)가 있음.\n이 순환 정리를 따라 데이터는 값임었음이. 순환\n그렇게에 (순환 회계) 과정 정리를 가격하는 동시에 회신 데이터로 값선 가능.\n- RNN 계층에서 클럭이 과도 벌이되고 출력중 해가 게 지역에 입력 됨.\n\n- 추가 석척의 RNN 계층은 그 계층으로의\n입력과 1개의 RNN 계층으로부터의\n출력을 완공.\n그러고 이 두 정보를 바탕으로\n현 산의 출력을 계산\n\\(h_t = \\tanh(h_{t-1}W_n + X_tW_x + b)\\)\n\\(W_x : 업력 X를 출력 \\(h_t\\)로 변환하기 위한 가중치\n\\(W_h : RNN 출력을 다음 석척의 출력으로 변환해 기한 가중치\nb : 편향\n\\(h_{t-1}\\)과 \\(X_t\\)는 행 벡터\n행렬 곱을 개선 후 그 합을 \n삭수 t의 출력 \\(h_t\\)가 됨.\n- RNN 계층을 '상해를 가지는 계층' 혹은 '에도리(이렇게)가 있는 계층' 이전으로 함.\n- 출력 \\(h_t\\)를 읽고 상해 녹은 완락 상태 벡터라고 함.",
+      "score": {
+        "cer": 0.3155940594059406,
+        "cer_no_space": 0.3652312599681021,
+        "wer": 0.532967032967033,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 127,
+          "deletions": 75,
+          "insertions": 53,
+          "errors": 255,
+          "reference_units": 808
+        },
+        "characters_no_space": {
+          "substitutions": 124,
+          "deletions": 66,
+          "insertions": 39,
+          "errors": 229,
+          "reference_units": 627
+        },
+        "words": {
+          "substitutions": 72,
+          "deletions": 10,
+          "insertions": 15,
+          "errors": 97,
+          "reference_units": 182
+        }
+      },
+      "generated_tokens": 750,
+      "seconds": 6.76162573392503,
+      "peak_allocated_mib": 1886.82421875
+    },
+    {
+      "id": "hf-0067",
+      "status": "ok",
+      "prediction": "· BPTT (Back Pro Fagran Through Time).\n- 시간 밤밤으로 필요 신경망의 뜨림전파법\n- 시계열 데이터가 길어짐에 따라 계산량과 계산량의 사용량도 중지함.\n(BPTT를 이용해 기울기를 권리 위배서는 애 시각 RNN 계층의 중간 데이터를 메모리에 유지해야 하기 때문)\n\n· Thunated BPTT\n- 적숭한 길이로 출입번 우차역전파법.\n- 시간류 망망으로 넉 길어진 신경망을 정당한 처럼에서\n- 출입번에 작은 신경망 여러개로 닦는 것\n- 쇼핑파이 흐름은 줍게 만듦고 역전파의 흐름만 줍음.\n- 이미 배치 학습을 수행할 때는 단어를 무착위로 선택했지만\nThunated BPTT를 수행할 때는 데이터를 순서로 입력해야 함.",
+      "score": {
+        "cer": 0.17955801104972377,
+        "cer_no_space": 0.2198581560283688,
+        "wer": 0.41975308641975306,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 45,
+          "deletions": 11,
+          "insertions": 9,
+          "errors": 65,
+          "reference_units": 362
+        },
+        "characters_no_space": {
+          "substitutions": 44,
+          "deletions": 12,
+          "insertions": 6,
+          "errors": 62,
+          "reference_units": 282
+        },
+        "words": {
+          "substitutions": 30,
+          "deletions": 0,
+          "insertions": 4,
+          "errors": 34,
+          "reference_units": 81
+        }
+      },
+      "generated_tokens": 331,
+      "seconds": 3.0053946030093357,
+      "peak_allocated_mib": 1886.82568359375
+    },
+    {
+      "id": "hf-0068",
+      "status": "ok",
+      "prediction": "· 답비 크란치\n- 엄짱난 영의 단순 계산을 반복하는 A값 또는 가계를 일컬음.\n\n· 비주얼 세보잉 (Visualزoology)\n- 그냥을 위해 경류터 방식이 실천으로 상황을 처리하는 일.\n\n· openCV - 구성하는 학습을 클라스는 C, C가로 개발\n- 컴퓨터 벤처 전문 라이브러리 인터뷰에서 저작/용재\n\n· 텐서프로 (Rhsorfbw)\n- 합격링 라이브러리\n\n· C차운 출력견 견 링인오, p-thon은 만드니까에스 언어로 사용\n(Blue, Green, Red)\n\n· openCV는 BGR로 개의 채널 약성.\n\n· 영상에서 화소담는 행과표(1)과 여러 표(c)를 이용해 (r,c)로 표기\n(성공) (x층)\n\n· 라이브로를 쓸에는 (y,x) 또는 (h,c)와 같이 낮추면 먼저 표기\n\n· 수치를 영상 라이브로가 일반적인 표치가 다르절\n- 원점에 원족위\n- (x,y) 대신 (y,x) 표기 사용.",
+      "score": {
+        "cer": 0.268348623853211,
+        "cer_no_space": 0.33035714285714285,
+        "wer": 0.5445544554455446,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 89,
+          "deletions": 13,
+          "insertions": 15,
+          "errors": 117,
+          "reference_units": 436
+        },
+        "characters_no_space": {
+          "substitutions": 91,
+          "deletions": 10,
+          "insertions": 10,
+          "errors": 111,
+          "reference_units": 336
+        },
+        "words": {
+          "substitutions": 49,
+          "deletions": 2,
+          "insertions": 4,
+          "errors": 55,
+          "reference_units": 101
+        }
+      },
+      "generated_tokens": 408,
+      "seconds": 3.712189674959518,
+      "peak_allocated_mib": 1886.82275390625
+    },
+    {
+      "id": "hf-0069",
+      "status": "ok",
+      "prediction": "·영양 영상\n- 2차원 구조의 배열로 표현\n- 재설 하나\n\n· 컬러 영상\n- 3차원 구조의 배열로 표현\n\n· 윌 캠퉁 컬러 동영상\n- 4차원 구조의 배열로 표현\n\n· (불공/초분광/새/CT 영상)\n- 3차원 구조의 배열로 표현\n- 먼지 세멘 때 둘의 크기가 3에서 돼서 큰 값으로 확장됨 뿐\n\n· 둘째 계절 측정한 영상\n- 계를 깊이(depth) 또는 값까지(large) 차고 복음\n- 가족 표현한 영상은 '깊이 영상' 또는 '궤민지 영상'이라 복음\n- 종류: RGB-D, 추이다 등\nRGB맵의 선거와 값이 선거가 통합 편길\n- 정 곱 영상으로 표현\nL짐 계치 계도를 \\((x_1, x_2, d_1)\\) 형식으로 작성.\n\n· 새로운 컬러 모델\n- H: 색상, S: 채도, V: 영양",
+      "score": {
+        "cer": 0.2727272727272727,
+        "cer_no_space": 0.29692832764505117,
+        "wer": 0.5739130434782609,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 66,
+          "deletions": 38,
+          "insertions": 7,
+          "errors": 111,
+          "reference_units": 407
+        },
+        "characters_no_space": {
+          "substitutions": 64,
+          "deletions": 22,
+          "insertions": 1,
+          "errors": 87,
+          "reference_units": 293
+        },
+        "words": {
+          "substitutions": 48,
+          "deletions": 14,
+          "insertions": 4,
+          "errors": 66,
+          "reference_units": 115
+        }
+      },
+      "generated_tokens": 380,
+      "seconds": 3.457508285995573,
+      "peak_allocated_mib": 1886.8232421875
+    },
+    {
+      "id": "hf-0105",
+      "status": "ok",
+      "prediction": "웹순환기능시설(자주순환링)\n2021.03.23\nHTML\n<html>\n<head>\n<meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/>\n<title>좌우층초점</title>\n<link href=\"style.css\" type=\"text/css\" rel=\"styleinit\">\n<script src=\"script.js\" defer=\"defer\" type=\"text/javascript\">\n</script>\n<script src=\"jquery-1.b2.3.js\" type=\"text/javascript\"></script>\n<head>\n<body>\n<div id=\"imageslide\" class=\"wrap\">\n<div class=\"images\">\n<div class=\"glideimg\"><img src=\"image/imagesCD.jpg\" alt=\"no\"></div>\n<div class=\"glideimg\"><img src=\"image/imagesce.jpg\" alt=\"no\"></div>\n<div class=\"glideimg\"><img src=\"image/imagescs3.jpg\" alt=\"no\"></div>\n</div>\n</div>\n<b/body>\n</html>",
+      "score": {
+        "cer": 0.19064124783362218,
+        "cer_no_space": 0.1890359168241966,
+        "wer": 0.5510204081632653,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 25,
+          "deletions": 15,
+          "insertions": 70,
+          "errors": 110,
+          "reference_units": 577
+        },
+        "characters_no_space": {
+          "substitutions": 25,
+          "deletions": 8,
+          "insertions": 67,
+          "errors": 100,
+          "reference_units": 529
+        },
+        "words": {
+          "substitutions": 21,
+          "deletions": 5,
+          "insertions": 1,
+          "errors": 27,
+          "reference_units": 49
+        }
+      },
+      "generated_tokens": 275,
+      "seconds": 2.4976384280016646,
+      "peak_allocated_mib": 1886.8232421875
+    },
+    {
+      "id": "hf-0106",
+      "status": "ok",
+      "prediction": "2021.03.23\nCSF\n⑨ character · \"utf-8\";\n*\nmargin:0 auto;\npadding:0;\nfont-family:\"text-color\";\nfont-family;\ntext-style;\nnone;\ncolor:inherit;\n\n.wrap{\nwidth:1000px;\nmargin-top:20px;\n\n#image_glide{\nheight:400px;\nwidth:1000px;\nposition: relative;\noverflow: hidden;\n}\n.img{\nwidth:300px;\nposition: relative;\n}\n.slide_img{\nwidth:1000px;\nposition: relative;\nfloat: left;\n}",
+      "score": {
+        "cer": 0.21804511278195488,
+        "cer_no_space": 0.1936416184971098,
+        "wer": 0.7037037037037037,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 35,
+          "deletions": 46,
+          "insertions": 6,
+          "errors": 87,
+          "reference_units": 399
+        },
+        "characters_no_space": {
+          "substitutions": 29,
+          "deletions": 31,
+          "insertions": 7,
+          "errors": 67,
+          "reference_units": 346
+        },
+        "words": {
+          "substitutions": 22,
+          "deletions": 16,
+          "insertions": 0,
+          "errors": 38,
+          "reference_units": 54
+        }
+      },
+      "generated_tokens": 173,
+      "seconds": 1.6103318249806762,
+      "peak_allocated_mib": 1886.822265625
+    },
+    {
+      "id": "hf-0107",
+      "status": "ok",
+      "prediction": "웹디자인혁신실기(자부송지성)\n2021.03.23\nJava Schpt\n/*setInterval(function() { 3,3000}; 3로마다 63분에 (내용을 만몽*/\nSetInterval(function() {\n$('img5').animate()\nleft: '-kwood' /*.img5를 왼쪽으로 -kwood.ok(아이머이머니 숨겨냄을 준*/\n3.function() {\n$('slideimg5').eq(o).appendTo('img5');\n/* $C.slideimg5',eq(o).eqon).n번째() |.slide.img5*/\n/* append to C.img5}; .img5에 아직벡튼로 이동*/\n$C.img5().cs5()\nleft: 1/*.img5를 leftto0로 이동*/\n}\n}\n}\n}\n}\n}\n}\n}\n}",
+      "score": {
+        "cer": 0.4136460554371002,
+        "cer_no_space": 0.40852130325814534,
+        "wer": 0.9436619718309859,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 98,
+          "deletions": 82,
+          "insertions": 14,
+          "errors": 194,
+          "reference_units": 469
+        },
+        "characters_no_space": {
+          "substitutions": 92,
+          "deletions": 58,
+          "insertions": 13,
+          "errors": 163,
+          "reference_units": 399
+        },
+        "words": {
+          "substitutions": 42,
+          "deletions": 24,
+          "insertions": 1,
+          "errors": 67,
+          "reference_units": 71
+        }
+      },
+      "generated_tokens": 261,
+      "seconds": 2.3697545509785414,
+      "peak_allocated_mib": 1886.8212890625
+    },
+    {
+      "id": "hf-0108",
+      "status": "truncated",
+      "prediction": "2021.04.01\nHTML\n<html>\n<head>\n<meta http-eq ulv=\"content-type\" content\"text/html; charset=utf-8*/>\n<title>all内容全站E</title>\n<link tree=\"style.css\" type=\"text/css\" rel=\"stylesheet\">\n<script src=\"script.js\" defer=\"defer\" type=\"text/javascript\">\n<script src=\"journal-1.23.js\" type=\"text/javascript\">\n</head>\n<head>\n<head<class=\"wrap\">\n<nav>\n<ul<https=\"menu\">\n<li><a <href=\"#\">\n<ul><a><sub>menu\">\n<li><a <href=\"#\">\n<ul><a><sub>menu\">\n<li><a <href=\"#\">\n<ul><a <href=\"#\">\n<li><a <href=\"#\">\n<ul><a <href=\"#\">\n</ul>\n</li>\n</li>\n</li><a <href=\"#\">\n</li>\n</ul>\n</li>\n</li><a <href=\"#\">\n</li>\n</ul>\n<ul class=\"column\">\n<li><a <href=\"#\">\n<ul><a <href=\"#\">\n<ul><a <href=\"#\">\n<ul><a <href=\"#\">\n</ul>\n</li>\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"#\">\n</li>\n</li><a <href=\"",
+      "score": {
+        "cer": 5.772215269086358,
+        "cer_no_space": 5.49255751014885,
+        "wer": 9.688524590163935,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 112,
+          "deletions": 31,
+          "insertions": 4469,
+          "errors": 4612,
+          "reference_units": 799
+        },
+        "characters_no_space": {
+          "substitutions": 112,
+          "deletions": 29,
+          "insertions": 3918,
+          "errors": 4059,
+          "reference_units": 739
+        },
+        "words": {
+          "substitutions": 38,
+          "deletions": 2,
+          "insertions": 551,
+          "errors": 591,
+          "reference_units": 61
+        }
+      },
+      "generated_tokens": 3072,
+      "seconds": 28.807809242978692,
+      "peak_allocated_mib": 1886.822265625
+    },
+    {
+      "id": "hf-0109",
+      "status": "ok",
+      "prediction": "<li><a href=\"##1<b>1</a><li></a></li>\n</ul>\n</li>\n<li><a href=\"##\" <a href=\"#\">어떻게</a>\n<ul>class=\"subset<a></a>\n<li><a href=\"##\">서비스메뉴</a></li>\n<li><a href=\"##\">서비스메뉴</a></li>\n<li><a href=\"##\">서비스메뉴</a></li>\n</ul>\n</li>\n</ul>\n<nav>\n<hedef>\n</body>\n</html>",
+      "score": {
+        "cer": 0.23043478260869565,
+        "cer_no_space": 0.24285714285714285,
+        "wer": 0.42857142857142855,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 18,
+          "deletions": 5,
+          "insertions": 30,
+          "errors": 53,
+          "reference_units": 230
+        },
+        "characters_no_space": {
+          "substitutions": 17,
+          "deletions": 5,
+          "insertions": 29,
+          "errors": 51,
+          "reference_units": 210
+        },
+        "words": {
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 1,
+          "errors": 9,
+          "reference_units": 21
+        }
+      },
+      "generated_tokens": 157,
+      "seconds": 1.456221965025179,
+      "peak_allocated_mib": 1886.84375
+    },
+    {
+      "id": "hf-0120",
+      "status": "ok",
+      "prediction": "- npm을 찾는데 쓰라라 낸번 pointshell을 판자라 권한으로 사용\n→ Set-ExecutionPolicy RemoteSigned\n→ Y\n→ Vs code 제시쪽\noA비 지동으로 짓다 갔으면 다이브 러디\n- npm install -로 nodemon\n- 컴퓨터 모든 풀라비닛도 수행 가능하자 해주세요.\n- nodemon 서울 vcr.js\n→ 이러기 뜨면 → 관리자권한으로 powershell 사실\n→ executionpolicy ↔ get -exe Cution Policy unFestictal\n→ Y\n- 저장한 해로 자동으로 서버를 짓다 저중.\n\n- Boot strap.\n- 서버검사 웹이 복불으로 UI 개발 가능한 HTML/CSS\n- 서버 라디.\n\n- 상소 메뉴 아 : Navbar\n- 샘플 굵게시검.\n- Node.js 서치 → Vs code 타이널 사실 → npm init 입력\n→ 앤더 침 (entry point 가 뜨 예가지) → 저신이 참하는 서버.js 이름\n기입. (ex) server.js → 만난 연속 → npm install express.\n→ 풀라나 생각 → server.js (entry point에사니 된 이름.) 생성.\n\n서버껀 범: cth + ( [서비닐-(1人1)\n- 다시 커기 : node server.js\n- npm 이란? →",
+      "score": {
+        "cer": 0.24885496183206107,
+        "cer_no_space": 0.279296875,
+        "wer": 0.6041666666666666,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 106,
+          "deletions": 32,
+          "insertions": 25,
+          "errors": 163,
+          "reference_units": 655
+        },
+        "characters_no_space": {
+          "substitutions": 104,
+          "deletions": 25,
+          "insertions": 14,
+          "errors": 143,
+          "reference_units": 512
+        },
+        "words": {
+          "substitutions": 71,
+          "deletions": 6,
+          "insertions": 10,
+          "errors": 87,
+          "reference_units": 144
+        }
+      },
+      "generated_tokens": 427,
+      "seconds": 3.8547729899873957,
+      "peak_allocated_mib": 1886.8212890625
+    },
+    {
+      "id": "hf-0121",
+      "status": "ok",
+      "prediction": "· Vite 다른 (이 전에 Node.js 다 되어 있는 상태).\n- 구름이 Vite doc 경색 → Getting started 라고 쓰여 있는 사이도 접수\n→ E비닐링 해당 사이트에 있는 목소리 붙여 넣기\nnpm_state_vite_2_latest\n→ 피로제도 이름 기업 → React 선택 → JavaScript 선택\n기사, 창의 변경으로 다시 확산 아래 클리닉을 선택 → 얼음 달래는\n→ 해석 풀디에 프로젝트 풀다가 샘닝. → Vs code로 해당 풀리를 열음\n→ E미닐 살맹 → npm_install → npm_run_dev(A)는 2.1).\n→ socket.io do c 구름에 경색 → Socket.io 들여갈\n→ Server API - 쉬 메뉴) → installation → npm_install socket.io\n블어넣기 날아 → Vg code E비닐에 블어넣기",
+      "score": {
+        "cer": 0.3682983682983683,
+        "cer_no_space": 0.4108761329305136,
+        "wer": 0.6868686868686869,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 65,
+          "deletions": 43,
+          "insertions": 50,
+          "errors": 158,
+          "reference_units": 429
+        },
+        "characters_no_space": {
+          "substitutions": 58,
+          "deletions": 36,
+          "insertions": 42,
+          "errors": 136,
+          "reference_units": 331
+        },
+        "words": {
+          "substitutions": 43,
+          "deletions": 12,
+          "insertions": 13,
+          "errors": 68,
+          "reference_units": 99
+        }
+      },
+      "generated_tokens": 320,
+      "seconds": 2.9438684990163893,
+      "peak_allocated_mib": 1886.8232421875
+    },
+    {
+      "id": "hf-0122",
+      "status": "truncated",
+      "prediction": "\\(f(x)=2x^{3}-3x^{2}-12x+5\\)\n\\(f'(x)=-6+6-12\\)\n\\(f(x)-f(x)=\\)\n\\(f(x-2)=0\\)\n\\(f'(x)=24-24-12\\)\n\\(f(x-2)(x+1)=0\\)\n\\(f'(x)=2-1\\)\n\\(f(x)=16-12-24+5\\)\n\\(f'(x)=-15\\)\n\\(f(x)=-2-3+12+5\\)\n\\(f'(x)=-12\\)\n\\(f(x)=-1-0\\)\n\\(f'(x)=-2\\)\n\\(f'(x)=-6+6-12\\)\n\\(f'(x)=-12\\)\n\\(f'(x)=-12\\)\n\\(f'(x)=-24-24-12\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-2\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-2\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n\\(f'(x)=-1\\)\n",
+      "score": {
+        "cer": 8.873118279569892,
+        "cer_no_space": 9.56575682382134,
+        "wer": 5.301587301587301,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 185,
+          "deletions": 0,
+          "insertions": 3941,
+          "errors": 4126,
+          "reference_units": 465
+        },
+        "characters_no_space": {
+          "substitutions": 185,
+          "deletions": 0,
+          "insertions": 3670,
+          "errors": 3855,
+          "reference_units": 403
+        },
+        "words": {
+          "substitutions": 63,
+          "deletions": 0,
+          "insertions": 271,
+          "errors": 334,
+          "reference_units": 63
+        }
+      },
+      "generated_tokens": 3072,
+      "seconds": 26.863294622977264,
+      "peak_allocated_mib": 1879.81103515625
+    },
+    {
+      "id": "hf-0124",
+      "status": "ok",
+      "prediction": "<IT 산트>\nIT : 황신계층 + 답류러기초\nICT : 정보 사회를 위한 모든 기술을 포함해, (정보가로 한경, 홍신 기술, 최대 5에, 50V...)\n→ 정보와 시대: [권유큼 혁명]으로 사회화. 2→스마트폰, IoT, AI를 기반으로 모든 것이\n* ICT에 인쇄하지 못한 기업.\n언결리는 [수명길 사회]가 보급적으로 시작.\n⇒ 소니, 짜마클로, 등 5-D1층 관계에 서우 갑자라서\nfacehink 등점과 뒷시에 밀집.\n\n• 과IT 빅뱅 : 개인용 규룡위 보급과 한텍째 대중화의 사대.⇒ 정보처리 신학·정학 및 정보화·용 운야 다양화.\n⇒ [무역의 법림] : 변동체의 마이크링 전장용량이 2만마다 2배씩 온라는 것.\n→ [단점 빅뱅이 완성] (금리 인상 정책으로 인해 농과통합. But, 세전 기초과 산림의 빅뱅을 이끌어)\n\n• 과IT 빅뱅 : 닷컴 비블 볼귀로 회의감 날성.⇒ 모바일 시대 탄생 / 3세대 이름률신 등장\n4인도300는 8 iOS 4PC가 아닌 확대률으로 인쇄 시용 가능\nAI의 사대 : ICT 산업의 경계는 사라짐. AI 시대로 변화 중\n\n• 과IT 빅뱅 : 스마토피아 사대.→ 신문 다른 영역을 구성하여 서30층 2주로 창립하는 시즌.\n- 클로한 마음겸: 계층 유래로 범위. 양측과, 일자리 감소 등의 옵제 해결 필요.\n\n• 클라우드 사스텔 : 약속빛으로 연결된 공통 전통공간에 데이터/응용프로그램을 저장하고 빅크게 처리.\nex) AI, 분류체인, IoT\n- 스마트폰 팩로리는 쿼리셔스 맥릿이 되는.\n- D[맥릿 겸클링] : 연반과 저장·공간을 데이터 쓰임과 가까운 공예 듣는 '범산 규룡링 펀레임'라고?\n\n*\n01.0, 20, 30, ---\n0 응약 : 이날 32, 다지킬.\n0 TCP / IP\n0.1p/4, IP/6\n0.10km, ac\n\n• ICBMSA\n• ASA, IAS, PAAS",
+      "score": {
+        "cer": 0.3711442786069652,
+        "cer_no_space": 0.4420485175202156,
+        "wer": 0.6363636363636364,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 217,
+          "deletions": 133,
+          "insertions": 23,
+          "errors": 373,
+          "reference_units": 1005
+        },
+        "characters_no_space": {
+          "substitutions": 214,
+          "deletions": 91,
+          "insertions": 23,
+          "errors": 328,
+          "reference_units": 742
+        },
+        "words": {
+          "substitutions": 126,
+          "deletions": 42,
+          "insertions": 0,
+          "errors": 168,
+          "reference_units": 264
+        }
+      },
+      "generated_tokens": 900,
+      "seconds": 7.8968291559722275,
+      "peak_allocated_mib": 1882.83544921875
+    },
+    {
+      "id": "hf-0155",
+      "status": "ok",
+      "prediction": "⑥ A to ( 점곱 point.\n- Mask가 시작됨 홍범이 묻는가?\n- \" 구변 배갭을 (다욱 침범)이 않는가?\n- Mask ← frame ← Person ID Mapping이 장락한가?\n\n⑥ C to B\n- comer B로 전달하는 것: Original & Diffusion Image.\n- 이로써 얻고자 하는 것이가명차기퇴 PID001를 다른 카메라에서로 PID001로 달아보 수 있는가?\n\n① D→O Rank -1t, D→O mAPt\n→Original identity 제거 성공.\n② D→D Rank -1t, D→D mAPt\n→Pseudo-ID consistency 줄음.\n\n⑥ Cto D\n- 선한해야 할 정보 : diffusion-quality, generation-failure, runtime, consistency. summary\n\n★ 배경 보존으로 인해 SSIM의 우리가 매우 높게 4을 수 있으므로,\nG Quality 평가 → '전혀 frame, Mask내부, Mask 의복'에 따라 갈을 때 줄일 적으커\nSSIM : 이미지의 구조적 숙사성 matrix. (이미지 구조 보존 길로) 평가해야 할 !\nLPIPS : Deep Network feature를 이용해 두 이미지 사이의 perceptual similarity를 추정,\nGenerate failure Rate.\nInference time\nGPU memory",
+      "score": {
+        "cer": 0.344391785150079,
+        "cer_no_space": 0.3247011952191235,
+        "wer": 0.7727272727272727,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 56,
+          "deletions": 55,
+          "insertions": 107,
+          "errors": 218,
+          "reference_units": 633
+        },
+        "characters_no_space": {
+          "substitutions": 52,
+          "deletions": 34,
+          "insertions": 77,
+          "errors": 163,
+          "reference_units": 502
+        },
+        "words": {
+          "substitutions": 93,
+          "deletions": 0,
+          "insertions": 9,
+          "errors": 102,
+          "reference_units": 132
+        }
+      },
+      "generated_tokens": 395,
+      "seconds": 3.489414972020313,
+      "peak_allocated_mib": 1884.48876953125
+    },
+    {
+      "id": "hf-0156",
+      "status": "ok",
+      "prediction": "\" SD 1.5 Inpainting Model.\"\nInpainting 이란?\n이미지 전처를 새로 생성했는 것이 아니라, 마스크로 이청한 특정 영역만 생성/수정하는 것.\n- Original Image와 Mask가 주가로 업격으로 작용하고,\n이미 따라 U-Net이 현재 이미적을 어떻게 유지해야 하는지를 본수 있게 뭡.\n- SD 1.5 Inpainting Model의 U-Net channel은 9개.\n1) Mix Latent : 4 channel\n2) Mask : 1 channel\n3) Masked Image Latent : 4 channel.\n\n⇒ 1) 은 현재 생성 중인 이미지,\n2) 는 어디를 수행해야 하는지 알려 주는 역할,\n3) 은 원본 미디어에서 남해야 하는 context를 알려 값.\n\nBut, 출력은 기존의 동일한 4 channel인. (Mask이 만들다. Image Latent는 조건일 뿐이기 때문)\n\n- Mask Doidition 이 필요할 수준 없는. (Mask이 너무 타이트라면 인도의 일부 정보를 놓일 수도 있기 때문)\n그러나, 바로 많이 평할 시켜면 매끈까지 수행되어 Utility가 온산일 수 있는.\n\n∴ Privacy의 Background Preservation은 trad-off 관계인.\n(이는 순회 변수의 추보로 작용함 가능성이 4)\n\n- Strength\n: 온블 이미지에서 얼마나 벗어나지를 결정하는 모소.\n\nStrength ↔ 좋은 품질이야지만, Privacy 위치의 온가.\n\nStrength ↔ 지헌소거로이 작성됨, Privacy는 증가할 가능이 있음.\n\n∴ Strength 뜨란, Privacy와 Utility 싸서의 trade-off를\n만드는 parameter로 작용할 가능성이 있음.\n\n* 같은 ID의 사람이 여러 frame에 등장하는 경우, 같은 모드로 Inpainting 해야하기\n때문에 [Pose (controlNet + Refrance (conditioning)]이 필요한!!",
+      "score": {
+        "cer": 0.12434691745036573,
+        "cer_no_space": 0.13856209150326798,
+        "wer": 0.43005181347150256,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 89,
+          "deletions": 14,
+          "insertions": 16,
+          "errors": 119,
+          "reference_units": 957
+        },
+        "characters_no_space": {
+          "substitutions": 91,
+          "deletions": 8,
+          "insertions": 7,
+          "errors": 106,
+          "reference_units": 765
+        },
+        "words": {
+          "substitutions": 74,
+          "deletions": 3,
+          "insertions": 6,
+          "errors": 83,
+          "reference_units": 193
+        }
+      },
+      "generated_tokens": 597,
+      "seconds": 5.268099205917679,
+      "peak_allocated_mib": 1882.8154296875
+    },
+    {
+      "id": "hf-0157",
+      "status": "ok",
+      "prediction": "Control Net\n° Control Net 이 필요한 이유. : Inpainting 시, 병대가 변하는 문제가 발생할 수 있기 때문.\n∴ pose를 강제 조건으로 병을 떨오라 있는.\n\n° Control Net 핵심 개념 : SD를 처음부터 학습 시키는 게 아니라, 기존 pretrained diffusion model\n- 대표조건 : Canny Edge, Depth, Segmentation, Normal Map, Human Pose ...\n- 금번 연구에서는 [Human Pose Control Net]을 사용함 예정.\n⇒ 기존 U-Net에 Pose 정보를 보조 입력으로 넣게 되는 것인.\n\n° Pose Image 관?\n- 프레런데서 검토된 사람이 있다면, [Original Image → Pose Estimator → Keypoints] 윤으로\n  Keypoints가 모호된.\n- 해당 Keypoint 들을 skeleton으로 견딕킹.\n→ 이렇게 병선된 Image가 Control Net 이 들에게는 Pose Control Image가 되는 것.\n\n° Pose Estimator와 Control Net의 차이.\n- Pose Estimator : Image에서 사람의 권한을 찾은. => Pose 추천\n- Control Net : Pose 구조를 조건으로 사용해서 Diffusion 생성 결과의 지배를 제기한. => Pose를 냉정\n- 조건으로 사용.\n\n° Control Net이 U-Net과 미망에 연결되는가?\n- Control Net이 Pose를 처리하며, feature를 만들어. -> 이를 U-Net의 여러 Blackon residual 형태로 주인.\n\n° Zero Convolution이 쇄나온가?\n- Zero Convolution : 처음 weight가 전부 O으로 최적화된 convolution layer인.\n⇒ 이를 사용하는 아쉽 : 처음부터 Control Net이 강한 feature를 U-Net이 넓이버리면, 기존의 pretrained SDE의 성능을 망칠 후로 잇기 때문.\n∴ 처음에는 [Control Net Output=0]으로 두고, 학습이 진행되면서 정전ed pose condition의 의미있는 Residual feature를 학습하게 됨이 따라서.\n\"기준 model의 능력을 유지하며, 새로운 조건을 추가\"와 후 인게 된.",
+      "score": {
+        "cer": 0.11436170212765957,
+        "cer_no_space": 0.11661166116611661,
+        "wer": 0.4,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 81,
+          "deletions": 16,
+          "insertions": 32,
+          "errors": 129,
+          "reference_units": 1128
+        },
+        "characters_no_space": {
+          "substitutions": 81,
+          "deletions": 9,
+          "insertions": 16,
+          "errors": 106,
+          "reference_units": 909
+        },
+        "words": {
+          "substitutions": 71,
+          "deletions": 4,
+          "insertions": 13,
+          "errors": 88,
+          "reference_units": 220
+        }
+      },
+      "generated_tokens": 626,
+      "seconds": 5.513794341008179,
+      "peak_allocated_mib": 1881.48095703125
+    },
+    {
+      "id": "hf-0158",
+      "status": "ok",
+      "prediction": "· 이번 연구의 규모\nOriginal Image\n↓\nPerson Mask\n↓\nMasked Image\n↓\nVAE Encoder\n↓\nMasked Latent\n↓\nNoisy Latent + Mask + Masked Latent\n↓\nInpainting U-Net\n↑\ncontrol Net Residual\n↓\nNoise Prediction\n\n· Control Strength (control Net of AI 매우 중요한 parameter 킬)\nPore Influence\n멋진 값: 모델이 지향돈에 생성\n- 장점: 지난 2년 전고 생성 가능되고 높은\n단점: 뭔부로 자세가 바뀌 수 있음.\n\n· Control Strength는 실천 방식으로 굉용.\n- 추적\n(1) privacy: D→O\n(2) constant consistency: D→D\n(3) Utility: Yolo\n(4) Quality: LPIPS / Failure Rate\n\n- 추가 입력이 담당하는 역할.\n(1) Original Image : 기준 정면 정보.\n(2) Mask : 허디를 바꿔지\n(3) Masked Image : 주변 context\n(4) Prompt : 뭐냐를 생성할지\n(5) Pose : 어떤 자세로 생성할지\n(6) Seed : stochastic generation의 초기 생각.\n(7) Reference : ~처리로 보게 한.\n\n- 장점 : 자세가 숫지, 형돈을 정보 보존\n- 단점 : 생성 자료로가 감소하며,\n\n- 값론인 pose estimation로 강제로\n- 변경될 수 않음\n\n- 를 비교.\n- 이것이 물론, 볼 만나\n- 노벨리라 연결된.",
+      "score": {
+        "cer": 0.8229027962716379,
+        "cer_no_space": 0.8830313014827018,
+        "wer": 1.1517241379310346,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 477,
+          "deletions": 52,
+          "insertions": 89,
+          "errors": 618,
+          "reference_units": 751
+        },
+        "characters_no_space": {
+          "substitutions": 463,
+          "deletions": 32,
+          "insertions": 41,
+          "errors": 536,
+          "reference_units": 607
+        },
+        "words": {
+          "substitutions": 139,
+          "deletions": 0,
+          "insertions": 28,
+          "errors": 167,
+          "reference_units": 145
+        }
+      },
+      "generated_tokens": 469,
+      "seconds": 4.138525436981581,
+      "peak_allocated_mib": 1881.48095703125
+    },
+    {
+      "id": "hf-0159",
+      "status": "ok",
+      "prediction": "· pose는 3년 전보로 작용을 해가?\n- 일반적으로 pose는 Non-Identity Information인.\n하지만, pose / gait / body proportion 등이 변복적으로 나타나면 Identity cue가 필수 없다.\nex)[기, 팔 길이, 다리 바꿈, 자세 습관]은 사람마다 다른데, 이러한 특징들이\n너무 보존되면 privacy 측면에서 되려 문제가 필수 있음.\n∴ 우리 연구매개 상황을 통해 확인해야 하는 것\n[pose presonuation → Utility in 하지만 Identity leakage는?],\n\n· pose map에 포함되는 정보\n- skeleton pose는 RGB appearance가 웃향하지 않음.\n∴ 얼굴, 웃색상, 피부닉, 텍스트라는 포함되지 않음\n\n· 여러 사람이 있는 경우.\n- (part 에서는 특정 person mark로 기준으로 진행됐다. 하므로,\n아래 득 방식을 사용해야 한. (쉬 1개 처량 됨요)\n1) BBox \n↓\ntarget person crop\n↓\npose estimation\n\n⇒ BBox와 Post층 면절하는 방법.\n: 전달 받은 BBox를 거즌으로 pose estimation가 여러 skeleton을 찾고,\nBBox 벡부 keypoint 바꿔야 가장 높은 skeleton을 매필함.\n∴[Person ID → BBox → Pose] → ID001 Pose\n\n· Control Net : gretrained Diffusion 모델의 생성 능력을 유지하며 추가 조건을 residual feature\n: \n헝멍로 U-Net이 주입해 생성결과의 공간적 구조를 제안하는 ℹ️ 네트워크\n\n----p 이를 볼 연구매개, 사건의 낙방론 diffusion으로 변형이면서 원본 pose와\n혐덕 구조를 유지하기 위해 사용.",
+      "score": {
+        "cer": 0.14907508161044614,
+        "cer_no_space": 0.16160220994475138,
+        "wer": 0.3520408163265306,
+        "exact_match": false,
+        "characters": {
+          "substitutions": 68,
+          "deletions": 55,
+          "insertions": 14,
+          "errors": 137,
+          "reference_units": 919
+        },
+        "characters_no_space": {
+          "substitutions": 68,
+          "deletions": 38,
+          "insertions": 11,
+          "errors": 117,
+          "reference_units": 724
+        },
+        "words": {
+          "substitutions": 49,
+          "deletions": 17,
+          "insertions": 3,
+          "errors": 69,
+          "reference_units": 196
+        }
+      },
+      "generated_tokens": 553,
+      "seconds": 4.854915286996402,
+      "peak_allocated_mib": 1882.81591796875
+    }
+  ],
+  "all_available_text_metrics": {
+    "samples": 24,
+    "exact_match_rate": 0.0,
+    "cer_micro": 0.876283719019581,
+    "cer_macro": 0.8942355669376938,
+    "cer_errors": 12799,
+    "cer_reference_units": 14606,
+    "cer_no_space_micro": 0.981021897810219,
+    "cer_no_space_macro": 0.9413944646796885,
+    "cer_no_space_errors": 11424,
+    "cer_no_space_reference_units": 11645,
+    "wer_micro": 0.8961474036850922,
+    "wer_macro": 1.196275029667797,
+    "wer_errors": 2675,
+    "wer_reference_units": 2985
+  },
+  "status_counts": {
+    "ok": 22,
+    "truncated": 2
+  }
+}

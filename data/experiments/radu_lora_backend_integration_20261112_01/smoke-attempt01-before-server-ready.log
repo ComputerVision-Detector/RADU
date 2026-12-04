@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 499, in _make_request
+    conn.request(
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connection.py", line 567, in request
+    self.endheaders()
+  File "/usr/lib/python3.10/http/client.py", line 1307, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1067, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.10/http/client.py", line 1005, in send
+    self.connect()
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connection.py", line 398, in connect
+    self.sock = self._new_conn()
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connection.py", line 254, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='127.0.0.1', port=18084): Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=18084): Max retries exceeded with url: /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=18084): Failed to establish a new connection: [Errno 111] Connection refused"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/radu_lora_backend_integration_20261112_01/smoke.py", line 18, in <module>
+    response=requests.post(url+'/api/analyze',params={'ocr_engine':'paddleocrvl16lora','device':'gpu:0'},data=Path(p['image']).read_bytes(),headers={'Content-Type':'application/octet-stream','X-File-Name':Path(p['image']).name},timeout=930)
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=18084): Max retries exceeded with url: /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=18084): Failed to establish a new connection: [Errno 111] Connection refused"))

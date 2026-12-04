@@ -1,0 +1,152 @@
+{
+  "text": "- 1974年，由美国国家科学院和美国国家科学基金会联合资助的。",
+  "lines": [
+    {
+      "text": "- 1974年，由美国国家科学院和美国国家科学基金会联合资助的。",
+      "bbox": [
+        [
+          21.32,
+          24.213
+        ],
+        [
+          303.81,
+          24.213
+        ],
+        [
+          303.81,
+          93.393
+        ],
+        [
+          21.32,
+          93.393
+        ]
+      ],
+      "id": "ocr-text-0001"
+    }
+  ],
+  "image": {
+    "width": 2665,
+    "height": 3459
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 3.3513,
+    "inference_seconds": 15.3341,
+    "adapter_wall_seconds": 20.349173169932328
+  },
+  "layout": [
+    {
+      "id": "layout-0001",
+      "type": "Box",
+      "bbox": [
+        261.586875,
+        2008.381875,
+        335.09062500000005,
+        2066.7525
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        570.74,
+        585.87,
+        719.9,
+        592.35
+      ],
+      "start": [
+        572.9,
+        588.03
+      ],
+      "end": [
+        717.74,
+        590.19
+      ],
+      "path": [
+        [
+          572.9,
+          588.03
+        ],
+        [
+          717.74,
+          590.19
+        ]
+      ],
+      "direction": "bidirectional",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": true
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        86.48,
+        3017.98,
+        192.41,
+        3026.62
+      ],
+      "start": [
+        88.64,
+        3024.46
+      ],
+      "end": [
+        190.25,
+        3020.14
+      ],
+      "path": [
+        [
+          88.64,
+          3024.46
+        ],
+        [
+          190.25,
+          3020.14
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0002",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    }
+  ]
+}

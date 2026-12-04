@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "snapshot_manifest": {
+    "schema": 1,
+    "repository": "https://github.com/ComputerVision-Detector/RADU",
+    "branch": "refs/heads/RADU/labeling-data",
+    "checked_at": "2026-11-09T12:59:05.318022+00:00",
+    "latest_remote_commit": "50aca983da9885d9e7a965c1ef4b05055d47b252",
+    "labels_commit": "50aca983da9885d9e7a965c1ef4b05055d47b252",
+    "reference_commit": "50aca983da9885d9e7a965c1ef4b05055d47b252",
+    "code_commit": "b3f65d9163cba05d584d108012edcb19b99b2d37",
+    "image_revision": "93f3a5c0cf545268eb258119fcb92a0ca410b69f",
+    "files_sha256": {
+      "live-v2.json": "dc178e259b69180507176b80fd17696e6d99a2ebc91beef007af6a117e4f5299",
+      "dataset.catalog.json": "d72c8a699861c0a9597f064f6309068a9f5466afae902051390710479a08a80d",
+      "assets.manifest.json": "6b4394993ee89bfac67a1e56e5690bf5322be8515de1190f901581d37b961ac9"
+    },
+    "source_format": "items / bbox_annotation",
+    "catalog_source": "local HEAD; cross-checked with label provenance during build"
+  },
+  "snapshot_path": "/home/user/Desktop/RADU/data/processed/ocr_v2/snapshot-50aca98",
+  "seed": 42,
+  "augmentation": "none; future augmentations train only",
+  "model_paths_unchanged": true,
+  "artifacts_sha256": {
+    "crops.jsonl": "199a6daecc3f0819ca8a4cbe3a904afb4e8e0d47a5c5db3fa46e9c17cfe12a02",
+    "group_metadata.template.json": "a1762889a4622ef7179b19b528543a8b2ebf05def57e6be40109d20ca87a0000",
+    "integrity_failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "pages.jsonl": "bb2a7f288a3e9b818cd568b1116ade6b719e1c20352fec5198b3bfe874b454ed",
+    "quality_report.json": "e4d8726427e343a69541f53034d4b9ef1af761d27b33a3e6292b746bdd7c10a3",
+    "recognition_candidates.test.jsonl": "cbfb1f2b16d7507e06e79d1fff912236670cfe7f44bf63e995895b8cca7df9ec",
+    "recognition_candidates.train.jsonl": "c8340dc60138025cbc2f05e519226be3e317dcd8b27295bc9b16fbb9c293459b",
+    "recognition_candidates.validation.jsonl": "cfd0c8e56c21b64523385081bf62434d561445bf80aac39812d77d89ef549490",
+    "review_queue.jsonl": "17f34756727056e3d93f61a8c93a1d4665715c7759db55c2fc39587de357bea6",
+    "similarity_candidates.json": "acd37d75c14347acda34573807023d5fb85b2738aabe76e746d2d6c564831e81",
+    "splits.json": "3ecc9564e90e600ea54a982e3e055702a9b9f2915c951c9a8abb5e246c1da6bd"
+  },
+  "original_receipts_sha256": "b0fdf66bcfcc6c8b325806a3d99cc4b83d2cc97f3d46b8fcadbdfa6f22916d75"
+}

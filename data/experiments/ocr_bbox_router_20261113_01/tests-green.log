@@ -1,0 +1,29 @@
+test_feature_shape_is_fixed_and_finite_for_different_crops (test_router.RouterTests) ... ok
+test_features_use_rgb_not_metadata (test_router.RouterTests) ... ok
+test_group_plan_restores_original_order (test_router.RouterTests) ... ok
+test_hangul_presence_suspicion_forces_parent_without_reading_gt (test_router.RouterTests) ... ok
+test_low_confidence_and_wide_regions_fall_back (test_router.RouterTests) ... ok
+test_nonfinite_score_is_rejected (test_router.RouterTests) ... ok
+test_numpy_probability_matches_exported_logistic (test_router.RouterTests) ... ok
+test_paired_modes_keep_independent_adapter_state (test_router.RouterTests) ... ok
+test_restore_rejects_missing_or_duplicate_results (test_router.RouterTests) ... ok
+test_runtime_rejects_gt_and_domain_fields (test_router.RouterTests) ... ok
+test_fresh_routed_diagram_output_enters_expert_cache (test_evaluate.EvaluationTests) ... /home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/evaluate.py:7: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpsn8ckncv/test-cache.json' mode='r' encoding='UTF-8'>
+  def read(n):return json.load(open(ROOT/n))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/evaluate.py:8: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpsn8ckncv/test-benchmark-predictions.jsonl' mode='r' encoding='UTF-8'>
+  def lines(n):return [json.loads(l) for l in open(ROOT/n) if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_raw_cache_conflict_is_not_silently_overwritten (test_evaluate.EvaluationTests) ... /home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/evaluate.py:7: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6m011riv/test-cache.json' mode='r' encoding='UTF-8'>
+  def read(n):return json.load(open(ROOT/n))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/evaluate.py:8: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6m011riv/test-counterfactual-predictions.jsonl' mode='r' encoding='UTF-8'>
+  def lines(n):return [json.loads(l) for l in open(ROOT/n) if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK

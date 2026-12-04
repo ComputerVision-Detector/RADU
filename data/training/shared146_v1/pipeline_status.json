@@ -1,0 +1,46 @@
+{
+  "source_sha256": "90f7fed7c4ea6a9f69272929e3cbdc14032d9ac4bf03ca0189106e207f934f61",
+  "stages": [
+    {
+      "name": "paddle_smoke",
+      "returncode": 0,
+      "seconds": 4.221452094032429
+    },
+    {
+      "name": "qwen_smoke",
+      "returncode": 0,
+      "seconds": 13.19851907005068
+    },
+    {
+      "name": "paddle_train",
+      "returncode": 0,
+      "seconds": 71.54995051806327
+    },
+    {
+      "name": "qwen_train",
+      "returncode": 0,
+      "seconds": 1221.0577290490037
+    },
+    {
+      "name": "paddle_base_test",
+      "returncode": 0,
+      "seconds": 143.6787429569522
+    },
+    {
+      "name": "paddle_tuned_test",
+      "returncode": 0,
+      "seconds": 158.1991239989875
+    },
+    {
+      "name": "qwen_base_test",
+      "returncode": 0,
+      "seconds": 107.10063220397569
+    },
+    {
+      "name": "qwen_tuned_test",
+      "returncode": 0,
+      "seconds": 188.93829287507106
+    }
+  ],
+  "complete": true
+}

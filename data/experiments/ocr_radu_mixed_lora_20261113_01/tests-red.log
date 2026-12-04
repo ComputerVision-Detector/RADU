@@ -1,0 +1,77 @@
+test_equal_metrics_do_not_count_as_improvement (test_protocol.ProtocolTests) ... FAIL
+test_exact_match_regression_blocks_selection (test_protocol.ProtocolTests) ... FAIL
+test_id_namespace_is_scoped_by_selected_image (test_protocol.ProtocolTests) ... FAIL
+test_loss_weights_balance_domains_without_repeating_data (test_protocol.ProtocolTests) ... FAIL
+test_neighbor_full_text_in_crop_is_risky (test_protocol.ProtocolTests) ... FAIL
+test_nonfinite_and_clipped_box_is_not_trainable (test_protocol.ProtocolTests) ... FAIL
+test_only_literal_text_annotation_is_training_gt (test_protocol.ProtocolTests) ... FAIL
+test_public_gain_cannot_override_korean_regression (test_protocol.ProtocolTests) ... FAIL
+
+======================================================================
+FAIL: test_equal_metrics_do_not_count_as_improvement (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_exact_match_regression_blocks_selection (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_id_namespace_is_scoped_by_selected_image (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_loss_weights_balance_domains_without_repeating_data (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_neighbor_full_text_in_crop_is_risky (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_nonfinite_and_clipped_box_is_not_trainable (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_only_literal_text_annotation_is_training_gt (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+======================================================================
+FAIL: test_public_gain_cannot_override_korean_regression (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_radu_mixed_lora_20261113_01/test_protocol.py", line 6, in setUp
+    def setUp(self):self.assertIsNotNone(p,'protocol not implemented')
+AssertionError: unexpectedly None : protocol not implemented
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+FAILED (failures=8)

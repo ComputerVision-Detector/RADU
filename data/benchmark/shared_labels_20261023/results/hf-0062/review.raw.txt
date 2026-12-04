@@ -1,0 +1,135 @@
+```json
+{
+    "markdown": "",
+    "vector_edits": [
+        {
+            "id": "ocr-text-0001",
+            "text": "- 통계 가산과 추론 가산 차이점",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0002",
+            "text": "- 추론과 통계는 서로 관련이 있긴 함.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0003",
+            "text": "- 단어 독가지 분산 표현을 강신해야 하는 경우",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0004",
+            "text": "- 통계 : 계산을 처음부터 다시",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0005",
+            "text": "추론 : 매개변수를 다시 학습.(처음까지 학습한 가중치를 초기값으로 다시 하기에 효율적)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0006",
+            "text": "- 성격이나 점밀도(단어 분산 표현)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0007",
+            "text": "- 통계 : 단어의 유사성 인코딩",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0008",
+            "text": "추론 : 단어의 유사성 + 단어 사이의 패턴까지 인코딩.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0009",
+            "text": "- Embedding 계층 (임베딩 계층)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0010",
+            "text": "- Embedding 계층에 단어 임베딩(분산 표현)을 저장.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0011",
+            "text": "- 단어의 일집부터 표현",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0012",
+            "text": "- 신경망을 사용한 추론 가산 방법으로 얻은 단어는 distributed representation 이라함.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0013",
+            "text": "- Embedding 계층의 순전파는 가중치 w의 특정 행을 추출할 뿐",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0014",
+            "text": "- 가중치 특정 행 뉴런만을 (아무것도 손대지 않고) 다음용으로 흘려보냄.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0015",
+            "text": "앞으로 잠재된 기울기를 가중치 기울기 dW의 특정행 (idx번째 행)에 설정.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0016",
+            "text": "- 즉 임베딩 계층은 특정 단어(임베딩)을 깨내는 것 뿐.",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0017",
+            "text": "(wordvec은 정확도 꺼내고 끝, 하지만 GPT처럼 LSTM 모델에선 꺼내는 것은",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0018",
+            "text": "같지만 훈련시 개의 Transform의 블록을 거치며 문맥 정보를 계속 반영하게 됨.)",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0019",
+            "text": "- 임베딩 자체가 최종 결과물",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0020",
+            "text": "- Embedding Matrix (임베딩 행렬) : 행렬 또는 자체가 가중치로 학습되는 가중치",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0021",
+            "text": "- Embedding Layer (임베딩 계층) : 토론 ID가 3이라면 임베딩 행렬의 3번째 행",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0022",
+            "text": "을 그대로 꺼내는 Lookup 계층",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0023",
+            "text": "- Embedding (임베딩) : 최종적으로 꺼낸 하나의 벡터",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0024",
+            "text": "Distributed Representation ex. apple -> [0.23, -1.01, 0.54, ..., 0.01]",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0025",
+            "text": "Dense Vector apple의 임베딩 혹은 apple의 분산 표현. 또는 apple의 일집 벡터",
+            "uncertain": false
+        }
+    ],
+    "regions": [],
+    "changes": [],
+    "uncertainties": []
+}
+```

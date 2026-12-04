@@ -1,0 +1,14 @@
+test_hangul_presence_suspicion_forces_parent_without_reading_gt (test_router.RouterTests) ... ERROR
+
+======================================================================
+ERROR: test_hangul_presence_suspicion_forces_parent_without_reading_gt (test_router.RouterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/data/experiments/ocr_bbox_router_20261113_01/test_router.py", line 19, in test_hangul_presence_suspicion_forces_parent_without_reading_gt
+    self.assertEqual(r.choose(.9999,2,dict(threshold=.5,max_aspect=None,max_hangul=.05),hangul_score=.8),'parent')
+TypeError: choose() got an unexpected keyword argument 'hangul_score'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

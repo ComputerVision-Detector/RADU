@@ -1,0 +1,22 @@
+{
+  "inference_calls": 23967,
+  "inference_failures": 0,
+  "inference_seconds": 953.5467744972557,
+  "training_optimizer_steps": 2970,
+  "smoke_optimizer_steps": 1,
+  "training_input_forwards": 23750,
+  "smoke_input_forwards": 8,
+  "training_forward_batches": 11876,
+  "training_loop_checkpoint_seconds": 592.6944025899284,
+  "training_with_validation_reload_seconds": 962.724072852172,
+  "smoke_seconds": 3.242980681825429,
+  "processor_audit_seconds": 28.16154133575037,
+  "audit_success_seconds": 99.87436902616173,
+  "peak_torch_allocated_bytes": 3639786496,
+  "peak_torch_reserved_bytes": 5270142976,
+  "disk_free_GiB": 11.712970733642578,
+  "additional_paid_resources": 0,
+  "package_installs": 0,
+  "original_adapter_overwrites": 0,
+  "scope": "measured loops/checkpoint I/O; with-validation time overlaps inference total and must not be added; excludes development/report/transfer and failed first audit setup"
+}

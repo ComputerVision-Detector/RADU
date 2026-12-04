@@ -1,0 +1,1789 @@
+{
+  "predictions": [
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0001",
+      "text": "Expt output [2,4,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0002",
+      "text": "- EXPERT weights, [2,4]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0003",
+      "text": "ein sum → [2,2086]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0004",
+      "text": "Residual",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0005",
+      "text": "+ x [2,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0006",
+      "text": "+ [2, 2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0008",
+      "text": "[2,288]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0010",
+      "text": "Final RMSNorm [2, 2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0012",
+      "text": "Un embedded in g",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0013",
+      "text": "- Input [2,2880]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0014",
+      "text": "Linear 2880 → 2010 off",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0015",
+      "text": "Logits[2,201088]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0017",
+      "text": "Token Generator",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0018",
+      "text": "- 아지악 토큰 logits 선택",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0019",
+      "text": "- logit9 [-1] [2,20108] → [20108]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0020",
+      "text": "두 번째 토큰 \"hip\"에 대한 다음토큰 여득에 사용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0021",
+      "text": "Temperature = 0",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0022",
+      "text": "Argmax [201088]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0023",
+      "text": "이면 위를 실행",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0025",
+      "text": "◦에 아니면 아래를 삼해",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0026",
+      "text": "스팟가 포근 온D",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0027",
+      "text": "Temperature ≠ 0",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0028",
+      "text": "softmax [20108]",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0029",
+      "text": "- multinomial Sampling → 손끼와 손근 1D",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0030",
+      "text": "- tokens, append(predicted_token)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0006",
+      "region_id": "hf-0006-line-0031",
+      "text": "- Stop Token 검사",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0007",
+      "region_id": "hf-0007-line-0001",
+      "text": "- 이제 Transformer 첫 번째 순회 어지 A Iteration Block 에 RUSNorm",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0001",
+      "text": "SUM: 서포토 벡터를 이용하는",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0002",
+      "text": "머신러딩 방법론의 큰 돌",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0005",
+      "text": "◦결정 경계를 정하는 문제에서 고려할 사항",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0006",
+      "text": "1. 대부분의 테야터가 선형 분류가 불가능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0007",
+      "text": "→ 범침 붙둔 치 필요",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0008",
+      "text": "2. 과적합 / 과잉적합을 파해야 함.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0009",
+      "text": "→ SUM, 수정상 등…",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0010",
+      "text": "- 피적합으로 훈련 집합에 정확도는 높지만 열어지는 현",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0011",
+      "text": "테스트 집합에 대한 정확도는 멀어지는 헌상",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0012",
+      "text": "→ ex. 아웃과이어에 의한 과정함.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0013",
+      "text": "◦아웃라이어를 맞추기 위해 과도하게 복잡한 결정 경계를 먼트 경우",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0014",
+      "text": "· SUM에서 두 부족 개치의 거리 = 예배부 (margin)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0015",
+      "text": "· SVM 학습 앞지도증",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0016",
+      "text": "- 예액을 최대화하는 결정경계를 앉는 것.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0017",
+      "text": "- 선형 분류 한계를 벗어내기 위해 거닐 트릭을 사용.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0018",
+      "text": "- SUM에서 사용하는 거닐 함수",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0019",
+      "text": "polynomial",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0020",
+      "text": "Radial basis",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0021",
+      "text": "sigmoid",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0022",
+      "text": "- 여벗에 구기와 잘못 분류한 셈골의 수는 트레이트 오프 판계",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0023",
+      "text": "- SUM에는 여백의 크기와 작동 분류한 생쪽의 수 사이에서",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0024",
+      "text": "룰율 조정하는 하이퍼 매개변수가 있음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "hf-0018-line-0025",
+      "text": "→ C를 수 번 맞다, C 닥 엔딩 4 는 솟 맞는 삼을 수",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-b16f5088-17dc-431c-8351-b64c79078e3b",
+      "text": "SUM CUPPORT Vector Machine",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-bbd5ca9c-44cb-411a-aae2-06f05ac17a9c",
+      "text": "SVC(support vector classification)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-49cce966-17d3-407c-b9f0-df84098f9810",
+      "text": "L분규 (콩캐스 테규)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-ee2338af-eb21-4393-b31b-eaf8dadbf9ae",
+      "text": "SUR (Support vector Regression)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-e26ea7c6-677c-42e3-b170-44bae3802a6d",
+      "text": "- 회귀 (연속적인 효 예즉)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-c238569f-f989-4c3a-a059-5a36ea480f66",
+      "text": "↔ 커널 함수를 사용해 선형 꽁간을",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0018",
+      "region_id": "line-1469ed6c-7de7-43a9-a96e-94051a5d403a",
+      "text": "비산형 공간으로 확장.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0003",
+      "text": "- (를 패텐터 잘못 분류한 샘플의 수는 작은데 액벤이 착짓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0004",
+      "text": "C를 작게 하면 예뻐은 콘테 잘못 분류한 샘플이 많아질.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0005",
+      "text": "↓ (를 크게 : 정확률(훈련 겹함에 대한)은 줄지만 일반화는 떡어질",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0006",
+      "text": "C를 작게 : 훈련 집합에 정확률은 낮아짐, 일반화 능력은 커짐.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0007",
+      "text": "· 몬 노이반 경폭터 구조",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0008",
+      "text": "- 현재 우리가 사용하고 있는 컴퓨터의 구조",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0009",
+      "text": "- 메모리는 프로그램(명령어 찹합)과 데이터를 저장",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0010",
+      "text": "CPU는 메모리에서 명령이를 하나씩 커내 수행 후 결과를 데모리에 저장",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0011",
+      "text": "(PU (중상처리값치))",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0012",
+      "text": "↑ 빠",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0013",
+      "text": "제도리",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0014",
+      "text": "· 허식드론",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0015",
+      "text": "- 입력층과 출력층으로 구성",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0016",
+      "text": "특징 벡터: x = (x_1, x_2, x_3…x_n)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0017",
+      "text": "- 입력층에는 d+기 개의 노트가 있으며.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0018",
+      "text": "d는 특징 벡터에 차원 C패의 d는 4/화소를 특징으로 하는 경우 화소개수",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0019",
+      "text": "(2x8)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0020",
+      "text": "- 에지(edge): 입력층의 i번째 노드와 출력층이 노드를 잇는",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0021",
+      "text": "책차 W를 찾는 됐",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0022",
+      "text": "O_w_0 ← 에지(edge)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0023",
+      "text": "◦ w_i 출력층노트",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0024",
+      "text": "피약잎.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0025",
+      "text": "맵막층 노트",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0026",
+      "text": "T 바이어스노드 (bias node): O번져 노드의 입력 70 이며 향상 1을 가짐",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0019",
+      "region_id": "hf-0019-line-0027",
+      "text": "- 뉴런의 입력값이 0일 때도 출력이 기준점을 조절할 수 있기 위해서. 필요.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0003",
+      "text": "· 신경망의 간단한 학습 순서",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0004",
+      "text": "- 미니 배치",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0005",
+      "text": "- 기울기 계산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0006",
+      "text": "- 매개변수 정신",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0007",
+      "text": "탄혹",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0008",
+      "text": "· 경사하강법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0009",
+      "text": "- 매개변수를 그 기술기와 반대 방향으로 갱신하여 손실을 줄이는 것",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0010",
+      "text": "- 확률적 경사하강법 (SGD)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0011",
+      "text": "L·확률적은 무척위로 선택된 데이터에 대한 기울기를 이용한다는 뜻",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0012",
+      "text": "( 커뮤니켓)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0013",
+      "text": "· 에폭 (epoch)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0014",
+      "text": "- 학습 단위로써, 1에폭은 학습 데이터를 모두 '살피켓' 시점",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0015",
+      "text": "◦결정 경계",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0016",
+      "text": "- 학습이 끝난 신경망이 입력값을 어떤 규칙으로 분류하는지 보여주는 경계",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0017",
+      "text": "· NLP (자연어 처리)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0018",
+      "text": "- 자연어를 처리하는 분야",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0019",
+      "text": "· 시스템리스 (the saucus) (800어 A젠)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0020",
+      "text": "- 유의어 사전으로 웃이 겪은 단어(통의이)나 웃이 비슷한 한어가 한 그룹으로 비준되어 있다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0021",
+      "text": "L 시대 변화에 대응하기 어려움.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0022",
+      "text": "사회를 사용하기에 비용의 크다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0055",
+      "region_id": "hf-0055-line-0023",
+      "text": "단링의 미움하는 자이를 표현하는 수 있다",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "hf-0066-line-0002",
+      "text": "※ 순환 신경망은 맥악이 아무리 갈려라도 맥악의 정보를 기억하는 베캐즘을 갖추고 있음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "hf-0066-line-0003",
+      "text": "· 히이퍼 파라미터 (Hyper Parameter)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "hf-0066-line-0004",
+      "text": "- 모델의 학습이 시작되기 권에 사합이 설정하거나 탐색하는 값으로,",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-f173f331-245c-4c41-9ee2-23ed15e40d86",
+      "text": "학습과 점에서 데이터로부터 적절 학습도는 야배변수와 구분됨.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-29085a41-3b6f-4f14-a437-4d784bf285bf",
+      "text": "- ex} would2vec의 원도의 크기",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-2a7dfceb-088a-4bf1-a960-6aec50171f63",
+      "text": "(NN의 필터 크기, 스트라이드, 패딩, 배치 사이트, 에폭크",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-2949e832-23ef-4792-8b46-766fb4d310e7",
+      "text": "채귀 신경망 이라는 토리 구조이",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-5ac19af6-1118-4763-9dd2-d747933dc770",
+      "text": "데이터를 케닙키 위한 신경망도있음",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-5ad8764a-6341-4f6f-af94-08ed4245020b",
+      "text": "순환 신청방과는 다름",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-a2ad33ae-3536-499a-9c7a-1636cb0c5539",
+      "text": "· RNN (全球 링크링 : Recurrent Neural Network).",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-dc661f9d-0129-46f8-b314-17822d364c53",
+      "text": "- 특징: 순환하는 경로(단헌 경로)가 있음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-0c6b152c-41f7-4913-8b10-f5d269bd87eb",
+      "text": "이 순환 경로를 따라 데이터는 끊임없이 순환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-ba096db7-856b-42c9-8312-41785039cd58",
+      "text": "그렇게에 (습관회에) 과거의 정보를 가익하는 동시에 최신 데이터로 창신 가능.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-f8291126-5d05-4c38-a2dd-2bf1886087cd",
+      "text": "- RNN 계층에서 출력이 대로 범위되고 출력중 하나가 자기 기업에 입력 절",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-0a8e51ed-ba65-4676-80ce-aca4156d4d6b",
+      "text": "L 부제회어 범기",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-d07e20fd-90b3-4f60-9f4c-b06034c4ceaf",
+      "text": "사계열 데이터는 시간 방향으로",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-bff66134-d36e-408f-b467-693f0b188452",
+      "text": "G1이어가 나열됨.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-eca885a3-0909-495c-9467-e26cf9b8384f",
+      "text": "예라서 시계열 데이터의 인덕스를",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-24406308-8d58-44af-b23c-8f82fa00f694",
+      "text": "가리킬 때는 '시각'이며는 용어를 사용.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-954d3372-b988-4e9d-8244-580ddf7ee38a",
+      "text": "- 추 사직의 RNN 계층은 그 계층으로의",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-03bea390-e886-47f7-a117-f7c09ada8fa2",
+      "text": "입력과 1개 전의 RNN 계층으로 복터의",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-b1fc08ff-a131-476d-a0d8-f9faa8316566",
+      "text": "손님을 벌음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-1060dc52-8721-4a92-b1ee-7e1ccc332588",
+      "text": "그리고 이 두 정보를 바탕으로",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-46997329-75be-412f-b8c3-3f1fbb994717",
+      "text": "헌 쌍의 출력을 계산",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0066",
+      "region_id": "line-dfa51ed8-1211-4ad4-a59c-4519a7276df4",
+      "text": "- RNN 계층을 상태를 갖는 계층 '혹은' '메모리(이익형)'가 있는 계층 이미고로 함.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0003",
+      "text": "· 어파인 변환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0004",
+      "text": "- 비현화 행렬은 아무리 여러 개를 꼽매도 직선은 직선으로 평행인 선은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0005",
+      "text": "평행을 유지",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0007",
+      "text": "이런 섭칼을 거친 변환을 그렇지 않은 변환과 함께 하려고 어떠인 변환(affine)이라 할까.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0008",
+      "text": "- 영상의 좌표를 변환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0009",
+      "text": "- 기하 연산의 Affine → 이미지의 공간 과표를 변환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0010",
+      "text": "CNN의 Affine → 이미지에서 주출된 특징값(feature)을 변환",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0011",
+      "text": "추출한 특징들을 어떻게 요합해서 다음 출력으로 만들 것인가.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0012",
+      "text": "- 특엽 (Projection)은 멀리 있는 물체가 작게 보이기 때문에 평행을 유지하지 못하는",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0013",
+      "text": "변환으로 어파인 변환이 아님.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0015",
+      "text": "· 에얼리얼싱",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0016",
+      "text": "- 영상 커리에서 시각적으로 불이스러운 현상",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0017",
+      "text": "· 안뒤 에일리어싱",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0019",
+      "text": "- 예일라어십을 누그러도록 바꿈.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0020",
+      "text": "· 에일리어싱 을 방지하기 위해 변환 영상이 원래 영상의 해당 화소를 찾는",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0075",
+      "region_id": "hf-0075-line-0021",
+      "text": "획망 변환을 사용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0002",
+      "text": "- 뒤로 변환 (Haugh transform)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0003",
+      "text": "- Sobe / Canny가 에지를 찾아내는 단계하면 허프는 2 에지들이 어떤 기하학적",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0004",
+      "text": "모양을 이룩는지 찾아 내는 단계",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0005",
+      "text": "- 끊긴 에지를 모아 선발 또한 원 등을 검출",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0006",
+      "text": "- 입력된 각각의 점 (x_i,y_i)에 대해 (a,b) 꽁간에 작성 b = -ax_i + y_i",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0007",
+      "text": "를 2년 다운 이들 긱수이 만나는 점 (a,b)를 찾아 a를 기울기,",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0008",
+      "text": "b를 낮은 점점으로 취한다. 먼가는 점은 특표로 알아낸다.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0009",
+      "text": "- 실제 구현시 고려할 사항",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0010",
+      "text": "① 헌실에서는 많은 점이 있고 점들이 확실히 일각선을 이뤄지 못함.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0011",
+      "text": "→ (a,b) 공간을 이산화하여 해결",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0012",
+      "text": "② 특표가 이루어진 누적 배열에 잡음이 많음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0013",
+      "text": "→ 비최대 억제 (NMS)를 사용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0014",
+      "text": "L 지역 최대 점을 크점 (extreme point)라 부릅).",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0015",
+      "text": "→ 보통 극점과 임계값을 존이 적용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0016",
+      "text": "③ 직선 방정식 y=ax+k를 사용하면 기울기에 a가 특한 대인 경우 독표가 불가능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0017",
+      "text": "→ 극좌표에서 직선의 방점식을 표현하는 식을 도입해 해결",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0018",
+      "text": "- 허프 변환에서 양 끝점을 알아 내려면 비회대 억제 과정에서",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0020",
+      "text": "곽을 형성한 화소를 찾아 가장 먼 곳에 있는 두 화소를",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0021",
+      "text": "계산하는 추가적인 과정이 필요",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0080",
+      "region_id": "hf-0080-line-0022",
+      "text": "- 허프변환은 이런적으로 적신분 아니라 어떤 도형으로 검출 가능.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0003",
+      "text": "* 소염투자의 원칙",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0004",
+      "text": "⑥ 저평가를 찾아라 (싼깃과 저평가 블릴수)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0005",
+      "text": "- 상승호재 - 교통망 발할 전망",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0006",
+      "text": "일자리 참출 계획",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0007",
+      "text": "공공기관 가전 가능성 여부 check.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0008",
+      "text": "대기업 이전 가능성 check.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0009",
+      "text": "· 거평가 구분 방법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0010",
+      "text": "저렴가 지크 daek - 교통망 정보수집 - 네이버부동산 / 이설에서 정보확인기능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0011",
+      "text": "⦿ 레버리지를 활용하라",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0012",
+      "text": "- 투자와 거주를 혼분하라 (주택럼보내 출. 반전세이동 등...)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0013",
+      "text": "- 전세를 안고 투자하는 방법",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0014",
+      "text": "- 당보대출 활용 → 주량보. 이에 따라 대출. 보험약관대출.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0015",
+      "text": "⑦ 라이밍 수요.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0016",
+      "text": "리이밍 맞추는 방법 - 수모공합 피약 · 몇년후의 수공도 확인가능 -> 부동산지인",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0017",
+      "text": "목석가리기 - 재건축. 재개발 · 윤희지영 살되기. 8x) 기신로서.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0018",
+      "text": "* 시이트 활용",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0019",
+      "text": "· 이닐 7 APT 실거래가 및 값류자. 공급예상 불량등: 다양한 점본 수업기능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0020",
+      "text": "· 부동신자인 → APT 수요공급 확인가능, 명년후의 수요·금융은 확인가능. 마블량 확인. 입주물량 확인.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0021",
+      "text": "◦혁신도시 → 신업원적을 개발의 효재 확인가능.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0022",
+      "text": "· 한국부동산윌 → 매매가격지수 / 그래프로 check 기능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0023",
+      "text": "· 국토교통부 → 인허가 건수 확인 : 주핵운영공합의 선거표가 될 수 있다.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0024",
+      "text": "♦ 혁신돼서 투자 방법 → 장기적 인정적 투자 기능",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0025",
+      "text": "· 지방의 혁신도시 일수록 일자리가 중요.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0026",
+      "text": "지방 공공기관 이전이 될수록 좋음.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0027",
+      "text": "· 형신도시주변 비규제지역이 저령",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0028",
+      "text": "→ 혁신로서에 세 아파트가 만낼서 비싸면 혁신로에서 일려는 사람들이 www.kumhongfa",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "hf-0095-line-0030",
+      "text": "몰릴 수변 지역에 후자하다.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0095",
+      "region_id": "line-461ebb2e-041e-4cc2-a5e3-d955fca9e90e",
+      "text": "입주물량확인",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0001",
+      "text": "2021.03.23",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0002",
+      "text": "C55",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0003",
+      "text": "◦charget \"utf-8\";",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0005",
+      "text": "margin: 0 auto;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0006",
+      "text": "Padding: 0;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0007",
+      "text": "font-family: \"맑은 고식\";",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0008",
+      "text": "left-style: none;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0009",
+      "text": "a{",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0010",
+      "text": "text-decoration: none;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0011",
+      "text": "color: inherit;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0013",
+      "text": "· Word",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0014",
+      "text": "width: 1000px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0015",
+      "text": "margin-top: 20px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0017",
+      "text": "#imageSlide {",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0018",
+      "text": "height: 400px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0019",
+      "text": "width; 1000px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0020",
+      "text": "Position: relative;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0021",
+      "text": "overflow; hidden;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0023",
+      "text": "· images",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0024",
+      "text": "width: 300px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0025",
+      "text": "Position: relative;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0027",
+      "text": ".slide: img {",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0028",
+      "text": "width: 1000px;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0029",
+      "text": "Position: relative;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0106",
+      "region_id": "hf-0106-line-0030",
+      "text": "float; left;",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0001",
+      "text": "<li><a href = \"#\">서브메뉴2</a></li>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0002",
+      "text": "<li><a href = \"#\">서브메뉴3</a></li>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0003",
+      "text": "<li><a href = \"#\">서브메뉴4</a></li>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0004",
+      "text": "</ul>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0005",
+      "text": "</li>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0006",
+      "text": "</ul>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0114",
+      "region_id": "hf-0114-line-0007",
+      "text": "</nav>",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0117",
+      "region_id": "hf-0117-line-0001",
+      "text": "2021. 04.13",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0117",
+      "region_id": "hf-0117-line-0002",
+      "text": "웹디자인기능사실기 미놔 슬라이드(아라모)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0117",
+      "region_id": "hf-0117-line-0003",
+      "text": "JavaScript.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0117",
+      "region_id": "hf-0117-line-0004",
+      "text": "jQuery(document), ready(function() {",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0117",
+      "region_id": "hf-0117-line-0007",
+      "text": "}).mouseout(function() {",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0126",
+      "region_id": "hf-0126-line-0001",
+      "text": "CUI, GUI, NUI 표",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0126",
+      "region_id": "hf-0126-line-0002",
+      "text": "CUI",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0126",
+      "region_id": "hf-0126-line-0003",
+      "text": "GUI",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0126",
+      "region_id": "hf-0126-line-0004",
+      "text": "NUI",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0001",
+      "text": "10장",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0002",
+      "text": "-- Neural network example",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0003",
+      "text": ": 층의 갯무를 셀 때, 가중치가 있는 층으로 묶어서 셈. (예를 들어 pool 층은 가중치가 없으므로 CONV층이 묶임.)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0004",
+      "text": "Input",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0005",
+      "text": "CONV1",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0006",
+      "text": "POOL 1",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0007",
+      "text": "conv2",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0008",
+      "text": "1200L2",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0009",
+      "text": "7",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0011",
+      "text": "maxpooling",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0013",
+      "text": "32×32×3",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0015",
+      "text": "28×28×6",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0021",
+      "text": "layer1",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0022",
+      "text": "Layer 2",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0023",
+      "text": "FC3",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0024",
+      "text": "FC4",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0147",
+      "region_id": "hf-0147-line-0025",
+      "text": "▶ 연곡적인 숫자들을 0~1 사이의 확률감으로",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0001",
+      "text": "◦ A to C 땀 point.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0002",
+      "text": "- Mask가 시간을 줄이지 묻는가?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0003",
+      "text": "- \" 주변 베결을 (이목 침범)이지 않는가?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0005",
+      "text": "◦C to B",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0006",
+      "text": "- coull B로 전달해줌 것: Original & Diffusion Image.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0007",
+      "text": "- 이로새 얻고자 하는 것 1가명리한 사람을 보고 셀로 셀본 사람이 어떤 사람인지 찾을 수 있는가?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0008",
+      "text": "◦가명처리된 PID001을 다른 카메라에서로 PID002로 알아볼 수 있는가?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0009",
+      "text": "①: D→O Rank -1 ↓, D→O in AP ↓",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0010",
+      "text": "Original identity 제거 성공.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0011",
+      "text": "②: D → D Rank-1A, D → D mAP↑",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0012",
+      "text": "Pesudo-ID consistency 짧은",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0013",
+      "text": "G(t_0)",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0014",
+      "text": "- 전념하야 할 것이: diffusion-quality, generation-failure, runtime, consistency. summary",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0015",
+      "text": "★ 배경 보존으로 인해 SSIYCI 수리가 매우 높게 4을 수 있으므로,",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0016",
+      "text": "© Quality 평가",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0017",
+      "text": "· SSIM: 이미지의 구조적 육사성 matrix. (이미지 구조 보존 정도) 평가내야 한 !!",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0018",
+      "text": "· LPIPS: Deep Network feature 를 이용하 두 이미지 사이의 perceptual similarity를 측정.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0019",
+      "text": "· Generate failure Rate.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0020",
+      "text": "· Inference time",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "hf-0155-line-0021",
+      "text": "· GPU memory",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "line-5f97c132-c587-4176-8c65-7485186cf391",
+      "text": "위 두 개를 모두 만쯤하는 것이",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0155",
+      "region_id": "line-ef9883f5-6e2f-4efb-b2c2-a675dcbd1283",
+      "text": "본 연구의 이상적인 상태임.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0001",
+      "text": "Control Net",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0002",
+      "text": "· Control Net 이 필요한 이유 : Inpainting 시, 형태가 변하는 문제가 발생할 수 있기 때문.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0003",
+      "text": "∴ pose를 강제 조건으로 넣을 필요가 있는.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0004",
+      "text": "· Control Not 핵심 개념 : SD를 처음부터 학습 시에는 게 아니라, 기존 pretrained",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0005",
+      "text": "diffusion mode",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0006",
+      "text": "- 대표조건: Canny Edge, Depth, Segmentation, Normal Map, Human Pose …",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0007",
+      "text": "中 금번 연구에서는 [Human Pose Control Net]을 사용할 예정.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0008",
+      "text": "⇒ 기존 U-Net에 Pose 정보를 보조 입력으로 넣게 되는 것임.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0009",
+      "text": "· Pose Image 란?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0010",
+      "text": "- 프레잉미서 검출된 사람이 있다면, [Original Image → Pose Estimator → Keypoints] 순으로",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0011",
+      "text": "Keypoints가 새로움.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0012",
+      "text": "해당 keypoint들은 skeleton으로 렌터링. 0D 이렇게 생성된 Image가 Control Net 이",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0013",
+      "text": "틀어가는 Pose Control Image가 되는 것.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0014",
+      "text": "· Pose Estimator와 Control Netel 치이",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0015",
+      "text": "Pose Estimator: Image오롱 사람의 관작을 찾음. ⇒ Pose 추층",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0016",
+      "text": "Control Net: Pose 구조를 조건으로 사용해서 Diffusion 생성 결과의 자세를 제이화. -> Pose를 냉정",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0017",
+      "text": "포런도 사용.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0018",
+      "text": "- Control Net 이 U-Net 라 어떻게 연결되는가?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0019",
+      "text": ": Control Net이 Pose를 차라하며, feature를 만들. → 이를 U-Net의 여러 Block에",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0020",
+      "text": "residual 영래로 주요.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0021",
+      "text": "· Zero Convolution 1 엔 나무는가?",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0022",
+      "text": "- Zero Convolution : 차륜 weight가 전부 0으로 초기화된 convolution layer인.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0024",
+      "text": "기존의 pretrained SDE의 성능을 망칠 후로 있기 때문",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0026",
+      "text": "=미있는 Residual feature 를 함곱하게 됨미 따라서.",
+      "hit_generation_limit": false
+    },
+    {
+      "page_id": "hf-0157",
+      "region_id": "hf-0157-line-0027",
+      "text": "\"기준 model의 능력을 위지하며, 새로운 조건을 추가\"할 수 있게 된",
+      "hit_generation_limit": false
+    }
+  ],
+  "failures": [],
+  "seconds": 26.713878113776445,
+  "complete": true
+}

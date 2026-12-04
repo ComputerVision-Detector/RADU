@@ -1,0 +1,2348 @@
+[
+  {
+    "case": {
+      "id": "mixed|hf-0013|hf-0013-line-0019",
+      "dataset": "mixed",
+      "page_id": "hf-0013",
+      "region_id": "hf-0013-line-0019",
+      "scope": "mixed",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/processed/ocr_v2/originals/images/hf-0013.png",
+      "source_sha256": "c5683596ea56f43fef49ced8e1e89557412cea012c05130ce4a105b7b3d2857e",
+      "original_bbox": [
+        1478,
+        2568,
+        2117,
+        2750
+      ],
+      "bbox": [
+        1478,
+        2568,
+        2117,
+        2750
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0013-0019.png",
+      "crop_sha256": "a5672506c7cf88f4d8a08d70b5aef3ad7ecb072612a882dee3c34a6bf1238446",
+      "reference": "즉, 일반화 능력을 극대화",
+      "gt_items": [
+        {
+          "region_id": "hf-0013-line-0019",
+          "text": "즉, 일반화 능력을 극대화",
+          "bbox": [
+            1478,
+            2568,
+            2117,
+            2750
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "증폭히 높이는 즉, 일반화 농력을 극대화",
+      "lora": "증핵하 담누이는 즉, 일반화 누격을 극대화",
+      "flags": {
+        "C": [
+          "같은 crop에서 LoRA 문자 오류 9 → 11"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: left, top (글자/도형 선 여부 수동 확인)"
+        ],
+        "A": [
+          "crop이 이웃 GT hf-0013-line-0018 영역의 49.5%와 겹침 (실제 잉크 확인 필요)"
+        ]
+      },
+      "priority_by_type": {
+        "C": 102,
+        "B": 12,
+        "A": 49.49423076923077
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": 19,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 9,
+        "reference_chars": 14,
+        "cer": 0.6428571428571429,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 8
+      },
+      "lora_metrics": {
+        "errors": 11,
+        "reference_chars": 14,
+        "cer": 0.7857142857142857,
+        "exact": false,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 9
+      },
+      "boundary": {
+        "sides": [
+          "left",
+          "top"
+        ],
+        "component_pixels": 3450,
+        "size": [
+          639,
+          182
+        ]
+      },
+      "anchor": "A",
+      "detector_association": {
+        "mapped_bbox": [
+          1460.8865560495033,
+          2567.0566331254026,
+          2103.958345259115,
+          2763.913648570245
+        ],
+        "detector_id": "appdet|hf-0013|det-0019"
+      },
+      "review_type": "A",
+      "tier": 1,
+      "review_id": "R001",
+      "category_label": "GT 범위·공통 불일치",
+      "assets": {
+        "original": "assets/c5683596ea56f43fef49.png",
+        "crop": "assets/a5672506c7cf88f4d8a0.png",
+        "context": "assets/R001-context.png",
+        "page_preview": "assets/R001-page.png"
+      },
+      "context_rectangle": [
+        1314,
+        2404,
+        2280,
+        2913
+      ]
+    },
+    "human_note": {
+      "review_id": "R001",
+      "verdict": "crop_scope",
+      "comment": "1. 비스듬한 문자열을 인식하며, 이전 텍스트(증핵하 담누이는)까지 bbox에 포함되는 문제가 발생.\n2. '능력'을 '누격'으로 인식함.",
+      "updated_at": "2026-11-12T13:12:26.521Z"
+    },
+    "technical_interpretation": {
+      "stage": "입력 crop 범위 + 인식",
+      "status": "reported_content_issue",
+      "finding": "비스듬한 윗줄이 crop에 포함되고, 목표 행의 능력도 누격으로 바뀜. 입력 범위 문제와 목표 글자 인식 오류가 함께 보고됨.",
+      "limitation": "현재 GT crop CER에는 GT 밖 윗줄에 대한 삽입 패널티도 포함됨. 이 값만으로 목표 행의 인식 개선량을 비교하지 않음.",
+      "next_check": "고정 원본에서 행 범위와 기울기의 영향을 분리. GT·기존 crop·출력은 유지."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R001"
+  },
+  {
+    "case": {
+      "id": "det|fc_a:writer6_14|det-0017",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer6_14",
+      "region_id": "det-0017",
+      "scope": "det",
+      "stage": "원본 페이지 검출 crop · 저장 출력",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer6_14.png",
+      "source_sha256": "4799223daa214daba6b01c0dcf4d95b4ad8da622531c1a39fb19f5789e9e0a37",
+      "original_bbox": [
+        52,
+        1211,
+        197,
+        1317
+      ],
+      "bbox": [
+        52,
+        1211,
+        197,
+        1317
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/079-det-0017.png",
+      "crop_sha256": "8a85f8e7f9752fa6de91005fff2e51f256e626db9ccbf6f05e7460aafc431c1d",
+      "reference": "Output (-b+sqrt(delta))/2a",
+      "gt_items": [
+        {
+          "region_id": "gt-62018",
+          "text": "Output (-b+sqrt(delta))/2a",
+          "bbox": [
+            71,
+            1208,
+            305,
+            1305
+          ],
+          "mapped_bbox": [
+            71,
+            1208,
+            305,
+            1305
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "Outport",
+      "lora": "Outport",
+      "flags": {
+        "A": [
+          "두 모델의 동일 출력이 GT와 다름: GT/필체/공통 모델 오류를 원본으로 구분"
+        ]
+      },
+      "priority_by_type": {
+        "A": 20
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 20,
+        "reference_chars": 26,
+        "cer": 0.7692307692307693,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 19,
+        "insertions": 0
+      },
+      "lora_metrics": {
+        "errors": 20,
+        "reference_chars": 26,
+        "cer": 0.7692307692307693,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 19,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 325,
+        "size": [
+          145,
+          106
+        ]
+      },
+      "held_context_gt": [],
+      "review_type": "A",
+      "tier": 1,
+      "review_id": "R002",
+      "category_label": "GT 범위·공통 불일치",
+      "assets": {
+        "original": "assets/4799223daa214daba6b0.png",
+        "crop": "assets/8a85f8e7f9752fa6de91.png",
+        "context": "assets/R002-context.png",
+        "page_preview": "assets/R002-page.png"
+      },
+      "context_rectangle": [
+        0,
+        1115,
+        292,
+        1333
+      ]
+    },
+    "human_note": {
+      "review_id": "R002",
+      "verdict": "model_error",
+      "comment": "'Output'을 'Outport'로 인식함.",
+      "updated_at": "2026-11-12T13:12:49.962Z"
+    },
+    "technical_interpretation": {
+      "stage": "검출 crop 안의 인식 + GT 연결 범위",
+      "status": "reported_content_issue",
+      "finding": "보이는 Output을 두 모델 모두 Outport로 읽은 공통 인식 오류. 검출 crop은 Output 쪽 부분이고, 연결된 GT에는 옆 수식도 들어 있음.",
+      "limitation": "crop 밖 수식의 누락을 이 crop의 인식 실패로 더하지 않음. 기존 전체 GT 대 부분 crop CER는 범위 차이에 민감한 보조 진단.",
+      "next_check": "단어 오인식과 전체 GT 영역의 분할/연결 평가를 별도 관리."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R002"
+  },
+  {
+    "case": {
+      "id": "mixed|hf-0111|hf-0111-line-0025",
+      "dataset": "mixed",
+      "page_id": "hf-0111",
+      "region_id": "hf-0111-line-0025",
+      "scope": "mixed",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/processed/ocr_v2/originals/images/hf-0111.png",
+      "source_sha256": "cb6eb15da95a065f22810329a0b8e7c3212fbfa136c07825259c28a80f3736de",
+      "original_bbox": [
+        181,
+        2939,
+        850,
+        3105
+      ],
+      "bbox": [
+        181,
+        2939,
+        850,
+        3105
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0111-0025.png",
+      "crop_sha256": "cb77834fa6c0fb00294331c0914e7c663e486885668305990082d6072819cb47",
+      "reference": ".submenu > li: hover {",
+      "gt_items": [
+        {
+          "region_id": "hf-0111-line-0025",
+          "text": ".submenu > li: hover {",
+          "bbox": [
+            181,
+            2939,
+            850,
+            3105
+          ],
+          "eligible": true
+        }
+      ],
+      "base": ".SUBMEN > li : hover {",
+      "lora": ".submenu > li:hover{",
+      "flags": {
+        "E": [
+          "공백·대소문자를 제거하면 일치 (원본 GT와 정식 CER는 그대로 유지)"
+        ],
+        "I": [
+          "CER 오류 수는 8 → 2로 감소했지만 정답 문자열 불일치"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, right, top (글자/도형 선 여부 수동 확인)"
+        ],
+        "A": [
+          "crop이 이웃 GT hf-0111-line-0026 영역의 11.2%와 겹침 (실제 잉크 확인 필요)"
+        ]
+      },
+      "priority_by_type": {
+        "E": 2,
+        "I": 6,
+        "B": 14,
+        "A": 11.24812515425946
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": 25,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 8,
+        "reference_chars": 22,
+        "cer": 0.36363636363636365,
+        "exact": false,
+        "substitutions": 6,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "lora_metrics": {
+        "errors": 2,
+        "reference_chars": 22,
+        "cer": 0.09090909090909091,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 4856,
+        "size": [
+          669,
+          166
+        ]
+      },
+      "review_type": "B",
+      "tier": 1,
+      "review_id": "R007",
+      "category_label": "crop 경계 신호",
+      "assets": {
+        "original": "assets/cb6eb15da95a065f2281.png",
+        "crop": "assets/cb77834fa6c0fb002943.png",
+        "context": "assets/R007-context.png",
+        "page_preview": "assets/R007-page.png"
+      },
+      "context_rectangle": [
+        31,
+        2789,
+        999,
+        3254
+      ]
+    },
+    "human_note": {
+      "review_id": "R007",
+      "verdict": "no_issue",
+      "comment": "완벽함. 문제 없음.",
+      "updated_at": "2026-11-12T13:13:08.947Z"
+    },
+    "technical_interpretation": {
+      "stage": "crop 경계 경고 + 표기 차이",
+      "status": "no_content_issue_reported",
+      "finding": "사용자는 문제 없음으로 검토. 자동 경계 경고만으로 잘림을 확정할 수 없으며, 저장된 GT·LoRA 차이는 공백 표기임.",
+      "limitation": "원문 공백을 포함하는 기존 CER는 그대로 유지. 문법 정답이나 GT 수정으로 승격하지 않음.",
+      "next_check": "경계 경고의 불필요한 우선순위를 낮출 근거로 사용."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R007"
+  },
+  {
+    "case": {
+      "id": "gt|hdbpmn:ex09_writer0092|gt-63",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex09_writer0092",
+      "region_id": "gt-63",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "word",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex09_writer0092.jpg",
+      "source_sha256": "406204f59d8b227f0b07b2c3e81bb715ceb98a28831c732d995242474b7ded9a",
+      "original_bbox": [
+        507,
+        432,
+        599,
+        451
+      ],
+      "bbox": [
+        507,
+        432,
+        599,
+        451
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/183-gt-63.png",
+      "crop_sha256": "8bddb6724d2519dc774b5ab6e94b573789e4693431edb7b37bb84311d08307a8",
+      "reference": "download",
+      "gt_items": [
+        {
+          "region_id": "gt-63",
+          "text": "download",
+          "bbox": [
+            507,
+            432,
+            599,
+            451
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "clou、Icad",
+      "lora": "cloucad",
+      "flags": {
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, right, top (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "B": 14
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "lr",
+      "base_metrics": {
+        "errors": 6,
+        "reference_chars": 8,
+        "cer": 0.75,
+        "exact": false,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "lora_metrics": {
+        "errors": 6,
+        "reference_chars": 8,
+        "cer": 0.75,
+        "exact": false,
+        "substitutions": 5,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 442,
+        "size": [
+          92,
+          19
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          507,
+          432,
+          599,
+          451
+        ],
+        "detector_id": "det|hdbpmn:ex09_writer0092|det-0021"
+      },
+      "review_type": "B",
+      "tier": 1,
+      "review_id": "R008",
+      "category_label": "crop 경계 신호",
+      "assets": {
+        "original": "assets/406204f59d8b227f0b07.jpg",
+        "crop": "assets/8bddb6724d2519dc774b.png",
+        "context": "assets/R008-context.png",
+        "page_preview": "assets/R008-page.png"
+      },
+      "context_rectangle": [
+        479,
+        404,
+        627,
+        479
+      ]
+    },
+    "human_note": {
+      "review_id": "R008",
+      "verdict": "detector",
+      "comment": "'download'를 'cloucad'로 인식함. 흐릿한 것이 문제로 판단됨.",
+      "updated_at": "2026-11-12T13:14:01.118Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 직접 인식",
+      "status": "reported_content_issue",
+      "finding": "download → cloucad. 검출 문제로 선택했지만, 이 화면의 입력은 GT crop이므로 해당 오치환은 인식 단계에서 발생함.",
+      "limitation": "흐릿함은 리뷰어의 원인 가설. 저해상도 crop(92×19)이라는 관측과 원인 입증을 구분.",
+      "next_check": "원본 해상도·글자 높이·기존 리사이즈 경로를 읽기 진단. 검출기 변경의 근거로 직접 사용하지 않음."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R008"
+  },
+  {
+    "case": {
+      "id": "gt|hdbpmn:ex00_writer0094|gt-21",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex00_writer0094",
+      "region_id": "gt-21",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "word",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex00_writer0094.jpg",
+      "source_sha256": "da05042efd806789d379b2ceead6c0d4253f15fee2e0cec2adff4c72a645177c",
+      "original_bbox": [
+        783,
+        971,
+        986,
+        1033
+      ],
+      "bbox": [
+        783,
+        971,
+        986,
+        1033
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/095-gt-21.png",
+      "crop_sha256": "2ece9ad9b5c2b47582a3209f384f1ff33dd55f384f5c83401f7589b39582cfd2",
+      "reference": "evaluate",
+      "gt_items": [
+        {
+          "region_id": "gt-21",
+          "text": "evaluate",
+          "bbox": [
+            783,
+            971,
+            986,
+            1033
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "evaluate",
+      "lora": "introduce",
+      "flags": {
+        "C": [
+          "같은 crop에서 LoRA 문자 오류 0 → 8"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, top (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "C": 116,
+        "B": 13
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "lr",
+      "base_metrics": {
+        "errors": 0,
+        "reference_chars": 8,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "lora_metrics": {
+        "errors": 8,
+        "reference_chars": 8,
+        "cer": 1.0,
+        "exact": false,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "top"
+        ],
+        "component_pixels": 3263,
+        "size": [
+          203,
+          62
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          783,
+          971,
+          986,
+          1033
+        ],
+        "detector_id": "det|hdbpmn:ex00_writer0094|det-0005"
+      },
+      "review_type": "C",
+      "tier": 1,
+      "review_id": "R013",
+      "category_label": "LoRA 퇴행·누락",
+      "assets": {
+        "original": "assets/da05042efd806789d379.jpg",
+        "crop": "assets/2ece9ad9b5c2b47582a3.png",
+        "context": "assets/R013-context.png",
+        "page_preview": "assets/R013-page.png"
+      },
+      "context_rectangle": [
+        727,
+        915,
+        1041,
+        1088
+      ]
+    },
+    "human_note": {
+      "review_id": "R013",
+      "verdict": "model_error",
+      "comment": "''evaluate'를 'introduce'로 인식함. 흐릿한 것이 문제로 판단됨.",
+      "updated_at": "2026-11-12T13:14:39.619Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 직접 인식 · LoRA 퇴행",
+      "status": "reported_content_issue",
+      "finding": "같은 crop에서 Base evaluate, LoRA introduce. 리뷰가 단어 오치환을 확인해 LoRA 퇴행을 뒷받침함.",
+      "limitation": "흐릿함이 퇴행의 원인이라는 주장은 추가 대조 전 가설임. 같은 입력의 Base는 정답을 냈음.",
+      "next_check": "LoRA 고정 회귀 사례로 보존; 단순 선명도 향상만으로 해결된다고 가정하지 않음."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R013"
+  },
+  {
+    "case": {
+      "id": "gt|fc_a:writer30_7|gt-95004",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer30_7",
+      "region_id": "gt-95004",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_region",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer30_7.png",
+      "source_sha256": "74531979f5666d54b084d4459c2600e087e55853824097b62707397c176d07f4",
+      "original_bbox": [
+        387,
+        210,
+        624,
+        298
+      ],
+      "bbox": [
+        387,
+        210,
+        624,
+        298
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/056-gt-95004.png",
+      "crop_sha256": "9d859361c39d26eea27433b45adaa5c6593c6cd1f294ce1e9aeb607f04c39684",
+      "reference": "i=0 swapped=false",
+      "gt_items": [
+        {
+          "region_id": "gt-95004",
+          "text": "i=0 swapped=false",
+          "bbox": [
+            387,
+            210,
+            624,
+            298
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "i=0\nswapped=false",
+      "lora": "swapped = false",
+      "flags": {
+        "C": [
+          "같은 crop에서 LoRA 문자 오류 0 → 6",
+          "LoRA 삭제 오류 증가 또는 빈 출력 (편집 경로에 따른 S/D/I 구분은 보조 신호)"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, right (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "C": 114,
+        "B": 13
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 0,
+        "reference_chars": 17,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "lora_metrics": {
+        "errors": 6,
+        "reference_chars": 17,
+        "cer": 0.35294117647058826,
+        "exact": false,
+        "substitutions": 0,
+        "deletions": 4,
+        "insertions": 2
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "right"
+        ],
+        "component_pixels": 1981,
+        "size": [
+          237,
+          88
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          387,
+          210,
+          624,
+          298
+        ],
+        "detector_id": "det|fc_a:writer30_7|det-0003"
+      },
+      "review_type": "C",
+      "tier": 1,
+      "review_id": "R014",
+      "category_label": "LoRA 퇴행·누락",
+      "assets": {
+        "original": "assets/74531979f5666d54b084.png",
+        "crop": "assets/9d859361c39d26eea274.png",
+        "context": "assets/R014-context.png",
+        "page_preview": "assets/R014-page.png"
+      },
+      "context_rectangle": [
+        307,
+        130,
+        703,
+        377
+      ]
+    },
+    "human_note": {
+      "review_id": "R014",
+      "verdict": "crop_scope",
+      "comment": "이전 문자열(i=0)까지 bbox에 포함되었지만, 검출을 한 내용은 한 줄의 문자열(swapped = false)뿐임. 'i=0 swapped=false'가 맞음.",
+      "updated_at": "2026-11-12T13:15:19.379Z"
+    },
+    "technical_interpretation": {
+      "stage": "정상 GT 영역 안의 다중 행 인식 · LoRA 퇴행",
+      "status": "reported_content_issue",
+      "finding": "사용자가 올바른 전체 문자열을 i=0 swapped=false로 확인. 두 행이 보이는 crop에서 Base는 둘 다 읽고 LoRA는 i=0을 누락함.",
+      "limitation": "원문 GT가 crop에 보이는 전체 텍스트를 가리키므로, 윗줄을 GT 오류나 불필요한 혼입으로 자동 제거하지 않음. crop_scope 선택과 기술적 누락 판정을 함께 보존.",
+      "next_check": "한 영역 안의 다중 행 처리 후보를 LoRA 고정 상태에서 검증할 대상으로 지정."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R014"
+  },
+  {
+    "case": {
+      "id": "mixed|hf-0008|hf-0008-line-0010",
+      "dataset": "mixed",
+      "page_id": "hf-0008",
+      "region_id": "hf-0008-line-0010",
+      "scope": "mixed",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/processed/ocr_v2/originals/images/hf-0008.png",
+      "source_sha256": "25c29d1a4abe88f96e35f5cb7884bad7a33e5333226cb5ecbb24f9a9626da4ff",
+      "original_bbox": [
+        1681,
+        1294,
+        1978,
+        1363
+      ],
+      "bbox": [
+        1681,
+        1294,
+        1978,
+        1363
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/processed/ocr_v2/pilot-v2/crops/hf-0008-0010.png",
+      "crop_sha256": "ae52767d48fe799b9f74bc31ed6bc2063408d5d51127a6c1258e851cb02c48e0",
+      "reference": "- Position_ids",
+      "gt_items": [
+        {
+          "region_id": "hf-0008-line-0010",
+          "text": "- Position_ids",
+          "bbox": [
+            1681,
+            1294,
+            1978,
+            1363
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "- Position_ids",
+      "lora": "- Position 记录",
+      "flags": {
+        "C": [
+          "같은 crop에서 LoRA 문자 오류 0 → 4"
+        ],
+        "D": [
+          "GT에 없는 문자권: han",
+          "식별자·숫자·차원 표기 불일치"
+        ]
+      },
+      "priority_by_type": {
+        "C": 112,
+        "D": 16
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": 10,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 0,
+        "reference_chars": 14,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "lora_metrics": {
+        "errors": 4,
+        "reference_chars": 14,
+        "cer": 0.2857142857142857,
+        "exact": false,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [],
+        "component_pixels": 0,
+        "size": [
+          297,
+          69
+        ]
+      },
+      "anchor": "D",
+      "detector_association": {
+        "mapped_bbox": [
+          1681,
+          1294,
+          1978,
+          1363
+        ],
+        "detector_id": "appdet|hf-0008|det-0010"
+      },
+      "review_type": "D",
+      "tier": 1,
+      "review_id": "R019",
+      "category_label": "식별자·문자권 변화",
+      "assets": {
+        "original": "assets/25c29d1a4abe88f96e35.png",
+        "crop": "assets/ae52767d48fe799b9f74.png",
+        "context": "assets/R019-context.png",
+        "page_preview": "assets/R019-page.png"
+      },
+      "context_rectangle": [
+        1618,
+        1231,
+        2040,
+        1425
+      ]
+    },
+    "human_note": {
+      "review_id": "R019",
+      "verdict": "detector",
+      "comment": "명확하게 인식되는 알파벳 'ids'가 한자 '记录'로 인식되었음.",
+      "updated_at": "2026-11-12T13:15:49.478Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 직접 인식 · 식별자/문자권 퇴행",
+      "status": "reported_content_issue",
+      "finding": "같은 crop에서 Base - Position_ids, LoRA - Position 记录. 리뷰어도 ids가 보인다고 확인. 선택 라벨은 detector지만 인식 단계의 문자권 오치환임.",
+      "limitation": "검출기가 ids를 놓쳤다는 근거는 이 사례에 없음. GT를 이용한 자동 출력 교정은 하지 않음.",
+      "next_check": "식별자·문자권 전환을 회귀 항목으로 유지."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R019"
+  },
+  {
+    "case": {
+      "id": "gt|fc_a:writer6_14b|gt-161026",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer6_14b",
+      "region_id": "gt-161026",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_region",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/test/writer6_14b.png",
+      "source_sha256": "6fd493837d3a8448939f682b1674b8868588ba398c789b41a1f9c2a83c42396c",
+      "original_bbox": [
+        793,
+        923,
+        1012,
+        1015
+      ],
+      "bbox": [
+        793,
+        923,
+        1012,
+        1015
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/080-gt-161026.png",
+      "crop_sha256": "57fd195427491a1fbaca864dea162bee939a5ab4bdfc24baa826c73931aaff02",
+      "reference": "Output (-b+sqrt(delta))/2a",
+      "gt_items": [
+        {
+          "region_id": "gt-161026",
+          "text": "Output (-b+sqrt(delta))/2a",
+          "bbox": [
+            793,
+            923,
+            1012,
+            1015
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "\\(a_{t+1}t^{\\frac{-b+c}{2a}}\\)",
+      "lora": "α_t,R_t t^{-b+c}",
+      "flags": {
+        "C": [
+          "LoRA 삭제 오류 증가 또는 빈 출력 (편집 경로에 따른 S/D/I 구분은 보조 신호)"
+        ],
+        "D": [
+          "GT에 없는 문자권: greek"
+        ],
+        "E": [
+          "TeX/직렬화 표기 포함: 실제 의미 오류와 별도로 원본 확인"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, top (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "C": 1,
+        "D": 35,
+        "E": 5,
+        "B": 13
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 27,
+        "reference_chars": 26,
+        "cer": 1.0384615384615385,
+        "exact": false,
+        "substitutions": 23,
+        "deletions": 0,
+        "insertions": 4
+      },
+      "lora_metrics": {
+        "errors": 23,
+        "reference_chars": 26,
+        "cer": 0.8846153846153846,
+        "exact": false,
+        "substitutions": 11,
+        "deletions": 11,
+        "insertions": 1
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "top"
+        ],
+        "component_pixels": 1075,
+        "size": [
+          219,
+          92
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          793,
+          923,
+          1012,
+          1015
+        ],
+        "detector_id": "det|fc_a:writer6_14b|det-0013"
+      },
+      "review_type": "D",
+      "tier": 1,
+      "review_id": "R020",
+      "category_label": "식별자·문자권 변화",
+      "assets": {
+        "original": "assets/6fd493837d3a8448939f.png",
+        "crop": "assets/57fd195427491a1fbaca.png",
+        "context": "assets/R020-context.png",
+        "page_preview": "assets/R020-page.png"
+      },
+      "context_rectangle": [
+        710,
+        840,
+        1094,
+        1097
+      ]
+    },
+    "human_note": {
+      "review_id": "R020",
+      "verdict": "detector",
+      "comment": "Output (-b+sqrt(delta))/2a 해당 수식을 제대로 도출하지 못함.",
+      "updated_at": "2026-11-12T13:16:17.149Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 직접 수식 인식",
+      "status": "reported_content_issue",
+      "finding": "Output (-b+sqrt(delta))/2a를 재현하지 못함. 선택 라벨 detector와 별도로, 직접 GT crop 경로의 수식 인식 실패로 해석.",
+      "limitation": "원본 수식이 입력에 있다고 해서 수식 전사 능력이 검증된 것은 아님. 출력 직렬화와 의미 오류를 구분.",
+      "next_check": "단어 OCR와 수식/연산자 인식을 별도 항목으로 비교."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R020"
+  },
+  {
+    "case": {
+      "id": "det|fc_a:writer13_12|det-0008",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer13_12",
+      "region_id": "det-0008",
+      "scope": "det",
+      "stage": "원본 페이지 검출 crop · 저장 출력",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer13_12.png",
+      "source_sha256": "fcd8175a1283ef91e83f41d9d22066cd86986682dd1378b7b25b02211af243e9",
+      "original_bbox": [
+        537,
+        776,
+        1020,
+        892
+      ],
+      "bbox": [
+        537,
+        776,
+        1020,
+        892
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/014-det-0008.png",
+      "crop_sha256": "953187a153641765288c321f9dfa5af9ac47a3c6543a316f58941f8b490ad46c",
+      "reference": "T[i]=T[i-1]+T[i-2]",
+      "gt_items": [
+        {
+          "region_id": "gt-242022",
+          "text": "T[i]=T[i-1]+T[i-2]",
+          "bbox": [
+            576,
+            801,
+            1013,
+            879
+          ],
+          "mapped_bbox": [
+            576,
+            801,
+            1013,
+            879
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "\\(\\left[T[i]\\right]-\\left[T[i-1]\\right]+\\pi F\\cdot\\frac{2}{3}\\)",
+      "lora": "T[i] - T[i-1] + T[i-2]",
+      "flags": {
+        "D": [
+          "식별자·숫자·차원 표기 불일치"
+        ],
+        "E": [
+          "TeX/직렬화 표기 포함: 실제 의미 오류와 별도로 원본 확인"
+        ],
+        "I": [
+          "CER 오류 수는 50 → 5로 감소했지만 정답 문자열 불일치"
+        ]
+      },
+      "priority_by_type": {
+        "D": 2,
+        "E": 46,
+        "I": 45
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 50,
+        "reference_chars": 18,
+        "cer": 2.7777777777777777,
+        "exact": false,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 45
+      },
+      "lora_metrics": {
+        "errors": 5,
+        "reference_chars": 18,
+        "cer": 0.2777777777777778,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 4
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "right",
+          "top"
+        ],
+        "component_pixels": 3411,
+        "size": [
+          483,
+          116
+        ]
+      },
+      "held_context_gt": [],
+      "review_type": "E",
+      "tier": 1,
+      "review_id": "R025",
+      "category_label": "표기·직렬화 차이",
+      "assets": {
+        "original": "assets/fcd8175a1283ef91e83f.png",
+        "crop": "assets/953187a153641765288c.png",
+        "context": "assets/R025-context.png",
+        "page_preview": "assets/R025-page.png"
+      },
+      "context_rectangle": [
+        432,
+        671,
+        1124,
+        917
+      ]
+    },
+    "human_note": {
+      "review_id": "R025",
+      "verdict": "no_issue",
+      "comment": "검출 완벽하게 됐음.",
+      "updated_at": "2026-11-12T13:10:02.439Z"
+    },
+    "technical_interpretation": {
+      "stage": "검출 정상 의견 · 연산자 정확성 미확정",
+      "status": "scope_limited_no_issue",
+      "finding": "리뷰는 검출 완벽으로 기록. GT는 T[i]=T[i-1]+T[i-2], LoRA는 T[i] - T[i-1] + T[i-2]여서 저장 문자열의 =/− 차이는 남아 있음.",
+      "limitation": "no_issue 원문 판정을 유지. 검출 범위가 정상이라는 의견을 연산자 의미까지 검증된 정답으로 확대하지 않음. 필체의 연산자 해석은 보류.",
+      "next_check": "추가 판단이 필요할 때는 연산자 하나만 원본으로 확인; 전체 검토를 반복할 필요 없음."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R025"
+  },
+  {
+    "case": {
+      "id": "gt|hdbpmn:ex01_writer0094|gt-20",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex01_writer0094",
+      "region_id": "gt-20",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "word",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex01_writer0094.jpg",
+      "source_sha256": "03bd30f22e4f535f1ecc666e8731b90bd40632bce3c48dceed3281b4b5dc198d",
+      "original_bbox": [
+        1434,
+        22,
+        1535,
+        87
+      ],
+      "bbox": [
+        1434,
+        22,
+        1535,
+        87
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/106-gt-20.png",
+      "crop_sha256": "5d5dabd31830c0d291dd5f866d5fcb4d92ee475215f181821c3bda889ced5e33",
+      "reference": "out",
+      "gt_items": [
+        {
+          "region_id": "gt-20",
+          "text": "out",
+          "bbox": [
+            1434,
+            22,
+            1535,
+            87
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "\\(\\overrightarrow{a}\\bot\\overrightarrow{b}\\)",
+      "lora": "α",
+      "flags": {
+        "C": [
+          "LoRA 삭제 오류 증가 또는 빈 출력 (편집 경로에 따른 S/D/I 구분은 보조 신호)"
+        ],
+        "D": [
+          "GT에 없는 문자권: greek"
+        ],
+        "E": [
+          "TeX/직렬화 표기 포함: 실제 의미 오류와 별도로 원본 확인"
+        ],
+        "I": [
+          "CER 오류 수는 42 → 3로 감소했지만 정답 문자열 불일치"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: left, right (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "C": 1,
+        "D": 15,
+        "E": 40,
+        "I": 39,
+        "B": 12
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "lr",
+      "base_metrics": {
+        "errors": 42,
+        "reference_chars": 3,
+        "cer": 14.0,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 41
+      },
+      "lora_metrics": {
+        "errors": 3,
+        "reference_chars": 3,
+        "cer": 1.0,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "left",
+          "right"
+        ],
+        "component_pixels": 912,
+        "size": [
+          101,
+          65
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          1434,
+          22,
+          1535,
+          87
+        ],
+        "detector_id": "det|hdbpmn:ex01_writer0094|det-0001"
+      },
+      "review_type": "E",
+      "tier": 1,
+      "review_id": "R026",
+      "category_label": "표기·직렬화 차이",
+      "assets": {
+        "original": "assets/03bd30f22e4f535f1ecc.jpg",
+        "crop": "assets/5d5dabd31830c0d291dd.png",
+        "context": "assets/R026-context.png",
+        "page_preview": "assets/R026-page.png"
+      },
+      "context_rectangle": [
+        1375,
+        0,
+        1593,
+        145
+      ]
+    },
+    "human_note": {
+      "review_id": "R026",
+      "verdict": "model_error",
+      "comment": "알파벳은 세 개 'out'인데 α 기호로 인식함.",
+      "updated_at": "2026-11-12T13:16:57.637Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 직접 인식 · 단어→기호",
+      "status": "reported_content_issue",
+      "finding": "세 글자 out을 α로 바꾼 오류를 리뷰가 확인. CER가 줄어도 단어 의미를 복구하지 못한 사례.",
+      "limitation": "장황한 TeX 출력 감소와 단어 정답 획득을 구분.",
+      "next_check": "의미 오류를 짧은 출력/선명도 개선으로 통과시키지 않음."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R026"
+  },
+  {
+    "case": {
+      "id": "gt|fc_a:writer30_14|gt-109033",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer30_14",
+      "region_id": "gt-109033",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_region",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer30_14.png",
+      "source_sha256": "cb693120aa6d0ec240b8164b56a583a5212db36620c6b681f6ff82d55a7a1738",
+      "original_bbox": [
+        605,
+        1207,
+        859,
+        1306
+      ],
+      "bbox": [
+        605,
+        1207,
+        859,
+        1306
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/050-gt-109033.png",
+      "crop_sha256": "8ecd911b9a8a93597d9fe559b107adaa42815b1a180882a1d50aa54fb72108f4",
+      "reference": "Output (-b-sqrt(delta))/2a",
+      "gt_items": [
+        {
+          "region_id": "gt-109033",
+          "text": "Output (-b-sqrt(delta))/2a",
+          "bbox": [
+            605,
+            1207,
+            859,
+            1306
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "Output $\\frac{-b-\\sqrt{a}}{2a}$",
+      "lora": "Output: -b -sqrt_a / 2a",
+      "flags": {
+        "E": [
+          "TeX/직렬화 표기 포함: 실제 의미 오류와 별도로 원본 확인"
+        ],
+        "I": [
+          "CER 오류 수는 18 → 11로 감소했지만 정답 문자열 불일치"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, right, top (글자/도형 선 여부 수동 확인)"
+        ],
+        "F": [
+          "어느 단일 검출도 GT 면적의 50%를 덮지 못함; 검출 합집합 면적 비율 91.3%"
+        ],
+        "G": [
+          "GT가 여러 부분 검출에 걸쳐 나뉨: 합집합은 50% 이상, 단일 검출은 미달"
+        ]
+      },
+      "priority_by_type": {
+        "E": 8,
+        "I": 7,
+        "B": 14,
+        "F": 36,
+        "G": 12
+      },
+      "human_status": "pending",
+      "limitations": [
+        "표시된 인식 결과는 GT crop 추론이며, 실제 미검출 경로의 OCR 출력이 아님"
+      ],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 18,
+        "reference_chars": 26,
+        "cer": 0.6923076923076923,
+        "exact": false,
+        "substitutions": 5,
+        "deletions": 4,
+        "insertions": 9
+      },
+      "lora_metrics": {
+        "errors": 11,
+        "reference_chars": 26,
+        "cer": 0.4230769230769231,
+        "exact": false,
+        "substitutions": 6,
+        "deletions": 4,
+        "insertions": 1
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 115,
+        "size": [
+          254,
+          99
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          605,
+          1207,
+          859,
+          1306
+        ],
+        "detector_id": null
+      },
+      "review_type": "F",
+      "tier": 1,
+      "review_id": "R031",
+      "category_label": "미검출 의심",
+      "assets": {
+        "original": "assets/cb693120aa6d0ec240b8.png",
+        "crop": "assets/8ecd911b9a8a93597d9f.png",
+        "context": "assets/R031-context.png",
+        "page_preview": "assets/R031-page.png"
+      },
+      "context_rectangle": [
+        515,
+        1117,
+        948,
+        1333
+      ]
+    },
+    "human_note": {
+      "review_id": "R031",
+      "verdict": "model_error",
+      "comment": "숫자 '6'과 영어 'b' 사이의 혼란이 확인됨.",
+      "updated_at": "2026-11-12T13:17:17.856Z"
+    },
+    "technical_interpretation": {
+      "stage": "영역 분할/평가 단위 + GT crop 인식",
+      "status": "reported_content_issue",
+      "finding": "리뷰는 b/6 혼동을 지적. 자동 미검출 경고는 전체 GT 영역에 대해 단일 검출의 50% coverage가 없는 경우이며, 부분 검출 합집합은 91.3%임.",
+      "limitation": "표시된 Base·LoRA 출력은 GT crop 결과. 실제 검출은 Output·분자·분모로 나뉘어 있어 전체 텍스트가 모두 미검출됐다고 해석하지 않음.",
+      "next_check": "전체 영역↔분할 검출 연결과 b/6·분모 인식을 분리해 평가."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R031"
+  },
+  {
+    "case": {
+      "id": "gt|hdbpmn:ex02_writer0088|gt-16",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex02_writer0088",
+      "region_id": "gt-16",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "word",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex02_writer0088.jpg",
+      "source_sha256": "6e852dc099ffb5d76b794e49acf91aeee204fd95c932ed70e5ab0a41aa821552",
+      "original_bbox": [
+        997,
+        1198,
+        1158,
+        1239
+      ],
+      "bbox": [
+        997,
+        1198,
+        1158,
+        1239
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/114-gt-16.png",
+      "crop_sha256": "26cd67dd38ef301d8860a11bea8f8cf23bfbd95936c6bbacb48ac350236ca31f",
+      "reference": "recommendation",
+      "gt_items": [
+        {
+          "region_id": "gt-16",
+          "text": "recommendation",
+          "bbox": [
+            997,
+            1198,
+            1158,
+            1239
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "recommendation",
+      "lora": "recommendation",
+      "flags": {
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, right, top (글자/도형 선 여부 수동 확인)"
+        ],
+        "F": [
+          "어느 단일 검출도 GT 면적의 50%를 덮지 못함; 검출 합집합 면적 비율 33.0%"
+        ]
+      },
+      "priority_by_type": {
+        "B": 4,
+        "F": 24
+      },
+      "human_status": "pending",
+      "limitations": [
+        "표시된 인식 결과는 GT crop 추론이며, 실제 미검출 경로의 OCR 출력이 아님"
+      ],
+      "order": null,
+      "direction": "lr",
+      "base_metrics": {
+        "errors": 0,
+        "reference_chars": 14,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "lora_metrics": {
+        "errors": 0,
+        "reference_chars": 14,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 1256,
+        "size": [
+          161,
+          41
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          997,
+          1198,
+          1158,
+          1239
+        ],
+        "detector_id": null
+      },
+      "review_type": "F",
+      "tier": 1,
+      "review_id": "R032",
+      "category_label": "미검출 의심",
+      "assets": {
+        "original": "assets/6e852dc099ffb5d76b79.jpg",
+        "crop": "assets/26cd67dd38ef301d8860.png",
+        "context": "assets/R032-context.png",
+        "page_preview": "assets/R032-page.png"
+      },
+      "context_rectangle": [
+        960,
+        1161,
+        1194,
+        1275
+      ]
+    },
+    "human_note": {
+      "review_id": "R032",
+      "verdict": "no_issue",
+      "comment": "검출 완벽하게 됐음.",
+      "updated_at": "2026-11-12T13:03:38.956Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 인식 정상 · 실제 검출 경로 미해결",
+      "status": "scope_limited_no_issue",
+      "finding": "Base·LoRA가 GT crop의 recommendation을 정확히 읽고 리뷰도 정상으로 기록. 저장된 실제 검출은 단어 꼬리 부분과 다음 행을 잡으며, GT 면적 합집합 coverage는 33.0%임. 실제 검출 결과와 GT crop의 정상 인식을 구분해야 함.",
+      "limitation": "GT crop 인식 정상은 실제 페이지 검출 성공을 보증하지 않음. 미검출 경고를 자동 해제하거나 새 FP/FN 정답을 만들지 않음.",
+      "next_check": "별도 detector overlay와 실제 부분 crop을 함께 보존. 이후 확인은 GT crop이 아닌 실제 검출 범위만 대상으로 함."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R032"
+  },
+  {
+    "case": {
+      "id": "appdet|hf-0013|det-0025",
+      "dataset": "mixed",
+      "page_id": "hf-0013",
+      "region_id": "det-0025",
+      "scope": "appdet",
+      "stage": "RADU 전처리 후 검출 crop · 저장 LoRA 출력",
+      "unit": "detected_line",
+      "coordinate_space": "processed",
+      "source_image": "/home/user/Desktop/RADU/data/processed/ocr_v2/originals/images/hf-0013.png",
+      "source_sha256": "c5683596ea56f43fef49ced8e1e89557412cea012c05130ce4a105b7b3d2857e",
+      "original_bbox": null,
+      "bbox": [
+        361,
+        3343,
+        1598,
+        3457
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/ocr_auto_diagnostic_review_20261112_01/reconstructed/hf-0013-det-0025.png",
+      "crop_sha256": "4b25d0ea788509c04e3de21c41b249fb6c06f88f87ef5469e61439bede8f33c8",
+      "reference": "- 샘플 하나의 여러개의 특징이 있으면 특징 벡터",
+      "gt_items": [
+        {
+          "region_id": "hf-0013-line-0024",
+          "text": "- 샘플 하나의 여러개의 특징이 있으면 특징 벡터",
+          "bbox": [
+            381,
+            3354,
+            1630,
+            3480
+          ],
+          "mapped_bbox": [
+            347.15570123439716,
+            3327.252003529623,
+            1598.7551255164487,
+            3482.354292280306
+          ],
+          "eligible": true
+        }
+      ],
+      "base": null,
+      "lora": "- 샘플 하나의 여러개의 특징이 있으면 특징 벡터",
+      "flags": {
+        "G": [
+          "저장된 y,x 검출 순서와 기존 GT order의 역전이 있음 (읽기 순서 정답 재검수 전 확정 아님)"
+        ]
+      },
+      "priority_by_type": {
+        "G": 15
+      },
+      "human_status": "pending",
+      "limitations": [
+        "동일 검출 crop의 base 출력 없음: base=N/A; GT crop 비교에는 전처리 차이도 포함"
+      ],
+      "order": null,
+      "direction": "unknown",
+      "processed_image": "/home/user/Desktop/RADU/data/experiments/ocr_auto_diagnostic_review_20261112_01/reconstructed/hf-0013-input.png",
+      "base_metrics": null,
+      "lora_metrics": {
+        "errors": 0,
+        "reference_chars": 27,
+        "cer": 0.0,
+        "exact": true,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "left"
+        ],
+        "component_pixels": 72,
+        "size": [
+          1237,
+          114
+        ]
+      },
+      "held_context_gt": [],
+      "review_type": "G",
+      "tier": 1,
+      "review_id": "R037",
+      "category_label": "분할·병합·순서 의심",
+      "assets": {
+        "original": "assets/c5683596ea56f43fef49.png",
+        "crop": "assets/4b25d0ea788509c04e3d.png",
+        "context": "assets/R037-context.png",
+        "page_preview": "assets/R037-page.png",
+        "processed": "assets/a28e838101e1d04f0be6.png"
+      },
+      "context_rectangle": [
+        258,
+        3240,
+        1700,
+        3559
+      ]
+    },
+    "human_note": {
+      "review_id": "R037",
+      "verdict": "no_issue",
+      "comment": "검출 완벽하게 됐음.",
+      "updated_at": "2026-11-12T13:04:00.239Z"
+    },
+    "technical_interpretation": {
+      "stage": "개별 행 인식 정상 · 페이지 순서 미검토",
+      "status": "scope_limited_no_issue",
+      "finding": "LoRA 행 출력은 원문 GT와 일치하고 리뷰도 정상. 기존 경고는 이 행의 글자 정확성이 아니라 페이지의 GT order와 검출 y,x order 차이임.",
+      "limitation": "한 행의 정상 판정을 전체 페이지의 의도한 읽기 순서 확정으로 확대하지 않음. 기존 순서 민감도 점수는 그대로 보조 진단으로 유지.",
+      "next_check": "읽기 순서 개선을 결정할 때만 페이지 단위 순서 지도와 의도한 순서를 확인."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R037"
+  },
+  {
+    "case": {
+      "id": "det|hdbpmn:ex07_writer0096|det-0017",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex07_writer0096",
+      "region_id": "det-0017",
+      "scope": "det",
+      "stage": "원본 페이지 검출 crop · 저장 출력",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex07_writer0096.jpg",
+      "source_sha256": "7f5bbe2a3760ed3139a2041db25b969cbf1a9a2bc521b9398bd7fcc02319f891",
+      "original_bbox": [
+        306,
+        247,
+        585,
+        295
+      ],
+      "bbox": [
+        306,
+        247,
+        585,
+        295
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/167-det-0017.png",
+      "crop_sha256": "2ab6c51dd1435a747bb649dc417ef37595f9913dc34837540ee1ef08fa120c15",
+      "reference": null,
+      "gt_items": [
+        {
+          "region_id": "gt-16",
+          "text": "response",
+          "bbox": [
+            498,
+            266,
+            568,
+            286
+          ],
+          "mapped_bbox": [
+            498,
+            266,
+            568,
+            286
+          ],
+          "eligible": true
+        },
+        {
+          "region_id": "gt-17",
+          "text": "time",
+          "bbox": [
+            541,
+            255,
+            583,
+            275
+          ],
+          "mapped_bbox": [
+            541,
+            255,
+            583,
+            275
+          ],
+          "eligible": true
+        },
+        {
+          "region_id": "gt-18",
+          "text": "in",
+          "bbox": [
+            524,
+            255,
+            546,
+            273
+          ],
+          "mapped_bbox": [
+            524,
+            255,
+            546,
+            273
+          ],
+          "eligible": true
+        },
+        {
+          "region_id": "gt-19",
+          "text": "until",
+          "bbox": [
+            486,
+            254,
+            524,
+            276
+          ],
+          "mapped_bbox": [
+            486,
+            254,
+            524,
+            276
+          ],
+          "eligible": true
+        },
+        {
+          "region_id": "gt-20",
+          "text": "external",
+          "bbox": [
+            376,
+            264,
+            467,
+            293
+          ],
+          "mapped_bbox": [
+            376,
+            264,
+            467,
+            293
+          ],
+          "eligible": true
+        },
+        {
+          "region_id": "gt-21",
+          "text": "asks",
+          "bbox": [
+            312,
+            260,
+            377,
+            289
+          ],
+          "mapped_bbox": [
+            312,
+            260,
+            377,
+            289
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "asks external until in time response",
+      "lora": "asks external response",
+      "flags": {
+        "G": [
+          "6개 GT가 한 crop에 연결; 여러 행/기하 정렬 차이 신호 (단어→한 행 병합 자체는 오류 아님)"
+        ],
+        "B": [
+          "검출 crop 경계에 전경 성분이 닿음 (도형 선 포함 가능)"
+        ]
+      },
+      "priority_by_type": {
+        "G": 14,
+        "B": 4
+      },
+      "human_status": "pending",
+      "limitations": [
+        "여러 GT 항목이 하나의 검출로 연결됨: 원문 항목을 나열하며 임의 결합 CER는 계산하지 않음"
+      ],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": null,
+      "lora_metrics": null,
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 1415,
+        "size": [
+          279,
+          48
+        ]
+      },
+      "held_context_gt": [],
+      "review_type": "G",
+      "tier": 1,
+      "review_id": "R038",
+      "category_label": "분할·병합·순서 의심",
+      "assets": {
+        "original": "assets/7f5bbe2a3760ed3139a2.jpg",
+        "crop": "assets/2ab6c51dd1435a747bb6.png",
+        "context": "assets/R038-context.png",
+        "page_preview": "assets/R038-page.png"
+      },
+      "context_rectangle": [
+        262,
+        203,
+        628,
+        338
+      ]
+    },
+    "human_note": {
+      "review_id": "R038",
+      "verdict": "detector",
+      "comment": "bbox내의 일부 단어(until in time)가 누락됨.",
+      "updated_at": "2026-11-12T13:11:28.169Z"
+    },
+    "technical_interpretation": {
+      "stage": "동일 검출 crop 안의 인식 누락 · LoRA 퇴행",
+      "status": "reported_content_issue",
+      "finding": "리뷰가 bbox 안의 until in time 누락을 확인. 같은 crop에서 Base에는 세 단어가 있고 LoRA에는 없어, 검출 밖 누락과 구분되는 인식 퇴행을 뒷받침함.",
+      "limitation": "여러 native 단어가 연결된 crop이므로 임의 결합 CER를 새로 만들지 않음. 행 배치/기울기가 원인인지는 아직 미확정.",
+      "next_check": "crop 안의 보이는 단어 보존과 다중 행/배치 민감도를 회귀 항목으로 유지."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R038"
+  },
+  {
+    "case": {
+      "id": "det|fc_a:writer6_14b|det-0016",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer6_14b",
+      "region_id": "det-0016",
+      "scope": "det",
+      "stage": "원본 페이지 검출 crop · 저장 출력",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/test/writer6_14b.png",
+      "source_sha256": "6fd493837d3a8448939f682b1674b8868588ba398c789b41a1f9c2a83c42396c",
+      "original_bbox": [
+        884,
+        1115,
+        1005,
+        1239
+      ],
+      "bbox": [
+        884,
+        1115,
+        1005,
+        1239
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/080-det-0016.png",
+      "crop_sha256": "34abd987577978a8db0f65d348620566611dd469f5baf1c45b8e7b55916032f7",
+      "reference": null,
+      "gt_items": [],
+      "base": "\\(\\frac{b-\\sqrt{4}}{2n}\\)",
+      "lora": "k = \\frac{b - \\sqrt{a}}{2n}",
+      "flags": {
+        "H": [
+          "선별된 유효 GT와 미연결: GT 범위 밖 텍스트·기호·도형·오탐 여부 미확정; CER=N/A"
+        ],
+        "B": [
+          "검출 crop 경계에 전경 성분이 닿음 (도형 선 포함 가능)"
+        ]
+      },
+      "priority_by_type": {
+        "H": 31,
+        "B": 3
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": null,
+      "lora_metrics": null,
+      "boundary": {
+        "sides": [
+          "left",
+          "right",
+          "top"
+        ],
+        "component_pixels": 1115,
+        "size": [
+          121,
+          124
+        ]
+      },
+      "held_context_gt": [],
+      "review_type": "H",
+      "tier": 1,
+      "review_id": "R043",
+      "category_label": "GT 미연결 검출",
+      "assets": {
+        "original": "assets/6fd493837d3a8448939f.png",
+        "crop": "assets/34abd987577978a8db0f.png",
+        "context": "assets/R043-context.png",
+        "page_preview": "assets/R043-page.png"
+      },
+      "context_rectangle": [
+        772,
+        1003,
+        1103,
+        1333
+      ]
+    },
+    "human_note": {
+      "review_id": "R043",
+      "verdict": "model_error",
+      "comment": "1. 'k = '이 인식되지 않는데 인식함.\n2. 분자의 'Δ'를 'a'로 인식. \n3. 분모의 'a'를 'n'으로 인식.",
+      "updated_at": "2026-11-12T13:21:21.969Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT 미연결 수식 crop의 인식 오류",
+      "status": "reported_content_issue",
+      "finding": "리뷰가 보이지 않는 k = 출력과 Δ/a, a/n 오치환을 지적. GT 미연결이어도 실제 수식 텍스트와 인식 오류가 존재할 수 있음.",
+      "limitation": "원문 GT가 없으므로 CER=N/A 유지. 리뷰 코멘트를 정식 전사 GT로 변환하지 않고, 전체 bbox를 확정 FP로 세지 않음.",
+      "next_check": "추가 문자열·수식 기호 오치환을 질적 오류 근거로 보존."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R043"
+  },
+  {
+    "case": {
+      "id": "det|hdbpmn:ex07_writer0094|det-0006",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex07_writer0094",
+      "region_id": "det-0006",
+      "scope": "det",
+      "stage": "원본 페이지 검출 crop · 저장 출력",
+      "unit": "text_line",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex07_writer0094.jpg",
+      "source_sha256": "b30e559cb3521e7a7bdf850369fc4602e82b2c60f294a053d273d5fc86028e2f",
+      "original_bbox": [
+        1206,
+        382,
+        1400,
+        495
+      ],
+      "bbox": [
+        1206,
+        382,
+        1400,
+        495
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/det-crops/165-det-0006.png",
+      "crop_sha256": "a20d4e6d9c31341b92e640a8b89a9fd81cbec5fb8981d096e117a1e7852200d7",
+      "reference": null,
+      "gt_items": [],
+      "base": "receive expertise",
+      "lora": "receive expertise",
+      "flags": {
+        "H": [
+          "선별된 유효 GT와 미연결: GT 범위 밖 텍스트·기호·도형·오탐 여부 미확정; CER=N/A"
+        ],
+        "B": [
+          "검출 crop 경계에 전경 성분이 닿음 (도형 선 포함 가능)"
+        ]
+      },
+      "priority_by_type": {
+        "H": 21,
+        "B": 3
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": null,
+      "lora_metrics": null,
+      "boundary": {
+        "sides": [
+          "bottom",
+          "right",
+          "top"
+        ],
+        "component_pixels": 4114,
+        "size": [
+          194,
+          113
+        ]
+      },
+      "held_context_gt": [],
+      "review_type": "H",
+      "tier": 1,
+      "review_id": "R044",
+      "category_label": "GT 미연결 검출",
+      "assets": {
+        "original": "assets/b30e559cb3521e7a7bdf.jpg",
+        "crop": "assets/a20d4e6d9c31341b92e6.png",
+        "context": "assets/R044-context.png",
+        "page_preview": "assets/R044-page.png"
+      },
+      "context_rectangle": [
+        1104,
+        280,
+        1501,
+        596
+      ]
+    },
+    "human_note": {
+      "review_id": "R044",
+      "verdict": "no_issue",
+      "comment": "",
+      "updated_at": "2026-11-12T13:21:17.115Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT 미연결 검출 · 문제 없음 의견",
+      "status": "no_content_issue_reported",
+      "finding": "리뷰는 문제 없음. 두 모델은 receive expertise로 같은 출력을 냄. GT 미연결만으로 확정 FP로 분류할 근거가 없음.",
+      "limitation": "새 GT 전사를 추가하거나 전체 미연결 검출의 정확도를 추정하지 않음. CER=N/A 유지.",
+      "next_check": "GT 범위 밖 검출과 실제 오탐을 분리하는 근거로 사용."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R044"
+  },
+  {
+    "case": {
+      "id": "gt|fc_a:writer23_7|gt-108015",
+      "dataset": "fc_a",
+      "page_id": "fc_a:writer23_7",
+      "region_id": "gt-108015",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "text_region",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/fc_a/source/train/writer23_7.png",
+      "source_sha256": "d070a82c36406426722638a8f4c958634370f244bb4913bb0b242a8fb87df76b",
+      "original_bbox": [
+        589,
+        449,
+        841,
+        522
+      ],
+      "bbox": [
+        589,
+        449,
+        841,
+        522
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/044-gt-108015.png",
+      "crop_sha256": "0dab17bd8334759e9495f5ee9ef3825ca92bf38d7b58d3f46b8697c85feb7b54",
+      "reference": "i<=length(A)-2",
+      "gt_items": [
+        {
+          "region_id": "gt-108015",
+          "text": "i<=length(A)-2",
+          "bbox": [
+            589,
+            449,
+            841,
+            522
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "\\(u \\leq \\operatorname{length}(A) > 2\\)",
+      "lora": "i<=length(A)>2",
+      "flags": {
+        "E": [
+          "TeX/직렬화 표기 포함: 실제 의미 오류와 별도로 원본 확인"
+        ],
+        "I": [
+          "CER 오류 수는 29 → 1로 감소했지만 정답 문자열 불일치"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: bottom, left, top (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "E": 29,
+        "I": 28,
+        "B": 13
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "unknown",
+      "base_metrics": {
+        "errors": 29,
+        "reference_chars": 14,
+        "cer": 2.0714285714285716,
+        "exact": false,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 25
+      },
+      "lora_metrics": {
+        "errors": 1,
+        "reference_chars": 14,
+        "cer": 0.07142857142857142,
+        "exact": false,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "bottom",
+          "left",
+          "top"
+        ],
+        "component_pixels": 2662,
+        "size": [
+          252,
+          73
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          589,
+          449,
+          841,
+          522
+        ],
+        "detector_id": "det|fc_a:writer23_7|det-0006"
+      },
+      "review_type": "I",
+      "tier": 1,
+      "review_id": "R049",
+      "category_label": "지표 개선 후 잔여 오류",
+      "assets": {
+        "original": "assets/d070a82c364064267226.png",
+        "crop": "assets/0dab17bd8334759e9495.png",
+        "context": "assets/R049-context.png",
+        "page_preview": "assets/R049-page.png"
+      },
+      "context_rectangle": [
+        523,
+        383,
+        906,
+        587
+      ]
+    },
+    "human_note": {
+      "review_id": "R049",
+      "verdict": "model_error",
+      "comment": "'-' 기호를 '>' 기호로 인식함.",
+      "updated_at": "2026-11-12T13:22:06.993Z"
+    },
+    "technical_interpretation": {
+      "stage": "의미 있는 연산자 오치환",
+      "status": "reported_content_issue",
+      "finding": "리뷰가 - → > 오치환을 확인. LoRA CER 오류 수는 크게 줄었지만 i<=length(A)-2의 연산 의미를 유지하지 못함.",
+      "limitation": "단 한 글자 오류라도 조건/계산 의미가 바뀔 수 있어 평균 CER 개선만으로 통과시키지 않음.",
+      "next_check": "연산자 정확성을 별도 관측 항목으로 유지."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R049"
+  },
+  {
+    "case": {
+      "id": "gt|hdbpmn:ex06_writer0088|gt-20",
+      "dataset": "hdbpmn",
+      "page_id": "hdbpmn:ex06_writer0088",
+      "region_id": "gt-20",
+      "scope": "gt",
+      "stage": "GT crop · 동일 입력 인식 비교",
+      "unit": "word",
+      "coordinate_space": "original",
+      "source_image": "/home/user/Desktop/RADU/data/raw/radu/hdbpmn/coco_icdar2021/test/ex06_writer0088.jpg",
+      "source_sha256": "0b19a50321b8801b5b2f59092644ecee8a5e8a4a3e15d0b5dd40422129dff356",
+      "original_bbox": [
+        1021,
+        1366,
+        1123,
+        1400
+      ],
+      "bbox": [
+        1021,
+        1366,
+        1123,
+        1400
+      ],
+      "crop_path": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01/gt-crops/139-gt-20.png",
+      "crop_sha256": "a3d4ceeff24af988355ff6e0c381f2b651034f0eff686fc449a1c1029f981050",
+      "reference": "Pinboard",
+      "gt_items": [
+        {
+          "region_id": "gt-20",
+          "text": "Pinboard",
+          "bbox": [
+            1021,
+            1366,
+            1123,
+            1400
+          ],
+          "eligible": true
+        }
+      ],
+      "base": "P_{a}b=a_{c}b\n\\(P_{a}b=a_{c}b-d\\)",
+      "lora": "Pmball",
+      "flags": {
+        "C": [
+          "LoRA 삭제 오류 증가 또는 빈 출력 (편집 경로에 따른 S/D/I 구분은 보조 신호)"
+        ],
+        "E": [
+          "TeX/직렬화 표기 포함: 실제 의미 오류와 별도로 원본 확인"
+        ],
+        "I": [
+          "CER 오류 수는 29 → 5로 감소했지만 정답 문자열 불일치"
+        ],
+        "B": [
+          "전경 연결 성분이 crop 가장자리에 닿음: top (글자/도형 선 여부 수동 확인)"
+        ]
+      },
+      "priority_by_type": {
+        "C": 1,
+        "E": 25,
+        "I": 24,
+        "B": 11
+      },
+      "human_status": "pending",
+      "limitations": [],
+      "order": null,
+      "direction": "lr",
+      "base_metrics": {
+        "errors": 29,
+        "reference_chars": 8,
+        "cer": 3.625,
+        "exact": false,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 25
+      },
+      "lora_metrics": {
+        "errors": 5,
+        "reference_chars": 8,
+        "cer": 0.625,
+        "exact": false,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "boundary": {
+        "sides": [
+          "top"
+        ],
+        "component_pixels": 325,
+        "size": [
+          102,
+          34
+        ]
+      },
+      "detector_association": {
+        "mapped_bbox": [
+          1021,
+          1366,
+          1123,
+          1400
+        ],
+        "detector_id": "det|hdbpmn:ex06_writer0088|det-0023"
+      },
+      "review_type": "I",
+      "tier": 1,
+      "review_id": "R050",
+      "category_label": "지표 개선 후 잔여 오류",
+      "assets": {
+        "original": "assets/0b19a50321b8801b5b2f.jpg",
+        "crop": "assets/a3d4ceeff24af988355f.png",
+        "context": "assets/R050-context.png",
+        "page_preview": "assets/R050-page.png"
+      },
+      "context_rectangle": [
+        990,
+        1335,
+        1153,
+        1430
+      ]
+    },
+    "human_note": {
+      "review_id": "R050",
+      "verdict": "model_error",
+      "comment": "'Pinboard'를 'Pmball'로 인식함. 흔들린 사진이 문제인 것으로 판단됨.",
+      "updated_at": "2026-11-12T13:22:45.960Z"
+    },
+    "technical_interpretation": {
+      "stage": "GT crop 직접 단어 인식",
+      "status": "reported_content_issue",
+      "finding": "Pinboard → Pmball 오류를 리뷰가 확인. 흔들림은 리뷰어가 제시한 원인 가설.",
+      "limitation": "현재 crop은 102×34. 흐림/흔들림의 인과적 효과를 단일 관측으로 확정하지 않음.",
+      "next_check": "원본/리사이즈 입력의 정보량 진단과 단어 인식 오류를 분리."
+    },
+    "original_review_url": "../ocr_auto_diagnostic_review_20261112_01/review.html#R050"
+  }
+]

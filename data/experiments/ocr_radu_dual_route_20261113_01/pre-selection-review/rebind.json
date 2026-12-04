@@ -1,0 +1,23 @@
+{
+  "changes": {
+    "protocol.py": {
+      "before": "cd4063e3dc1dc0fb9ef8f52d715316aa8a647f2340bb47dbb55cd9e8bdc7a49b",
+      "after": "c63658212f3dd5a232171b4d7c6d8886089b0b097e15fa9ccb9ea0c114218a67"
+    },
+    "choose_model.py": {
+      "before": "9a932e4bb21aa834243e0f923bff5bdad853ff21c44b2bcb77f86c231a84ef83",
+      "after": "8fc4a6d4fc92af3e684a52dcffc3874031a8a15d2d0c6cc0bca3ee918a8250a6"
+    },
+    "worker.py": {
+      "before": "04f076709a5d48d9836f49604fc3681a7cd656eea2635f1802b0884c9084d659",
+      "after": "06d30e87d59f5d4b80bd6628fa3afc5b278f00c64062387f826a2f3c66fdecc9"
+    },
+    "evaluate.py": {
+      "before": "e8a1355ca3f08dbfe2a87a89def7127b1140b4f4783c2692de6c281adf82e638",
+      "after": "07bd8fe99a89efa3f316dc5b4c6cf95610f613261f13e786b160645f4ebbb039"
+    }
+  },
+  "training_algorithm_changed": false,
+  "quality_rules_changed": false,
+  "reason": "fix fallback receipts, persist fatal bbox, reject legacy select CLI before any test inference"
+}

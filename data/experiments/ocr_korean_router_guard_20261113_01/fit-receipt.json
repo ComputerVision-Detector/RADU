@@ -1,0 +1,25 @@
+{
+  "classifier_optimizer_steps": 4464,
+  "classifier_bbox_exposures": 142500,
+  "LoRA_optimizer_steps": 0,
+  "GT_edits": 0,
+  "train_positive": 1400,
+  "train_negative": 10475,
+  "final_epoch": 12,
+  "serialization_equal": true,
+  "weights_sha256": "fe6f9167cb8597b0fb77aaea37be6745b7a5b2b154cccc8b3d1329e3a6eb0fe8",
+  "seconds": 21.236866193823516,
+  "validation_scoring_seconds": 2.6478459518402815,
+  "resource": {
+    "peak_allocated": 315110400,
+    "peak_reserved": 738197504,
+    "meminfo": [
+      "MemAvailable:   41630060 kB"
+    ],
+    "PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86720212\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=85011020\n",
+    "artifact_free_GiB": 967.0717697143555,
+    "project_free_GiB": 8.504447937011719
+  },
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6"
+}

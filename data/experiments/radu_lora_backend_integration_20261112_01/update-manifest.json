@@ -1,0 +1,42 @@
+{
+  "configs/ocr_lora_backend.lock.json": {
+    "before_sha256": null,
+    "after_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55"
+  },
+  "src/cv/ocr_engine.py": {
+    "before_sha256": "eff32bb69498c781b3f6d15fd8f76411da858dbed8ca65799c5f858e63973faa",
+    "after_sha256": "7fcf444e3b74d98c9a37943e1e43773335429a63782117eeae1aed2f2697c620"
+  },
+  "src/cv/ocr_lora.py": {
+    "before_sha256": null,
+    "after_sha256": "d2a73e3338ab1018e918d80469f21a67ebc4fe38b5e6195a738c206445b7a177"
+  },
+  "src/cv/ocr_lora_worker.py": {
+    "before_sha256": null,
+    "after_sha256": "8543df395c201bd1231da6f82ffd1941199c41fb884d9dea30580501694c2444"
+  },
+  "src/web/backend/app.py": {
+    "before_sha256": "ccff75ea4188d15161582ee2e3914859db844ac829dbc57ec838fa26dfd4bc48",
+    "after_sha256": "45bd5c381ee45c8176bb74e9eba53aa1bfd71a81890ae8f7803884e51b5cdaf9"
+  },
+  "src/web/backend/ocr_compare.py": {
+    "before_sha256": null,
+    "after_sha256": "dc1e2090b04dc5625788ea6f972d9cad550d572aea0c32ac6e78ebf44b3c4cea"
+  },
+  "src/web/frontend/app.css": {
+    "before_sha256": "d943a3097a8af558e2b203e41c6294df89d47c570d805e6759b5fa88b3db3691",
+    "after_sha256": "4e8b850927a68f52cd9413b2265d2e3e73594039cab92617afac6b9692e227c4"
+  },
+  "src/web/frontend/app.js": {
+    "before_sha256": "53fd425c25965205f75b62d0abe34565ea55e96b1567b6836ed68ce63e649391",
+    "after_sha256": "50b72785dac5ffbd4e54d36a3ed793fbec044d5565b5631daa014c47176e4b2f"
+  },
+  "src/web/frontend/index.html": {
+    "before_sha256": "d5ec27ba90cabf887e6276a8b4815d6c5c052adfa1546a1b5fffd30014386256",
+    "after_sha256": "eab1cac7ddb7f5f865a829109e4e9e5d144e502d7548acab391f08cf72e482f9"
+  },
+  "tests/test_ocr_lora_backend.py": {
+    "before_sha256": null,
+    "after_sha256": "998746c2428a8fafba276711535adc4f2d01d0fe83ed3a295507d0f0b85a2fb5"
+  }
+}

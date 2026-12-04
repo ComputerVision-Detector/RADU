@@ -1,0 +1,73 @@
+{
+  "all": {
+    "samples": 4,
+    "substitutions": 9,
+    "deletions": 4,
+    "insertions": 1,
+    "errors": 14,
+    "reference_units": 74,
+    "cer_micro": 0.1891891891891892,
+    "cer_no_space_micro": 0.2,
+    "exact_match_rate": 0.25,
+    "empty_reference_insertions": 0
+  },
+  "strata": {
+    "korean": {
+      "samples": 0,
+      "cer_micro": null,
+      "cer_no_space_micro": null,
+      "exact_match_rate": null,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_units": 0,
+      "errors": 0
+    },
+    "mixed": {
+      "samples": 0,
+      "cer_micro": null,
+      "cer_no_space_micro": null,
+      "exact_match_rate": null,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_units": 0,
+      "errors": 0
+    },
+    "latin": {
+      "samples": 4,
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 1,
+      "errors": 14,
+      "reference_units": 74,
+      "cer_micro": 0.1891891891891892,
+      "cer_no_space_micro": 0.2,
+      "exact_match_rate": 0.25,
+      "empty_reference_insertions": 0
+    },
+    "other": {
+      "samples": 0,
+      "cer_micro": null,
+      "cer_no_space_micro": null,
+      "exact_match_rate": null,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_units": 0,
+      "errors": 0
+    },
+    "latin_including_mixed": {
+      "samples": 4,
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 1,
+      "errors": 14,
+      "reference_units": 74,
+      "cer_micro": 0.1891891891891892,
+      "cer_no_space_micro": 0.2,
+      "exact_match_rate": 0.25,
+      "empty_reference_insertions": 0
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "phase": "test",
+  "cases": 9401,
+  "unique_new_recognizer_inputs": 175,
+  "candidates": {
+    "NEW": {
+      "scale": 2,
+      "mode": "packed"
+    }
+  },
+  "intervention_and_fallbacks": {
+    "NEW|fewer_than_two_proposals": 6746,
+    "NEW|supported_multiple_levels": 175,
+    "NEW|intervened": 175,
+    "NEW|small_or_vertical": 2432,
+    "NEW|fewer_than_two_supported": 2,
+    "NEW|uncovered_ink": 15,
+    "NEW|one_text_level": 31
+  },
+  "logical_calls": {
+    "NEW": 9401
+  },
+  "support_config": {
+    "score_min": 0.6,
+    "min_height": 32,
+    "min_width": 48,
+    "max_rows": 6,
+    "coverage_min": 0.85,
+    "pad_height_fraction": 0.08,
+    "max_packed_aspect": 30
+  },
+  "version": "detector-supported-lines-v1",
+  "seconds": 3.893,
+  "gt_used_for_proposals": false
+}

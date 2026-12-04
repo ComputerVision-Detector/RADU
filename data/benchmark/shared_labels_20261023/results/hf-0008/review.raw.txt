@@ -1,0 +1,120 @@
+```json
+{
+    "markdown": "",
+    "vector_edits": [
+        {
+            "id": "ocr-text-0007",
+            "text": "Position / RPE 계산",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0008",
+            "text": "L GPT-oss Rotating Embedding",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0009",
+            "text": "- inv_freq",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0010",
+            "text": "- Position_ids",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0011",
+            "text": "- freq 계산",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0012",
+            "text": "- cos",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0013",
+            "text": "- sin",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0014",
+            "text": "Attention Mask 생성",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0015",
+            "text": "GptOssModel.forward()",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0016",
+            "text": "create_Causal_mask()",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0017",
+            "text": "create_sliding_window_Causal_mask()",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0018",
+            "text": "Transformer Block x24",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0019",
+            "text": "GptOssDecoder Layer",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0020",
+            "text": "Input RMSNorm",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0021",
+            "text": "Self-Attention",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0022",
+            "text": "Q Projection",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0023",
+            "text": "K Projection",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0024",
+            "text": "V Projection",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0025",
+            "text": "Q/K/V Restore",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0026",
+            "text": "ROPE",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0027",
+            "text": "KV Cache Update",
+            "uncertain": false
+        },
+        {
+            "id": "ocr-text-0028",
+            "text": "Attention Interface",
+            "uncertain": false
+        }
+    ],
+    "regions": [],
+    "changes": [],
+    "uncertainties": []
+}
+```

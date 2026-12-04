@@ -1,0 +1,137 @@
+INFO:     Started server process [3588185]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18084 (Press CTRL+C to quit)
+INFO:     127.0.0.1:43934 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55826 - "GET /api/health HTTP/1.1" 200 OK
+[RADU worker:7bcf794ae9ed487f9b49d9d3a35b1950] [RADU] analysis_start session=7bcf794ae9ed487f9b49d9d3a35b1950 engine=paddleocrvl16lora requested_device=gpu:0 input=414x1333
+[RADU] ocr_success session=7bcf794ae9ed487f9b49d9d3a35b1950 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=6 valid_boxes=6 sample_lines=[{"text": "start", "bbox": [186.0, 16.0, 391.0, 126.0]}, {"text": "Input V", "bbox": [66.0, 266.0, 338.0, 386.0]}, {"text": "V>0", "bbox": [125.0, 571.0, 269.0, 642.0]}]
+INFO:     127.0.0.1:55832 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+[RADU worker:d24d767ce9fc40bc9853187711f310c5] [RADU] analysis_start session=d24d767ce9fc40bc9853187711f310c5 engine=paddleocrvl16lora requested_device=gpu:0 input=1960x1844
+[RADU] ocr_success session=d24d767ce9fc40bc9853187711f310c5 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=20 valid_boxes=20 sample_lines=[{"text": "notify customer", "bbox": [1137.0, 959.0, 1431.0, 1019.0]}, {"text": "via E-Mail", "bbox": [1137.0, 1004.0, 1352.0, 1069.0]}, {"text": "application", "bbox": [857.0, 1014.0, 1015.0, 1079.0]}]
+INFO:     127.0.0.1:55846 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+[RADU worker:dbeea273cb634ee9923b4d7d80b0b6c2] [RADU] analysis_start session=dbeea273cb634ee9923b4d7d80b0b6c2 engine=paddleocrvl16lora requested_device=gpu:0 input=633x1333
+[RADU] ocr_success session=dbeea273cb634ee9923b4d7d80b0b6c2 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=0 valid_boxes=0 sample_lines=[]
+INFO:     127.0.0.1:45776 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+[RADU worker:69948c2e4844443cb2b4f604e9cf8eb9] [RADU] analysis_start session=69948c2e4844443cb2b4f604e9cf8eb9 engine=paddleocrvl16lora requested_device=gpu:0 input=3024x4032
+[RADU] ocr_success session=69948c2e4844443cb2b4f604e9cf8eb9 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=30 valid_boxes=30 sample_lines=[{"text": "GPT-OOS-206.", "bbox": [1017.0, 142.0, 1435.0, 232.0]}, {"text": "hugging face Modeling_GPT_055", "bbox": [1533.0, 147.0, 2329.0, 248.0]}, {"text": "GP+OSS For Causal LM", "bbox": [1216.0, 265.0, 1753.0, 340.0]}]
+INFO:     127.0.0.1:45788 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+[RADU worker:d256ca62248747d5a56ae0e8aaa32c47] [RADU] analysis_start session=d256ca62248747d5a56ae0e8aaa32c47 engine=paddleocrvl16lora requested_device=gpu:0 input=3024x4032
+[RADU] ocr_success session=d256ca62248747d5a56ae0e8aaa32c47 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=27 valid_boxes=27 sample_lines=[{"text": "NO.", "bbox": [1993.0, 55.0, 2135.0, 143.0]}, {"text": "year month day (", "bbox": [1993.0, 130.0, 2577.0, 214.0]}, {"text": "\ud30c\uc774\uc36c\uc73c\ub85c \ub9cc\ub4dc\ub294 \uc778\uacf5\uc9c0\ub2a5", "bbox": [331.0, 277.0, 936.0, 370.0]}]
+INFO:     127.0.0.1:54996 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "POST /api/sessions/7bcf794ae9ed487f9b49d9d3a35b1950/compare-ocr?baseline=paddleocrvl16&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39652 - "POST /api/sessions/d24d767ce9fc40bc9853187711f310c5/compare-ocr?baseline=paddleocrv6&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53910 - "POST /api/sessions/69948c2e4844443cb2b4f604e9cf8eb9/compare-ocr?baseline=paddleocrvl16&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37246 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37246 - "GET /static/app.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37258 - "GET /static/editor-tools.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37252 - "GET /static/editor-model.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37264 - "GET /static/app.js HTTP/1.1" 200 OK
+[RADU worker:261f5b1a5d954d53830dee820aa4c762] [RADU] analysis_start session=261f5b1a5d954d53830dee820aa4c762 engine=paddleocrvl16lora requested_device=gpu:0 input=414x1333
+[RADU] ocr_success session=261f5b1a5d954d53830dee820aa4c762 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=6 valid_boxes=6 sample_lines=[{"text": "start", "bbox": [186.0, 16.0, 391.0, 126.0]}, {"text": "Input V", "bbox": [66.0, 266.0, 338.0, 386.0]}, {"text": "V>0", "bbox": [125.0, 571.0, 269.0, 642.0]}]
+INFO:     127.0.0.1:37270 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53090 - "GET /api/sessions/261f5b1a5d954d53830dee820aa4c762/processed-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53090 - "POST /api/sessions/261f5b1a5d954d53830dee820aa4c762/compare-ocr?baseline=paddleocrv6&device=gpu%3A0 HTTP/1.1" 200 OK
+[RADU worker:21ef8299076043e4aa5ed8e9fbb49a9e] [RADU] analysis_start session=21ef8299076043e4aa5ed8e9fbb49a9e engine=paddleocrvl16 requested_device=gpu:0 input=414x1333
+[VL] Local model loading started
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[VL] runtime paddle=3.2.1 cuda_build=True gpu_count=1 active_device=gpu:0
+W1112 20:20:21.853253 3607789 gpu_resources.cc:114] Please NOTE: device: 0, GPU Compute Capability: 8.9, Driver API Version: 13.0, Runtime API Version: 12.6
+[32mLoading configuration file /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6/config.json[0m
+[32mLoading weights file /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6/model.safetensors[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.
+  warnings.warn(
+[32mLoaded weights file from disk, setting weights to model.[0m
+[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.
+[0m
+[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.[0m
+[32mLoading configuration file /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6/generation_config.json[0m
+[VL] Model loaded (3.45s); spotting inference started
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).
+  return tensor(
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.
+  warnings.warn(
+[VL] spotting_result image=414x1333 text_lines=6 polygons=6
+[VL] Inference completed (0.93s)
+[RADU] ocr_success session=21ef8299076043e4aa5ed8e9fbb49a9e engine=paddleocrvl16 model=PaddleOCR-VL-1.6 device=gpu:0 lines=6 valid_boxes=6 sample_lines=[{"text": "Start", "bbox": [202.0, 32.0, 367.6, 108.0]}, {"text": "Input V", "bbox": [86.9, 285.3, 319.6, 365.2]}, {"text": "V>0", "bbox": [134.6, 581.2, 258.3, 637.2]}]
+INFO:     127.0.0.1:53090 - "POST /api/analyze?ocr_engine=paddleocrvl16&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53090 - "GET /api/sessions/21ef8299076043e4aa5ed8e9fbb49a9e/processed-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59586 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59602 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59586 - "GET /static/app.css HTTP/1.1" 200 OK
+[RADU worker:46caf1b8c01f43ae9314a02d2020e6e8] [RADU] analysis_start session=46caf1b8c01f43ae9314a02d2020e6e8 engine=paddleocrvl16lora requested_device=gpu:0 input=414x1333
+[RADU] ocr_success session=46caf1b8c01f43ae9314a02d2020e6e8 engine=paddleocrvl16lora model=PaddleOCR-VL-1.6 + fixed LoRA device=cuda:0 lines=6 valid_boxes=6 sample_lines=[{"text": "start", "bbox": [186.0, 16.0, 391.0, 126.0]}, {"text": "Input V", "bbox": [66.0, 266.0, 338.0, 386.0]}, {"text": "V>0", "bbox": [125.0, 571.0, 269.0, 642.0]}]
+INFO:     127.0.0.1:59616 - "POST /api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59616 - "GET /api/sessions/46caf1b8c01f43ae9314a02d2020e6e8/processed-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59616 - "POST /api/sessions/46caf1b8c01f43ae9314a02d2020e6e8/compare-ocr?baseline=paddleocrv6&device=gpu%3A0 HTTP/1.1" 200 OK
+[RADU worker:3e65a2eed47e4119bcb24aa366febe17] [RADU] analysis_start session=3e65a2eed47e4119bcb24aa366febe17 engine=paddleocrvl16 requested_device=gpu:0 input=414x1333
+[VL] Local model loading started
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[VL] runtime paddle=3.2.1 cuda_build=True gpu_count=1 active_device=gpu:0
+W1112 20:26:12.630362 3620718 gpu_resources.cc:114] Please NOTE: device: 0, GPU Compute Capability: 8.9, Driver API Version: 13.0, Runtime API Version: 12.6
+[32mLoading configuration file /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6/config.json[0m
+[32mLoading weights file /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6/model.safetensors[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.
+  warnings.warn(
+[32mLoaded weights file from disk, setting weights to model.[0m
+[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.
+[0m
+[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.[0m
+[32mLoading configuration file /home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6/generation_config.json[0m
+[VL] Model loaded (3.33s); spotting inference started
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).
+  return tensor(
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.
+  warnings.warn(
+[VL] spotting_result image=414x1333 text_lines=6 polygons=6
+[VL] Inference completed (0.93s)
+[RADU] ocr_success session=3e65a2eed47e4119bcb24aa366febe17 engine=paddleocrvl16 model=PaddleOCR-VL-1.6 device=gpu:0 lines=6 valid_boxes=6 sample_lines=[{"text": "Start", "bbox": [202.0, 32.0, 367.6, 108.0]}, {"text": "Input V", "bbox": [86.9, 285.3, 319.6, 365.2]}, {"text": "V>0", "bbox": [134.6, 581.2, 258.3, 637.2]}]
+INFO:     127.0.0.1:59616 - "POST /api/analyze?ocr_engine=paddleocrvl16&device=gpu%3A0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59616 - "GET /api/sessions/3e65a2eed47e4119bcb24aa366febe17/processed-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57684 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40106 - "POST /api/export/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40112 - "POST /api/export/svg HTTP/1.1" 200 OK

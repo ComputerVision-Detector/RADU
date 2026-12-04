@@ -1,0 +1,24 @@
+test_english_symbol_and_code_are_separate (test_protocol.ProtocolTests.test_english_symbol_and_code_are_separate) ... ok
+test_korean_overrides_embedded_math_and_latin (test_protocol.ProtocolTests.test_korean_overrides_embedded_math_and_latin) ... ok
+test_missing_stratum_cannot_silently_change_balance (test_protocol.ProtocolTests.test_missing_stratum_cannot_silently_change_balance) ... ok
+test_selector_preserves_korean_and_english_before_math_optimization (test_protocol.ProtocolTests.test_selector_preserves_korean_and_english_before_math_optimization) ... ok
+test_selector_prioritizes_math_in_comparable_candidates (test_protocol.ProtocolTests.test_selector_prioritizes_math_in_comparable_candidates) ... ok
+test_training_mass_is_fifty_twentyfive_twentyfive (test_protocol.ProtocolTests.test_training_mass_is_fifty_twentyfive_twentyfive) ... ok
+test_unknown_guard_is_conservative_and_never_promotes_parent (test_protocol.ProtocolTests.test_unknown_guard_is_conservative_and_never_promotes_parent) ... ok
+test_weight_rejects_heldout_and_missing_gt (test_protocol.ProtocolTests.test_weight_rejects_heldout_and_missing_gt) ... ok
+test_context_features_add_trainable_spatial_information (test_guard.GuardTests.test_context_features_add_trainable_spatial_information) ... ok
+test_convolution_warmstart_preserves_old_logit_with_zero_context (test_guard.GuardTests.test_convolution_warmstart_preserves_old_logit_with_zero_context) ... ok
+test_mil_preserves_full_bbox_labels_and_order (test_guard.GuardTests.test_mil_preserves_full_bbox_labels_and_order) ... ok
+test_tiling_keeps_end_and_overflow_remains_unknown (test_guard.GuardTests.test_tiling_keeps_end_and_overflow_remains_unknown) ... ok
+test_korean_escape_remains_disqualifying (test_scope.ScopeTests.test_korean_escape_remains_disqualifying) ... ok
+test_non_korean_error_in_mixed_source_does_not_mean_korean_escape (test_scope.ScopeTests.test_non_korean_error_in_mixed_source_does_not_mean_korean_escape) ... ok
+test_default_delegates_current_without_loading_candidate (test_entrypoint.EntryTests.test_default_delegates_current_without_loading_candidate) ... ok
+test_invalid_mode_is_rejected (test_entrypoint.EntryTests.test_invalid_mode_is_rejected) ... ok
+test_worker_resolves_project_from_other_working_directory (test_entrypoint.EntryTests.test_worker_resolves_project_from_other_working_directory) ... ok
+test_strata_are_derived_from_old_train_not_expected_as_previous_files (test_audit.AuditTests.test_strata_are_derived_from_old_train_not_expected_as_previous_files) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.997s
+
+OK
+{'training_rows': 11875, 'counts': {'fc_a|0': 1593, 'hdbpmn|0': 8327, 'mixed|0': 555, 'mixed|1': 1400}, 'old_labeled_train': 1955, 'held_excluded': 386, 'GT_edits': 0, 'LoRA_steps': 0, 'experts_frozen': {'base_model': '/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6', 'base_model_weights_sha256': {'model.safetensors': '85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db'}, 'selected_adapter': '/home/data/ocr_radu_dual_route_20261113_01/epoch-2-adapter', 'selected_adapter_sha256': '9e786e53c6502c8a37f90b4614c1d568a90d8beda164968fc7f48cd4130b0f05', 'selected_on': 'new public-only continuation checkpoint+policy validation only', 'parent_adapter': '/home/user/Desktop/RADU/data/experiments/ocr_v2_vl_lora/train/best-adapter', 'parent_sha256': 'ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5', 'inference': {'model': '/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6', 'device': 'cuda:0', 'prompt': 'OCR:', 'min_pixels': 112896, 'max_pixels': 200704, 'max_sequence': 768, 'max_new_tokens': 128, 'generation_batch_size': 1, 'seed': 42}, 'do_sample': False, 'num_beams': 1, 'merged_weights': False, 'production_backend_changed': False, 'test_reselection': False, 'adoption_validation_pass': True}, 'previous_policy': {'enabled': True, 'threshold': 1.7188157048604304e-06, 'epoch': 8, 'adoption_qualified': False, 'purpose': 'validation-selected new candidate, fixed before test'}}

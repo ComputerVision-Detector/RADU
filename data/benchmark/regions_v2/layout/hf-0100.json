@@ -1,0 +1,109 @@
+{
+  "id": "hf-0100",
+  "image_sha256": "dcda1cdbced5ba3765af5ba066b7e10b574e8b34be2aa462ca3f836e6c209842",
+  "width": 3024,
+  "height": 4032,
+  "detector_seconds": 0.22590146190486848,
+  "regions": [
+    {
+      "id": "hf-0100-region-001",
+      "bbox": [
+        1308,
+        149,
+        1976,
+        287
+      ],
+      "kind": "text",
+      "order": 0,
+      "score": 0.40953144431114197,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    },
+    {
+      "id": "hf-0100-region-002",
+      "bbox": [
+        131,
+        273,
+        2677,
+        3588
+      ],
+      "kind": "text",
+      "order": 1,
+      "score": 0.5714278817176819,
+      "include": true,
+      "text": "",
+      "status": "draft",
+      "source": "PP-DocLayoutV3 proposal"
+    }
+  ],
+  "status": "draft",
+  "raw": {
+    "input_path": "/home/user/Desktop/RADU/HybridOCR/data/benchmark/qwen_ablation_pilot/images/hf-0100.png",
+    "page_index": null,
+    "boxes": [
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.40953144431114197,
+        "coordinate": [
+          1308,
+          149,
+          1976,
+          287
+        ],
+        "order": 1,
+        "polygon_points": [
+          [
+            1308.0,
+            149.0
+          ],
+          [
+            1976.0,
+            149.0
+          ],
+          [
+            1976.0,
+            287.0
+          ],
+          [
+            1308.0,
+            287.0
+          ]
+        ]
+      },
+      {
+        "cls_id": 22,
+        "label": "text",
+        "score": 0.5714278817176819,
+        "coordinate": [
+          131,
+          273,
+          2677,
+          3588
+        ],
+        "order": 2,
+        "polygon_points": [
+          [
+            131.0,
+            273.0
+          ],
+          [
+            2677.0,
+            273.0
+          ],
+          [
+            2677.0,
+            3588.0
+          ],
+          [
+            131.0,
+            3588.0
+          ]
+        ]
+      }
+    ]
+  },
+  "execution_source_sha256": "be5246438dee356ffb9eff00b940a516a78cb53d0f0021c2ce704174a12c1a85"
+}

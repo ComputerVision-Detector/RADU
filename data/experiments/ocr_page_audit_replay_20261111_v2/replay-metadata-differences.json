@@ -1,0 +1,29 @@
+[
+  {
+    "file": "audited-gt-v2.json",
+    "field": "revision",
+    "before": "v2: AI original-page left-to-right caption/header order, correcting v1 purely top-y sort; no inference text used",
+    "after": "v2: image-reviewed left-right captions/headers; order only; no text or geometry changes"
+  },
+  {
+    "file": "fp201-audit-v2.json",
+    "prediction_id": "hf-0013/det-0001",
+    "field": "reason",
+    "before": "Partial repeated text in larger crop, not confirmed whole-region duplicate. Header NO fragment overlaps larger NO/year header or int[] fragment overlaps full code line; classify granularity/merge, retain partial_duplicate_candidate tag.",
+    "after": "Partial repeated text in larger crop, not confirmed whole-region duplicate; header fragment or int[] fragment. Preserve partial-overlap tag."
+  },
+  {
+    "file": "fp201-audit-v2.json",
+    "prediction_id": "hf-0048/det-0001",
+    "field": "reason",
+    "before": "Partial repeated text in larger crop, not confirmed whole-region duplicate. Header NO fragment overlaps larger NO/year header or int[] fragment overlaps full code line; classify granularity/merge, retain partial_duplicate_candidate tag.",
+    "after": "Partial repeated text in larger crop, not confirmed whole-region duplicate; header fragment or int[] fragment. Preserve partial-overlap tag."
+  },
+  {
+    "file": "fp201-audit-v2.json",
+    "prediction_id": "hf-0137/det-0065",
+    "field": "reason",
+    "before": "Partial repeated text in larger crop, not confirmed whole-region duplicate. Header NO fragment overlaps larger NO/year header or int[] fragment overlaps full code line; classify granularity/merge, retain partial_duplicate_candidate tag.",
+    "after": "Partial repeated text in larger crop, not confirmed whole-region duplicate; header fragment or int[] fragment. Preserve partial-overlap tag."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "protected_files": 29908,
+  "original_LoRAs_GT_inputs_and_diagnostic_artifacts_unchanged": true,
+  "canonical_changed_existing_files": [
+    "src/cv/ocr_dual_route_worker.py",
+    "src/web/frontend/app.js",
+    "src/web/frontend/index.html"
+  ],
+  "original_deployment_unchanged": true,
+  "release": "radu-cv-final-2026-11-14",
+  "release_binding_sha256": "b83086f4e5228d46d86a0a9c6593fb19d4d6608a8d36fafbf503bbab52cba83d",
+  "web_E2E_conditions": 4,
+  "OCR_regions": 206,
+  "route_and_crop_order_preserved": true,
+  "saved_and_reopened": true,
+  "Python_tests_passed": {
+    "modes-green": 6,
+    "lora-tests": 13,
+    "analysis-tests": 6
+  },
+  "known_preexisting_failure": "HEIF decoder dependency missing; reproduced with original backend",
+  "LoRA_optimizer_steps": 0,
+  "GT_edits": 0,
+  "health": "ok",
+  "GPU_state": "1743, /usr/libexec/gnome-remote-desktop-daemon, 392 MiB\n"
+}

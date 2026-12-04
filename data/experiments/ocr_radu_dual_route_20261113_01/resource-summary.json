@@ -1,0 +1,24 @@
+{
+  "training_optimizer_steps": 2480,
+  "training_forwards": 19840,
+  "training_plus_validation_reload_seconds": 909.566404976882,
+  "validation_calls": 11012,
+  "native_test_calls": 4851,
+  "benchmark_calls": 9801,
+  "cold_calls": 278,
+  "full_pipeline_calls": 274,
+  "GT_edits": 0,
+  "parent_updates": 0,
+  "extra_raw_sources": 0,
+  "package_installs": 0,
+  "paid_resources": 0,
+  "peak_training_allocated": 3180313088,
+  "project_disk_free_GiB": 8.505592346191406,
+  "artifact_disk_free_GiB": 967.1219253540039,
+  "notes": "Stage wall times overlap training+validation; do not sum twice. RAM/PSI snapshots, not continuous profiling.",
+  "full_pipeline_four_page_wall": {
+    "parent": 45.66024019010365,
+    "router": 56.03615751117468,
+    "ratio": 1.2272418471272057
+  }
+}

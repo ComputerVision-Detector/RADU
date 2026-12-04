@@ -1,0 +1,86 @@
+{
+  "name": "latin_weighted-epoch-2",
+  "checkpoint": "data/experiments/ocr_model_only_20261112/latin_weighted/epoch-2-adapter",
+  "metrics": {
+    "all": {
+      "samples": 244,
+      "substitutions": 531,
+      "deletions": 101,
+      "insertions": 133,
+      "errors": 765,
+      "reference_units": 5613,
+      "cer_micro": 0.1362907536076964,
+      "cer_no_space_micro": 0.140897212543554,
+      "exact_match_rate": 0.22540983606557377,
+      "empty_reference_insertions": 0
+    },
+    "strata": {
+      "korean": {
+        "samples": 82,
+        "substitutions": 188,
+        "deletions": 28,
+        "insertions": 36,
+        "errors": 252,
+        "reference_units": 1695,
+        "cer_micro": 0.1486725663716814,
+        "cer_no_space_micro": 0.1712121212121212,
+        "exact_match_rate": 0.15853658536585366,
+        "empty_reference_insertions": 0
+      },
+      "mixed": {
+        "samples": 79,
+        "substitutions": 262,
+        "deletions": 35,
+        "insertions": 74,
+        "errors": 371,
+        "reference_units": 2761,
+        "cer_micro": 0.1343716044911264,
+        "cer_no_space_micro": 0.14017857142857143,
+        "exact_match_rate": 0.06329113924050633,
+        "empty_reference_insertions": 0
+      },
+      "latin": {
+        "samples": 78,
+        "substitutions": 79,
+        "deletions": 38,
+        "insertions": 21,
+        "errors": 138,
+        "reference_units": 1118,
+        "cer_micro": 0.12343470483005367,
+        "cer_no_space_micro": 0.1056338028169014,
+        "exact_match_rate": 0.44871794871794873,
+        "empty_reference_insertions": 0
+      },
+      "other": {
+        "samples": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 2,
+        "errors": 4,
+        "reference_units": 39,
+        "cer_micro": 0.10256410256410256,
+        "cer_no_space_micro": 0.05263157894736842,
+        "exact_match_rate": 0.4,
+        "empty_reference_insertions": 0
+      },
+      "latin_including_mixed": {
+        "samples": 157,
+        "substitutions": 341,
+        "deletions": 73,
+        "insertions": 95,
+        "errors": 509,
+        "reference_units": 3879,
+        "cer_micro": 0.13121938643980408,
+        "cer_no_space_micro": 0.129560915275201,
+        "exact_match_rate": 0.25477707006369427,
+        "empty_reference_insertions": 0
+      }
+    }
+  },
+  "failures": [],
+  "epoch": 2,
+  "step": 586,
+  "mean_CE": 0.4078495500250986,
+  "mean_KL": 0.0,
+  "seconds": 111.08502605929971
+}

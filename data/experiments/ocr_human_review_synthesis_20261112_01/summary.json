@@ -1,0 +1,51 @@
+{
+  "received_notes": 18,
+  "queue_total": 54,
+  "first_pass_completed": 18,
+  "first_pass_remaining": 0,
+  "followup_unreviewed": 36,
+  "original_verdict_counts": {
+    "crop_scope": 2,
+    "model_error": 7,
+    "no_issue": 5,
+    "detector": 4
+  },
+  "technical_status_counts": {
+    "reported_content_issue": 13,
+    "no_content_issue_reported": 2,
+    "scope_limited_no_issue": 3
+  },
+  "detector_labeled_gt_crop_cases": [
+    "R008",
+    "R019",
+    "R020"
+  ],
+  "scope_limited_no_issue": [
+    "R025",
+    "R032",
+    "R037"
+  ],
+  "same_crop_lora_regression_supported": [
+    "R013",
+    "R014",
+    "R019",
+    "R038"
+  ],
+  "low_quality_hypotheses_not_causal_proof": [
+    "R008",
+    "R013",
+    "R050"
+  ],
+  "original_labels_and_comments_preserved": true,
+  "new_reference_transcriptions": 0,
+  "new_model_calls": 0,
+  "optimizer_steps": 0,
+  "gt_edits": 0,
+  "app_edits": 0,
+  "caveats": [
+    "18 deliberately selected diagnostic cases; not a random test sample",
+    "no accuracy/error-rate estimate from the review counts",
+    "technical interpretation does not overwrite reviewer verdicts",
+    "no_issue can be limited to a line/crop, not a detector/order/semantic pass"
+  ]
+}

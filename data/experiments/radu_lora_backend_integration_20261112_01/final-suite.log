@@ -1,0 +1,68 @@
+/home/user/Desktop/RADU/.venv/lib/python3.10/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+.......HTML comparison: /tmp/tmppw2c4w8z/index.html (1 samples)
+MATERIALIZE 1/1; failures=1
+..MATERIALIZE 1/1; failures=0
+.MATERIALIZE 1/1; failures=0
+............................................................E..F.....................E...........[RADU] analysis_start session=session-2 engine=none requested_device=cpu input=20x10
+..[RADU] analysis_start session=session-1 engine=paddleocrv6 requested_device=gpu:0 input=20x10
+[RADU] ocr_success session=session-1 engine=paddleocrv6 model=PP-OCRv6 device=gpu:0 lines=1 valid_boxes=1 sample_lines=[{"text": "\uc2dc\uc791", "bbox": [2.0, 2.0, 8.0, 6.0]}]
+..../home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1112 20:25:52.228456 3618335 gpu_resources.cc:114] Please NOTE: device: 0, GPU Compute Capability: 8.9, Driver API Version: 13.0, Runtime API Version: 12.6
+.............s......................./home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/experiments/ocr_review_batch_20261111/review/draft.json' mode='r' encoding='UTF-8'>
+  base=json.load(open(RUN/'review/draft.json'));base['pages']=base['pages'][:1];base['pages'][0]['regions']=base['pages'][0]['regions'][:2]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/experiments/ocr_review_batch_20261111/batch/plan.json' mode='r' encoding='UTF-8'>
+  plan=json.load(open(RUN/'batch/plan.json'));self.assertEqual(len(plan['changed13']),13);self.assertEqual(len(plan['targets']),15)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='configs/ocr_v2_vl_lora.json' mode='r' encoding='UTF-8'>
+  lock=dict(config=json.load(open('configs/ocr_v2_vl_lora.json')),hashes={str(self.root/'batch-adapter'):sha256(self.root/'batch-adapter')},plan_sha256=sha256(self.root/'plan.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:83: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkh075gow/new-bundle/draft.json' mode='r' encoding='UTF-8'>
+  output=self.root/'new-bundle';build(output);draft=json.load(open(output/'draft.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...../home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:17: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/experiments/ocr_review_batch_20261111/review/risk-items.json' mode='r' encoding='UTF-8'>
+  risk=json.load(open(RUN/'review/risk-items.json'));self.assertEqual(risk['unique_items'],60);self.assertFalse(risk['unresolved_links'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.....................................................{"pages": 17, "regions": 479, "unique_risks": 60, "unresolved": []}
+[1/1] hf-0000: 1 line proposals
+.........................
+======================================================================
+ERROR: test_multipage_korean_pdf (test_hybrid.HybridTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_hybrid.py", line 98, in test_multipage_korean_pdf
+    self.assertTrue(render_pdf(('한국어 English → 다음\n'*180)).startswith(b'%PDF-'))
+  File "/home/user/Desktop/RADU/src/hybrid/pdf.py", line 10, in render_pdf
+    from reportlab.pdfbase import pdfmetrics
+ModuleNotFoundError: No module named 'reportlab'
+
+======================================================================
+ERROR: test_both_adapters_active_but_only_vision_updates (test_ocr_clean_vision.VisualAdaptationContract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_ocr_clean_vision.py", line 25, in test_both_adapters_active_but_only_vision_updates
+    from peft import get_peft_model,LoraConfig
+ModuleNotFoundError: No module named 'peft'
+
+======================================================================
+FAIL: test_upload_save_and_pdf_uses_human_edits (test_hybrid.HybridTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_hybrid.py", line 61, in test_upload_save_and_pdf_uses_human_edits
+    self.assertEqual(pdf.status_code,200)
+AssertionError: 503 != 200
+
+======================================================================
+FAIL: test_avif_and_heif_uploads_normalize_to_png (test_image_upload.ImageUploadTests) (image_format='HEIF')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_image_upload.py", line 89, in test_avif_and_heif_uploads_normalize_to_png
+    self.fail(f"{image_format} decoder dependency is not installed")
+AssertionError: HEIF decoder dependency is not installed
+
+----------------------------------------------------------------------
+Ran 236 tests in 2.689s
+
+FAILED (failures=2, errors=2, skipped=1)

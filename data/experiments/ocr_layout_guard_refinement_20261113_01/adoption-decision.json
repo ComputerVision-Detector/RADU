@@ -1,0 +1,24 @@
+{
+  "adopt": false,
+  "reasons": [
+    "Validation improvement gate not passed",
+    "fc_a: clean test CER/exact regressed",
+    "hdbpmn: clean test CER/exact regressed",
+    "mixed: clean test CER/exact regressed",
+    "No meaningful dataset gain isolated by page bootstrap",
+    "Math-reference test regressed",
+    "Fully included native word presence regressed",
+    "i=0: required content absent",
+    "until in time: required content absent"
+  ],
+  "selected_on_validation": {
+    "scale": 2,
+    "mode": "packed"
+  },
+  "application_changed": false,
+  "exploratory_reused_test": true,
+  "anchors_recovered": {
+    "i=0": false,
+    "until in time": false
+  }
+}

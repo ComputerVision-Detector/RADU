@@ -1,0 +1,18 @@
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+W1109 22:42:52.224735 102323 gpu_resources.cc:114] Please NOTE: device: 0, GPU Compute Capability: 8.9, Driver API Version: 13.0, Runtime API Version: 12.8
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/nn/layer/norm.py:818: UserWarning: When training, we now always track global mean and variance.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/user/Desktop/RADU/src/training/ocr_finetune.py", line 249, in <module>
+    if __name__=='__main__':main()
+  File "/home/user/Desktop/RADU/src/training/ocr_finetune.py", line 246, in main
+    elif a.stage in ['smoke','train']:train(config,out,a.stage=='smoke')
+  File "/home/user/Desktop/RADU/src/training/ocr_finetune.py", line 191, in train
+    if required>logits.shape[1]:raise ValueError('CTC alignment too short')
+ValueError: CTC alignment too short
+Skipping import of the encryption module.

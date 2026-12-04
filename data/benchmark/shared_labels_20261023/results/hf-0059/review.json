@@ -1,0 +1,27 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "year month day (\n\n- 추론 기반 기법\n\n- 주문을 하는 개업으로 추론 과정에 산정망을 이용.\n\n- 통계기반 기법과 추론 기반 기법 타이 → 배치학습.\n\nL통계기반 기법: 원체 데이터를 SVD로\n\n추론기반기법: 에이맥스를 이용해 선정망으로\n\n- 여기서 추론이란 추론 단어가 주어졌을 때 인간에 묻은 단어가 들어가는 각을 추측하는 작업\n\n- 이것질 추론문제를 풀고 학습하는 것이 추론기반 개념이 다루는 문제\n\n- 결국 통계는 추론이든 단어 분산 표현을 얻는 것이 목표\n\n단어를\n\n- 평균이 벡터로 변환하는 이유\n\n- 선행의 입력층의 뉴런 수를 고정할 수 있음.\n\n- 완전연결계층은 이전 층의 모든 뉴런이 다음층의 모든 뉴런과 연결되어 있는 중\n\n- 관련혈계층의 계산은 행렬 곱으로 수행할 수 있음.\n\n- Word 2vec\n\n- 단어를 산성 밖으로 학습하여 의미를 삼은 일정 벡터, 즉 단어 분산 표현을 만든 알고리즘.\n\n- (CBOW 모델)\n\n- 증 액호그램이 맥락을 전향하게 추측하는 것.\n\n- 맥락으로부터 타겟을 추측하는 용도의 신경망\n\n이 목적을 위해 학습 진행시\n\n타겟: 중앙 단어, 그 주변 단어들이 맥락.\n\n단어 의미가 반영된 '단어 분산 표현' 이론\n\n- 원칙의 뉴런 수를 입력 층의 뉴런 수 보다 적게 하는 이유\n\n- 인식에 단어 예측에 필요한 정보를 간결하게 담기 되어\n\n결과적으로 일정 벡터 표현을 얻을 수 있다.\n\nCBOW 모델은 사후 확률을 모델링\n",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.0682836240157485,
+    "inference_seconds": 13.219912614906207,
+    "total_seconds": 15.553569060983136,
+    "input_tokens": 9669,
+    "generated_tokens": 589,
+    "peak_allocated_mib": 17722.94970703125,
+    "peak_reserved_mib": 18228.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

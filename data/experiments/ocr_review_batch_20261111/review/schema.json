@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RADU independent review export",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "bundle_id",
+    "input_lock_sha256",
+    "revision",
+    "test_mode",
+    "pages",
+    "history"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "bundle_id": {
+      "type": "string"
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "image_id",
+          "regions",
+          "completeness",
+          "review_status"
+        ],
+        "properties": {
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "image_id",
+                "annotation_id",
+                "bbox",
+                "text",
+                "type",
+                "include",
+                "ignore_reason",
+                "order",
+                "uncertainty",
+                "active",
+                "review_status",
+                "reviewer",
+                "reviewed_at",
+                "source_version",
+                "human_verified"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "additional_validation": "Runtime validates IDs, bounds, provenance, human attestation and page completion; see review_bundle.py"
+}

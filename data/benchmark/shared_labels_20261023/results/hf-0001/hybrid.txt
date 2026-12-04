@@ -1,0 +1,20 @@
+↓
+Final RMSNorm
+\[ [N,2\beta\beta_0] \]
+↓
+Logits
+Unembedding
+\[ [N,2\beta\beta_0] \rightarrow \text{Linear } 2\beta\beta_0 \rightarrow 2\beta\beta_0 \rightarrow [N,2\beta\beta_0] \]
+↓
+Logits
+\[ [N, 2\alpha\beta\alpha\beta] \]
+↓ ←
+Transformer 叠码
+Token Generator
+logits [♫] 王晓梦 王纪明
+Tempature
+(2016.08)
+Sampling
+Scator token id.
+NextToken
+- Transformer 模型 Embedding → Block → Final Item → Unembedding. 75.02.

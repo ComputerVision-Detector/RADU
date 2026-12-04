@@ -1,0 +1,22 @@
+test_analysis_endpoint_accepts_body_larger_than_previous_upload_limit (test_image_upload.ImageUploadTests) ... ok
+test_analysis_endpoint_passes_normalized_tiff_to_worker (test_image_upload.ImageUploadTests) ... ok
+test_avif_and_heif_uploads_normalize_to_png (test_image_upload.ImageUploadTests) ... test_gif_is_normalized_using_its_first_frame (test_image_upload.ImageUploadTests) ... ok
+test_large_canvas_dimensions_are_not_rejected_by_fixed_pixel_limit (test_image_upload.ImageUploadTests) ... ok
+test_pdf_input_is_rejected_with_explicit_message (test_image_upload.ImageUploadTests) ... ok
+test_svg_is_rasterized_to_png (test_image_upload.ImageUploadTests) ... ok
+test_svg_with_entity_declaration_is_rejected (test_image_upload.ImageUploadTests) ... ok
+test_tiff_is_normalized_to_browser_friendly_png (test_image_upload.ImageUploadTests) ... ok
+test_unrecognized_bytes_return_a_clear_client_error (test_image_upload.ImageUploadTests) ... ok
+
+======================================================================
+FAIL: test_avif_and_heif_uploads_normalize_to_png (test_image_upload.ImageUploadTests) (image_format='HEIF')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_image_upload.py", line 89, in test_avif_and_heif_uploads_normalize_to_png
+    self.fail(f"{image_format} decoder dependency is not installed")
+AssertionError: HEIF decoder dependency is not installed
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.046s
+
+FAILED (failures=1)

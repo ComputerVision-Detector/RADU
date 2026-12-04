@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "validation": {
+      "root_fraction_candidate": 6,
+      "operator_code_candidate": 6,
+      "mixed_candidate": 6,
+      "plain_text_control": 6
+    },
+    "test": {
+      "root_fraction_candidate": 6,
+      "operator_code_candidate": 6,
+      "mixed_candidate": 4,
+      "plain_text_control": 6
+    }
+  },
+  "base_without_LoRA": true,
+  "OCR_cap": 128,
+  "formula_cap": 512,
+  "selection_uses_GT_for_candidate_strata_only": true,
+  "no_formula_structure_GT": true,
+  "not_in_main_router": true,
+  "notes": "plain publisher transcription cannot certify LaTeX semantic or structural accuracy"
+}

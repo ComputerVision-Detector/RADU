@@ -1,0 +1,10 @@
+{
+  "regex": "sqrt|[=<>^+*/%{}\\[\\]_|\\\\×÷≤≥≠≈∑∫√πΔδ−-]|\\b(?:if|else|while|for|return|int|float|bool|true|false)\\b",
+  "priority": "Hangul/Jamo first; symbols/code/no-Latin next; remaining English text",
+  "proxy_only": true,
+  "train_counts": {
+    "english_text": 9193,
+    "math_code": 1282,
+    "korean": 1400
+  }
+}

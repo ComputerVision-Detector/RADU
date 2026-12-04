@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "korean",
+    "page_id": "hf-0137",
+    "mode": "auto",
+    "engine": "paddleocrvl16routed",
+    "request_url": "http://100.116.246.125:8860/api/analyze?ocr_engine=paddleocrvl16routed&device=gpu%3A0",
+    "http_status": 200,
+    "session_id": "4fbca32741e649d1831677ad4298f0f1",
+    "boxes": 83,
+    "Text_elements": 83,
+    "relations": 79,
+    "ui_wall_seconds": null,
+    "recovered_initial_UI_request": true,
+    "route_counts": {
+      "parent": 56,
+      "diagram": 27
+    },
+    "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+    "saved_and_reopened": true,
+    "document": "http-results/korean-auto.json"
+  },
+  {
+    "kind": "korean",
+    "page_id": "hf-0137",
+    "mode": "korean",
+    "engine": "paddleocrvl16lora",
+    "request_url": "http://100.116.246.125:8860/api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0",
+    "http_status": 200,
+    "session_id": "9e972ebac1b643fa9339fe6c726e1b82",
+    "boxes": 83,
+    "Text_elements": 83,
+    "relations": 79,
+    "ui_wall_seconds": 18.613951101899147,
+    "recovered_initial_UI_request": false,
+    "route_counts": null,
+    "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+    "saved_and_reopened": true,
+    "document": "http-results/korean-korean.json"
+  },
+  {
+    "kind": "english_diagram",
+    "page_id": "hdbpmn:ex07_writer0088",
+    "mode": "auto",
+    "engine": "paddleocrvl16routed",
+    "request_url": "http://100.116.246.125:8860/api/analyze?ocr_engine=paddleocrvl16routed&device=gpu%3A0",
+    "http_status": 200,
+    "session_id": "8b6120f94f1a4d878c98b61354199220",
+    "boxes": 20,
+    "Text_elements": 20,
+    "relations": 20,
+    "ui_wall_seconds": 14.231029849965125,
+    "recovered_initial_UI_request": false,
+    "route_counts": {
+      "parent": 1,
+      "diagram": 19
+    },
+    "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+    "saved_and_reopened": true,
+    "document": "http-results/english_diagram-auto.json"
+  },
+  {
+    "kind": "english_diagram",
+    "page_id": "hdbpmn:ex07_writer0088",
+    "mode": "korean",
+    "engine": "paddleocrvl16lora",
+    "request_url": "http://100.116.246.125:8860/api/analyze?ocr_engine=paddleocrvl16lora&device=gpu%3A0",
+    "http_status": 200,
+    "session_id": "09f72a877dd540c8ad3aa18a022d5470",
+    "boxes": 20,
+    "Text_elements": 20,
+    "relations": 20,
+    "ui_wall_seconds": 12.578485399950296,
+    "recovered_initial_UI_request": false,
+    "route_counts": null,
+    "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+    "saved_and_reopened": true,
+    "document": "http-results/english_diagram-korean.json"
+  }
+]

@@ -1,0 +1,14 @@
+test_avif_and_heif_uploads_normalize_to_png (test_image_upload.ImageUploadTests) ... 
+======================================================================
+FAIL: test_avif_and_heif_uploads_normalize_to_png (test_image_upload.ImageUploadTests) (image_format='HEIF')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_image_upload.py", line 89, in test_avif_and_heif_uploads_normalize_to_png
+    self.fail(f"{image_format} decoder dependency is not installed")
+AssertionError: HEIF decoder dependency is not installed
+
+----------------------------------------------------------------------
+Ran 1 test in 0.016s
+
+FAILED (failures=1)
+Same HEIF dependency failure reproduced against unmodified server-before backend; no packages changed.

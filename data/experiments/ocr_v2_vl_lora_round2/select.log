@@ -1,0 +1,14 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 18010.84it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"inference": "validation.predictions.json", "done": 4, "total": 297, "seconds": 0.7794470912776887}
+{"inference": "validation.predictions.json", "done": 44, "total": 297, "seconds": 5.011697154957801}
+{"inference": "validation.predictions.json", "done": 84, "total": 297, "seconds": 8.553174157161266}
+{"inference": "validation.predictions.json", "done": 124, "total": 297, "seconds": 12.127451826352626}
+{"inference": "validation.predictions.json", "done": 164, "total": 297, "seconds": 15.991905936039984}
+{"inference": "validation.predictions.json", "done": 204, "total": 297, "seconds": 19.148932276293635}
+{"inference": "validation.predictions.json", "done": 244, "total": 297, "seconds": 21.016804908402264}
+{"inference": "validation.predictions.json", "done": 284, "total": 297, "seconds": 24.03641648311168}
+{"chosen": "parent_continue", "CER": 0.12791733475859612}

@@ -1,0 +1,936 @@
+{
+  "phase": "test",
+  "groups": {
+    "fc_a": {
+      "native_all": {
+        "cases": 693,
+        "reference_chars": 4727,
+        "pages": 78,
+        "A": {
+          "errors": 1198,
+          "cer": 0.25343769832874974,
+          "exact": 327,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 1268,
+          "cer": 0.2682462449756717,
+          "exact": 321,
+          "improved": 5,
+          "regressed": 21,
+          "exact_gained": 0,
+          "exact_lost": 6,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.014808546646921938,
+          "page_bootstrap_95": {
+            "low": 0.0035898240725210236,
+            "high": 0.028902012275682395,
+            "pages": 78,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 1206,
+          "cer": 0.2551301036598265,
+          "exact": 323,
+          "improved": 14,
+          "regressed": 15,
+          "exact_gained": 2,
+          "exact_lost": 6,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0016924053310767928
+        },
+        "OLD_C": {
+          "errors": 1208,
+          "cer": 0.2555532049925957,
+          "exact": 318,
+          "improved": 10,
+          "regressed": 19,
+          "exact_gained": 1,
+          "exact_lost": 10,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0021155066638459913
+        }
+      },
+      "native_clean": {
+        "cases": 692,
+        "reference_chars": 4709,
+        "pages": 78,
+        "A": {
+          "errors": 1193,
+          "cer": 0.2533446591633043,
+          "exact": 327,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 1263,
+          "cer": 0.26820981100021235,
+          "exact": 321,
+          "improved": 5,
+          "regressed": 21,
+          "exact_gained": 0,
+          "exact_lost": 6,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.014865151836908048,
+          "page_bootstrap_95": {
+            "low": 0.003602666478230508,
+            "high": 0.029023336427859515,
+            "pages": 78,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 1201,
+          "cer": 0.25504353365895094,
+          "exact": 323,
+          "improved": 14,
+          "regressed": 15,
+          "exact_gained": 2,
+          "exact_lost": 6,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0016988744956466342
+        },
+        "OLD_C": {
+          "errors": 1203,
+          "cer": 0.25546825228286263,
+          "exact": 318,
+          "improved": 10,
+          "regressed": 19,
+          "exact_gained": 1,
+          "exact_lost": 10,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0021235931195582925
+        }
+      },
+      "native_risk": {
+        "cases": 1,
+        "reference_chars": 18,
+        "pages": 1,
+        "A": {
+          "errors": 5,
+          "cer": 0.2777777777777778,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 5,
+          "cer": 0.2777777777777778,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 1,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 5,
+          "cer": 0.2777777777777778,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "OLD_C": {
+          "errors": 5,
+          "cer": 0.2777777777777778,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        }
+      },
+      "native_clean_intervened": {
+        "cases": 53,
+        "reference_chars": 794,
+        "pages": 36,
+        "A": {
+          "errors": 267,
+          "cer": 0.336272040302267,
+          "exact": 10,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 337,
+          "cer": 0.4244332493702771,
+          "exact": 4,
+          "improved": 5,
+          "regressed": 21,
+          "exact_gained": 0,
+          "exact_lost": 6,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.08816120906801007,
+          "page_bootstrap_95": {
+            "low": 0.02358414811522767,
+            "high": 0.1642204306219391,
+            "pages": 36,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 257,
+          "cer": 0.3236775818639798,
+          "exact": 9,
+          "improved": 10,
+          "regressed": 5,
+          "exact_gained": 1,
+          "exact_lost": 2,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": -0.012594458438287154
+        },
+        "OLD_C": {
+          "errors": 269,
+          "cer": 0.33879093198992444,
+          "exact": 5,
+          "improved": 7,
+          "regressed": 11,
+          "exact_gained": 0,
+          "exact_lost": 5,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0025188916876574307
+        }
+      },
+      "detector_complete_single": {
+        "cases": 566,
+        "reference_chars": 3329,
+        "pages": 77,
+        "A": {
+          "errors": 764,
+          "cer": 0.22949834785220788,
+          "exact": 268,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 764,
+          "cer": 0.22949834785220788,
+          "exact": 268,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 77,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 896,
+          "cer": 0.2691498948633223,
+          "exact": 230,
+          "improved": 5,
+          "regressed": 66,
+          "exact_gained": 1,
+          "exact_lost": 39,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.03965154701111445
+        },
+        "OLD_C": {
+          "errors": 821,
+          "cer": 0.24662060678882547,
+          "exact": 251,
+          "improved": 7,
+          "regressed": 32,
+          "exact_gained": 4,
+          "exact_lost": 21,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.017122258936617604
+        }
+      }
+    },
+    "hdbpmn": {
+      "native_all": {
+        "cases": 3923,
+        "reference_chars": 23640,
+        "pages": 92,
+        "A": {
+          "errors": 4424,
+          "cer": 0.1871404399323181,
+          "exact": 2303,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 4550,
+          "cer": 0.1924703891708968,
+          "exact": 2295,
+          "improved": 2,
+          "regressed": 22,
+          "exact_gained": 1,
+          "exact_lost": 9,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.00532994923857868,
+          "page_bootstrap_95": {
+            "low": 0.002691621148718264,
+            "high": 0.008291806250654123,
+            "pages": 92,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 4940,
+          "cer": 0.2089678510998308,
+          "exact": 2224,
+          "improved": 1,
+          "regressed": 127,
+          "exact_gained": 0,
+          "exact_lost": 79,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.02182741116751269
+        },
+        "OLD_C": {
+          "errors": 4556,
+          "cer": 0.19272419627749576,
+          "exact": 2275,
+          "improved": 7,
+          "regressed": 52,
+          "exact_gained": 6,
+          "exact_lost": 34,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.005583756345177665
+        }
+      },
+      "native_clean": {
+        "cases": 2746,
+        "reference_chars": 15497,
+        "pages": 92,
+        "A": {
+          "errors": 2844,
+          "cer": 0.1835193908498419,
+          "exact": 1644,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 2844,
+          "cer": 0.1835193908498419,
+          "exact": 1644,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 92,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 3193,
+          "cer": 0.20603987868619733,
+          "exact": 1596,
+          "improved": 1,
+          "regressed": 71,
+          "exact_gained": 0,
+          "exact_lost": 48,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.022520487836355425
+        },
+        "OLD_C": {
+          "errors": 2930,
+          "cer": 0.18906885203587792,
+          "exact": 1622,
+          "improved": 4,
+          "regressed": 34,
+          "exact_gained": 4,
+          "exact_lost": 26,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.005549461186036007
+        }
+      },
+      "native_risk": {
+        "cases": 1177,
+        "reference_chars": 8143,
+        "pages": 88,
+        "A": {
+          "errors": 1580,
+          "cer": 0.19403168365467272,
+          "exact": 659,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 1706,
+          "cer": 0.20950509640181753,
+          "exact": 651,
+          "improved": 2,
+          "regressed": 22,
+          "exact_gained": 1,
+          "exact_lost": 9,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.015473412747144788,
+          "page_bootstrap_95": {
+            "low": 0.008140321258485315,
+            "high": 0.023585007608222006,
+            "pages": 88,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 1747,
+          "cer": 0.2145400957877932,
+          "exact": 628,
+          "improved": 0,
+          "regressed": 56,
+          "exact_gained": 0,
+          "exact_lost": 31,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.020508412133120473
+        },
+        "OLD_C": {
+          "errors": 1626,
+          "cer": 0.1996807073560113,
+          "exact": 653,
+          "improved": 3,
+          "regressed": 18,
+          "exact_gained": 2,
+          "exact_lost": 8,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.005649023701338573
+        }
+      },
+      "native_clean_intervened": {
+        "cases": 0,
+        "reference_chars": 0,
+        "pages": 0,
+        "A": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null
+        },
+        "NEW": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null,
+          "page_bootstrap_95": null
+        },
+        "OLD_B": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null
+        },
+        "OLD_C": {
+          "errors": 0,
+          "cer": null,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": null
+        }
+      },
+      "detector_complete_single": {
+        "cases": 636,
+        "reference_chars": 3982,
+        "pages": 85,
+        "A": {
+          "errors": 515,
+          "cer": 0.12933199397287795,
+          "exact": 417,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 515,
+          "cer": 0.12933199397287795,
+          "exact": 417,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 85,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 721,
+          "cer": 0.18106479156202912,
+          "exact": 361,
+          "improved": 0,
+          "regressed": 75,
+          "exact_gained": 0,
+          "exact_lost": 56,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.05173279758915118
+        },
+        "OLD_C": {
+          "errors": 584,
+          "cer": 0.14665996986438976,
+          "exact": 388,
+          "improved": 2,
+          "regressed": 37,
+          "exact_gained": 1,
+          "exact_lost": 30,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.017327975891511804
+        }
+      }
+    },
+    "mixed": {
+      "native_all": {
+        "cases": 235,
+        "reference_chars": 4401,
+        "pages": 17,
+        "A": {
+          "errors": 675,
+          "cer": 0.15337423312883436,
+          "exact": 45,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 686,
+          "cer": 0.15587366507611905,
+          "exact": 45,
+          "improved": 2,
+          "regressed": 2,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.002499431947284708,
+          "page_bootstrap_95": {
+            "low": -0.00043421859699594025,
+            "high": 0.007913918900517646,
+            "pages": 17,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 1428,
+          "cer": 0.32447171097477845,
+          "exact": 31,
+          "improved": 2,
+          "regressed": 28,
+          "exact_gained": 0,
+          "exact_lost": 14,
+          "failure_cases": 0,
+          "length_limit_cases": 3,
+          "delta_cer": 0.1710974778459441
+        },
+        "OLD_C": {
+          "errors": 688,
+          "cer": 0.15632810724835264,
+          "exact": 42,
+          "improved": 4,
+          "regressed": 7,
+          "exact_gained": 0,
+          "exact_lost": 3,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.002953874119518291
+        }
+      },
+      "native_clean": {
+        "cases": 192,
+        "reference_chars": 3363,
+        "pages": 17,
+        "A": {
+          "errors": 545,
+          "cer": 0.16205768658935474,
+          "exact": 36,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 547,
+          "cer": 0.16265239369610468,
+          "exact": 36,
+          "improved": 2,
+          "regressed": 1,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0005947071067499256,
+          "page_bootstrap_95": {
+            "low": -0.001321003963011889,
+            "high": 0.003895524402284739,
+            "pages": 17,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 1291,
+          "cer": 0.38388343740707703,
+          "exact": 25,
+          "improved": 1,
+          "regressed": 24,
+          "exact_gained": 0,
+          "exact_lost": 11,
+          "failure_cases": 0,
+          "length_limit_cases": 3,
+          "delta_cer": 0.22182575081772227
+        },
+        "OLD_C": {
+          "errors": 559,
+          "cer": 0.16622063633660422,
+          "exact": 33,
+          "improved": 3,
+          "regressed": 7,
+          "exact_gained": 0,
+          "exact_lost": 3,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.004162949747249479
+        }
+      },
+      "native_risk": {
+        "cases": 43,
+        "reference_chars": 1038,
+        "pages": 11,
+        "A": {
+          "errors": 130,
+          "cer": 0.1252408477842004,
+          "exact": 9,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 139,
+          "cer": 0.13391136801541426,
+          "exact": 9,
+          "improved": 0,
+          "regressed": 1,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.008670520231213872,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.03776621552604693,
+            "pages": 11,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 137,
+          "cer": 0.13198458574181118,
+          "exact": 6,
+          "improved": 1,
+          "regressed": 4,
+          "exact_gained": 0,
+          "exact_lost": 3,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.00674373795761079
+        },
+        "OLD_C": {
+          "errors": 129,
+          "cer": 0.12427745664739884,
+          "exact": 9,
+          "improved": 1,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": -0.0009633911368015414
+        }
+      },
+      "native_clean_intervened": {
+        "cases": 3,
+        "reference_chars": 49,
+        "pages": 3,
+        "A": {
+          "errors": 18,
+          "cer": 0.3673469387755102,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 20,
+          "cer": 0.40816326530612246,
+          "exact": 0,
+          "improved": 2,
+          "regressed": 1,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.04081632653061224,
+          "page_bootstrap_95": {
+            "low": -0.125,
+            "high": 0.2222222222222222,
+            "pages": 3,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 18,
+          "cer": 0.3673469387755102,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "OLD_C": {
+          "errors": 18,
+          "cer": 0.3673469387755102,
+          "exact": 0,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        }
+      },
+      "detector_complete_single": {
+        "cases": 6,
+        "reference_chars": 74,
+        "pages": 2,
+        "A": {
+          "errors": 15,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "NEW": {
+          "errors": 15,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0,
+          "page_bootstrap_95": {
+            "low": 0.0,
+            "high": 0.0,
+            "pages": 2,
+            "samples": 5000
+          }
+        },
+        "OLD_B": {
+          "errors": 15,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "improved": 0,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": 0.0
+        },
+        "OLD_C": {
+          "errors": 11,
+          "cer": 0.14864864864864866,
+          "exact": 1,
+          "improved": 1,
+          "regressed": 0,
+          "exact_gained": 0,
+          "exact_lost": 0,
+          "failure_cases": 0,
+          "length_limit_cases": 0,
+          "delta_cer": -0.05405405405405406
+        }
+      }
+    }
+  },
+  "word_presence": {
+    "crops": 590,
+    "reference_word_observations": 1293,
+    "methods": {
+      "A": {
+        "found": 916,
+        "recall": 0.708430007733952
+      },
+      "NEW": {
+        "found": 916,
+        "recall": 0.708430007733952
+      },
+      "OLD_B": {
+        "found": 914,
+        "recall": 0.7068832173240526
+      },
+      "OLD_C": {
+        "found": 908,
+        "recall": 0.7022428460943542
+      }
+    }
+  },
+  "scorable_cases": 6059,
+  "methods": {
+    "A": {
+      "interventions": 0,
+      "failures": 0,
+      "limits": 0
+    },
+    "NEW": {
+      "interventions": 175,
+      "failures": 0,
+      "limits": 0
+    },
+    "OLD_B": {
+      "interventions": 0,
+      "failures": 0,
+      "limits": 5
+    },
+    "OLD_C": {
+      "interventions": 0,
+      "failures": 0,
+      "limits": 1
+    }
+  }
+}

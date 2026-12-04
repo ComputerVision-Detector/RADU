@@ -1,0 +1,50 @@
+제빵스 팁플린, 앤드류 리
+부속질의
+SELECT orderid AS 주문번호, saleprice AS 판매가격x
+FROM Orders
+WHERE saleprice > (SELECT AVG(saleprice) FROM Orders);
+REPLACE
+SELECT book AS 도서번호,
+REPLACE(bookname, '축구', '농구') AS 변경된 쇄명,
+publisher AS 출판사, price AS 가격
+FROM Book
+WHERE bookname LIKE '※축구/'
+ADD
+SELECT orderid AS 주문번호, orderdate AS 주문일,
+DATE
+ADDDATE(orderdate, INTERVAL 10 DAY) AS 매출확정일
+FROM Orders;
+LS 상태 | LX 상태
+개념 - 본리 - 폴리
+LS 요청 | 커뮤 | 여기
+LX 요청 | 대기 | 대기
+ACID
+원자성 ; all or nothing - 회복관리자
+REDO (재실행) : START(COMMIT)
+일관성: 일관된 상태 유지 - 무결성 제약조건
+UNDO (취소): START/COMMIT
+고립성: 수행 중 게이트가 방지 - 동시성 제어
+지속성 : 완료된 건 영구 저장 - 회복
+오프
+비복벌기능
+유령데이터
+READ UNCOMMITTED
+0
+0
+0
+READ COMMITTED
+X
+0
+0
+REPEATABLE READ
+X
+X
+0
+SERIALIZABLE
+X
+X
+X
+SQL.
+데이블 | 행 | 열 | 기본키 | 샌덱드
+Firebase
+캘렉션 문서 필드 문서ID onSnapshot

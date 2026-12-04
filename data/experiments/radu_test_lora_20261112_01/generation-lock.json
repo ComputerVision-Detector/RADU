@@ -1,0 +1,42 @@
+{
+  "config": {
+    "model": "models/vision_language/PaddleOCR-VL-1.6",
+    "dataset": "/home/user/Desktop/RADU/data/experiments/radu_test_lora_20261112_01",
+    "output": "data/experiments/ocr_v2_vl_lora",
+    "seed": 42,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "batch_size": 2,
+    "accumulation": 4,
+    "epochs": 3,
+    "min_pixels": 112896,
+    "max_pixels": 200704,
+    "max_sequence": 768,
+    "max_new_tokens": 128,
+    "generation_batch_size": 1,
+    "prompt": "OCR:",
+    "device": "cuda:0",
+    "test_status": "exploratory: previous test results informed choosing this LoRA experiment"
+  },
+  "rows": 9109,
+  "row_hashes": {
+    "gt": "5a1f89af7bbd18fd84b74af605b11dd6844e864c1c9007233677dd22e3397a6e",
+    "det": "f2e95227baef7fba22ec64e486cdb8800d58ad018493ba726948f752d29207d9"
+  },
+  "base_load_seconds": 0.7139258249662817,
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "code_sha256": "97357a29d6968dcba27adfb1a2546e8e3e49fdce683d9c0aa4a1b0e6733f5b60",
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2"
+  }
+}

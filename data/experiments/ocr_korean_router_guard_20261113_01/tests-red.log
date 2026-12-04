@@ -1,0 +1,29 @@
+EE
+======================================================================
+ERROR: test_protocol (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_protocol
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/unittest/loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+  File "/home/data/ocr_korean_router_guard_20261113_01/test_protocol.py", line 2, in <module>
+    import protocol
+ModuleNotFoundError: No module named 'protocol'
+
+
+======================================================================
+ERROR: test_guard (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_guard
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/unittest/loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+  File "/home/data/ocr_korean_router_guard_20261113_01/test_guard.py", line 3, in <module>
+    from guard_net import tiles,aggregate
+ModuleNotFoundError: No module named 'guard_net'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (errors=2)

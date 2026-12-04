@@ -1,0 +1,11 @@
+test_empty_detection_is_valid_and_preserves_empty_result (test_integration.ContractTests) ... ok
+test_preserves_boxes_text_and_order_without_fake_ocr_confidence (test_integration.ContractTests) ... ok
+test_propagates_failed_bbox_instead_of_silent_empty_success (test_integration.ContractTests) ... ok
+test_rejects_crop_drift_instead_of_attaching_other_bbox_text (test_integration.ContractTests) ... ok
+test_rejects_permuted_or_missing_bbox_results (test_integration.ContractTests) ... ok
+test_rejects_unverified_third_expert (test_integration.ContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

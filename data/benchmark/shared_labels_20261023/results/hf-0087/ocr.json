@@ -1,0 +1,969 @@
+{
+  "text": "",
+  "lines": [],
+  "image": {
+    "width": 3024,
+    "height": 4032
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 3.3219,
+    "inference_seconds": 15.6271,
+    "adapter_wall_seconds": 21.32975994097069
+  },
+  "layout": [
+    {
+      "id": "layout-0001",
+      "type": "Box",
+      "bbox": [
+        2845.0800000000004,
+        42.84,
+        2923.2000000000003,
+        133.56
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0002",
+      "type": "Box",
+      "bbox": [
+        2792.1600000000003,
+        693.0,
+        3024,
+        781.2
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0003",
+      "type": "Box",
+      "bbox": [
+        2887.92,
+        748.44,
+        2971.0800000000004,
+        834.12
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0004",
+      "type": "Box",
+      "bbox": [
+        2792.1600000000003,
+        834.12,
+        3024,
+        924.84
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0005",
+      "type": "Box",
+      "bbox": [
+        2789.6400000000003,
+        977.7600000000001,
+        3024,
+        1118.88
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0006",
+      "type": "Box",
+      "bbox": [
+        2068.92,
+        987.84,
+        2131.92,
+        1068.48
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0007",
+      "type": "Box",
+      "bbox": [
+        2784.6000000000004,
+        1123.92,
+        3024,
+        1262.52
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0008",
+      "type": "Box",
+      "bbox": [
+        2789.6400000000003,
+        1267.5600000000002,
+        3024,
+        1413.72
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0009",
+      "type": "Box",
+      "bbox": [
+        2782.08,
+        1411.2,
+        3024,
+        1552.3200000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0010",
+      "type": "Box",
+      "bbox": [
+        2789.6400000000003,
+        1552.3200000000002,
+        3024,
+        1701.0
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0011",
+      "type": "Box",
+      "bbox": [
+        2784.6000000000004,
+        1695.96,
+        3024,
+        1776.6000000000001
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0012",
+      "type": "Box",
+      "bbox": [
+        2772.0,
+        1837.0800000000002,
+        3024,
+        1920.24
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0013",
+      "type": "Box",
+      "bbox": [
+        2774.52,
+        1980.72,
+        3024,
+        2136.96
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0014",
+      "type": "Box",
+      "bbox": [
+        2769.48,
+        2126.88,
+        3024,
+        2207.52
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0015",
+      "type": "Box",
+      "bbox": [
+        2777.04,
+        2273.04,
+        3024,
+        2353.6800000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0016",
+      "type": "Box",
+      "bbox": [
+        2772.0,
+        2421.7200000000003,
+        3024,
+        2497.32
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0017",
+      "type": "Box",
+      "bbox": [
+        2766.96,
+        2562.84,
+        3024,
+        2658.6000000000004
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0018",
+      "type": "Box",
+      "bbox": [
+        718.2,
+        2701.44,
+        791.2800000000001,
+        2777.04
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0019",
+      "type": "Box",
+      "bbox": [
+        2764.44,
+        2709.0,
+        3024,
+        2865.2400000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0020",
+      "type": "Box",
+      "bbox": [
+        0,
+        2852.6400000000003,
+        3024,
+        4032
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0021",
+      "type": "Box",
+      "bbox": [
+        2789.6400000000003,
+        3018.96,
+        2903.04,
+        3071.88
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0022",
+      "type": "Box",
+      "bbox": [
+        2789.6400000000003,
+        3616.2000000000003,
+        2895.48,
+        3686.76
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "type": "Table",
+      "bbox": [
+        2913.12,
+        1562.4,
+        2950.92,
+        1753.92
+      ],
+      "rows": 7,
+      "cols": 1,
+      "cells": [
+        {
+          "bbox": [
+            2913.12,
+            1562.4,
+            2950.92,
+            1572.48
+          ],
+          "row": 0,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0001"
+        },
+        {
+          "bbox": [
+            2913.12,
+            1572.48,
+            2950.92,
+            1597.68
+          ],
+          "row": 1,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0002"
+        },
+        {
+          "bbox": [
+            2913.12,
+            1597.68,
+            2950.92,
+            1610.28
+          ],
+          "row": 2,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0003"
+        },
+        {
+          "bbox": [
+            2913.12,
+            1610.28,
+            2950.92,
+            1706.04
+          ],
+          "row": 3,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0004"
+        },
+        {
+          "bbox": [
+            2913.12,
+            1706.04,
+            2950.92,
+            1716.12
+          ],
+          "row": 4,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0005"
+        },
+        {
+          "bbox": [
+            2913.12,
+            1716.12,
+            2950.92,
+            1743.84
+          ],
+          "row": 5,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0006"
+        },
+        {
+          "bbox": [
+            2913.12,
+            1743.84,
+            2950.92,
+            1753.92
+          ],
+          "row": 6,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text_ids": [],
+          "text": "",
+          "id": "rule-table-0001-cell-0007"
+        }
+      ],
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "outer_support": 0.704,
+        "ambiguous_boundary": false
+      },
+      "id": "rule-table-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      }
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2766.96,
+        3613.68,
+        2945.88,
+        3820.32
+      ],
+      "start": [
+        2769.48,
+        3616.2
+      ],
+      "end": [
+        2943.36,
+        3817.8
+      ],
+      "path": [
+        [
+          2769.48,
+          3616.2
+        ],
+        [
+          2943.36,
+          3817.8
+        ]
+      ],
+      "direction": "forward",
+      "source_id": "layout-0020",
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2759.4,
+        3628.8,
+        2898.0,
+        3747.24
+      ],
+      "start": [
+        2895.48,
+        3744.72
+      ],
+      "end": [
+        2761.92,
+        3631.32
+      ],
+      "path": [
+        [
+          2895.48,
+          3744.72
+        ],
+        [
+          2761.92,
+          3631.32
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": "layout-0020",
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0002",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2802.24,
+        398.16,
+        2938.32,
+        476.28
+      ],
+      "start": [
+        2935.8,
+        400.68
+      ],
+      "end": [
+        2804.76,
+        473.76
+      ],
+      "path": [
+        [
+          2935.8,
+          400.68
+        ],
+        [
+          2804.76,
+          473.76
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0003",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2759.4,
+        3774.96,
+        2898.0,
+        3832.92
+      ],
+      "start": [
+        2895.48,
+        3830.4
+      ],
+      "end": [
+        2761.92,
+        3777.48
+      ],
+      "path": [
+        [
+          2895.48,
+          3830.4
+        ],
+        [
+          2761.92,
+          3777.48
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": "layout-0020",
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0004",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2807.28,
+        259.56,
+        2940.84,
+        307.44
+      ],
+      "start": [
+        2809.8,
+        304.92
+      ],
+      "end": [
+        2938.32,
+        262.08
+      ],
+      "path": [
+        [
+          2809.8,
+          304.92
+        ],
+        [
+          2938.32,
+          262.08
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0005",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2772.0,
+        2464.56,
+        2908.08,
+        2477.16
+      ],
+      "start": [
+        2905.56,
+        2474.64
+      ],
+      "end": [
+        2774.52,
+        2467.08
+      ],
+      "path": [
+        [
+          2905.56,
+          2474.64
+        ],
+        [
+          2774.52,
+          2467.08
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0006",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        1191.96,
+        786.24,
+        1312.92,
+        811.44
+      ],
+      "start": [
+        1310.4,
+        788.76
+      ],
+      "end": [
+        1194.48,
+        808.92
+      ],
+      "path": [
+        [
+          1310.4,
+          788.76
+        ],
+        [
+          1194.48,
+          808.92
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0007",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2769.48,
+        2164.68,
+        2885.4,
+        2197.44
+      ],
+      "start": [
+        2882.88,
+        2194.92
+      ],
+      "end": [
+        2772.0,
+        2167.2
+      ],
+      "path": [
+        [
+          2882.88,
+          2194.92
+        ],
+        [
+          2772.0,
+          2167.2
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0008",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        1698.48,
+        3167.64,
+        1814.4,
+        3180.24
+      ],
+      "start": [
+        1811.88,
+        3177.72
+      ],
+      "end": [
+        1701.0,
+        3170.16
+      ],
+      "path": [
+        [
+          1811.88,
+          3177.72
+        ],
+        [
+          1701.0,
+          3170.16
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": "layout-0020",
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0009",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        1169.28,
+        1695.96,
+        1285.2,
+        1708.56
+      ],
+      "start": [
+        1282.68,
+        1706.04
+      ],
+      "end": [
+        1171.8,
+        1698.48
+      ],
+      "path": [
+        [
+          1282.68,
+          1706.04
+        ],
+        [
+          1171.8,
+          1698.48
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0010",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2837.52,
+        153.72,
+        2928.24,
+        226.8
+      ],
+      "start": [
+        2925.72,
+        156.24
+      ],
+      "end": [
+        2840.04,
+        224.28
+      ],
+      "path": [
+        [
+          2925.72,
+          156.24
+        ],
+        [
+          2840.04,
+          224.28
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0011",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "selected": null,
+  "eligible": [],
+  "criterion": "clean validation CER reduction >=0.5pp and exact nondecrease, no failures",
+  "validation_clean": {
+    "cases": 228,
+    "reference_chars": 4809,
+    "pages": 16,
+    "A": {
+      "errors": 668,
+      "cer": 0.1389062175088376,
+      "exact": 51,
+      "improved": 0,
+      "regressed": 0,
+      "same_error_count": 228,
+      "exact_gained": 0,
+      "exact_lost": 0,
+      "failure_cases": 0,
+      "length_limit_cases": 0,
+      "delta_cer": 0
+    },
+    "B": {
+      "errors": 1100,
+      "cer": 0.22873778332293615,
+      "exact": 44,
+      "improved": 0,
+      "regressed": 17,
+      "same_error_count": 211,
+      "exact_gained": 0,
+      "exact_lost": 7,
+      "failure_cases": 0,
+      "length_limit_cases": 2,
+      "delta_cer": 0.08983156581409857,
+      "page_bootstrap_95": {
+        "low": 0.005391727505211417,
+        "high": 0.24521579431204582,
+        "pages": 16,
+        "resamples": 5000,
+        "seed": 20261112,
+        "meaning": "paired page-cluster bootstrap; exploratory reused test, not writer-independent generalization"
+      }
+    },
+    "C": {
+      "errors": 680,
+      "cer": 0.14140153878145145,
+      "exact": 49,
+      "improved": 2,
+      "regressed": 8,
+      "same_error_count": 218,
+      "exact_gained": 0,
+      "exact_lost": 2,
+      "failure_cases": 0,
+      "length_limit_cases": 0,
+      "delta_cer": 0.002495321272613849,
+      "page_bootstrap_95": {
+        "low": -0.00025290745348913787,
+        "high": 0.006563871755428937,
+        "pages": 16,
+        "resamples": 5000,
+        "seed": 20261112,
+        "meaning": "paired page-cluster bootstrap; exploratory reused test, not writer-independent generalization"
+      }
+    }
+  },
+  "test_outputs_used": false,
+  "all_fixed_B_C_still_compared_on_test": true
+}

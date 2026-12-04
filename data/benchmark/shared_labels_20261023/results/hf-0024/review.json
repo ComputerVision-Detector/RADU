@@ -1,0 +1,94 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0003",
+      "text": "- 겨울에는 소멸 문제는 시모트는 밤식에서 더욱 심함."
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- ReLU 함수는 하양수일 때 그레인트는 1. 음수이면 0."
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "여러서 시모트에 비해 그레인트 소멸 발생 가능성이 낮음."
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "- 과소적함. → 모델용량을 크게하면 해결"
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "- 데이터에 비해 작은 용량이 모델을 사용해 오차가 높아지는 현상."
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "(1) 입력 → 선택의 → 출력."
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "- 축은 로컬이 있는 경우, 표현할 수 있는 함수가 제한적."
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "→ 아무리 데이터를 많이 봐도 모델 자체가 표현할 수 없는"
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "복잡한 관계는 제대로 학습을 못할 수 있음."
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "- 계층층의 최종목적은 일반화 능력을 최대화 하는 것."
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "- 과정적합"
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "- 너무 큰 모델이 데이터에 파도하게 적용하여 일반화 능력을 잃는 현상."
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "- 데이터 양을 늘려 해결."
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "- 데이터 증대 방법."
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "- 주변 데이터를 인위적으로 변형하여 데이터를 늘리는 방법"
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "- 분류 (classification)"
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "- 2010년 이산민 정부, MNIST, iris 등."
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "- sklearn에서 SVM, SVC"
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.110928076086566,
+    "inference_seconds": 15.186559242894873,
+    "total_seconds": 17.558775854995474,
+    "input_tokens": 7534,
+    "generated_tokens": 718,
+    "peak_allocated_mib": 17314.0361328125,
+    "peak_reserved_mib": 17508.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

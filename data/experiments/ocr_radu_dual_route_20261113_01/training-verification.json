@@ -1,0 +1,39 @@
+{
+  "optimizer_steps": 2480,
+  "expected_steps": 2480,
+  "training_input_forwards": 19840,
+  "exposures": {
+    "hdbpmn": 16654,
+    "fc_a": 3186
+  },
+  "adapter_max_change": 0.005454585887491703,
+  "frozen_parameters_unchanged": true,
+  "frozen_digest": {
+    "sha256": "071b600f4060f9b93de16b9d3b27c297d5a8a55f3556be5ed5dba6133e46baea",
+    "parameters": 905601648
+  },
+  "parent_preserved": true,
+  "public_only_continuation": true,
+  "fresh_reload_matches": 8,
+  "reload_cases": [
+    "native|fc_a:writer11_1|gt-178000",
+    "native|hdbpmn:ex00_writer0077|gt-8",
+    "native|hdbpmn:ex02_writer0067|gt-36",
+    "native|hdbpmn:ex03_writer0085|gt-57",
+    "native|hdbpmn:ex06_writer0069|gt-7",
+    "native|hdbpmn:ex07_writer0070|gt-39",
+    "native|hdbpmn:ex08_writer0081|gt-24",
+    "detected|public_validation_det|fc_a:writer12_7|det-0003"
+  ],
+  "seconds": 909.566404976882,
+  "resource": {
+    "peak_allocated": 3180313088,
+    "peak_reserved": 6064963584,
+    "disk_free_GiB": 967.206916809082,
+    "project_disk_free_GiB": 8.506465911865234,
+    "RAM_available": [
+      "MemAvailable:   41314436 kB"
+    ],
+    "PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86684702\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84976302\n"
+  }
+}

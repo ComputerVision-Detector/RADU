@@ -1,0 +1,27 @@
+Control Net
+- Control Net 이 필요한 이유. : Impointing 시, 분배기 변화 문제가 발생할 거 있기 때문.
+∴ pose를 길게 조건으로 볼 수 없음.
+- Control Net 핵심 개념: SD를 채워누더 학습 시에는 게 아니라, 기존 pretrained
+diffusion model
+- 대표조건: Canny Edge, Depth, Segmentation, Normal Map, Human Pose...
+中 균빈 연구에서는 [ Human Pose Control Net ]을 사용함 예정.
+$\Rightarrow$ 기존 U-Net에 Pose 정보를 보조 업력으로 넓게 되는 것인.
+- Pose Image 관?
+- 프레젠테이션 검토된 사람이 있다면, [ Original Image -> Pose Estimator -> Keypoints ] 윤으로
+Keypoints 가 모호된.
+해당 Keypoint 들을 skeleton으로 견뎌림. ㅋㅋ 이렇게 넓힌 잘못한 Image가 Control Net 이
+토머리는 Pose Control Image가 되는 것.
+- Pose Estimator와 Control Net의 차이.
+Pose Estimator: Image에서 사랑의 권한을 찾음. => Pose 축출
+Control Net: Pose 구조를 조건으로 사용해서 Diffusion 생성 결과의 지배를 제시한. => Pose를 냉정
+조건으로 사용.
+9 Control Net 이 U-Net 과 여량에 연결되는가?
+- Control Net이 Pose를 쳐내리라며, feature를 만들다. -D 이를 U-Net의 여러 Blackout
+residual 협력도 주인.
+- Zero Convolution 이 패 나오는가?
+- Zero Convolution: 철원 weight가 전부 O으로 초라된 convolution layer인.
+$\Rightarrow$ 이를 사용하는 아쉽: 차원옥리 Control Net이 강한 feature를 U-Net이 넓이버리면,
+기존의 pretrained SDEI 성능을 맞춰 주고 있기 때문.
+∵ 차원에는 [Control Net Output=0]으로 두고, 학습이 진행되면서 전환 pose condition이
+의미있는 Residual feature를 학습하게 될게 떠나서.
+"기준 model의 충격을 숙자하며, 새로운 조건을 추가"와 주 인게 된.

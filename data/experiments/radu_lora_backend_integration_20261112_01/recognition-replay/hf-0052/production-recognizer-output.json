@@ -1,0 +1,68 @@
+{
+  "lines": [
+    {
+      "id": "hf-0052-line-0002",
+      "text": "· softmax - with - Logss 계층",
+      "bbox": [
+        190,
+        395,
+        1017,
+        484
+      ],
+      "crop_sha256": "0e17cbfdf7bd81a633df1648119ea3bcc23052a0378411cfa2b94f70c08382d9",
+      "confidence": null
+    },
+    {
+      "id": "line-d4d02678-320c-4e2a-a15c-fe5a5ac7abd7",
+      "text": "· 자연어 처리",
+      "bbox": [
+        177,
+        795,
+        570,
+        903
+      ],
+      "crop_sha256": "fc3cea2496e9b39f9574e2cc92c1edf78b3dfedcfc1b347475ec37c14ff25ba0",
+      "confidence": null
+    },
+    {
+      "id": "line-8de86c00-4d1c-48d9-9b9e-79904570969b",
+      "text": "- 원가 평소 분하는 안어를 컴퓨터가 이해하도록 난도 기술",
+      "bbox": [
+        206,
+        893,
+        1925,
+        1031
+      ],
+      "crop_sha256": "c5e0dd6cbbf14b9c397741a3468f57e143d5db4e7e30d3a0f0cb86a70b8f8460",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 0.9895552573725581,
+    "peak_gpu_bytes": 1878266880,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

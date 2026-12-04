@@ -1,0 +1,45 @@
+{
+  "phase": "test",
+  "cases": 9401,
+  "unique_new_recognizer_inputs": 105,
+  "candidates": {
+    "NEW": {
+      "scale": 2,
+      "mode": "packed"
+    }
+  },
+  "intervention_and_fallbacks": {
+    "NEW|one_supported_region": 6234,
+    "NEW|hierarchical_text_regions": 125,
+    "NEW|intervened": 125,
+    "NEW|small_or_vertical": 2225,
+    "NEW|one_text_level": 128,
+    "NEW|math_structure_protected": 631,
+    "NEW|no_supported_proposals": 53,
+    "NEW|uncovered_ink": 5
+  },
+  "logical_calls": {
+    "NEW": 9401
+  },
+  "support_config": {
+    "score_min": 0.6,
+    "coverage_min": 0.85,
+    "parent_coverage_min": 0.9,
+    "max_depth": 3,
+    "max_nodes": 12,
+    "gap_min": 2,
+    "pad": 1,
+    "fraction_min_width": 0.26,
+    "fraction_max_width": 0.86,
+    "bar_darkness_tolerance": 25,
+    "duplicate_ink_fraction": 0.85,
+    "level_x_overlap": 0.25,
+    "level_y_overlap_max": 0.1,
+    "min_child_components": 2,
+    "min_child_height_fraction": 0.18,
+    "max_packed_aspect": 30
+  },
+  "version": "layout-guard-v2",
+  "seconds": 21.781,
+  "gt_used_for_proposals": false
+}

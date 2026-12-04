@@ -1,0 +1,30 @@
+model.
+[SD 1.5 Impainting Model.]
+Diffusion Inpainting
+[ Image + Mask + Prompt] => Input.
+Output: Mask Diffusion 22.
+Pose control
+(Utility)
+- pose estimator: head, shoulder, keep, knee, ankle
+Original - pose estimator - Control net pose - Diffusion
+keypoint-pose skeleton-control image-control net-U-Net condition
+Pseudo-ID
+Pseudo ID Consistency (case from all cases)
+Pseudo ID 関雑物 2段!!!
+seed水 2000.
+: pose, Viewpoint, Camera, Lighting, Location, Clothing.
+: pseudo appearance, Clothing, Body characteristics,
+reference, pseudo ID
+(x) identity pose 2010.
+A to C 75
+A
+Person ID
+Original image
+- Ael
+Person mask
+Pseudo ID lockup
+cell
+Boundary Box
+ID001 → PID001
+- Annulation
+- Person ID

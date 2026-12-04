@@ -1,0 +1,18 @@
+test_classification_and_scope_artifacts_are_complete (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_clear_matching_excludes_split_merge (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_file_drift_is_rejected (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_ignore_never_drops_mixed_valid_prediction (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_new_scope_mixed_prediction_kept_and_empty_output_counted (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_no_overwrite (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_one_to_one_is_distinct_from_split_diagnostic (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_order_only_preserves_strings_and_set (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_order_revision_changes_order_only (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_page_empty_missing_failure_preserves_denominator (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_paired_crop_denominators_and_nfc (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_review_exactly_covers_frozen_fp_ids (tests.test_ocr_page_audit.PageAuditTests) ... ok
+test_scope_keeps_legacy_immutable_and_tracks_changes (tests.test_ocr_page_audit.PageAuditTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.033s
+
+OK

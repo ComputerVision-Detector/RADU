@@ -1,0 +1,27 @@
+{
+  "seconds": 35.61485165031627,
+  "processed_crops": 330,
+  "target_evaluations": 105,
+  "unique_targets": 15,
+  "target_inputs": 105,
+  "companion_inputs": 225,
+  "versions": {
+    "python": "3.11.15",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "strict_load": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+  "optimizer_steps": 0,
+  "nonfinite_scores": 0,
+  "torch_deterministic_algorithms": false,
+  "tf32_matmul": false,
+  "cudnn_benchmark": false
+}

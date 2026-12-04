@@ -1,0 +1,155 @@
+[
+  {
+    "image_id": "hf-0005",
+    "source_regions": 2,
+    "included": 20,
+    "ignored": 14,
+    "notes": "Most body text absent from original2GT. Tensor-only shapes treated structured symbols, prose/code labels included. Tree connectors not characters of prose.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0008",
+    "source_regions": 30,
+    "included": 21,
+    "ignored": 10,
+    "notes": "Three structural arrows; first heading combines two detector regions. Several spelling/case discrepancies held. No semantic correction.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0013",
+    "source_regions": 25,
+    "included": 22,
+    "ignored": 7,
+    "notes": "Sticky note crosses earlier text; canceled lines held. Agent label added late in source order must precede definition.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0029",
+    "source_regions": 20,
+    "included": 22,
+    "ignored": 0,
+    "notes": "Text broadly covered; printed footer/header absent. Rho description split across GTs.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0033",
+    "source_regions": 20,
+    "included": 17,
+    "ignored": 9,
+    "notes": "Formula/matrix and top scribbles excluded. Crossed line ignored; prose covers classification/regression.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0048",
+    "source_regions": 21,
+    "included": 19,
+    "ignored": 6,
+    "notes": "Formulas excluded; overwritten heading held. Average pooling word 계산 is split by detector.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0052",
+    "source_regions": 3,
+    "included": 5,
+    "ignored": 0,
+    "notes": "One body line missing plus printed header; visible reverse-side show-through not target.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0057",
+    "source_regions": 22,
+    "included": 20,
+    "ignored": 4,
+    "notes": "Overwritten headings and source typos held; code-like explanatory text retained.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0077",
+    "source_regions": 5,
+    "included": 23,
+    "ignored": 8,
+    "notes": "Most edge-detection notes missing; formulas/vector arrays excluded; all visible prose enumerated. Printed header already GT.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0081",
+    "source_regions": 20,
+    "included": 16,
+    "ignored": 4,
+    "notes": "Overwritten words, annotation 에서 and line/superscript split; retain ambiguous spans in holds.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0087",
+    "source_regions": 21,
+    "included": 13,
+    "ignored": 9,
+    "notes": "Math-bearing prose represented as formula in legacy; retained as mixed math ignore pending separate math scoring. Plain prose included.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0088",
+    "source_regions": 6,
+    "included": 6,
+    "ignored": 0,
+    "notes": "Main prose covered. Footer GT is truncated at image edge; no inferred completion.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0090",
+    "source_regions": 28,
+    "included": 2,
+    "ignored": 27,
+    "notes": "Formula worksheet; text callouts split into three predicted boxes. Mixed math/prose unresolved; no pure text equation transcription invented.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0094",
+    "source_regions": 7,
+    "included": 12,
+    "ignored": 19,
+    "notes": "Large lower-page GT omission. Hard handwriting held individually; yield fraction and numeric scenarios excluded as structured math.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0098",
+    "source_regions": 25,
+    "included": 25,
+    "ignored": 1,
+    "notes": "Poem plus author line; missing first short line. No literary correction by known poem.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0111",
+    "source_regions": 28,
+    "included": 23,
+    "ignored": 5,
+    "notes": "CSS code; literal GT preserved unless held. Braces are isolated symbols; no semantic code fixes.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  },
+  {
+    "image_id": "hf-0137",
+    "source_regions": 3,
+    "included": 40,
+    "ignored": 50,
+    "notes": "Extensive missing prose and flowchart labels. Table digits, arrows and mathematical loop predicates excluded. Flowchart reading order not unique; spatial order is provisional, not human certified.",
+    "coverage": "AI_page_sweep_provisional; unresolved regions explicit; no human completeness certification",
+    "independent_human_review": false
+  }
+]

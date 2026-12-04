@@ -1,0 +1,30 @@
+{
+  "primary": {
+    "samples": 244,
+    "substitutions": 505,
+    "deletions": 101,
+    "insertions": 112,
+    "errors": 718,
+    "reference_units": 5613,
+    "cer_micro": 0.12791733475859612,
+    "cer_no_space_micro": 0.13044425087108014,
+    "exact_match_rate": 0.21311475409836064,
+    "empty_reference_insertions": 0
+  },
+  "full": {
+    "samples": 297,
+    "substitutions": 678,
+    "deletions": 132,
+    "insertions": 163,
+    "errors": 973,
+    "reference_units": 6865,
+    "cer_micro": 0.1417334304442826,
+    "cer_no_space_micro": 0.14836742016505203,
+    "exact_match_rate": 0.18855218855218855,
+    "empty_reference_insertions": 0
+  },
+  "runtime": {
+    "seconds": 27.048208050895482,
+    "failures": []
+  }
+}

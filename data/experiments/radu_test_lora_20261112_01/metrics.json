@@ -1,0 +1,158 @@
+{
+  "pages": 184,
+  "metrics": {
+    "gt": {
+      "fc_a": {
+        "base": {
+          "samples": 693,
+          "substitutions": 641,
+          "deletions": 140,
+          "insertions": 834,
+          "errors": 1615,
+          "reference_units": 4727,
+          "cer_micro": 0.34165432621112757,
+          "cer_no_space_micro": 0.31507459363170787,
+          "exact_match_rate": 0.43722943722943725,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 1615
+        },
+        "lora": {
+          "samples": 693,
+          "substitutions": 520,
+          "deletions": 277,
+          "insertions": 401,
+          "errors": 1198,
+          "reference_units": 4727,
+          "cer_micro": 0.25343769832874974,
+          "cer_no_space_micro": 0.18770875083500335,
+          "exact_match_rate": 0.47186147186147187,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 1198
+        }
+      },
+      "hdbpmn": {
+        "base": {
+          "samples": 3923,
+          "substitutions": 2806,
+          "deletions": 961,
+          "insertions": 1504,
+          "errors": 5271,
+          "reference_units": 23640,
+          "cer_micro": 0.22296954314720813,
+          "cer_no_space_micro": 0.21395939086294416,
+          "exact_match_rate": 0.5954626561305124,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 5271
+        },
+        "lora": {
+          "samples": 3923,
+          "substitutions": 2688,
+          "deletions": 1202,
+          "insertions": 534,
+          "errors": 4424,
+          "reference_units": 23640,
+          "cer_micro": 0.1871404399323181,
+          "cer_no_space_micro": 0.18358714043993232,
+          "exact_match_rate": 0.587050726484833,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 4424
+        }
+      }
+    },
+    "det_associated": {
+      "fc_a": {
+        "base": {
+          "samples": 652,
+          "substitutions": 519,
+          "deletions": 473,
+          "insertions": 1177,
+          "errors": 2169,
+          "reference_units": 4486,
+          "cer_micro": 0.48350423539901916,
+          "cer_no_space_micro": 0.4285043437426626,
+          "exact_match_rate": 0.40950920245398775,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 2169
+        },
+        "lora": {
+          "samples": 652,
+          "substitutions": 456,
+          "deletions": 571,
+          "insertions": 381,
+          "errors": 1408,
+          "reference_units": 4486,
+          "cer_micro": 0.3138653588943379,
+          "cer_no_space_micro": 0.25099788682789387,
+          "exact_match_rate": 0.42024539877300615,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 1408
+        }
+      },
+      "hdbpmn": {
+        "base": {
+          "samples": 2778,
+          "substitutions": 3415,
+          "deletions": 2123,
+          "insertions": 2435,
+          "errors": 7973,
+          "reference_units": 23679,
+          "cer_micro": 0.33671185438574264,
+          "cer_no_space_micro": 0.31276989512646514,
+          "exact_match_rate": 0.5003599712023038,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 7973
+        },
+        "lora": {
+          "samples": 2778,
+          "substitutions": 3476,
+          "deletions": 2276,
+          "insertions": 1892,
+          "errors": 7644,
+          "reference_units": 23679,
+          "cer_micro": 0.32281768655770937,
+          "cer_no_space_micro": 0.30144531594253987,
+          "exact_match_rate": 0.4895608351331893,
+          "empty_reference_insertions": 0,
+          "independent_DP_errors": 7644
+        }
+      }
+    }
+  },
+  "coverage": {
+    "fc_a": {
+      "gt_regions": 693,
+      "detections": 915,
+      "covered_gt": 664,
+      "missing_gt": 29,
+      "unmatched_detections": 263
+    },
+    "hdbpmn": {
+      "gt_regions": 3923,
+      "detections": 3578,
+      "covered_gt": 3763,
+      "missing_gt": 160,
+      "unmatched_detections": 800
+    }
+  },
+  "prediction_counts": {
+    "base": {
+      "rows": 9109,
+      "failures": 0,
+      "generation_limits": 0
+    },
+    "lora": {
+      "rows": 9109,
+      "failures": 0,
+      "generation_limits": 0
+    }
+  },
+  "gt_exclusions": 0,
+  "limitations": [
+    "publisher GT, not newly independently human-reviewed",
+    "native text regions vs native words: different scopes",
+    "GT-associated detector CER excludes missed GT and detections without GT; not full-page end-to-end CER",
+    "native XML bbox coordinates used directly, no orientation correction",
+    "deterministic geometric ordering is not ground-truth reading order",
+    "exact source-hash overlap audit does not establish writer or near-duplicate independence"
+  ]
+}

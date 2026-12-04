@@ -1,0 +1,16 @@
+test_disabled_candidate_preserves_old_route (test_protocol.ProtocolTests) ... ok
+test_fit_rejects_validation_and_unlabeled_input (test_protocol.ProtocolTests) ... ok
+test_guard_never_promotes_parent_to_english_adapter (test_protocol.ProtocolTests) ... ok
+test_hangul_and_mixed_are_positive_but_latin_and_formula_are_negative (test_protocol.ProtocolTests) ... ok
+test_uncertain_missing_guard_score_falls_back (test_protocol.ProtocolTests) ... ok
+test_blank_and_small_inputs_produce_finite_fixed_tiles (test_guard.GuardTests) ... ok
+test_mil_rejects_missing_tile_outputs (test_guard.GuardTests) ... ok
+test_mil_uses_any_positive_tile_without_changing_bbox_order (test_guard.GuardTests) ... ok
+test_non_rgb_is_rejected (test_guard.GuardTests) ... ok
+test_overflow_is_unknown_not_negative (test_guard.GuardTests) ... ok
+test_tiling_keeps_the_end_of_a_long_bbox (test_guard.GuardTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

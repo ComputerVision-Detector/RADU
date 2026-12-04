@@ -1,0 +1,15 @@
+{
+  "source": "data/experiments/ocr_page_audit_v1",
+  "source_manifest_sha256": "c3f54a8cbf59a225bc44e87ffa4c96b91ffcf271a46466945b1977cc1437a92e",
+  "validated_cached_files": 423,
+  "visual_review": "replayed frozen AI decisions; no new independent review",
+  "new_inference_inputs": 0,
+  "optimizer_steps": 0,
+  "counts": {
+    "split_merge_iou": 11,
+    "gt_missing": 94,
+    "excluded_region": 82,
+    "uncertain": 13,
+    "actual_nontext": 1
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0002",
+      "text": "∴ pose를 길게 조건으로 볼 수 없음.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "- 대표조건: Canny Edge, Depth, Segmentation, Normal Map, Human Pose...",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "diffusion model",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "중 균빈 연구에서는 [ Human Pose Control Net ]을 사용함 예정.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "$\\Rightarrow$ 기존 U-Net에 Pose 정보를 보조 입력으로 넣게 되는 것인.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "Keypoints 가 모호된.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "- Pose Image 관?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "- 프레젠테이션 검토된 사람이 있다면, [ Original Image -> Pose Estimator -> Keypoints ] 윤으로",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "해당 Keypoint 들을 skeleton으로 견뎌림. ㅋㅋ 이렇게 넓힌 잘못한 Image가 Control Net 이",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "토머리는 Pose Control Image가 되는 것.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "- Pose Estimator와 Control Net의 차이.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "Pose Estimator: Image에서 사람의 권장을 찾음. => Pose 추출",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "Control Net: Pose 구조를 조건으로 사용해서 Diffusion 생성 결과의 지배를 제시한. => Pose를 냉정",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "조건으로 사용.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "9 Control Net 이 U-Net 과 어떻게 연결되는가?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "- Control Net이 Pose를 쳐내리라며, feature를 만들다. -D 이를 U-Net의 여러 Blackout",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "residual 협력도 주인.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "- Zero Convolution 이 왜 나오는가?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "- Zero Convolution: 철원 weight가 전부 O으로 초기화된 convolution layer인.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "$\\Rightarrow$ 이를 사용하는 아쉽: 차원으로 Control Net이 강한 feature를 U-Net이 넣어버리면,",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "기존의 pretrained SDEI 성능을 맞춰 주고 있기 때문.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "∵ 차원에는 [Control Net Output=0]으로 두고, 학습이 진행되면서 전환 pose condition이",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "의미있는 Residual feature를 학습하게 될게 떠나서.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0026",
+      "text": "\"기준 model의 능력을 유지하며, 새로운 조건을 추가\"와 주어진게 된.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.0862616829108447,
+    "inference_seconds": 23.63463401608169,
+    "total_seconds": 25.885685908957385,
+    "input_tokens": 6806,
+    "generated_tokens": 1160,
+    "peak_allocated_mib": 17177.052734375,
+    "peak_reserved_mib": 17398.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

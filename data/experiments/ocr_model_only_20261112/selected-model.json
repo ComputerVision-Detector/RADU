@@ -1,0 +1,7 @@
+{
+  "name": "parent",
+  "adapter": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+  "original_parent": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+  "scope": "local research candidate only; existing application selection not modified",
+  "criterion": "parent included; strictly lower validation244 singleton CER, no-space CER non-increase, Latin-including-mixed CER non-increase, Korean-only CER <= parent+0.5 percentage point; select minimum passing CER; no test selection"
+}

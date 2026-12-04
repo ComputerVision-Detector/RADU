@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "split_sha256": "59d8d3f2fd815a8026335f7d242dec0b0340342c02499b908f43f42030ca495b",
+  "adapter": "qwen/training/best_adapter",
+  "prepared_source_sha256": "be5246438dee356ffb9eff00b940a516a78cb53d0f0021c2ce704174a12c1a85",
+  "detector": "PP-DocLayoutV3 local Paddle static weights",
+  "detector_threshold": 0.35,
+  "max_crops": 10,
+  "minimum_anchor_coverage": 0.9,
+  "padding_fraction": 0.008,
+  "image_budget_per_page": 4816896,
+  "crop_max_pixels": 1605632,
+  "crop_min_pixels": 200704,
+  "generation_max_new_tokens": 3072,
+  "do_sample": false,
+  "max_total_crop_tokens": 6144,
+  "modes": [
+    "semantic_regions",
+    "coverage_tiles"
+  ],
+  "coverage_tiles": "Three full-width overlapping tiles, 2.5% page height overlap per edge; layout-assisted low-crossing cuts near 1/3 and 2/3 height.",
+  "dedup": "Exact normalized suffix/prefix lines only, adjacent spatially overlapping crops; at least 12 nonspace characters.",
+  "guard": "Full-page fallback for failed/truncated/repetitive crop output, unsafe candidate coverage, or missing candidates; preserve all raw outputs.",
+  "selection": "validation only: select lowest guarded CER candidate; adopt if micro CER improves >=1pp, worsened pages <=20%, and median generation latency <=3x full-page; otherwise full-page default. Diagnose the same selected candidate on the reused test set without changing selection.",
+  "evaluation": "All requested pages; available raw text scored, runtime failure empty; no oracle masking or reference-guided crop selection.",
+  "annotation": "All proposals draft. Verified page labels do not imply verified region labels. Only explicit human-reviewed region labels can be exported for supervised training.",
+  "limits": [
+    "The test set is the previously inspected 24-page diagnostic set, not a new external holdout.",
+    "Layout model and OCR anchor coverage are predictions, not verified localization ground truth.",
+    "Crop inference has a larger total image/generation budget than one whole-page call; report crop count/tokens/latency."
+  ]
+}

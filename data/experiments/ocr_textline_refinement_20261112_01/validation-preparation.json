@@ -1,0 +1,65 @@
+{
+  "phase": "validation",
+  "cases": 297,
+  "unique_new_recognizer_inputs": 26,
+  "candidates": {
+    "N1": {
+      "scale": 1,
+      "mode": "independent"
+    },
+    "N2": {
+      "scale": 1,
+      "mode": "packed"
+    },
+    "N3": {
+      "scale": 2,
+      "mode": "independent"
+    },
+    "N4": {
+      "scale": 2,
+      "mode": "packed"
+    }
+  },
+  "intervention_and_fallbacks": {
+    "N1|fewer_than_two_proposals": 277,
+    "N2|fewer_than_two_proposals": 277,
+    "N3|fewer_than_two_proposals": 275,
+    "N4|fewer_than_two_proposals": 275,
+    "N1|one_text_level": 15,
+    "N2|one_text_level": 15,
+    "N3|one_text_level": 16,
+    "N4|one_text_level": 16,
+    "N3|supported_multiple_levels": 5,
+    "N3|intervened": 5,
+    "N4|supported_multiple_levels": 5,
+    "N4|intervened": 5,
+    "N1|supported_multiple_levels": 3,
+    "N1|intervened": 3,
+    "N2|supported_multiple_levels": 3,
+    "N2|intervened": 3,
+    "N1|uncovered_ink": 1,
+    "N2|uncovered_ink": 1,
+    "N1|small_or_vertical": 1,
+    "N2|small_or_vertical": 1,
+    "N3|small_or_vertical": 1,
+    "N4|small_or_vertical": 1
+  },
+  "logical_calls": {
+    "N1": 302,
+    "N2": 297,
+    "N3": 304,
+    "N4": 297
+  },
+  "support_config": {
+    "score_min": 0.6,
+    "min_height": 32,
+    "min_width": 48,
+    "max_rows": 6,
+    "coverage_min": 0.85,
+    "pad_height_fraction": 0.08,
+    "max_packed_aspect": 30
+  },
+  "version": "detector-supported-lines-v1",
+  "seconds": 1.817,
+  "gt_used_for_proposals": false
+}

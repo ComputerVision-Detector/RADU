@@ -1,0 +1,116 @@
+{
+  "schema": "radu-readonly-human-review-v1",
+  "created_at": "2026-11-12T13:22:52.966Z",
+  "original_gt_edited": false,
+  "adapter_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+  "notes": {
+    "mixed|hf-0013|hf-0013-line-0019": {
+      "review_id": "R001",
+      "verdict": "crop_scope",
+      "comment": "1. 비스듬한 문자열을 인식하며, 이전 텍스트(증핵하 담누이는)까지 bbox에 포함되는 문제가 발생.\n2. '능력'을 '누격'으로 인식함.",
+      "updated_at": "2026-11-12T13:12:26.521Z"
+    },
+    "det|fc_a:writer6_14|det-0017": {
+      "review_id": "R002",
+      "verdict": "model_error",
+      "comment": "'Output'을 'Outport'로 인식함.",
+      "updated_at": "2026-11-12T13:12:49.962Z"
+    },
+    "mixed|hf-0111|hf-0111-line-0025": {
+      "review_id": "R007",
+      "verdict": "no_issue",
+      "comment": "완벽함. 문제 없음.",
+      "updated_at": "2026-11-12T13:13:08.947Z"
+    },
+    "gt|hdbpmn:ex09_writer0092|gt-63": {
+      "review_id": "R008",
+      "verdict": "detector",
+      "comment": "'download'를 'cloucad'로 인식함. 흐릿한 것이 문제로 판단됨.",
+      "updated_at": "2026-11-12T13:14:01.118Z"
+    },
+    "gt|hdbpmn:ex00_writer0094|gt-21": {
+      "review_id": "R013",
+      "verdict": "model_error",
+      "comment": "''evaluate'를 'introduce'로 인식함. 흐릿한 것이 문제로 판단됨.",
+      "updated_at": "2026-11-12T13:14:39.619Z"
+    },
+    "gt|fc_a:writer30_7|gt-95004": {
+      "review_id": "R014",
+      "verdict": "crop_scope",
+      "comment": "이전 문자열(i=0)까지 bbox에 포함되었지만, 검출을 한 내용은 한 줄의 문자열(swapped = false)뿐임. 'i=0 swapped=false'가 맞음.",
+      "updated_at": "2026-11-12T13:15:19.379Z"
+    },
+    "mixed|hf-0008|hf-0008-line-0010": {
+      "review_id": "R019",
+      "verdict": "detector",
+      "comment": "명확하게 인식되는 알파벳 'ids'가 한자 '记录'로 인식되었음.",
+      "updated_at": "2026-11-12T13:15:49.478Z"
+    },
+    "gt|fc_a:writer6_14b|gt-161026": {
+      "review_id": "R020",
+      "verdict": "detector",
+      "comment": "Output (-b+sqrt(delta))/2a 해당 수식을 제대로 도출하지 못함.",
+      "updated_at": "2026-11-12T13:16:17.149Z"
+    },
+    "det|fc_a:writer13_12|det-0008": {
+      "review_id": "R025",
+      "verdict": "no_issue",
+      "comment": "검출 완벽하게 됐음.",
+      "updated_at": "2026-11-12T13:10:02.439Z"
+    },
+    "gt|hdbpmn:ex01_writer0094|gt-20": {
+      "review_id": "R026",
+      "verdict": "model_error",
+      "comment": "알파벳은 세 개 'out'인데 α 기호로 인식함.",
+      "updated_at": "2026-11-12T13:16:57.637Z"
+    },
+    "gt|fc_a:writer30_14|gt-109033": {
+      "review_id": "R031",
+      "verdict": "model_error",
+      "comment": "숫자 '6'과 영어 'b' 사이의 혼란이 확인됨.",
+      "updated_at": "2026-11-12T13:17:17.856Z"
+    },
+    "gt|hdbpmn:ex02_writer0088|gt-16": {
+      "review_id": "R032",
+      "verdict": "no_issue",
+      "comment": "검출 완벽하게 됐음.",
+      "updated_at": "2026-11-12T13:03:38.956Z"
+    },
+    "appdet|hf-0013|det-0025": {
+      "review_id": "R037",
+      "verdict": "no_issue",
+      "comment": "검출 완벽하게 됐음.",
+      "updated_at": "2026-11-12T13:04:00.239Z"
+    },
+    "det|hdbpmn:ex07_writer0096|det-0017": {
+      "review_id": "R038",
+      "verdict": "detector",
+      "comment": "bbox내의 일부 단어(until in time)가 누락됨.",
+      "updated_at": "2026-11-12T13:11:28.169Z"
+    },
+    "det|fc_a:writer6_14b|det-0016": {
+      "review_id": "R043",
+      "verdict": "model_error",
+      "comment": "1. 'k = '이 인식되지 않는데 인식함.\n2. 분자의 'Δ'를 'a'로 인식. \n3. 분모의 'a'를 'n'으로 인식.",
+      "updated_at": "2026-11-12T13:21:21.969Z"
+    },
+    "det|hdbpmn:ex07_writer0094|det-0006": {
+      "review_id": "R044",
+      "verdict": "no_issue",
+      "comment": "",
+      "updated_at": "2026-11-12T13:21:17.115Z"
+    },
+    "gt|fc_a:writer23_7|gt-108015": {
+      "review_id": "R049",
+      "verdict": "model_error",
+      "comment": "'-' 기호를 '>' 기호로 인식함.",
+      "updated_at": "2026-11-12T13:22:06.993Z"
+    },
+    "gt|hdbpmn:ex06_writer0088|gt-20": {
+      "review_id": "R050",
+      "verdict": "model_error",
+      "comment": "'Pinboard'를 'Pmball'로 인식함. 흔들린 사진이 문제인 것으로 판단됨.",
+      "updated_at": "2026-11-12T13:22:45.960Z"
+    }
+  }
+}

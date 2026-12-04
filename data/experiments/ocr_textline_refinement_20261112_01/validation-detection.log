@@ -1,0 +1,7 @@
+/home/user/Desktop/HybridOCR/.venv/lib/python3.10/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+{"phase": "validation", "rois_done": 1, "rois_total": 297, "actual_calls": 2, "geometry_skips": 0, "failures": 0, "wall_seconds": 1.06}
+{"phase": "validation", "rois_done": 100, "rois_total": 297, "actual_calls": 200, "geometry_skips": 0, "failures": 0, "wall_seconds": 11.19}
+{"phase": "validation", "rois_done": 200, "rois_total": 297, "actual_calls": 400, "geometry_skips": 0, "failures": 0, "wall_seconds": 25.52}
+{"phase": "validation", "rois_done": 297, "rois_total": 297, "actual_calls": 592, "geometry_skips": 2, "failures": 0, "wall_seconds": 30.49}
+{"phase": "validation", "scales": [1, 2], "actual_calls": 592, "geometry_skips": 2, "failures": 0, "load_seconds": 0.7143213208764791, "wall_seconds": 30.489039740059525, "roi_inputs": 297, "weights_unchanged": true}

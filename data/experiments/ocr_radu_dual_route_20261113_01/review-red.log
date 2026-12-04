@@ -1,0 +1,27 @@
+test_loss_mass_is_balanced_without_korean_samples (test_protocol.ProtocolTests) ... ok
+test_no_qualified_combination_disables_new_adapter (test_protocol.ProtocolTests) ... FAIL
+test_public_training_excludes_korean_replay_and_structure_completion (test_protocol.ProtocolTests) ... ok
+test_selection_uses_eligible_validation_only_with_fewer_switches_tie (test_protocol.ProtocolTests) ... ok
+test_training_rejects_page_not_in_manifest_train (test_protocol.ProtocolTests) ... ok
+test_third_failing_bbox_is_journaled_before_fatal_stop (test_failure_receipt.FailureReceiptTests) ... FAIL
+
+======================================================================
+FAIL: test_no_qualified_combination_disables_new_adapter (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/data/ocr_radu_dual_route_20261113_01/test_protocol.py", line 19, in test_no_qualified_combination_disables_new_adapter
+    self.assertEqual(r['diagram_choices'],0)
+AssertionError: 99 != 0
+
+======================================================================
+FAIL: test_third_failing_bbox_is_journaled_before_fatal_stop (test_failure_receipt.FailureReceiptTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/data/ocr_radu_dual_route_20261113_01/test_failure_receipt.py", line 12, in test_third_failing_bbox_is_journaled_before_fatal_stop
+    p=pathlib.Path(d)/'inference-failures.jsonl';self.assertTrue(p.exists(),'fatal bbox must be preserved')
+AssertionError: False is not true : fatal bbox must be preserved
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+FAILED (failures=2)

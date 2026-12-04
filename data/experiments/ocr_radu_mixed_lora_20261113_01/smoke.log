@@ -1,0 +1,15 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 13413.44it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "smoke/before", "done": 8, "total": 8, "failures": 0, "seconds": 0.82308783615008}
+{"stage": "smoke", "epoch": 1, "step": 1, "total_steps": 1, "loss": 0.3801438510417938, "lr": 1.0000000000000002e-06, "seconds": 0.38838057266548276, "resource": {"meminfo": ["MemTotal:       65551696 kB", "MemAvailable:   40694996 kB"], "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86593825\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84885896\n", "disk_free_GiB": 12.487781524658203, "gpu_peak_allocated_bytes": 2996820480, "gpu_peak_reserved_bytes": 3831496704}}
+/home/user/Desktop/RADU/.cache/venvs/train/lib/python3.11/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in models/vision_language/PaddleOCR-VL-1.6 - will assume that the vocabulary was not modified.
+  warnings.warn(
+{"stage": "smoke/epoch-1-validation", "done": 8, "total": 8, "failures": 0, "seconds": 0.5290910340845585}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 14340.55it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+{"stage": "smoke/fresh-reload", "done": 8, "total": 8, "failures": 0, "seconds": 0.5090693142265081}

@@ -1,0 +1,9 @@
+k[7,8,64] \rightarrow [2,8,64]
+U[2,8,64] \rightarrow [2,8,64]
+K와 V의 동일한 크기인 9_mul (Q multipli\(\)는 동일한 크기의 K와 V를 곱함)
+Causal Mask 생성 [2, 2]
+Sliding window mask 추가 [2,2]
+QK^T
+Q = [2,8,8,64]
+K = [2,8,8,64]
+einsum \rightarrow [2,8,2,2]

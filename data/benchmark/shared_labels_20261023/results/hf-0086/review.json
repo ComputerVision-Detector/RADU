@@ -1,0 +1,32 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- 하나의 이미지를 여러기(스케일)에서 밝혀보면서 작은 세부 정보부터 큰 규모까지 분해하는 방법.\n- SIFT (Scale-Invariant Feature Transform)\n  L 크기가 좋아져도 같은 특징을 찾아내라고 하는 알고리즘.\n- 다중스케일 영상을 구성하는 방법\n  1. 파라미드 방법\n  L 물체의 가까이 밀어짐에 따라 물체의 평가 작가는 현상을 모방\n  L 연속적인 스케일도 졸릴 수 있는 한계가 있음.\n  2. 가우시안 스무딩 방법\n  L 가가 밀어져면 세부 내용이 검증 흐려지는 현상 보냈다\n  L 표준편차 σ를 연속된 값으로 조절 가능.\n  L 연속 공간에서 유도한 수식과 알려줌을 디지털 공간으로 변환해 사용할 수 있는 장점.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- SIFT\n  - 1단계. 다중 스케일 영상 구축\n  - 가우시안 스무딩과 파라미드 방법을 결합하여 다중 스케일 영상 정책.\n  2단계. 다중 스케일 영상에 이분 검증\n  - 정규 라플라시안을 사용하지만 DOG를 사용하여 계산 시간을 획기적으로 줄임.\n  3단계: 극점 검출\n  - 좌표원 균형의 특징 가능성 맵 (에 비해에 역제를 적용하여 극점을 찾고\n  - 특징점을 취함.\n  - 이차식을 여러 스케일로 만들어 놓고, 어떤 픽셀이 주변 픽셀보다\n  특별히 뛰는 지점을 찾는 것.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.1175386320101097,
+    "inference_seconds": 11.451509009930305,
+    "total_seconds": 13.826608425937593,
+    "input_tokens": 8322,
+    "generated_tokens": 514,
+    "peak_allocated_mib": 17464.24853515625,
+    "peak_reserved_mib": 17920.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

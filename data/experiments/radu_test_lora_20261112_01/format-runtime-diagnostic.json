@@ -1,0 +1,36 @@
+{
+  "raw_TeX_marker_diagnostic": {
+    "base": {
+      "gt": {
+        "rows": 4616,
+        "with_tex_marker": 203
+      },
+      "det": {
+        "rows": 4493,
+        "with_tex_marker": 226
+      }
+    },
+    "lora": {
+      "gt": {
+        "rows": 4616,
+        "with_tex_marker": 5
+      },
+      "det": {
+        "rows": 4493,
+        "with_tex_marker": 6
+      }
+    }
+  },
+  "inference_seconds_by_scope": {
+    "base": {
+      "gt": 136.36920264083892,
+      "det": 131.86495567392558
+    },
+    "lora": {
+      "gt": 175.3469536434859,
+      "det": 177.2159962905571
+    }
+  },
+  "scope": "format indicator only, not character accuracy; no output normalization or label changes",
+  "method": "literal backslash followed by ASCII letter, ( or [; verified against explicit TeX/plain strings"
+}

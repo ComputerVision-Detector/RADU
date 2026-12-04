@@ -1,0 +1,56 @@
+{
+  "lines": [
+    {
+      "id": "hf-0005-line-0001",
+      "text": "output Projection",
+      "bbox": [
+        1203,
+        206,
+        1779,
+        300
+      ],
+      "crop_sha256": "11d7c7ceaf11a5edd50c2313c19e4ee6695c835c14efcb0d1ccca05aaebfaf0d",
+      "confidence": null
+    },
+    {
+      "id": "line-215ebf63-31c7-4df3-be52-8138f34469f7",
+      "text": "- input [2,4096]",
+      "bbox": [
+        1603,
+        306,
+        2117,
+        387
+      ],
+      "crop_sha256": "fcb5f77ad2195cd6226cca6656c2621c81b2cb67ecbf1a92b5ad0b18b21ad6b6",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 0.7299881740473211,
+    "peak_gpu_bytes": 1868202496,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}

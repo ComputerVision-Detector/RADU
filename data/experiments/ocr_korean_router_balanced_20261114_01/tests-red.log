@@ -1,0 +1,93 @@
+test_english_symbol_and_code_are_separate (test_protocol.ProtocolTests) ... FAIL
+test_korean_overrides_embedded_math_and_latin (test_protocol.ProtocolTests) ... FAIL
+test_missing_stratum_cannot_silently_change_balance (test_protocol.ProtocolTests) ... FAIL
+test_selector_preserves_korean_and_english_before_math_optimization (test_protocol.ProtocolTests) ... FAIL
+test_selector_prioritizes_math_in_comparable_candidates (test_protocol.ProtocolTests) ... FAIL
+test_training_mass_is_fifty_twentyfive_twentyfive (test_protocol.ProtocolTests) ... FAIL
+test_unknown_guard_is_conservative_and_never_promotes_parent (test_protocol.ProtocolTests) ... FAIL
+test_weight_rejects_heldout_and_missing_gt (test_protocol.ProtocolTests) ... FAIL
+
+======================================================================
+FAIL: test_english_symbol_and_code_are_separate (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 9, in test_english_symbol_and_code_are_separate
+    self.require()
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_korean_overrides_embedded_math_and_latin (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 7, in test_korean_overrides_embedded_math_and_latin
+    self.require();self.assertEqual(protocol.stratum('손실 L=x+y'),'korean')
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_missing_stratum_cannot_silently_change_balance (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 21, in test_missing_stratum_cannot_silently_change_balance
+    self.require()
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_selector_preserves_korean_and_english_before_math_optimization (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 24, in test_selector_preserves_korean_and_english_before_math_optimization
+    self.require();a=dict(eligible=False,korean_ok=True,english_ok=True,escaped=0,math_false_protection=1,false_protection=20,rank=.2,protected=22);b=dict(a,english_ok=False,math_false_protection=0,false_protection=100)
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_selector_prioritizes_math_in_comparable_candidates (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 27, in test_selector_prioritizes_math_in_comparable_candidates
+    self.require();a=dict(eligible=True,korean_ok=True,english_ok=True,escaped=0,math_false_protection=1,false_protection=20,rank=.2,protected=22);b=dict(a,math_false_protection=2,false_protection=10)
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_training_mass_is_fifty_twentyfive_twentyfive (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 16, in test_training_mass_is_fifty_twentyfive_twentyfive
+    self.require()
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_unknown_guard_is_conservative_and_never_promotes_parent (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 30, in test_unknown_guard_is_conservative_and_never_promotes_parent
+    self.require();self.assertEqual(protocol.protect('diagram',None,.1),'parent');self.assertEqual(protocol.protect('parent',0.,.1),'parent');self.assertEqual(protocol.protect('diagram',1.,None),'diagram')
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+======================================================================
+FAIL: test_weight_rejects_heldout_and_missing_gt (test_protocol.ProtocolTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 12, in test_weight_rejects_heldout_and_missing_gt
+    self.require()
+  File "/Users/hyerinkim/Documents/ChatGPT/컴비/data/experiments/ocr_korean_router_balanced_20261114_01/test_protocol.py", line 5, in require
+    def require(self):self.assertIsNotNone(SPEC,'balanced training protocol missing')
+AssertionError: unexpectedly None : balanced training protocol missing
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+FAILED (failures=8)

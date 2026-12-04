@@ -1,0 +1,32 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "- BPTT (Back Propagation Through Time).\n\n- 시간 방향으로 펼친 신경망의 오차역전파법\n\n- 시계열 데이터가 길어짐에 따라 계산량과 메모리 사용량도 중요함.\n\n(BPTT를 이용해 기울기를 계산하기 위해서는 매 시각 RNN 계층의 중간 데이터를\n\n메모리에 유지해야 하기 때문)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "- Thunated BPTT\n\n- 적당한 길이로 줄어낸 오차역전파법.\n\n- 시간축 방향으로 너무 길어진 신경망을 적당한 지점에서\n\n줄여서 작은 신경망 여러개로 만드는 것\n\n- 순전파의 흐름은 끊지 않고 역전파의 흐름만 끊음.\n\n- 미니배치 학습을 수행할 때는 단어를 목적으로 선택했지만\n\nTruncated BPTT를 수행할 때는 데이터를 순서대로 입력해야 한다.",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.038267930969596,
+    "inference_seconds": 7.344575164024718,
+    "total_seconds": 9.628929028986022,
+    "input_tokens": 5009,
+    "generated_tokens": 335,
+    "peak_allocated_mib": 16837.94580078125,
+    "peak_reserved_mib": 17146.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

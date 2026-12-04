@@ -1,0 +1,50 @@
+test_auto_is_default_and_korean_mode_is_named (test_cv_final_modes.FinalModesTests) ... FAIL
+test_legacy_engines_preserved_and_diagnostic_candidates_not_exposed (test_cv_final_modes.FinalModesTests) ... ok
+test_two_modes_dispatch_to_existing_fixed_paths (test_cv_final_modes.FinalModesTests) ... ok
+test_frozen_binding_drift_still_fails_before_model_load (test_cv_final_modes.ReleaseTests) ... FAIL
+test_new_ui_binding_preserves_original_deployment_and_rejects_drift (test_cv_final_modes.ReleaseTests) ... FAIL
+test_release_cannot_replace_frozen_expert_identity (test_cv_final_modes.ReleaseTests) ... FAIL
+
+======================================================================
+FAIL: test_auto_is_default_and_korean_mode_is_named (test_cv_final_modes.FinalModesTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_cv_final_modes.py", line 27, in test_auto_is_default_and_korean_mode_is_named
+    self.assertEqual([o['value'] for o in selected],['paddleocrvl16routed'])
+AssertionError: Lists differ: ['none'] != ['paddleocrvl16routed']
+
+First differing element 0:
+'none'
+'paddleocrvl16routed'
+
+- ['none']
++ ['paddleocrvl16routed']
+
+======================================================================
+FAIL: test_frozen_binding_drift_still_fails_before_model_load (test_cv_final_modes.ReleaseTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_cv_final_modes.py", line 69, in test_frozen_binding_drift_still_fails_before_model_load
+    self.assertTrue(hasattr(w,'verify_deployment'),'versioned verifier missing')
+AssertionError: False is not true : versioned verifier missing
+
+======================================================================
+FAIL: test_new_ui_binding_preserves_original_deployment_and_rejects_drift (test_cv_final_modes.ReleaseTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_cv_final_modes.py", line 52, in test_new_ui_binding_preserves_original_deployment_and_rejects_drift
+    self.assertTrue(hasattr(w,'verify_deployment'),'versioned final UI binding verifier missing')
+AssertionError: False is not true : versioned final UI binding verifier missing
+
+======================================================================
+FAIL: test_release_cannot_replace_frozen_expert_identity (test_cv_final_modes.ReleaseTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/user/Desktop/RADU/tests/test_cv_final_modes.py", line 62, in test_release_cannot_replace_frozen_expert_identity
+    self.assertTrue(hasattr(w,'verify_deployment'),'versioned verifier missing')
+AssertionError: False is not true : versioned verifier missing
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.118s
+
+FAILED (failures=4)

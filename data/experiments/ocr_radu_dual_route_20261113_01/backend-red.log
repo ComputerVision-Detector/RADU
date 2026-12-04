@@ -1,0 +1,36 @@
+/home/user/Desktop/RADU/.venv/lib/python3.10/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_new_engine_can_reach_analysis_without_changing_default (test_backend.BackendTests) ... FAIL
+test_new_engine_dispatches_pixels_and_routing_metadata (test_backend.BackendTests) ... ERROR
+test_new_engine_rejects_cpu_before_creating_session (test_backend.BackendTests) ... FAIL
+
+======================================================================
+ERROR: test_new_engine_dispatches_pixels_and_routing_metadata (test_backend.BackendTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/data/ocr_radu_dual_route_20261113_01/test_backend.py", line 27, in test_new_engine_dispatches_pixels_and_routing_metadata
+    text,details=recognize(np.full((2,2,3),17,dtype=np.uint8),'paddleocrvl16routed','gpu:0')
+  File "/home/user/Desktop/RADU/src/cv/ocr_engine.py", line 207, in recognize
+    raise ValueError(f"Unsupported OCR engine: {engine}")
+ValueError: Unsupported OCR engine: paddleocrvl16routed
+
+======================================================================
+FAIL: test_new_engine_can_reach_analysis_without_changing_default (test_backend.BackendTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/data/ocr_radu_dual_route_20261113_01/test_backend.py", line 16, in test_new_engine_can_reach_analysis_without_changing_default
+    self.assertEqual(r.status_code,200,r.text);self.assertEqual(r.json()['ocr']['engine'],'paddleocrvl16routed')
+AssertionError: 400 != 200 : {"detail":"Unsupported OCR engine: paddleocrvl16routed"}
+
+======================================================================
+FAIL: test_new_engine_rejects_cpu_before_creating_session (test_backend.BackendTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/data/ocr_radu_dual_route_20261113_01/test_backend.py", line 22, in test_new_engine_rejects_cpu_before_creating_session
+    self.assertEqual(r.status_code,400);self.assertIn('GPU',r.json()['detail']);self.assertEqual(list(pathlib.Path(folder).iterdir()),[])
+AssertionError: 'GPU' not found in 'Unsupported OCR engine: paddleocrvl16routed'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.016s
+
+FAILED (failures=2, errors=1)

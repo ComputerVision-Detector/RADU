@@ -1,0 +1,32 @@
+{
+  "seconds": 41.36876684706658,
+  "runtimes": {
+    "before": {
+      "seconds": 20.306774767115712,
+      "failures": []
+    },
+    "after": {
+      "seconds": 18.787209077738225,
+      "failures": []
+    }
+  },
+  "crop_inputs": 496,
+  "repeat_inputs": 8,
+  "active_adapters": [
+    "default"
+  ],
+  "dtype": "torch.bfloat16",
+  "optimizer_steps": 0,
+  "strict_load": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2"
+  },
+  "batch_size": 4
+}

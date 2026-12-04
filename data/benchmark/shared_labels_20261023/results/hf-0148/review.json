@@ -1,0 +1,172 @@
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "교정된 줄: 11강 --- - - Why convolutions?",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0002",
+      "text": "교정된 줄: FC 대신 CONV를 사용할 때의 이점: 1) 변수 공유, 2) 희소 연결",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0003",
+      "text": "교정된 줄: example)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0004",
+      "text": "교정된 줄: \\( f = 5 \\)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0005",
+      "text": "교정된 줄: filter 6",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0006",
+      "text": "교정된 줄: 32x32x3",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0007",
+      "text": "교정된 줄: 28x28x6",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0008",
+      "text": "교정된 줄: 3,092",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0009",
+      "text": "교정된 줄: 4,904",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0010",
+      "text": "교정된 줄: \\( \\Rightarrow 3.092 \\times 4,904 \\approx 14M \\)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0011",
+      "text": "교정된 줄: \\( x \\) 이렇게 FC를 이용하면",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0012",
+      "text": "교정된 줄: 가치의 협력 설렘의 개수가",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0013",
+      "text": "교정된 줄: 기타관적으로 좋아.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0014",
+      "text": "교정된 줄: 민일, 1000x1000 사이즈이면",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0015",
+      "text": "교정된 줄: 사실상 붙기한 수준.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0016",
+      "text": "교정된 줄: 1) Parameter sharing",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0017",
+      "text": "교정된 줄: : 1개의 변수를 여러번 이용해 특성을 검출해 내는 것.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0018",
+      "text": "교정된 줄: example)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0019",
+      "text": "교정된 줄: 시련제 면산을 피면, 3x3 필터 (변수 9개)를 Input인 6x6이",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0020",
+      "text": "교정된 줄: 웹으로 정확해서 결론을 고창해 낼 수 있는.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0021",
+      "text": "교정된 줄: 2) Sparsity of connections",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0022",
+      "text": "교정된 줄: : 각 변수들끼리 전부 연산되는 것이 아니라, 해당 면산에 쓰인 부분만 사용된.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0023",
+      "text": "교정된 줄: example)",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0024",
+      "text": "교정된 줄: 이런 식으로, 결과의 첫번째 값에 쓰인 면산된 변수는",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0025",
+      "text": "교정된 줄: 36m² Input줄 단 9개만 사용된.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0026",
+      "text": "교정된 줄: 이에 따라 면산량이 많이 흩어들었음을 알 수 있는.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0027",
+      "text": "교정된 줄: * 합성곱 신경망은 이동불변성 (translation innovation)을 포착하는 데도 유리함.",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0028",
+      "text": "교정된 줄: : 몇 폭염을 이용한 이미지도 유사한 축분을 기진되는 것. ㅡㅡ 머리서 뚫일한 결과를 가진",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0029",
+      "text": "교정된 줄: 0 결론:",
+      "uncertain": false
+    },
+    {
+      "id": "ocr-text-0030",
+      "text": "교정된 줄: (convolutions를 사용하는 이유는 비롭한수 5를 줄이기 위해서이다!!)",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": [],
+  "model": "/home/user/Desktop/RADU/HybridOCR/models/vision_language/Qwen2.5-VL-7B-Instruct",
+  "metadata": {
+    "model_initialization_seconds": 2.10771043098066,
+    "inference_seconds": 31.13937116402667,
+    "total_seconds": 33.389387881034054,
+    "input_tokens": 7808,
+    "generated_tokens": 1525,
+    "peak_allocated_mib": 17366.75634765625,
+    "peak_reserved_mib": 17818.0,
+    "prompt_sha256": "26ac7ad7d025d83fb3b6e509ad12d27bab3679e9c03e085a97b7b526680039c3",
+    "do_sample": false,
+    "max_new_tokens": 6144,
+    "max_pixels": 1605632
+  }
+}

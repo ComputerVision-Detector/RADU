@@ -1,0 +1,409 @@
+{
+ "split_sha256": {
+  "train": "323574b624ef96f0551a4423c3d8a2c35be588d8b256ca7d61e67f2c4fd14a2c",
+  "validation": "6e1dd1f4f5d0f30e654a16ae2a026abdfba66ada171d50986cfde19778727497",
+  "test": "5d2323c936a55a35fb4c75f8ad39cb629394d17918779307364cd7565a6b842e"
+ },
+ "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+ "max_pixels": 1003520,
+ "budget": 5500,
+ "excluded": {
+  "over_budget": [
+   "ibem:0106268_page080",
+   "ibem:0106268_page079",
+   "ibem:0106268_page102"
+  ],
+  "failed": []
+ },
+ "failures": [],
+ "per_dataset": {
+  "crohme_2023": {
+   "samples": 11303,
+   "mean_tokens": 1063,
+   "max_tokens": 1327
+  },
+  "ctdar_2019": {
+   "samples": 513,
+   "mean_tokens": 3160,
+   "max_tokens": 5322
+  },
+  "fa": {
+   "samples": 300,
+   "mean_tokens": 1785,
+   "max_tokens": 2547
+  },
+  "fc_a": {
+   "samples": 343,
+   "mean_tokens": 1792,
+   "max_tokens": 2356
+  },
+  "fc_b": {
+   "samples": 672,
+   "mean_tokens": 1677,
+   "max_tokens": 2204
+  },
+  "fc_b_scan": {
+   "samples": 672,
+   "mean_tokens": 1785,
+   "max_tokens": 2274
+  },
+  "fintabnet_c": {
+   "samples": 77922,
+   "mean_tokens": 1396,
+   "max_tokens": 4548
+  },
+  "hdbpmn": {
+   "samples": 501,
+   "mean_tokens": 2914,
+   "max_tokens": 5316
+  },
+  "hdflowmind": {
+   "samples": 1019,
+   "mean_tokens": 1343,
+   "max_tokens": 2276
+  },
+  "hme100k": {
+   "samples": 93560,
+   "mean_tokens": 293,
+   "max_tokens": 1009
+  },
+  "ibem": {
+   "samples": 4121,
+   "mean_tokens": 2263,
+   "max_tokens": 6016
+  },
+  "mathwriting": {
+   "samples": 230264,
+   "mean_tokens": 357,
+   "max_tokens": 641
+  },
+  "pubtabnet": {
+   "samples": 498572,
+   "mean_tokens": 1570,
+   "max_tokens": 4140
+  },
+  "read_abp": {
+   "samples": 260,
+   "mean_tokens": 3923,
+   "max_tokens": 5378
+  },
+  "tabrecset": {
+   "samples": 29532,
+   "mean_tokens": 1258,
+   "max_tokens": 5072
+  },
+  "unimer": {
+   "samples": 922464,
+   "mean_tokens": 332,
+   "max_tokens": 2007
+  }
+ },
+ "max_tokens": 5495,
+ "longest": [
+  [
+   5495,
+   "ibem:0106268_page078",
+   "train"
+  ],
+  [
+   5378,
+   "read_abp:0018_RS_Pfarrkirchen_028_0031",
+   "validation"
+  ],
+  [
+   5336,
+   "ibem:0111140_page008",
+   "train"
+  ],
+  [
+   5322,
+   "ctdar_2019:train:cTDaR_t00918",
+   "train"
+  ],
+  [
+   5322,
+   "ctdar_2019:train:cTDaR_t00894",
+   "train"
+  ],
+  [
+   5316,
+   "hdbpmn:ex05_writer0085",
+   "validation"
+  ],
+  [
+   5314,
+   "ctdar_2019:B1:cTDaR_t00109",
+   "test"
+  ],
+  [
+   5310,
+   "ctdar_2019:train:cTDaR_t00928",
+   "train"
+  ],
+  [
+   5286,
+   "ibem:0106194_page011",
+   "train"
+  ],
+  [
+   5228,
+   "ctdar_2019:train:cTDaR_t00880",
+   "train"
+  ],
+  [
+   5226,
+   "ctdar_2019:train:cTDaR_t00519",
+   "train"
+  ],
+  [
+   5217,
+   "ctdar_2019:B2:cTDaR_t00716",
+   "validation"
+  ],
+  [
+   5143,
+   "read_abp:0066_T_Kirchham_015_0049",
+   "train"
+  ],
+  [
+   5141,
+   "ctdar_2019:train:cTDaR_t00924",
+   "train"
+  ],
+  [
+   5141,
+   "ctdar_2019:train:cTDaR_t00882",
+   "train"
+  ],
+  [
+   5125,
+   "read_abp:0031_S_Grattersdorf_013-01_0006",
+   "train"
+  ],
+  [
+   5120,
+   "read_abp:S_Galgweis_019-02_0155",
+   "train"
+  ],
+  [
+   5120,
+   "read_abp:S_Galgweis_019-02_0145",
+   "train"
+  ],
+  [
+   5120,
+   "read_abp:S_Galgweis_019-02_0134",
+   "train"
+  ],
+  [
+   5120,
+   "read_abp:S_Galgweis_019-02_0127",
+   "train"
+  ],
+  [
+   5120,
+   "read_abp:S_Galgweis_019-01_0110",
+   "train"
+  ],
+  [
+   5120,
+   "read_abp:S_Galgweis_019-01_0103",
+   "train"
+  ],
+  [
+   5104,
+   "read_abp:S_Dorfbach_006-01_0005",
+   "train"
+  ],
+  [
+   5104,
+   "read_abp:S_Dorfbach_006-01_0004",
+   "train"
+  ],
+  [
+   5102,
+   "read_abp:0008_S_Hartkirchen_am_Inn_005-02_0009",
+   "test"
+  ],
+  [
+   5095,
+   "read_abp:S_Tyrlaching_012-01_0053",
+   "train"
+  ],
+  [
+   5093,
+   "read_abp:S_Pocking_010_0049",
+   "train"
+  ],
+  [
+   5084,
+   "read_abp:S_Dorfbach_006-01_0002",
+   "train"
+  ],
+  [
+   5083,
+   "read_abp:S_Egglham_016-01_0084",
+   "train"
+  ],
+  [
+   5083,
+   "hdbpmn:ex03_writer0050",
+   "train"
+  ],
+  [
+   5081,
+   "read_abp:S_Egglham_016-01_0081",
+   "train"
+  ],
+  [
+   5081,
+   "read_abp:S_Egglham_016-01_0062",
+   "train"
+  ],
+  [
+   5072,
+   "tabrecset:english_all-line:7143841494",
+   "train"
+  ],
+  [
+   5069,
+   "read_abp:S_Egglham_016-01_0077",
+   "train"
+  ],
+  [
+   5052,
+   "ctdar_2019:B1:cTDaR_t00112",
+   "validation"
+  ],
+  [
+   5037,
+   "read_abp:0053_T_Aicha_vorm_Wald_010_0064",
+   "train"
+  ],
+  [
+   5025,
+   "read_abp:S_Aldersbach_008-01_0064",
+   "train"
+  ],
+  [
+   5001,
+   "read_abp:0011_M_Passau_StPaul_014_0127",
+   "train"
+  ],
+  [
+   4997,
+   "hdbpmn:ex05_writer0097",
+   "test"
+  ],
+  [
+   4996,
+   "ctdar_2019:train:cTDaR_t00913",
+   "train"
+  ],
+  [
+   4976,
+   "ctdar_2019:train:cTDaR_t00122",
+   "train"
+  ],
+  [
+   4974,
+   "read_abp:0015_M_Winhoering_013_0230",
+   "train"
+  ],
+  [
+   4972,
+   "ctdar_2019:train:cTDaR_t00926",
+   "train"
+  ],
+  [
+   4972,
+   "ctdar_2019:B2:cTDaR_t00949",
+   "test"
+  ],
+  [
+   4969,
+   "hdbpmn:ex03_writer0097",
+   "test"
+  ],
+  [
+   4940,
+   "read_abp:0003_M_Hartkirchen_am_Inn_005-01_0004",
+   "test"
+  ],
+  [
+   4939,
+   "ctdar_2019:B1:cTDaR_t00858",
+   "test"
+  ],
+  [
+   4879,
+   "ctdar_2019:train:cTDaR_t00929",
+   "train"
+  ],
+  [
+   4870,
+   "ibem:0102163_page008",
+   "train"
+  ],
+  [
+   4851,
+   "ctdar_2019:train:cTDaR_t00009",
+   "train"
+  ],
+  [
+   4843,
+   "read_abp:0036_S_Landau_an_der_Isar_024-01_0125",
+   "train"
+  ],
+  [
+   4835,
+   "read_abp:S_Pocking_010_0072",
+   "train"
+  ],
+  [
+   4835,
+   "read_abp:S_Pocking_010_0067",
+   "train"
+  ],
+  [
+   4832,
+   "read_abp:S_Pocking_010_0073",
+   "train"
+  ],
+  [
+   4832,
+   "read_abp:S_Pocking_010_0068",
+   "train"
+  ],
+  [
+   4832,
+   "read_abp:S_Pocking_010_0059",
+   "train"
+  ],
+  [
+   4832,
+   "read_abp:S_Galgweis_019-01_0091",
+   "train"
+  ],
+  [
+   4832,
+   "read_abp:S_Galgweis_019-01_0081",
+   "train"
+  ],
+  [
+   4822,
+   "read_abp:0072_T_Passau_StStephan_010_0264",
+   "train"
+  ],
+  [
+   4815,
+   "ctdar_2019:train:cTDaR_t00874",
+   "train"
+  ],
+  [
+   4812,
+   "read_abp:S_Seebach_006-03_0058",
+   "train"
+  ]
+ ]
+}

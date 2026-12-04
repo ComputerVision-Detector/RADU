@@ -1,0 +1,15 @@
+```json
+{
+  "markdown": "",
+  "vector_edits": [
+    {
+      "id": "ocr-text-0001",
+      "text": "동장 프로그램\n\n#include <stdio.h>\n\nint main(void) {\n\nint money = 0, in_mn = 0, out_mn = 0;\n\nint ch_num = 0;\n\nprintf(\"현재통장에 있는돈: %d\\n\", money);\n\nif (ch_num == 1) {\n  printf(\"입금을 선택하셨습니다. 입금할돈을 입력하십시오:\\n\");\n  scanf(\"%d\", &in_mn);\n  money = money + in_mn;\n  printf(\"%d 원을 입금하셨고 통장에는 %d 원이 있습니다.\\n\", in_mn, money);\n  break;\n}\nelse if (ch_num == 2) {\n  printf(\"출금을 선택하셨습니다. 출금할돈을 입력하십시오:\\n\");\n  scanf(\"%d\", &out_mn);\n  money = money - out_mn;\n  if (money < 0) {\n    printf(\"잔액이 부족하여 출금할 수 없습니다.\\n\");\n    exit(0);\n  }\n  printf(\"%d원을 출금하셨고 통장에는 %d 원이 있습니다.\\n\", out_mn, money);\n  break;\n}\nreturn 0;",
+      "uncertain": false
+    }
+  ],
+  "regions": [],
+  "changes": [],
+  "uncertainties": []
+}
+```

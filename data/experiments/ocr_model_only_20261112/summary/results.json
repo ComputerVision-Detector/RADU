@@ -1,0 +1,304 @@
+{
+  "parent": {
+    "all": {
+      "samples": 244,
+      "substitutions": 516,
+      "deletions": 107,
+      "insertions": 116,
+      "errors": 739,
+      "reference_units": 5613,
+      "cer_micro": 0.13165864956351328,
+      "cer_no_space_micro": 0.13458188153310105,
+      "exact_match_rate": 0.21721311475409835,
+      "empty_reference_insertions": 0
+    },
+    "strata": {
+      "korean": {
+        "samples": 82,
+        "substitutions": 179,
+        "deletions": 25,
+        "insertions": 35,
+        "errors": 239,
+        "reference_units": 1695,
+        "cer_micro": 0.1410029498525074,
+        "cer_no_space_micro": 0.15984848484848485,
+        "exact_match_rate": 0.15853658536585366,
+        "empty_reference_insertions": 0
+      },
+      "mixed": {
+        "samples": 79,
+        "substitutions": 260,
+        "deletions": 37,
+        "insertions": 60,
+        "errors": 357,
+        "reference_units": 2761,
+        "cer_micro": 0.1293009779065556,
+        "cer_no_space_micro": 0.13660714285714284,
+        "exact_match_rate": 0.06329113924050633,
+        "empty_reference_insertions": 0
+      },
+      "latin": {
+        "samples": 78,
+        "substitutions": 75,
+        "deletions": 44,
+        "insertions": 20,
+        "errors": 139,
+        "reference_units": 1118,
+        "cer_micro": 0.12432915921288014,
+        "cer_no_space_micro": 0.09859154929577464,
+        "exact_match_rate": 0.41025641025641024,
+        "empty_reference_insertions": 0
+      },
+      "other": {
+        "samples": 5,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1,
+        "errors": 4,
+        "reference_units": 39,
+        "cer_micro": 0.10256410256410256,
+        "cer_no_space_micro": 0.07894736842105263,
+        "exact_match_rate": 0.6,
+        "empty_reference_insertions": 0
+      },
+      "latin_including_mixed": {
+        "samples": 157,
+        "substitutions": 335,
+        "deletions": 81,
+        "insertions": 80,
+        "errors": 496,
+        "reference_units": 3879,
+        "cer_micro": 0.12786800721835526,
+        "cer_no_space_micro": 0.12492269635126778,
+        "exact_match_rate": 0.2356687898089172,
+        "empty_reference_insertions": 0
+      }
+    }
+  },
+  "chosen": {
+    "all": {
+      "samples": 244,
+      "substitutions": 516,
+      "deletions": 107,
+      "insertions": 116,
+      "errors": 739,
+      "reference_units": 5613,
+      "cer_micro": 0.13165864956351328,
+      "cer_no_space_micro": 0.13458188153310105,
+      "exact_match_rate": 0.21721311475409835,
+      "empty_reference_insertions": 0
+    },
+    "strata": {
+      "korean": {
+        "samples": 82,
+        "substitutions": 179,
+        "deletions": 25,
+        "insertions": 35,
+        "errors": 239,
+        "reference_units": 1695,
+        "cer_micro": 0.1410029498525074,
+        "cer_no_space_micro": 0.15984848484848485,
+        "exact_match_rate": 0.15853658536585366,
+        "empty_reference_insertions": 0
+      },
+      "mixed": {
+        "samples": 79,
+        "substitutions": 260,
+        "deletions": 37,
+        "insertions": 60,
+        "errors": 357,
+        "reference_units": 2761,
+        "cer_micro": 0.1293009779065556,
+        "cer_no_space_micro": 0.13660714285714284,
+        "exact_match_rate": 0.06329113924050633,
+        "empty_reference_insertions": 0
+      },
+      "latin": {
+        "samples": 78,
+        "substitutions": 75,
+        "deletions": 44,
+        "insertions": 20,
+        "errors": 139,
+        "reference_units": 1118,
+        "cer_micro": 0.12432915921288014,
+        "cer_no_space_micro": 0.09859154929577464,
+        "exact_match_rate": 0.41025641025641024,
+        "empty_reference_insertions": 0
+      },
+      "other": {
+        "samples": 5,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1,
+        "errors": 4,
+        "reference_units": 39,
+        "cer_micro": 0.10256410256410256,
+        "cer_no_space_micro": 0.07894736842105263,
+        "exact_match_rate": 0.6,
+        "empty_reference_insertions": 0
+      },
+      "latin_including_mixed": {
+        "samples": 157,
+        "substitutions": 335,
+        "deletions": 81,
+        "insertions": 80,
+        "errors": 496,
+        "reference_units": 3879,
+        "cer_micro": 0.12786800721835526,
+        "cer_no_space_micro": 0.12492269635126778,
+        "exact_match_rate": 0.2356687898089172,
+        "empty_reference_insertions": 0
+      }
+    }
+  },
+  "chosen_name": "parent",
+  "chosen_checkpoint": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+  "validation_improvement": 0.0,
+  "validation_changes": {
+    "improved": 0,
+    "worsened": 0,
+    "same_errors": 244,
+    "changed_strings": 0,
+    "page_bootstrap_CI95_improvement": [
+      0.0,
+      0.0
+    ],
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 42,
+    "bootstrap_scope": "reused validation/diagnostic pages, post-selection descriptive interval; not independent writer or confirmatory evidence",
+    "page_counts": {
+      "hf-0006": {
+        "parent_errors": 72,
+        "chosen_errors": 72,
+        "reference_units": 465
+      },
+      "hf-0007": {
+        "parent_errors": 9,
+        "chosen_errors": 9,
+        "reference_units": 51
+      },
+      "hf-0018": {
+        "parent_errors": 127,
+        "chosen_errors": 127,
+        "reference_units": 640
+      },
+      "hf-0055": {
+        "parent_errors": 58,
+        "chosen_errors": 58,
+        "reference_units": 395
+      },
+      "hf-0066": {
+        "parent_errors": 100,
+        "chosen_errors": 100,
+        "reference_units": 625
+      },
+      "hf-0075": {
+        "parent_errors": 42,
+        "chosen_errors": 42,
+        "reference_units": 395
+      },
+      "hf-0080": {
+        "parent_errors": 68,
+        "chosen_errors": 68,
+        "reference_units": 602
+      },
+      "hf-0106": {
+        "parent_errors": 36,
+        "chosen_errors": 36,
+        "reference_units": 343
+      },
+      "hf-0114": {
+        "parent_errors": 7,
+        "chosen_errors": 7,
+        "reference_units": 110
+      },
+      "hf-0117": {
+        "parent_errors": 10,
+        "chosen_errors": 10,
+        "reference_units": 106
+      },
+      "hf-0126": {
+        "parent_errors": 0,
+        "chosen_errors": 0,
+        "reference_units": 24
+      },
+      "hf-0147": {
+        "parent_errors": 41,
+        "chosen_errors": 41,
+        "reference_units": 205
+      },
+      "hf-0155": {
+        "parent_errors": 89,
+        "chosen_errors": 89,
+        "reference_units": 667
+      },
+      "hf-0157": {
+        "parent_errors": 80,
+        "chosen_errors": 80,
+        "reference_units": 985
+      }
+    }
+  },
+  "training_verification": {
+    "latin_weighted": {
+      "adapter_max_weight_change": 0.001333966851234436,
+      "frozen_parameters_unchanged": true,
+      "frozen_after": {
+        "sha256": "071b600f4060f9b93de16b9d3b27c297d5a8a55f3556be5ed5dba6133e46baea",
+        "parameters": 905601648
+      },
+      "fresh_reload_equal": true,
+      "optimizer_steps": 586,
+      "smoke": false,
+      "training_regions": 2341,
+      "gpu_peak_bytes": 3118651392,
+      "teacher_frozen": false
+    },
+    "latin_weighted_parent_KL": {
+      "adapter_max_weight_change": 0.0013204189017415047,
+      "frozen_parameters_unchanged": true,
+      "frozen_after": {
+        "sha256": "071b600f4060f9b93de16b9d3b27c297d5a8a55f3556be5ed5dba6133e46baea",
+        "parameters": 905601648
+      },
+      "fresh_reload_equal": true,
+      "optimizer_steps": 586,
+      "smoke": false,
+      "training_regions": 2341,
+      "gpu_peak_bytes": 4963701760,
+      "teacher_frozen": true
+    }
+  },
+  "optimizer_steps": 1172,
+  "smoke": {
+    "adapter_max_weight_change": 1.000240445137024e-06,
+    "frozen_parameters_unchanged": true,
+    "frozen_after": {
+      "sha256": "071b600f4060f9b93de16b9d3b27c297d5a8a55f3556be5ed5dba6133e46baea",
+      "parameters": 905601648
+    },
+    "fresh_reload_equal": true,
+    "optimizer_steps": 1,
+    "smoke": true,
+    "training_regions": 8,
+    "gpu_peak_bytes": 4505247232,
+    "teacher_frozen": true
+  },
+  "inference_policy": {
+    "batch_size": 1,
+    "seed_per_input": 42,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "padding": "left",
+    "prompt": "OCR:",
+    "min_pixels": 112896,
+    "max_pixels": 200704,
+    "max_new_tokens": 128
+  },
+  "GT_status": "existing frozen AI-provisional labels, no new human review",
+  "scope": "recognizer-only weights; detector/crops/normalization/read-order unchanged; no deployment",
+  "diagnostic235_not_run": {
+    "reason": "no validation candidate passed; retain parent; no redundant test inference",
+    "model": "data/experiments/ocr_v2_vl_lora/train/best-adapter"
+  }
+}

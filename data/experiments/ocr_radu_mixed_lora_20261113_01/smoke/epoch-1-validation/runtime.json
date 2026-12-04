@@ -1,0 +1,25 @@
+{
+  "calls": 8,
+  "failures": 0,
+  "seconds": 0.529453590977937,
+  "before": {
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   40703548 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86593954\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84886025\n",
+    "disk_free_GiB": 12.47360610961914,
+    "gpu_peak_allocated_bytes": 2996820480,
+    "gpu_peak_reserved_bytes": 3831496704
+  },
+  "after": {
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   41281552 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86593956\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84886028\n",
+    "disk_free_GiB": 12.473609924316406,
+    "gpu_peak_allocated_bytes": 2996820480,
+    "gpu_peak_reserved_bytes": 3831496704
+  }
+}

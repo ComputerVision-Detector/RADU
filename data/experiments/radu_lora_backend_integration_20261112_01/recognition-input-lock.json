@@ -1,0 +1,20 @@
+{
+  "rows": 235,
+  "pages": 17,
+  "test_rows_file_sha256": "cbfb1f2b16d7507e06e79d1fff912236670cfe7f44bf63e995895b8cca7df9ec",
+  "scope": "existing reused exploratory OCR test, native screened text GT crops; no independent page/writer claim",
+  "protocol": {
+    "attention": "sdpa",
+    "do_sample": false,
+    "dtype": "bfloat16",
+    "generation_batch_size": 1,
+    "max_new_tokens": 128,
+    "max_pixels": 200704,
+    "max_sequence": 768,
+    "min_pixels": 112896,
+    "num_beams": 1,
+    "padding_side": "left",
+    "prompt": "OCR:",
+    "seed": 42
+  }
+}

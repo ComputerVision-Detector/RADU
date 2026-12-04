@@ -1,0 +1,22 @@
+{
+  "calls": 9801,
+  "sentinels": 12,
+  "fresh_benchmark_inputs": 9100,
+  "counterfactual_calls": 689,
+  "failures": 0,
+  "seconds": 399.07248573424295,
+  "expert_parameters_unchanged": true,
+  "trainable_parameters": 0,
+  "LoRA_optimizer_steps": 0,
+  "resource": {
+    "peak_allocated": 1888738816,
+    "peak_reserved": 2002780160,
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   41400712 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86684975\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84976576\n",
+    "disk_free_GiB": 967.1815528869629
+  },
+  "measurement": "independent per-mode logical adapter state; pairing-only physical restoration outside each request timer; serialization/write/flush included"
+}

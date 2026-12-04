@@ -1,0 +1,22 @@
+test_add_split_merge_hold_roundtrip_lineage (tests.test_ocr_review_bundle.ReviewBundleTests.test_add_split_merge_hold_roundtrip_lineage) ... /home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/experiments/ocr_review_batch_20261111/review/draft.json' mode='r' encoding='UTF-8'>
+  base=json.load(open(RUN/'review/draft.json'));base['pages']=base['pages'][:1];base['pages'][0]['regions']=base['pages'][0]['regions'][:2]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_batch_plan_fixed_members_order_and_drift (tests.test_ocr_review_bundle.ReviewBundleTests.test_batch_plan_fixed_members_order_and_drift) ... /home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/experiments/ocr_review_batch_20261111/batch/plan.json' mode='r' encoding='UTF-8'>
+  plan=json.load(open(RUN/'batch/plan.json'));self.assertEqual(len(plan['changed13']),13);self.assertEqual(len(plan['targets']),15)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_invalid_bbox_or_uncertainty_cannot_verify (tests.test_ocr_review_bundle.ReviewBundleTests.test_invalid_bbox_or_uncertainty_cannot_verify) ... ok
+test_no_human_attribution_without_action_and_attestation (tests.test_ocr_review_bundle.ReviewBundleTests.test_no_human_attribution_without_action_and_attestation) ... ok
+test_partial_region_review_cannot_complete_page (tests.test_ocr_review_bundle.ReviewBundleTests.test_partial_region_review_cannot_complete_page) ... ok
+test_risk_sources_exactly_cover_73_and_60_unique (tests.test_ocr_review_bundle.ReviewBundleTests.test_risk_sources_exactly_cover_73_and_60_unique) ... /home/user/Desktop/RADU/tests/test_ocr_review_bundle.py:17: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/experiments/ocr_review_batch_20261111/review/risk-items.json' mode='r' encoding='UTF-8'>
+  risk=json.load(open(RUN/'review/risk-items.json'));self.assertEqual(risk['unique_items'],60);self.assertFalse(risk['unresolved_links'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_save_restart_export_import_exact (tests.test_ocr_review_bundle.ReviewBundleTests.test_save_restart_export_import_exact) ... ok
+test_source_and_cache_drift_rejected (tests.test_ocr_review_bundle.ReviewBundleTests.test_source_and_cache_drift_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.072s
+
+OK

@@ -1,0 +1,22 @@
+{
+  "mode": "recognition_only",
+  "scope": "development smoke only; train split; not benchmark",
+  "crops": [
+    {
+      "page_id": "hf-0000",
+      "region_id": "hf-0000-line-0001",
+      "text": "GPT-OSS-2OBmodel. P.",
+      "seconds": 3.0607308060862124
+    },
+    {
+      "page_id": "hf-0000",
+      "region_id": "line-1057d796-4b24-4525-ac8b-433ed730e8f5",
+      "text": "Token IDs [N] N= ",
+      "seconds": 0.054800253827124834
+    }
+  ],
+  "device": "cpu",
+  "dataset_manifest_sha256": "e0bea9734af3a8b0385f9d64ebc3e97a1924efa150e6e5e1ab20ed24c6141ed3",
+  "model": "PP-OCRv6_medium_rec recognition only",
+  "weights_sha256": "1b01c79a914587933f615569e75de54f2e638ebb5d3f3b3c1b38c24ede8c7319"
+}

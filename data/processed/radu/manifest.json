@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "registry_sha256": "3ba6d7636004934c282a9c9ef5b3d6b92ea1ad71a9349b27727a13996ea73ab4",
+  "sources": {
+    "hdbpmn": {
+      "status": "normalized_image_only_hdbpmn_v1",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/dwslab/hdBPMN",
+      "records": 501,
+      "splits": {
+        "train": 308,
+        "validation": 101,
+        "test": 92
+      },
+      "tasks": {
+        "nodes": 501,
+        "arrows": 501,
+        "relations": 501
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "7373382c908ccc435c4736422bc253304681e95e13a905c4ae8ace9c87828805"
+    },
+    "fc_a": {
+      "status": "normalized_image_only_fc_a_v1",
+      "license": "CC-BY-NC-SA (check downloaded version)",
+      "source": "https://github.com/bernhardschaefer/handwritten-diagram-datasets",
+      "records": 343,
+      "splits": {
+        "train": 194,
+        "validation": 57,
+        "test": 92
+      },
+      "tasks": {
+        "nodes": 343,
+        "arrows": 343,
+        "relations": 343
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "4178a7d82c2c3064b29d48b8aeffdeb4272b96cc8d6efe1ebecae40f133241d4"
+    },
+    "ai2d_rst": {
+      "status": "rst_annotations_joined_native_adapter_pending",
+      "license": "Original AI2D: CC BY-SA; RST v1.1 release README: CC BY-SA 4.0 (GitHub README states CC BY 4.0)",
+      "source": "https://github.com/thiippal/AI2D-RST",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    },
+    "didi": {
+      "status": "ink_indexed_verified_structure_supervision_pending",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/google-research/google-research/tree/master/didi_dataset",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    },
+    "casia_ohfc": {
+      "status": "encrypted_archives_downloaded_provider_password_required",
+      "license": "Academic agreement; commercial use separately licensed",
+      "source": "https://nlpr.ia.ac.cn/databases/CASIA-OHFC/",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    },
+    "flowlearn": {
+      "status": "source_images_verified_native_adapter_pending",
+      "license": "CC-BY-NC-SA-4.0 (HF metadata)",
+      "source": "https://huggingface.co/datasets/jopan/FlowLearn",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    }
+  },
+  "group_policy": "All explicitly supplied global group keys and exact image hashes must stay in one split. Official template overlap may require a new stricter split.",
+  "counts": {
+    "train": 502,
+    "validation": 158,
+    "test": 184
+  },
+  "partial": true,
+  "split_sha256": {
+    "train": "c39b680bb1c04a5d14744bc807ad178e60ef418d4a6b3028477239bb25f998fc",
+    "validation": "0f38bb6e12585219eae2c2892afffe5a6f5c887e6c910ccbf3386def50f8c43b",
+    "test": "749b20792823b0fa01b90789a3fa6d86f50414555e1b5df583e13d5f3baab01b"
+  }
+}

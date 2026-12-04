@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "registry_sha256": "90fea2485d06def60d6dc94954c5b213e9a0ba6e831a1a17ff812c786bab676a",
+  "sources": {
+    "hdbpmn": {
+      "status": "normalized_image_only_hdbpmn_v1",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/dwslab/hdBPMN",
+      "records": 501,
+      "splits": {
+        "train": 308,
+        "validation": 101,
+        "test": 92
+      },
+      "tasks": {
+        "nodes": 501,
+        "arrows": 501,
+        "relations": 501
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "7373382c908ccc435c4736422bc253304681e95e13a905c4ae8ace9c87828805"
+    },
+    "fc_a": {
+      "status": "normalized_image_only_fc_a_v1",
+      "license": "CC-BY-NC-SA (check downloaded version)",
+      "source": "https://github.com/bernhardschaefer/handwritten-diagram-datasets",
+      "records": 343,
+      "splits": {
+        "train": 194,
+        "validation": 57,
+        "test": 92
+      },
+      "tasks": {
+        "nodes": 343,
+        "arrows": 343,
+        "relations": 343
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "4178a7d82c2c3064b29d48b8aeffdeb4272b96cc8d6efe1ebecae40f133241d4"
+    },
+    "crohme_2023": {
+      "status": "normalized_formula_crohme_v1",
+      "license": "CC-BY-NC-SA-3.0",
+      "source": "https://zenodo.org/records/8428035",
+      "records": 5400,
+      "splits": {
+        "test": 200,
+        "validation": 200,
+        "train": 5000
+      },
+      "tasks": {
+        "formulas": 5400
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "35df395e9ec3f7cbbe79980fd87eab80f314e2593fed7c73d7a0285c43dbb27b"
+    },
+    "unimer": {
+      "status": "normalized_formula_unimer_v1",
+      "license": "Apache-2.0 on the card; component sources not individually verified. HME100K part not distributed there.",
+      "source": "https://huggingface.co/datasets/wanderkid/UniMER_Dataset",
+      "records": 5400,
+      "splits": {
+        "test": 200,
+        "validation": 200,
+        "train": 5000
+      },
+      "tasks": {
+        "formulas": 5400
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "7da806b864a84d8779dfbfa4dc94b84dfa29c891cc4a023f504620cf69414473"
+    },
+    "mathwriting": {
+      "status": "normalized_formula_mathwriting_v1",
+      "license": "CC-BY-NC-SA-4.0",
+      "source": "https://arxiv.org/abs/2404.10690",
+      "records": 5400,
+      "splits": {
+        "test": 200,
+        "validation": 200,
+        "train": 5000
+      },
+      "tasks": {
+        "formulas": 5400
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "4141b72fa8af786382915e9f109dfc6b17ccc3cb7b8fde76e2e679f278716751"
+    },
+    "pubtabnet": {
+      "status": "normalized_table_pubtabnet_v1",
+      "license": "Annotations CDLA-Permissive-1.0; images under PMC Open Access Subset terms",
+      "source": "https://github.com/ibm-aur-nlp/PubTabNet",
+      "records": 5400,
+      "splits": {
+        "test": 200,
+        "validation": 200,
+        "train": 5000
+      },
+      "tasks": {
+        "tables": 5400
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "7b0933e1677bf0592442e9baa46a534a9db3c425afd6cf9efbd2f3b52bb7bad0"
+    },
+    "fintabnet_c": {
+      "status": "normalized_table_fintabnet_c_v1",
+      "license": "CDLA-Permissive-2.0",
+      "source": "https://huggingface.co/datasets/bsmock/FinTabNet.c",
+      "records": 5400,
+      "splits": {
+        "test": 200,
+        "validation": 200,
+        "train": 5000
+      },
+      "tasks": {
+        "tables": 5400
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "25bda027f96c834d43d5bc55ebb11b81dcda49fcad7562749e45a9b01c3b18e6"
+    },
+    "fc_b": {
+      "status": "normalized_image_only_fc_b_v1",
+      "license": "No license stated; free to download, citation requested (COCO conversion: bernhardschaefer/handwritten-diagram-datasets)",
+      "source": "https://cmp.felk.cvut.cz/~breslmar/flowcharts/",
+      "records": 672,
+      "splits": {
+        "train": 280,
+        "validation": 196,
+        "test": 196
+      },
+      "tasks": {
+        "nodes": 672,
+        "arrows": 672,
+        "relations": 672
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "b036a951f411f8c33c767f26b2d6b98cc25c2199190aefaf66297ec0b3854013"
+    },
+    "fc_b_scan": {
+      "status": "normalized_image_only_fc_b_scan_v1",
+      "license": "No license stated; free to download, citation requested (COCO conversion: bernhardschaefer/handwritten-diagram-datasets)",
+      "source": "https://cmp.felk.cvut.cz/~breslmar/flowcharts_offline/",
+      "records": 672,
+      "splits": {
+        "train": 280,
+        "validation": 196,
+        "test": 196
+      },
+      "tasks": {
+        "nodes": 672,
+        "arrows": 672,
+        "relations": 672
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "38600f2639baeb0415b35e10aa5304cb1178a4843278b9f2d79d13014c80e478"
+    },
+    "fa": {
+      "status": "normalized_image_only_fa_v1",
+      "license": "No license stated; free to download, citation requested (COCO conversion: bernhardschaefer/handwritten-diagram-datasets)",
+      "source": "https://cmp.felk.cvut.cz/~breslmar/finite_automata/",
+      "records": 300,
+      "splits": {
+        "train": 132,
+        "validation": 84,
+        "test": 84
+      },
+      "tasks": {
+        "nodes": 300,
+        "arrows": 300,
+        "relations": 216
+      },
+      "availability": "normalized_file_present",
+      "normalized_sha256": "7c1e4c7f65bb594b4e85f23369d0353fc7cddc9413b89a98a596572f7eb0ecdc"
+    },
+    "ai2d_rst": {
+      "status": "rst_annotations_joined_native_adapter_pending",
+      "license": "Original AI2D: CC BY-SA; RST v1.1 release README: CC BY-SA 4.0 (GitHub README states CC BY 4.0)",
+      "source": "https://github.com/thiippal/AI2D-RST",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    },
+    "didi": {
+      "status": "ink_indexed_verified_structure_supervision_pending",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/google-research/google-research/tree/master/didi_dataset",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    },
+    "casia_ohfc": {
+      "status": "encrypted_archives_downloaded_provider_password_required",
+      "license": "Academic agreement; commercial use separately licensed",
+      "source": "https://nlpr.ia.ac.cn/databases/CASIA-OHFC/",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    },
+    "flowlearn": {
+      "status": "source_images_verified_native_adapter_pending",
+      "license": "CC-BY-NC-SA-4.0 (HF metadata)",
+      "source": "https://huggingface.co/datasets/jopan/FlowLearn",
+      "records": 0,
+      "splits": {},
+      "tasks": {},
+      "availability": "missing"
+    }
+  },
+  "group_policy": "All explicitly supplied global group keys and exact image hashes must stay in one split. Official template overlap may require a new stricter split.",
+  "counts": {
+    "train": 26194,
+    "validation": 1634,
+    "test": 1660
+  },
+  "partial": true,
+  "split_sha256": {
+    "train": "24d93b1e0639611dc23b2f5ce63e8fb4623ecfa985463da10cbd15f94c7d3336",
+    "validation": "4f303cd8b6633715ba3920acb8ff7eaa6838c5c27f8dd4ab6e4fe1098b4c22ee",
+    "test": "8e9cd9896b4125e2fa407f4e89e2e7c28e11018c99172a03cf33d3bccfd16acb"
+  }
+}

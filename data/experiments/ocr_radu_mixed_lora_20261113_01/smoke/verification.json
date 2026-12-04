@@ -1,0 +1,44 @@
+{
+  "optimizer_steps": 1,
+  "training_input_forwards": 8,
+  "exposures": {
+    "hdbpmn": 2,
+    "fc_a": 2,
+    "mixed": 4
+  },
+  "adapter_max_change": 1.000240445137024e-06,
+  "frozen_parameters_unchanged": true,
+  "frozen_digest": {
+    "sha256": "071b600f4060f9b93de16b9d3b27c297d5a8a55f3556be5ed5dba6133e46baea",
+    "parameters": 905601648
+  },
+  "fresh_reload_matches": 8,
+  "fresh_load": {
+    "strict_load": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "seconds": 0.5622088410891593,
+    "active_adapters": [
+      "default"
+    ],
+    "trainable_parameters": 0,
+    "torch": "2.14.1+cu126",
+    "transformers": "5.22.1",
+    "peft": "0.21.2"
+  },
+  "after": {
+    "meminfo": [
+      "MemTotal:       65551696 kB",
+      "MemAvailable:   41147344 kB"
+    ],
+    "memory_PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86593957\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=84886028\n",
+    "disk_free_GiB": 12.473583221435547,
+    "gpu_peak_allocated_bytes": 2996820480,
+    "gpu_peak_reserved_bytes": 3831496704
+  },
+  "seconds": 3.242980681825429,
+  "smoke": true
+}

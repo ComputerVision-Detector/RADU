@@ -1,0 +1,21 @@
+{
+  "classifier_optimizer_steps": 8928,
+  "classifier_bbox_exposures": 285000,
+  "LoRA_optimizer_steps": 0,
+  "GT_edits": 0,
+  "train_positive": 1400,
+  "train_negative": 10475,
+  "seconds": 34.267961692065,
+  "resource": {
+    "peak_allocated": 315783168,
+    "peak_reserved": 849346560,
+    "meminfo": [
+      "MemAvailable:   41565120 kB"
+    ],
+    "PSI": "some avg10=0.00 avg60=0.00 avg300=0.00 total=86738026\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=85028829\n",
+    "artifact_free_GiB": 966.8387413024902,
+    "project_free_GiB": 8.495903015136719
+  },
+  "torch": "2.14.1+cu126",
+  "numpy": "2.4.6"
+}

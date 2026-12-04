@@ -1,0 +1,86 @@
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 331/608 [00:00<00:00, 3308.65it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 3930.30it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+trainable params: 6,045,696 || all params: 911,647,344 || trainable%: 0.6632
+paddle: encoding train=97, validation=25; no test access
+paddle epoch 1/3 sample 4/97 step 1/75 loss=0.8396
+paddle epoch 1/3 sample 8/97 step 2/75 loss=1.7087
+paddle epoch 1/3 sample 12/97 step 3/75 loss=0.8023
+paddle epoch 1/3 sample 16/97 step 4/75 loss=0.8517
+paddle epoch 1/3 sample 20/97 step 5/75 loss=0.7297
+paddle epoch 1/3 sample 24/97 step 6/75 loss=0.6606
+paddle epoch 1/3 sample 28/97 step 7/75 loss=1.3110
+paddle epoch 1/3 sample 32/97 step 8/75 loss=1.6091
+paddle epoch 1/3 sample 36/97 step 9/75 loss=1.2666
+paddle epoch 1/3 sample 40/97 step 10/75 loss=0.6602
+paddle epoch 1/3 sample 44/97 step 11/75 loss=0.5917
+paddle epoch 1/3 sample 48/97 step 12/75 loss=1.5135
+paddle epoch 1/3 sample 52/97 step 13/75 loss=1.1419
+paddle epoch 1/3 sample 56/97 step 14/75 loss=0.5803
+paddle epoch 1/3 sample 60/97 step 15/75 loss=0.9532
+paddle epoch 1/3 sample 64/97 step 16/75 loss=0.7751
+paddle epoch 1/3 sample 68/97 step 17/75 loss=0.7754
+paddle epoch 1/3 sample 72/97 step 18/75 loss=0.4973
+paddle epoch 1/3 sample 76/97 step 19/75 loss=0.7375
+paddle epoch 1/3 sample 80/97 step 20/75 loss=0.3670
+paddle epoch 1/3 sample 84/97 step 21/75 loss=0.4979
+paddle epoch 1/3 sample 88/97 step 22/75 loss=1.5100
+paddle epoch 1/3 sample 92/97 step 23/75 loss=0.3476
+paddle epoch 1/3 sample 96/97 step 24/75 loss=0.4616
+paddle epoch 1/3 sample 97/97 step 25/75 loss=0.6452
+paddle validation: {'epoch': 1, 'train_loss_page_mean': 0.9290598486502146, 'validation_token_nll': 0.7046954698102762}
+paddle epoch 2/3 sample 4/97 step 26/75 loss=0.5960
+paddle epoch 2/3 sample 8/97 step 27/75 loss=0.2593
+paddle epoch 2/3 sample 12/97 step 28/75 loss=0.6614
+paddle epoch 2/3 sample 16/97 step 29/75 loss=0.5767
+paddle epoch 2/3 sample 20/97 step 30/75 loss=0.4597
+paddle epoch 2/3 sample 24/97 step 31/75 loss=0.6435
+paddle epoch 2/3 sample 28/97 step 32/75 loss=0.9820
+paddle epoch 2/3 sample 32/97 step 33/75 loss=0.3718
+paddle epoch 2/3 sample 36/97 step 34/75 loss=0.5827
+paddle epoch 2/3 sample 40/97 step 35/75 loss=0.6157
+paddle epoch 2/3 sample 44/97 step 36/75 loss=0.6225
+paddle epoch 2/3 sample 48/97 step 37/75 loss=0.6943
+paddle epoch 2/3 sample 52/97 step 38/75 loss=0.4825
+paddle epoch 2/3 sample 56/97 step 39/75 loss=0.7060
+paddle epoch 2/3 sample 60/97 step 40/75 loss=0.4808
+paddle epoch 2/3 sample 64/97 step 41/75 loss=0.8788
+paddle epoch 2/3 sample 68/97 step 42/75 loss=0.5283
+paddle epoch 2/3 sample 72/97 step 43/75 loss=1.4944
+paddle epoch 2/3 sample 76/97 step 44/75 loss=0.6051
+paddle epoch 2/3 sample 80/97 step 45/75 loss=0.5398
+paddle epoch 2/3 sample 84/97 step 46/75 loss=0.3286
+paddle epoch 2/3 sample 88/97 step 47/75 loss=0.7568
+paddle epoch 2/3 sample 92/97 step 48/75 loss=1.8642
+paddle epoch 2/3 sample 96/97 step 49/75 loss=0.5048
+paddle epoch 2/3 sample 97/97 step 50/75 loss=0.4432
+paddle validation: {'epoch': 2, 'train_loss_page_mean': 0.7204086239804927, 'validation_token_nll': 0.677419730757417}
+paddle epoch 3/3 sample 4/97 step 51/75 loss=0.3022
+paddle epoch 3/3 sample 8/97 step 52/75 loss=0.4746
+paddle epoch 3/3 sample 12/97 step 53/75 loss=0.4514
+paddle epoch 3/3 sample 16/97 step 54/75 loss=0.4164
+paddle epoch 3/3 sample 20/97 step 55/75 loss=0.5471
+paddle epoch 3/3 sample 24/97 step 56/75 loss=0.8082
+paddle epoch 3/3 sample 28/97 step 57/75 loss=0.5194
+paddle epoch 3/3 sample 32/97 step 58/75 loss=0.4575
+paddle epoch 3/3 sample 36/97 step 59/75 loss=0.2245
+paddle epoch 3/3 sample 40/97 step 60/75 loss=0.5895
+paddle epoch 3/3 sample 44/97 step 61/75 loss=0.4939
+paddle epoch 3/3 sample 48/97 step 62/75 loss=0.6315
+paddle epoch 3/3 sample 52/97 step 63/75 loss=0.6118
+paddle epoch 3/3 sample 56/97 step 64/75 loss=1.7129
+paddle epoch 3/3 sample 60/97 step 65/75 loss=0.3166
+paddle epoch 3/3 sample 64/97 step 66/75 loss=0.4844
+paddle epoch 3/3 sample 68/97 step 67/75 loss=0.4855
+paddle epoch 3/3 sample 72/97 step 68/75 loss=1.8102
+paddle epoch 3/3 sample 76/97 step 69/75 loss=0.4911
+paddle epoch 3/3 sample 80/97 step 70/75 loss=0.5978
+paddle epoch 3/3 sample 84/97 step 71/75 loss=0.2808
+paddle epoch 3/3 sample 88/97 step 72/75 loss=0.5613
+paddle epoch 3/3 sample 92/97 step 73/75 loss=0.3230
+paddle epoch 3/3 sample 96/97 step 74/75 loss=0.3581
+paddle epoch 3/3 sample 97/97 step 75/75 loss=0.6011
+paddle validation: {'epoch': 3, 'train_loss_page_mean': 0.633780657016125, 'validation_token_nll': 0.6762578018371115}
+paddle: complete; best epoch=3

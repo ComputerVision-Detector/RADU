@@ -1,0 +1,913 @@
+{
+  "text": "NO.\n\nyear month day ( )\n\n- 홈 홈슈에서 훈련 데이터를 모두 소장냈을 데이 횟수에 해당\n\n0 에로그\n\nex. 훈련데이터 10,000개를 100개의 메배키로 학습할 경우,\n\n홍율적 경사 방법을 100회 반복하면\n\n모든 훈련 데이터를 소진하게 획\n\n이경우 100회가 1일도모\n\n오늘의 라벨 ( 역전과)\n\n- 누릅리 배개보수의 기울기를 효율적으로 제선하는 방법\n\n- 순전파를 억울도\n\n- 덧셈 z = 끝날 \\( \\frac{\\partial z}{\\partial x} = 1 \\)\n\n\\(\\frac{\\partial z}{\\partial y} = 1\\)\n\n- 팁셈 z = 72\n\n\\(\\frac{\\partial z}{\\partial x} = \\frac{1}{2}\\)\n\n\\(\\frac{\\partial z}{\\partial y} = x\\)\n\nKeun Young Co.",
+  "lines": [
+    {
+      "text": "NO.",
+      "bbox": [
+        [
+          1844.6399999999999,
+          28.224
+        ],
+        [
+          2023.056,
+          28.224
+        ],
+        [
+          2023.056,
+          120.96
+        ],
+        [
+          1844.6399999999999,
+          120.96
+        ]
+      ],
+      "id": "ocr-text-0001"
+    },
+    {
+      "text": "year month day ( )",
+      "bbox": [
+        [
+          1844.6399999999999,
+          108.864
+        ],
+        [
+          2664.1440000000002,
+          36.288
+        ],
+        [
+          2673.216,
+          137.08800000000002
+        ],
+        [
+          1853.712,
+          209.664
+        ]
+      ],
+      "id": "ocr-text-0002"
+    },
+    {
+      "text": "- 홈 홈슈에서 훈련 데이터를 모두 소장냈을 데이 횟수에 해당",
+      "bbox": [
+        [
+          151.20000000000002,
+          536.2560000000001
+        ],
+        [
+          2407.1040000000003,
+          443.52
+        ],
+        [
+          2410.128,
+          560.4480000000001
+        ],
+        [
+          154.224,
+          653.184
+        ]
+      ],
+      "id": "ocr-text-0003"
+    },
+    {
+      "text": "0 에로그",
+      "bbox": [
+        [
+          151.20000000000002,
+          439.488
+        ],
+        [
+          423.36,
+          423.35999999999996
+        ],
+        [
+          426.38399999999996,
+          524.16
+        ],
+        [
+          154.224,
+          540.288
+        ]
+      ],
+      "id": "ocr-text-0004"
+    },
+    {
+      "text": "ex. 훈련데이터 10,000개를 100개의 메배키로 학습할 경우,",
+      "bbox": [
+        [
+          250.99200000000002,
+          669.312
+        ],
+        [
+          2023.056,
+          600.768
+        ],
+        [
+          2026.0800000000002,
+          709.632
+        ],
+        [
+          254.01600000000002,
+          778.176
+        ]
+      ],
+      "id": "ocr-text-0005"
+    },
+    {
+      "text": "홍율적 경사 방법을 100회 반복하면",
+      "bbox": [
+        [
+          362.88,
+          794.3040000000001
+        ],
+        [
+          1599.6960000000001,
+          725.76
+        ],
+        [
+          1605.7440000000001,
+          830.592
+        ],
+        [
+          365.904,
+          899.136
+        ]
+      ],
+      "id": "ocr-text-0006"
+    },
+    {
+      "text": "모든 훈련 데이터를 소진하게 획",
+      "bbox": [
+        [
+          393.12,
+          907.2
+        ],
+        [
+          1445.472,
+          854.784
+        ],
+        [
+          1448.4959999999999,
+          963.6479999999999
+        ],
+        [
+          396.144,
+          1016.064
+        ]
+      ],
+      "id": "ocr-text-0007"
+    },
+    {
+      "text": "이경우 100회가 1일도모",
+      "bbox": [
+        [
+          381.024,
+          1036.224
+        ],
+        [
+          1221.6960000000001,
+          991.872
+        ],
+        [
+          1227.7440000000001,
+          1100.736
+        ],
+        [
+          387.072,
+          1145.088
+        ]
+      ],
+      "id": "ocr-text-0008"
+    },
+    {
+      "text": "오늘의 라벨 ( 역전과)",
+      "bbox": [
+        [
+          120.96000000000001,
+          1270.08
+        ],
+        [
+          946.5120000000001,
+          1237.824
+        ],
+        [
+          949.5360000000001,
+          1350.72
+        ],
+        [
+          123.98400000000001,
+          1382.976
+        ]
+      ],
+      "id": "ocr-text-0009"
+    },
+    {
+      "text": "- 누릅리 배개보수의 기울기를 효율적으로 제선하는 방법",
+      "bbox": [
+        [
+          139.10399999999998,
+          1399.1039999999998
+        ],
+        [
+          2168.208,
+          1346.688
+        ],
+        [
+          2171.232,
+          1475.712
+        ],
+        [
+          142.12800000000001,
+          1524.096
+        ]
+      ],
+      "id": "ocr-text-0010"
+    },
+    {
+      "text": "- 순전파를 억울도",
+      "bbox": [
+        [
+          151.20000000000002,
+          1524.096
+        ],
+        [
+          795.312,
+          1524.096
+        ],
+        [
+          795.312,
+          1636.9920000000002
+        ],
+        [
+          151.20000000000002,
+          1636.9920000000002
+        ]
+      ],
+      "id": "ocr-text-0011"
+    },
+    {
+      "text": "- 덧셈 z = 끝날 \\( \\frac{\\partial z}{\\partial x} = 1 \\)",
+      "bbox": [
+        [
+          151.20000000000002,
+          1661.184
+        ],
+        [
+          1348.704,
+          1661.184
+        ],
+        [
+          1348.704,
+          1806.336
+        ],
+        [
+          151.20000000000002,
+          1806.336
+        ]
+      ],
+      "id": "ocr-text-0012"
+    },
+    {
+      "text": "\\(\\frac{\\partial z}{\\partial y} = 1\\)",
+      "bbox": [
+        [
+          970.7040000000001,
+          1891.0079999999998
+        ],
+        [
+          1372.896,
+          1891.0079999999998
+        ],
+        [
+          1372.896,
+          2116.8
+        ],
+        [
+          970.7040000000001,
+          2116.8
+        ]
+      ],
+      "id": "ocr-text-0013"
+    },
+    {
+      "text": "- 팁셈 z = 72",
+      "bbox": [
+        [
+          151.20000000000002,
+          2169.2160000000003
+        ],
+        [
+          756.0,
+          2169.2160000000003
+        ],
+        [
+          756.0,
+          2286.144
+        ],
+        [
+          151.20000000000002,
+          2286.144
+        ]
+      ],
+      "id": "ocr-text-0014"
+    },
+    {
+      "text": "\\(\\frac{\\partial z}{\\partial x} = \\frac{1}{2}\\)",
+      "bbox": [
+        [
+          907.1999999999999,
+          2318.3999999999996
+        ],
+        [
+          1363.824,
+          2318.3999999999996
+        ],
+        [
+          1363.824,
+          2560.32
+        ],
+        [
+          907.1999999999999,
+          2560.32
+        ]
+      ],
+      "id": "ocr-text-0015"
+    },
+    {
+      "text": "\\(\\frac{\\partial z}{\\partial y} = x\\)",
+      "bbox": [
+        [
+          876.9599999999999,
+          2677.248
+        ],
+        [
+          1318.464,
+          2677.248
+        ],
+        [
+          1318.464,
+          2971.584
+        ],
+        [
+          876.9599999999999,
+          2971.584
+        ]
+      ],
+      "id": "ocr-text-0016"
+    },
+    {
+      "text": "Keun Young Co.",
+      "bbox": [
+        [
+          2319.408,
+          3838.464
+        ],
+        [
+          2754.864,
+          3854.5919999999996
+        ],
+        [
+          2751.84,
+          3939.264
+        ],
+        [
+          2316.384,
+          3923.136
+        ]
+      ],
+      "id": "ocr-text-0017"
+    }
+  ],
+  "image": {
+    "width": 3024,
+    "height": 4032
+  },
+  "metadata": {
+    "model": "PaddleOCR-VL-1.6",
+    "device": "gpu:0",
+    "mode": "isolated direct spotting inference",
+    "max_pixels": 602112,
+    "max_new_tokens": 2048,
+    "model_initialization_seconds": 3.2917,
+    "inference_seconds": 3.9462,
+    "adapter_wall_seconds": 9.620603671995923
+  },
+  "layout": [
+    {
+      "id": "layout-0001",
+      "type": "Box",
+      "bbox": [
+        2809.8,
+        284.76,
+        2900.52,
+        355.32
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0002",
+      "type": "Box",
+      "bbox": [
+        2734.2000000000003,
+        491.40000000000003,
+        3024,
+        632.52
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0003",
+      "type": "Box",
+      "bbox": [
+        2734.2000000000003,
+        564.48,
+        3024,
+        768.6
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0004",
+      "type": "Box",
+      "bbox": [
+        2736.7200000000003,
+        703.08,
+        3024,
+        909.72
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0005",
+      "type": "Box",
+      "bbox": [
+        2741.76,
+        1060.92,
+        3024,
+        1181.88
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0006",
+      "type": "Box",
+      "bbox": [
+        2746.8,
+        1204.5600000000002,
+        3024,
+        1358.28
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0007",
+      "type": "Box",
+      "bbox": [
+        2754.36,
+        1496.88,
+        3024,
+        1648.0800000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0008",
+      "type": "Box",
+      "bbox": [
+        2761.92,
+        1645.5600000000002,
+        3024,
+        1791.72
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0009",
+      "type": "Box",
+      "bbox": [
+        2764.44,
+        1791.72,
+        3024,
+        1937.88
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0010",
+      "type": "Box",
+      "bbox": [
+        2777.04,
+        2081.52,
+        3024,
+        2235.2400000000002
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0011",
+      "type": "Box",
+      "bbox": [
+        2787.1200000000003,
+        2373.84,
+        3024,
+        2535.1200000000003
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0012",
+      "type": "Box",
+      "bbox": [
+        2797.2000000000003,
+        2814.84,
+        3024,
+        2993.76
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0013",
+      "type": "Box",
+      "bbox": [
+        2870.28,
+        3454.92,
+        2998.8,
+        3515.4
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "id": "layout-0014",
+      "type": "Box",
+      "bbox": [
+        2812.32,
+        3563.28,
+        3024,
+        3782.5200000000004
+      ],
+      "shape": "process",
+      "text": "",
+      "source": "opencv-proposal"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2935.8,
+        2537.64,
+        2943.36,
+        2756.88
+      ],
+      "start": [
+        2938.32,
+        2754.36
+      ],
+      "end": [
+        2940.84,
+        2540.16
+      ],
+      "path": [
+        [
+          2938.32,
+          2754.36
+        ],
+        [
+          2940.84,
+          2540.16
+        ]
+      ],
+      "direction": "forward",
+      "source_id": "layout-0012",
+      "target_id": "layout-0011",
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0001",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "candidate"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2739.24,
+        675.36,
+        2908.08,
+        743.4
+      ],
+      "start": [
+        2905.56,
+        677.88
+      ],
+      "end": [
+        2741.76,
+        740.88
+      ],
+      "path": [
+        [
+          2905.56,
+          677.88
+        ],
+        [
+          2741.76,
+          740.88
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0002",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2754.36,
+        1101.24,
+        2913.12,
+        1169.28
+      ],
+      "start": [
+        2910.6,
+        1103.76
+      ],
+      "end": [
+        2756.88,
+        1166.76
+      ],
+      "path": [
+        [
+          2910.6,
+          1103.76
+        ],
+        [
+          2756.88,
+          1166.76
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0003",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2754.36,
+        960.12,
+        2905.56,
+        1035.72
+      ],
+      "start": [
+        2903.04,
+        962.64
+      ],
+      "end": [
+        2756.88,
+        1033.2
+      ],
+      "path": [
+        [
+          2903.04,
+          962.64
+        ],
+        [
+          2756.88,
+          1033.2
+        ]
+      ],
+      "direction": "forward",
+      "source_id": null,
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0004",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2744.28,
+        841.68,
+        2837.52,
+        960.12
+      ],
+      "start": [
+        2835.0,
+        957.6
+      ],
+      "end": [
+        2746.8,
+        844.2
+      ],
+      "path": [
+        [
+          2835.0,
+          957.6
+        ],
+        [
+          2746.8,
+          844.2
+        ]
+      ],
+      "direction": "forward",
+      "source_id": "layout-0005",
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0005",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2840.04,
+        894.6,
+        2938.32,
+        1005.48
+      ],
+      "start": [
+        2842.56,
+        897.12
+      ],
+      "end": [
+        2935.8,
+        1002.96
+      ],
+      "path": [
+        [
+          2842.56,
+          897.12
+        ],
+        [
+          2935.8,
+          1002.96
+        ]
+      ],
+      "direction": "forward",
+      "source_id": "layout-0003",
+      "target_id": null,
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0006",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "unresolved"
+    },
+    {
+      "type": "Arrow",
+      "bbox": [
+        2807.28,
+        453.6,
+        2819.88,
+        587.16
+      ],
+      "start": [
+        2817.36,
+        456.12
+      ],
+      "end": [
+        2809.8,
+        584.64
+      ],
+      "path": [
+        [
+          2817.36,
+          456.12
+        ],
+        [
+          2809.8,
+          584.64
+        ]
+      ],
+      "direction": "forward",
+      "source_id": "layout-0001",
+      "target_id": "layout-0003",
+      "source": "structure-rules",
+      "needs_review": true,
+      "evidence": {
+        "arrowhead_detected": true,
+        "both_heads": false
+      },
+      "id": "rule-arrow-0007",
+      "rule_version": "1.0",
+      "rule_config": {
+        "max_side": 1600,
+        "line_fraction": 0.025,
+        "gap_fraction": 0.004,
+        "boundary_support": 0.65,
+        "min_arrow_fraction": 0.035,
+        "connection_fraction": 0.065,
+        "ambiguity_fraction": 0.012
+      },
+      "connection_status": "candidate"
+    }
+  ]
+}

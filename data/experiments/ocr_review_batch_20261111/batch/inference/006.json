@@ -1,0 +1,204 @@
+{
+  "target": "hf-0055/hf-0055-line-0007",
+  "condition": "reordered",
+  "members": [
+    "hf-0055/hf-0055-line-0008",
+    "hf-0055/hf-0055-line-0007",
+    "hf-0055/hf-0055-line-0006",
+    "hf-0055/hf-0055-line-0005"
+  ],
+  "index": 6,
+  "text": "탄혹",
+  "token_ids": [
+    250,
+    144,
+    145,
+    250,
+    165,
+    198,
+    2,
+    0
+  ],
+  "EOS": 2,
+  "hit_limit": false,
+  "input_tensors": {
+    "input_ids": {
+      "shape": [
+        4,
+        174
+      ],
+      "dtype": "torch.int64",
+      "sha256": "43cd27ead54fa48006cc124c9dbedefc5993f92536ad90a2f7170eb4f1bb235a"
+    },
+    "attention_mask": {
+      "shape": [
+        4,
+        174
+      ],
+      "dtype": "torch.int64",
+      "sha256": "e0837680dd1354471b93a624ccf37050de5c4239c8ab7e542339db96773abea4"
+    },
+    "mm_token_type_ids": {
+      "shape": [
+        4,
+        174
+      ],
+      "dtype": "torch.int64",
+      "sha256": "5c326254112e75ff497291410a7de2ca6545725d0dacfe993976c9b842541a6f"
+    },
+    "pixel_values": {
+      "shape": [
+        2552,
+        3,
+        14,
+        14
+      ],
+      "dtype": "torch.float32",
+      "sha256": "048f7a3554093cc84c048f9d2190cac6c1a7b6a5ba8b835e21b60996e33fd009"
+    },
+    "image_grid_thw": {
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "torch.int64",
+      "sha256": "a6ce5a37ad20e18257cfe3fccf3b5391049bac2b82c97969676733802b9e3488"
+    }
+  },
+  "target_unpadded": {
+    "pixels": {
+      "shape": [
+        624,
+        3,
+        14,
+        14
+      ],
+      "dtype": "torch.float32",
+      "sha256": "c87039202134574e39e44867583ca7a0ea7ee47838a1ef072adbea8993ad6051"
+    },
+    "grid": {
+      "shape": [
+        3
+      ],
+      "dtype": "torch.int64",
+      "sha256": "636a139a1eb1134fd9292a14d26fd527b9b3aacad4785684e049101bd56bda2e"
+    },
+    "tokens": {
+      "shape": [
+        169
+      ],
+      "dtype": "torch.int64",
+      "sha256": "4cf42de3e7f7722a966e7f9588ae70cb9fb7647b7a1ee6302b66a93d5ad8c521"
+    }
+  },
+  "scores": [
+    {
+      "sha256": "8cb40bbc5aab8cecf7cdd5d8054764ac4460c230be5d066ca3f627e694d0562b",
+      "finite": true,
+      "top_ids": [
+        250,
+        97495
+      ],
+      "top_scores": [
+        11.25,
+        10.625
+      ],
+      "margin": 0.625
+    },
+    {
+      "sha256": "5751ea63c96259bee72d4459cf12697ae45f824a73c50487ddb8d6cc26abd264",
+      "finite": true,
+      "top_ids": [
+        144,
+        164
+      ],
+      "top_scores": [
+        21.625,
+        21.375
+      ],
+      "margin": 0.25
+    },
+    {
+      "sha256": "783847d3a88aed878d70f783f76451f60e2559cbc4f2ddcdc3ac9a74d8de15f2",
+      "finite": true,
+      "top_ids": [
+        145,
+        160
+      ],
+      "top_scores": [
+        23.375,
+        17.5
+      ],
+      "margin": 5.875
+    },
+    {
+      "sha256": "b84791508ba00009b46e5729e563e36f15738e80f9f9535a0bdc1df372795e0b",
+      "finite": true,
+      "top_ids": [
+        250,
+        97264
+      ],
+      "top_scores": [
+        14.125,
+        13.75
+      ],
+      "margin": 0.375
+    },
+    {
+      "sha256": "46cf41de5a86f9dcceeedd0cd59af6e275c38ff1d3f0af17fa77ecf140fd83d8",
+      "finite": true,
+      "top_ids": [
+        165,
+        162
+      ],
+      "top_scores": [
+        20.125,
+        20.0
+      ],
+      "margin": 0.125
+    },
+    {
+      "sha256": "34247c671cc6b70e8e6c452c861ca1e945ebd3e821f37d83fff7499229953782",
+      "finite": true,
+      "top_ids": [
+        198,
+        141
+      ],
+      "top_scores": [
+        18.125,
+        18.0
+      ],
+      "margin": 0.125
+    },
+    {
+      "sha256": "bcf05df2bafa12a210aae86609769f73ff691b36b3a27dd4d2e9edf770b79ff0",
+      "finite": true,
+      "top_ids": [
+        2,
+        93937
+      ],
+      "top_scores": [
+        17.875,
+        11.875
+      ],
+      "margin": 6.0
+    },
+    {
+      "sha256": "ee279597c58182c1a1d26fdbca25a4a805024b2fae860c8c50b0ac0499ae1d44",
+      "finite": true,
+      "top_ids": [
+        2,
+        93937
+      ],
+      "top_scores": [
+        17.125,
+        11.125
+      ],
+      "margin": 6.0
+    }
+  ],
+  "active_adapters": [
+    "default"
+  ],
+  "eval_mode": true
+}

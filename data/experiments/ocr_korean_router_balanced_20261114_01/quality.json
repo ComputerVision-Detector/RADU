@@ -1,0 +1,5651 @@
+{
+  "validation": {
+    "native|mixed|all": {
+      "inputs": 244,
+      "valid": 244,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 739,
+          "chars": 5613,
+          "cer": 0.13165864956351328,
+          "exact": 53,
+          "no_space_cer": 0.13458188153310105
+        },
+        "current": {
+          "errors": 734,
+          "chars": 5613,
+          "cer": 0.13076786032424728,
+          "exact": 53,
+          "no_space_cer": 0.13240418118466898
+        },
+        "previous": {
+          "errors": 736,
+          "chars": 5613,
+          "cer": 0.1311241760199537,
+          "exact": 53,
+          "no_space_cer": 0.13371080139372823
+        },
+        "new": {
+          "errors": 736,
+          "chars": 5613,
+          "cer": 0.1311241760199537,
+          "exact": 53,
+          "no_space_cer": 0.13371080139372823
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 161,
+          "chars": 4456,
+          "diagram": {
+            "current": 3,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 596,
+              "chars": 4456,
+              "cer": 0.13375224416517056,
+              "exact": 18,
+              "no_space_cer": 0.14522471910112358
+            },
+            "current": {
+              "errors": 594,
+              "chars": 4456,
+              "cer": 0.13330341113105926,
+              "exact": 18,
+              "no_space_cer": 0.14353932584269663
+            },
+            "previous": {
+              "errors": 596,
+              "chars": 4456,
+              "cer": 0.13375224416517056,
+              "exact": 18,
+              "no_space_cer": 0.14522471910112358
+            },
+            "new": {
+              "errors": 596,
+              "chars": 4456,
+              "cer": 0.13375224416517056,
+              "exact": 18,
+              "no_space_cer": 0.14522471910112358
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 82,
+          "chars": 1695,
+          "diagram": {
+            "current": 2,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            },
+            "current": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            },
+            "previous": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            },
+            "new": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 83,
+          "eligible_current_diagram": 9,
+          "false_protection": {
+            "current": 0,
+            "previous": 3,
+            "new": 2
+          },
+          "total_parent": {
+            "current": 74,
+            "previous": 77,
+            "new": 76
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 46,
+            "eligible_current_diagram": 7,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 37,
+            "eligible_current_diagram": 2,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 6,
+        "new": 5
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|mixed|clean": {
+      "inputs": 200,
+      "valid": 200,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 581,
+          "chars": 4385,
+          "cer": 0.13249714937286203,
+          "exact": 49,
+          "no_space_cer": 0.13522445607270725
+        },
+        "current": {
+          "errors": 576,
+          "chars": 4385,
+          "cer": 0.13135689851767388,
+          "exact": 49,
+          "no_space_cer": 0.1324703938309006
+        },
+        "previous": {
+          "errors": 578,
+          "chars": 4385,
+          "cer": 0.13181299885974915,
+          "exact": 49,
+          "no_space_cer": 0.13412283117598459
+        },
+        "new": {
+          "errors": 578,
+          "chars": 4385,
+          "cer": 0.13181299885974915,
+          "exact": 49,
+          "no_space_cer": 0.13412283117598459
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 120,
+          "chars": 3320,
+          "diagram": {
+            "current": 3,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 453,
+              "chars": 3320,
+              "cer": 0.1364457831325301,
+              "exact": 14,
+              "no_space_cer": 0.1506338553318419
+            },
+            "current": {
+              "errors": 451,
+              "chars": 3320,
+              "cer": 0.1358433734939759,
+              "exact": 14,
+              "no_space_cer": 0.14839671886651754
+            },
+            "previous": {
+              "errors": 453,
+              "chars": 3320,
+              "cer": 0.1364457831325301,
+              "exact": 14,
+              "no_space_cer": 0.1506338553318419
+            },
+            "new": {
+              "errors": 453,
+              "chars": 3320,
+              "cer": 0.1364457831325301,
+              "exact": 14,
+              "no_space_cer": 0.1506338553318419
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 54,
+          "chars": 1032,
+          "diagram": {
+            "current": 2,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 166,
+              "chars": 1032,
+              "cer": 0.16085271317829458,
+              "exact": 9,
+              "no_space_cer": 0.18865598027127004
+            },
+            "current": {
+              "errors": 166,
+              "chars": 1032,
+              "cer": 0.16085271317829458,
+              "exact": 9,
+              "no_space_cer": 0.18865598027127004
+            },
+            "previous": {
+              "errors": 166,
+              "chars": 1032,
+              "cer": 0.16085271317829458,
+              "exact": 9,
+              "no_space_cer": 0.18865598027127004
+            },
+            "new": {
+              "errors": 166,
+              "chars": 1032,
+              "cer": 0.16085271317829458,
+              "exact": 9,
+              "no_space_cer": 0.18865598027127004
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 80,
+          "eligible_current_diagram": 9,
+          "false_protection": {
+            "current": 0,
+            "previous": 3,
+            "new": 2
+          },
+          "total_parent": {
+            "current": 71,
+            "previous": 74,
+            "new": 73
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 43,
+            "eligible_current_diagram": 7,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 37,
+            "eligible_current_diagram": 2,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 6,
+        "new": 5
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|mixed|risk": {
+      "inputs": 44,
+      "valid": 44,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 158,
+          "chars": 1228,
+          "cer": 0.12866449511400652,
+          "exact": 4,
+          "no_space_cer": 0.13215400624349635
+        },
+        "current": {
+          "errors": 158,
+          "chars": 1228,
+          "cer": 0.12866449511400652,
+          "exact": 4,
+          "no_space_cer": 0.13215400624349635
+        },
+        "previous": {
+          "errors": 158,
+          "chars": 1228,
+          "cer": 0.12866449511400652,
+          "exact": 4,
+          "no_space_cer": 0.13215400624349635
+        },
+        "new": {
+          "errors": 158,
+          "chars": 1228,
+          "cer": 0.12866449511400652,
+          "exact": 4,
+          "no_space_cer": 0.13215400624349635
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 41,
+          "chars": 1136,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 143,
+              "chars": 1136,
+              "cer": 0.12588028169014084,
+              "exact": 4,
+              "no_space_cer": 0.12870159453302962
+            },
+            "current": {
+              "errors": 143,
+              "chars": 1136,
+              "cer": 0.12588028169014084,
+              "exact": 4,
+              "no_space_cer": 0.12870159453302962
+            },
+            "previous": {
+              "errors": 143,
+              "chars": 1136,
+              "cer": 0.12588028169014084,
+              "exact": 4,
+              "no_space_cer": 0.12870159453302962
+            },
+            "new": {
+              "errors": 143,
+              "chars": 1136,
+              "cer": 0.12588028169014084,
+              "exact": 4,
+              "no_space_cer": 0.12870159453302962
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 28,
+          "chars": 663,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 73,
+              "chars": 663,
+              "cer": 0.11010558069381599,
+              "exact": 4,
+              "no_space_cer": 0.11394891944990176
+            },
+            "current": {
+              "errors": 73,
+              "chars": 663,
+              "cer": 0.11010558069381599,
+              "exact": 4,
+              "no_space_cer": 0.11394891944990176
+            },
+            "previous": {
+              "errors": 73,
+              "chars": 663,
+              "cer": 0.11010558069381599,
+              "exact": 4,
+              "no_space_cer": 0.11394891944990176
+            },
+            "new": {
+              "errors": 73,
+              "chars": 663,
+              "cer": 0.11010558069381599,
+              "exact": 4,
+              "no_space_cer": 0.11394891944990176
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 3,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 3,
+            "previous": 3,
+            "new": 3
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 3,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|fc_a|all": {
+      "inputs": 457,
+      "valid": 457,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 971,
+          "chars": 3196,
+          "cer": 0.30381727158948685,
+          "exact": 177,
+          "no_space_cer": 0.24369472649852603
+        },
+        "current": {
+          "errors": 596,
+          "chars": 3196,
+          "cer": 0.18648310387984982,
+          "exact": 260,
+          "no_space_cer": 0.17851293809367835
+        },
+        "previous": {
+          "errors": 611,
+          "chars": 3196,
+          "cer": 0.19117647058823528,
+          "exact": 261,
+          "no_space_cer": 0.18309859154929578
+        },
+        "new": {
+          "errors": 611,
+          "chars": 3196,
+          "cer": 0.19117647058823528,
+          "exact": 261,
+          "no_space_cer": 0.18309859154929578
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 457,
+          "eligible_current_diagram": 409,
+          "false_protection": {
+            "current": 0,
+            "previous": 2,
+            "new": 2
+          },
+          "total_parent": {
+            "current": 48,
+            "previous": 50,
+            "new": 50
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 249,
+            "eligible_current_diagram": 231,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 208,
+            "eligible_current_diagram": 178,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 2,
+        "new": 2
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|fc_a|clean": {
+      "inputs": 457,
+      "valid": 457,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 971,
+          "chars": 3196,
+          "cer": 0.30381727158948685,
+          "exact": 177,
+          "no_space_cer": 0.24369472649852603
+        },
+        "current": {
+          "errors": 596,
+          "chars": 3196,
+          "cer": 0.18648310387984982,
+          "exact": 260,
+          "no_space_cer": 0.17851293809367835
+        },
+        "previous": {
+          "errors": 611,
+          "chars": 3196,
+          "cer": 0.19117647058823528,
+          "exact": 261,
+          "no_space_cer": 0.18309859154929578
+        },
+        "new": {
+          "errors": 611,
+          "chars": 3196,
+          "cer": 0.19117647058823528,
+          "exact": 261,
+          "no_space_cer": 0.18309859154929578
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 457,
+          "eligible_current_diagram": 409,
+          "false_protection": {
+            "current": 0,
+            "previous": 2,
+            "new": 2
+          },
+          "total_parent": {
+            "current": 48,
+            "previous": 50,
+            "new": 50
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 249,
+            "eligible_current_diagram": 231,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 208,
+            "eligible_current_diagram": 178,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 2,
+        "new": 2
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|fc_a|risk": {
+      "inputs": 0,
+      "valid": 0,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "current": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "previous": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "new": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 0,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|hdbpmn|all": {
+      "inputs": 4038,
+      "valid": 4038,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 4727,
+          "chars": 24533,
+          "cer": 0.1926792483593527,
+          "exact": 2271,
+          "no_space_cer": 0.188292364762953
+        },
+        "current": {
+          "errors": 3422,
+          "chars": 24533,
+          "cer": 0.139485590836832,
+          "exact": 2806,
+          "no_space_cer": 0.13774407892054952
+        },
+        "previous": {
+          "errors": 3428,
+          "chars": 24533,
+          "cer": 0.13973015937716546,
+          "exact": 2795,
+          "no_space_cer": 0.1379886674004321
+        },
+        "new": {
+          "errors": 3448,
+          "chars": 24533,
+          "cer": 0.14054538784494355,
+          "exact": 2793,
+          "no_space_cer": 0.1386816680934328
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 4038,
+          "eligible_current_diagram": 3655,
+          "false_protection": {
+            "current": 0,
+            "previous": 108,
+            "new": 119
+          },
+          "total_parent": {
+            "current": 383,
+            "previous": 491,
+            "new": 502
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 3907,
+            "eligible_current_diagram": 3540,
+            "false_protection": {
+              "current": 0,
+              "previous": 107,
+              "new": 118
+            }
+          },
+          "math_code": {
+            "cases": 131,
+            "eligible_current_diagram": 115,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 108,
+        "new": 119
+      },
+      "new_worse_previous": 13,
+      "new_better_previous": 7
+    },
+    "native|hdbpmn|clean": {
+      "inputs": 2443,
+      "valid": 2443,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 2676,
+          "chars": 13844,
+          "cer": 0.19329673504767408,
+          "exact": 1397,
+          "no_space_cer": 0.18935124981939025
+        },
+        "current": {
+          "errors": 1913,
+          "chars": 13844,
+          "cer": 0.13818260618318406,
+          "exact": 1727,
+          "no_space_cer": 0.1369021817656408
+        },
+        "previous": {
+          "errors": 1916,
+          "chars": 13844,
+          "cer": 0.13839930655879804,
+          "exact": 1721,
+          "no_space_cer": 0.13719115734720416
+        },
+        "new": {
+          "errors": 1922,
+          "chars": 13844,
+          "cer": 0.138832707310026,
+          "exact": 1720,
+          "no_space_cer": 0.13740788903337667
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 2443,
+          "eligible_current_diagram": 2241,
+          "false_protection": {
+            "current": 0,
+            "previous": 44,
+            "new": 52
+          },
+          "total_parent": {
+            "current": 202,
+            "previous": 246,
+            "new": 254
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 2371,
+            "eligible_current_diagram": 2178,
+            "false_protection": {
+              "current": 0,
+              "previous": 43,
+              "new": 51
+            }
+          },
+          "math_code": {
+            "cases": 72,
+            "eligible_current_diagram": 63,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 44,
+        "new": 52
+      },
+      "new_worse_previous": 6,
+      "new_better_previous": 3
+    },
+    "native|hdbpmn|risk": {
+      "inputs": 1595,
+      "valid": 1595,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 2051,
+          "chars": 10689,
+          "cer": 0.19187950229207595,
+          "exact": 874,
+          "no_space_cer": 0.18692113387594725
+        },
+        "current": {
+          "errors": 1509,
+          "chars": 10689,
+          "cer": 0.14117316867808027,
+          "exact": 1079,
+          "no_space_cer": 0.13883431565160445
+        },
+        "previous": {
+          "errors": 1512,
+          "chars": 10689,
+          "cer": 0.14145383104125736,
+          "exact": 1074,
+          "no_space_cer": 0.13902142389372252
+        },
+        "new": {
+          "errors": 1526,
+          "chars": 10689,
+          "cer": 0.14276358873608383,
+          "exact": 1073,
+          "no_space_cer": 0.140331181588549
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 1595,
+          "eligible_current_diagram": 1414,
+          "false_protection": {
+            "current": 0,
+            "previous": 64,
+            "new": 67
+          },
+          "total_parent": {
+            "current": 181,
+            "previous": 245,
+            "new": 248
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 1536,
+            "eligible_current_diagram": 1362,
+            "false_protection": {
+              "current": 0,
+              "previous": 64,
+              "new": 67
+            }
+          },
+          "math_code": {
+            "cases": 59,
+            "eligible_current_diagram": 52,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 64,
+        "new": 67
+      },
+      "new_worse_previous": 7,
+      "new_better_previous": 4
+    },
+    "detected|fc_a|all": {
+      "inputs": 182,
+      "valid": 104,
+      "NA": 78,
+      "methods": {
+        "parent": {
+          "errors": 183,
+          "chars": 599,
+          "cer": 0.3055091819699499,
+          "exact": 37,
+          "no_space_cer": 0.24528301886792453
+        },
+        "current": {
+          "errors": 126,
+          "chars": 599,
+          "cer": 0.21035058430717862,
+          "exact": 55,
+          "no_space_cer": 0.18867924528301888
+        },
+        "previous": {
+          "errors": 128,
+          "chars": 599,
+          "cer": 0.21368948247078465,
+          "exact": 54,
+          "no_space_cer": 0.19039451114922812
+        },
+        "new": {
+          "errors": 128,
+          "chars": 599,
+          "cer": 0.21368948247078465,
+          "exact": 54,
+          "no_space_cer": 0.19039451114922812
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 104,
+          "eligible_current_diagram": 87,
+          "false_protection": {
+            "current": 0,
+            "previous": 3,
+            "new": 1
+          },
+          "total_parent": {
+            "current": 17,
+            "previous": 20,
+            "new": 18
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 56,
+            "eligible_current_diagram": 51,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 48,
+            "eligible_current_diagram": 36,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 3,
+        "new": 1
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|fc_a|clean": {
+      "inputs": 182,
+      "valid": 104,
+      "NA": 78,
+      "methods": {
+        "parent": {
+          "errors": 183,
+          "chars": 599,
+          "cer": 0.3055091819699499,
+          "exact": 37,
+          "no_space_cer": 0.24528301886792453
+        },
+        "current": {
+          "errors": 126,
+          "chars": 599,
+          "cer": 0.21035058430717862,
+          "exact": 55,
+          "no_space_cer": 0.18867924528301888
+        },
+        "previous": {
+          "errors": 128,
+          "chars": 599,
+          "cer": 0.21368948247078465,
+          "exact": 54,
+          "no_space_cer": 0.19039451114922812
+        },
+        "new": {
+          "errors": 128,
+          "chars": 599,
+          "cer": 0.21368948247078465,
+          "exact": 54,
+          "no_space_cer": 0.19039451114922812
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 104,
+          "eligible_current_diagram": 87,
+          "false_protection": {
+            "current": 0,
+            "previous": 3,
+            "new": 1
+          },
+          "total_parent": {
+            "current": 17,
+            "previous": 20,
+            "new": 18
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 56,
+            "eligible_current_diagram": 51,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 48,
+            "eligible_current_diagram": 36,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 3,
+        "new": 1
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|fc_a|risk": {
+      "inputs": 0,
+      "valid": 0,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "current": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "previous": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "new": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 0,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|hdbpmn|all": {
+      "inputs": 585,
+      "valid": 88,
+      "NA": 497,
+      "methods": {
+        "parent": {
+          "errors": 107,
+          "chars": 507,
+          "cer": 0.21104536489151873,
+          "exact": 45,
+          "no_space_cer": 0.1992110453648915
+        },
+        "current": {
+          "errors": 82,
+          "chars": 507,
+          "cer": 0.16173570019723865,
+          "exact": 63,
+          "no_space_cer": 0.15384615384615385
+        },
+        "previous": {
+          "errors": 76,
+          "chars": 507,
+          "cer": 0.14990138067061143,
+          "exact": 61,
+          "no_space_cer": 0.14003944773175542
+        },
+        "new": {
+          "errors": 76,
+          "chars": 507,
+          "cer": 0.14990138067061143,
+          "exact": 61,
+          "no_space_cer": 0.14003944773175542
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 88,
+          "eligible_current_diagram": 76,
+          "false_protection": {
+            "current": 0,
+            "previous": 8,
+            "new": 9
+          },
+          "total_parent": {
+            "current": 12,
+            "previous": 20,
+            "new": 21
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 86,
+            "eligible_current_diagram": 74,
+            "false_protection": {
+              "current": 0,
+              "previous": 8,
+              "new": 8
+            }
+          },
+          "math_code": {
+            "cases": 2,
+            "eligible_current_diagram": 2,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 41,
+        "new": 47
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|hdbpmn|clean": {
+      "inputs": 585,
+      "valid": 88,
+      "NA": 497,
+      "methods": {
+        "parent": {
+          "errors": 107,
+          "chars": 507,
+          "cer": 0.21104536489151873,
+          "exact": 45,
+          "no_space_cer": 0.1992110453648915
+        },
+        "current": {
+          "errors": 82,
+          "chars": 507,
+          "cer": 0.16173570019723865,
+          "exact": 63,
+          "no_space_cer": 0.15384615384615385
+        },
+        "previous": {
+          "errors": 76,
+          "chars": 507,
+          "cer": 0.14990138067061143,
+          "exact": 61,
+          "no_space_cer": 0.14003944773175542
+        },
+        "new": {
+          "errors": 76,
+          "chars": 507,
+          "cer": 0.14990138067061143,
+          "exact": 61,
+          "no_space_cer": 0.14003944773175542
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 88,
+          "eligible_current_diagram": 76,
+          "false_protection": {
+            "current": 0,
+            "previous": 8,
+            "new": 9
+          },
+          "total_parent": {
+            "current": 12,
+            "previous": 20,
+            "new": 21
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 86,
+            "eligible_current_diagram": 74,
+            "false_protection": {
+              "current": 0,
+              "previous": 8,
+              "new": 8
+            }
+          },
+          "math_code": {
+            "cases": 2,
+            "eligible_current_diagram": 2,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 41,
+        "new": 47
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|hdbpmn|risk": {
+      "inputs": 0,
+      "valid": 0,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "current": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "previous": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "new": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 0,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "language_all_scopes": {
+      "native": {
+        "Hangul_including_mixed": {
+          "cases": 161,
+          "chars": 4456,
+          "diagram": {
+            "current": 3,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 596,
+              "chars": 4456,
+              "cer": 0.13375224416517056,
+              "exact": 18,
+              "no_space_cer": 0.14522471910112358
+            },
+            "current": {
+              "errors": 594,
+              "chars": 4456,
+              "cer": 0.13330341113105926,
+              "exact": 18,
+              "no_space_cer": 0.14353932584269663
+            },
+            "previous": {
+              "errors": 596,
+              "chars": 4456,
+              "cer": 0.13375224416517056,
+              "exact": 18,
+              "no_space_cer": 0.14522471910112358
+            },
+            "new": {
+              "errors": 596,
+              "chars": 4456,
+              "cer": 0.13375224416517056,
+              "exact": 18,
+              "no_space_cer": 0.14522471910112358
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 82,
+          "chars": 1695,
+          "diagram": {
+            "current": 2,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            },
+            "current": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            },
+            "previous": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            },
+            "new": {
+              "errors": 239,
+              "chars": 1695,
+              "cer": 0.1410029498525074,
+              "exact": 13,
+              "no_space_cer": 0.15984848484848485
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 4578,
+          "eligible_current_diagram": 4073,
+          "false_protection": {
+            "current": 0,
+            "previous": 113,
+            "new": 123
+          },
+          "total_parent": {
+            "current": 505,
+            "previous": 618,
+            "new": 628
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 4202,
+            "eligible_current_diagram": 3778,
+            "false_protection": {
+              "current": 0,
+              "previous": 110,
+              "new": 120
+            }
+          },
+          "math_code": {
+            "cases": 376,
+            "eligible_current_diagram": 295,
+            "false_protection": {
+              "current": 0,
+              "previous": 3,
+              "new": 3
+            }
+          }
+        }
+      },
+      "detected": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 192,
+          "eligible_current_diagram": 163,
+          "false_protection": {
+            "current": 0,
+            "previous": 11,
+            "new": 10
+          },
+          "total_parent": {
+            "current": 29,
+            "previous": 40,
+            "new": 39
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 142,
+            "eligible_current_diagram": 125,
+            "false_protection": {
+              "current": 0,
+              "previous": 10,
+              "new": 9
+            }
+          },
+          "math_code": {
+            "cases": 50,
+            "eligible_current_diagram": 38,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "native|mixed|all": {
+      "inputs": 235,
+      "valid": 235,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 675,
+          "chars": 4401,
+          "cer": 0.15337423312883436,
+          "exact": 45,
+          "no_space_cer": 0.15512856739191863
+        },
+        "current": {
+          "errors": 679,
+          "chars": 4401,
+          "cer": 0.15428311747330153,
+          "exact": 44,
+          "no_space_cer": 0.15541113308844307
+        },
+        "previous": {
+          "errors": 674,
+          "chars": 4401,
+          "cer": 0.15314701204271755,
+          "exact": 45,
+          "no_space_cer": 0.15484600169539417
+        },
+        "new": {
+          "errors": 674,
+          "chars": 4401,
+          "cer": 0.15314701204271755,
+          "exact": 45,
+          "no_space_cer": 0.15484600169539417
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 168,
+          "chars": 3408,
+          "diagram": {
+            "current": 3,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 522,
+              "chars": 3408,
+              "cer": 0.15316901408450703,
+              "exact": 26,
+              "no_space_cer": 0.1673577082548059
+            },
+            "current": {
+              "errors": 525,
+              "chars": 3408,
+              "cer": 0.15404929577464788,
+              "exact": 25,
+              "no_space_cer": 0.16773464003015454
+            },
+            "previous": {
+              "errors": 522,
+              "chars": 3408,
+              "cer": 0.15316901408450703,
+              "exact": 26,
+              "no_space_cer": 0.1673577082548059
+            },
+            "new": {
+              "errors": 522,
+              "chars": 3408,
+              "cer": 0.15316901408450703,
+              "exact": 26,
+              "no_space_cer": 0.1673577082548059
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 131,
+          "chars": 2563,
+          "diagram": {
+            "current": 2,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 415,
+              "chars": 2563,
+              "cer": 0.16191962543893873,
+              "exact": 20,
+              "no_space_cer": 0.18057663125948406
+            },
+            "current": {
+              "errors": 418,
+              "chars": 2563,
+              "cer": 0.1630901287553648,
+              "exact": 19,
+              "no_space_cer": 0.18108244815376834
+            },
+            "previous": {
+              "errors": 415,
+              "chars": 2563,
+              "cer": 0.16191962543893873,
+              "exact": 20,
+              "no_space_cer": 0.18057663125948406
+            },
+            "new": {
+              "errors": 415,
+              "chars": 2563,
+              "cer": 0.16191962543893873,
+              "exact": 20,
+              "no_space_cer": 0.18057663125948406
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 67,
+          "eligible_current_diagram": 8,
+          "false_protection": {
+            "current": 0,
+            "previous": 4,
+            "new": 4
+          },
+          "total_parent": {
+            "current": 59,
+            "previous": 63,
+            "new": 63
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 38,
+            "eligible_current_diagram": 6,
+            "false_protection": {
+              "current": 0,
+              "previous": 3,
+              "new": 3
+            }
+          },
+          "math_code": {
+            "cases": 29,
+            "eligible_current_diagram": 2,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 7,
+        "new": 7
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|mixed|clean": {
+      "inputs": 192,
+      "valid": 192,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 545,
+          "chars": 3363,
+          "cer": 0.16205768658935474,
+          "exact": 36,
+          "no_space_cer": 0.1634083364072298
+        },
+        "current": {
+          "errors": 549,
+          "chars": 3363,
+          "cer": 0.1632471008028546,
+          "exact": 35,
+          "no_space_cer": 0.16377720398376983
+        },
+        "previous": {
+          "errors": 544,
+          "chars": 3363,
+          "cer": 0.16176033303597978,
+          "exact": 36,
+          "no_space_cer": 0.1630394688306898
+        },
+        "new": {
+          "errors": 544,
+          "chars": 3363,
+          "cer": 0.16176033303597978,
+          "exact": 36,
+          "no_space_cer": 0.1630394688306898
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 140,
+          "chars": 2620,
+          "diagram": {
+            "current": 3,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 408,
+              "chars": 2620,
+              "cer": 0.15572519083969466,
+              "exact": 25,
+              "no_space_cer": 0.16918576304241834
+            },
+            "current": {
+              "errors": 411,
+              "chars": 2620,
+              "cer": 0.1568702290076336,
+              "exact": 24,
+              "no_space_cer": 0.1696733300828864
+            },
+            "previous": {
+              "errors": 408,
+              "chars": 2620,
+              "cer": 0.15572519083969466,
+              "exact": 25,
+              "no_space_cer": 0.16918576304241834
+            },
+            "new": {
+              "errors": 408,
+              "chars": 2620,
+              "cer": 0.15572519083969466,
+              "exact": 25,
+              "no_space_cer": 0.16918576304241834
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 106,
+          "chars": 1876,
+          "diagram": {
+            "current": 2,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 312,
+              "chars": 1876,
+              "cer": 0.16631130063965885,
+              "exact": 19,
+              "no_space_cer": 0.1825068870523416
+            },
+            "current": {
+              "errors": 315,
+              "chars": 1876,
+              "cer": 0.16791044776119404,
+              "exact": 18,
+              "no_space_cer": 0.18319559228650137
+            },
+            "previous": {
+              "errors": 312,
+              "chars": 1876,
+              "cer": 0.16631130063965885,
+              "exact": 19,
+              "no_space_cer": 0.1825068870523416
+            },
+            "new": {
+              "errors": 312,
+              "chars": 1876,
+              "cer": 0.16631130063965885,
+              "exact": 19,
+              "no_space_cer": 0.1825068870523416
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 52,
+          "eligible_current_diagram": 8,
+          "false_protection": {
+            "current": 0,
+            "previous": 4,
+            "new": 4
+          },
+          "total_parent": {
+            "current": 44,
+            "previous": 48,
+            "new": 48
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 32,
+            "eligible_current_diagram": 6,
+            "false_protection": {
+              "current": 0,
+              "previous": 3,
+              "new": 3
+            }
+          },
+          "math_code": {
+            "cases": 20,
+            "eligible_current_diagram": 2,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 7,
+        "new": 7
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|mixed|risk": {
+      "inputs": 43,
+      "valid": 43,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 130,
+          "chars": 1038,
+          "cer": 0.1252408477842004,
+          "exact": 9,
+          "no_space_cer": 0.1280193236714976
+        },
+        "current": {
+          "errors": 130,
+          "chars": 1038,
+          "cer": 0.1252408477842004,
+          "exact": 9,
+          "no_space_cer": 0.1280193236714976
+        },
+        "previous": {
+          "errors": 130,
+          "chars": 1038,
+          "cer": 0.1252408477842004,
+          "exact": 9,
+          "no_space_cer": 0.1280193236714976
+        },
+        "new": {
+          "errors": 130,
+          "chars": 1038,
+          "cer": 0.1252408477842004,
+          "exact": 9,
+          "no_space_cer": 0.1280193236714976
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 28,
+          "chars": 788,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 114,
+              "chars": 788,
+              "cer": 0.1446700507614213,
+              "exact": 1,
+              "no_space_cer": 0.1611295681063123
+            },
+            "current": {
+              "errors": 114,
+              "chars": 788,
+              "cer": 0.1446700507614213,
+              "exact": 1,
+              "no_space_cer": 0.1611295681063123
+            },
+            "previous": {
+              "errors": 114,
+              "chars": 788,
+              "cer": 0.1446700507614213,
+              "exact": 1,
+              "no_space_cer": 0.1611295681063123
+            },
+            "new": {
+              "errors": 114,
+              "chars": 788,
+              "cer": 0.1446700507614213,
+              "exact": 1,
+              "no_space_cer": 0.1611295681063123
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 25,
+          "chars": 687,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 103,
+              "chars": 687,
+              "cer": 0.14992721979621543,
+              "exact": 1,
+              "no_space_cer": 0.17523809523809525
+            },
+            "current": {
+              "errors": 103,
+              "chars": 687,
+              "cer": 0.14992721979621543,
+              "exact": 1,
+              "no_space_cer": 0.17523809523809525
+            },
+            "previous": {
+              "errors": 103,
+              "chars": 687,
+              "cer": 0.14992721979621543,
+              "exact": 1,
+              "no_space_cer": 0.17523809523809525
+            },
+            "new": {
+              "errors": 103,
+              "chars": 687,
+              "cer": 0.14992721979621543,
+              "exact": 1,
+              "no_space_cer": 0.17523809523809525
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 15,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 15,
+            "previous": 15,
+            "new": 15
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 6,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 9,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|fc_a|all": {
+      "inputs": 693,
+      "valid": 693,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 1198,
+          "chars": 4727,
+          "cer": 0.25343769832874974,
+          "exact": 327,
+          "no_space_cer": 0.18770875083500335
+        },
+        "current": {
+          "errors": 698,
+          "chars": 4727,
+          "cer": 0.14766236513645017,
+          "exact": 445,
+          "no_space_cer": 0.13671788020485415
+        },
+        "previous": {
+          "errors": 703,
+          "chars": 4727,
+          "cer": 0.14872011846837319,
+          "exact": 445,
+          "no_space_cer": 0.13805388554887552
+        },
+        "new": {
+          "errors": 701,
+          "chars": 4727,
+          "cer": 0.14829701713560398,
+          "exact": 445,
+          "no_space_cer": 0.13738588287686485
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 693,
+          "eligible_current_diagram": 638,
+          "false_protection": {
+            "current": 0,
+            "previous": 8,
+            "new": 6
+          },
+          "total_parent": {
+            "current": 55,
+            "previous": 63,
+            "new": 61
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 377,
+            "eligible_current_diagram": 367,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 316,
+            "eligible_current_diagram": 271,
+            "false_protection": {
+              "current": 0,
+              "previous": 6,
+              "new": 5
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 8,
+        "new": 6
+      },
+      "new_worse_previous": 1,
+      "new_better_previous": 1
+    },
+    "native|fc_a|clean": {
+      "inputs": 692,
+      "valid": 692,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 1193,
+          "chars": 4709,
+          "cer": 0.2533446591633043,
+          "exact": 327,
+          "no_space_cer": 0.18824055443773755
+        },
+        "current": {
+          "errors": 694,
+          "chars": 4709,
+          "cer": 0.1473773624973455,
+          "exact": 445,
+          "no_space_cer": 0.13659736194947464
+        },
+        "previous": {
+          "errors": 699,
+          "chars": 4709,
+          "cer": 0.14843915905712465,
+          "exact": 445,
+          "no_space_cer": 0.1379387435725464
+        },
+        "new": {
+          "errors": 697,
+          "chars": 4709,
+          "cer": 0.148014440433213,
+          "exact": 445,
+          "no_space_cer": 0.1372680527610105
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 692,
+          "eligible_current_diagram": 637,
+          "false_protection": {
+            "current": 0,
+            "previous": 8,
+            "new": 6
+          },
+          "total_parent": {
+            "current": 55,
+            "previous": 63,
+            "new": 61
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 377,
+            "eligible_current_diagram": 367,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 1
+            }
+          },
+          "math_code": {
+            "cases": 315,
+            "eligible_current_diagram": 270,
+            "false_protection": {
+              "current": 0,
+              "previous": 6,
+              "new": 5
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 8,
+        "new": 6
+      },
+      "new_worse_previous": 1,
+      "new_better_previous": 1
+    },
+    "native|fc_a|risk": {
+      "inputs": 1,
+      "valid": 1,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 5,
+          "chars": 18,
+          "cer": 0.2777777777777778,
+          "exact": 0,
+          "no_space_cer": 0.05555555555555555
+        },
+        "current": {
+          "errors": 4,
+          "chars": 18,
+          "cer": 0.2222222222222222,
+          "exact": 0,
+          "no_space_cer": 0.16666666666666666
+        },
+        "previous": {
+          "errors": 4,
+          "chars": 18,
+          "cer": 0.2222222222222222,
+          "exact": 0,
+          "no_space_cer": 0.16666666666666666
+        },
+        "new": {
+          "errors": 4,
+          "chars": 18,
+          "cer": 0.2222222222222222,
+          "exact": 0,
+          "no_space_cer": 0.16666666666666666
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 1,
+          "eligible_current_diagram": 1,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 1,
+            "eligible_current_diagram": 1,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "native|hdbpmn|all": {
+      "inputs": 3923,
+      "valid": 3923,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 4424,
+          "chars": 23640,
+          "cer": 0.1871404399323181,
+          "exact": 2303,
+          "no_space_cer": 0.18358714043993232
+        },
+        "current": {
+          "errors": 3133,
+          "chars": 23640,
+          "cer": 0.13252961082910322,
+          "exact": 2803,
+          "no_space_cer": 0.13071065989847716
+        },
+        "previous": {
+          "errors": 3158,
+          "chars": 23640,
+          "cer": 0.1335871404399323,
+          "exact": 2797,
+          "no_space_cer": 0.13164128595600677
+        },
+        "new": {
+          "errors": 3158,
+          "chars": 23640,
+          "cer": 0.1335871404399323,
+          "exact": 2794,
+          "no_space_cer": 0.13164128595600677
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 3923,
+          "eligible_current_diagram": 3619,
+          "false_protection": {
+            "current": 0,
+            "previous": 74,
+            "new": 78
+          },
+          "total_parent": {
+            "current": 304,
+            "previous": 378,
+            "new": 382
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 3773,
+            "eligible_current_diagram": 3479,
+            "false_protection": {
+              "current": 0,
+              "previous": 72,
+              "new": 76
+            }
+          },
+          "math_code": {
+            "cases": 150,
+            "eligible_current_diagram": 140,
+            "false_protection": {
+              "current": 0,
+              "previous": 2,
+              "new": 2
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 74,
+        "new": 78
+      },
+      "new_worse_previous": 7,
+      "new_better_previous": 6
+    },
+    "native|hdbpmn|clean": {
+      "inputs": 2746,
+      "valid": 2746,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 2844,
+          "chars": 15497,
+          "cer": 0.1835193908498419,
+          "exact": 1644,
+          "no_space_cer": 0.18003484545395884
+        },
+        "current": {
+          "errors": 1934,
+          "chars": 15497,
+          "cer": 0.12479834806736788,
+          "exact": 2002,
+          "no_space_cer": 0.12305607536942634
+        },
+        "previous": {
+          "errors": 1955,
+          "chars": 15497,
+          "cer": 0.12615344905465575,
+          "exact": 1999,
+          "no_space_cer": 0.12421759050138736
+        },
+        "new": {
+          "errors": 1954,
+          "chars": 15497,
+          "cer": 0.12608892043621345,
+          "exact": 1996,
+          "no_space_cer": 0.12415306188294509
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 2746,
+          "eligible_current_diagram": 2573,
+          "false_protection": {
+            "current": 0,
+            "previous": 52,
+            "new": 54
+          },
+          "total_parent": {
+            "current": 173,
+            "previous": 225,
+            "new": 227
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 2652,
+            "eligible_current_diagram": 2486,
+            "false_protection": {
+              "current": 0,
+              "previous": 51,
+              "new": 53
+            }
+          },
+          "math_code": {
+            "cases": 94,
+            "eligible_current_diagram": 87,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 52,
+        "new": 54
+      },
+      "new_worse_previous": 6,
+      "new_better_previous": 5
+    },
+    "native|hdbpmn|risk": {
+      "inputs": 1177,
+      "valid": 1177,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 1580,
+          "chars": 8143,
+          "cer": 0.19403168365467272,
+          "exact": 659,
+          "no_space_cer": 0.19034753776249538
+        },
+        "current": {
+          "errors": 1199,
+          "chars": 8143,
+          "cer": 0.14724303082402063,
+          "exact": 801,
+          "no_space_cer": 0.14527815301485938
+        },
+        "previous": {
+          "errors": 1203,
+          "chars": 8143,
+          "cer": 0.14773425027631093,
+          "exact": 798,
+          "no_space_cer": 0.1457693724671497
+        },
+        "new": {
+          "errors": 1204,
+          "chars": 8143,
+          "cer": 0.14785705513938352,
+          "exact": 798,
+          "no_space_cer": 0.14589217733022228
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 1177,
+          "eligible_current_diagram": 1046,
+          "false_protection": {
+            "current": 0,
+            "previous": 22,
+            "new": 24
+          },
+          "total_parent": {
+            "current": 131,
+            "previous": 153,
+            "new": 155
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 1121,
+            "eligible_current_diagram": 993,
+            "false_protection": {
+              "current": 0,
+              "previous": 21,
+              "new": 23
+            }
+          },
+          "math_code": {
+            "cases": 56,
+            "eligible_current_diagram": 53,
+            "false_protection": {
+              "current": 0,
+              "previous": 1,
+              "new": 1
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 22,
+        "new": 24
+      },
+      "new_worse_previous": 1,
+      "new_better_previous": 1
+    },
+    "detected|mixed|all": {
+      "inputs": 57,
+      "valid": 6,
+      "NA": 51,
+      "methods": {
+        "parent": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        },
+        "current": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        },
+        "previous": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        },
+        "new": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 2,
+          "chars": 24,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "current": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "previous": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "new": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 1,
+          "chars": 6,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "current": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "previous": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "new": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 4,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 4,
+            "previous": 4,
+            "new": 4
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 3,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 1,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 1,
+        "new": 1
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|mixed|clean": {
+      "inputs": 57,
+      "valid": 6,
+      "NA": 51,
+      "methods": {
+        "parent": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        },
+        "current": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        },
+        "previous": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        },
+        "new": {
+          "errors": 15,
+          "chars": 74,
+          "cer": 0.20270270270270271,
+          "exact": 1,
+          "no_space_cer": 0.23076923076923078
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 2,
+          "chars": 24,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "current": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "previous": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "new": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 1,
+          "chars": 6,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "current": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "previous": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "new": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 4,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 4,
+            "previous": 4,
+            "new": 4
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 3,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 1,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 1,
+        "new": 1
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|mixed|risk": {
+      "inputs": 0,
+      "valid": 0,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "current": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "previous": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "new": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 0,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|fc_a|all": {
+      "inputs": 915,
+      "valid": 566,
+      "NA": 349,
+      "methods": {
+        "parent": {
+          "errors": 764,
+          "chars": 3329,
+          "cer": 0.22949834785220788,
+          "exact": 268,
+          "no_space_cer": 0.16598682146219015
+        },
+        "current": {
+          "errors": 489,
+          "chars": 3329,
+          "cer": 0.14689095824571943,
+          "exact": 331,
+          "no_space_cer": 0.12394101035456542
+        },
+        "previous": {
+          "errors": 496,
+          "chars": 3329,
+          "cer": 0.14899369179933913,
+          "exact": 329,
+          "no_space_cer": 0.1248823344838406
+        },
+        "new": {
+          "errors": 489,
+          "chars": 3329,
+          "cer": 0.14689095824571943,
+          "exact": 330,
+          "no_space_cer": 0.12394101035456542
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 566,
+          "eligible_current_diagram": 469,
+          "false_protection": {
+            "current": 0,
+            "previous": 9,
+            "new": 6
+          },
+          "total_parent": {
+            "current": 97,
+            "previous": 106,
+            "new": 103
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 334,
+            "eligible_current_diagram": 299,
+            "false_protection": {
+              "current": 0,
+              "previous": 5,
+              "new": 4
+            }
+          },
+          "math_code": {
+            "cases": 232,
+            "eligible_current_diagram": 170,
+            "false_protection": {
+              "current": 0,
+              "previous": 4,
+              "new": 2
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 11,
+        "new": 8
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 2
+    },
+    "detected|fc_a|clean": {
+      "inputs": 914,
+      "valid": 566,
+      "NA": 348,
+      "methods": {
+        "parent": {
+          "errors": 764,
+          "chars": 3329,
+          "cer": 0.22949834785220788,
+          "exact": 268,
+          "no_space_cer": 0.16598682146219015
+        },
+        "current": {
+          "errors": 489,
+          "chars": 3329,
+          "cer": 0.14689095824571943,
+          "exact": 331,
+          "no_space_cer": 0.12394101035456542
+        },
+        "previous": {
+          "errors": 496,
+          "chars": 3329,
+          "cer": 0.14899369179933913,
+          "exact": 329,
+          "no_space_cer": 0.1248823344838406
+        },
+        "new": {
+          "errors": 489,
+          "chars": 3329,
+          "cer": 0.14689095824571943,
+          "exact": 330,
+          "no_space_cer": 0.12394101035456542
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 566,
+          "eligible_current_diagram": 469,
+          "false_protection": {
+            "current": 0,
+            "previous": 9,
+            "new": 6
+          },
+          "total_parent": {
+            "current": 97,
+            "previous": 106,
+            "new": 103
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 334,
+            "eligible_current_diagram": 299,
+            "false_protection": {
+              "current": 0,
+              "previous": 5,
+              "new": 4
+            }
+          },
+          "math_code": {
+            "cases": 232,
+            "eligible_current_diagram": 170,
+            "false_protection": {
+              "current": 0,
+              "previous": 4,
+              "new": 2
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 11,
+        "new": 8
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 2
+    },
+    "detected|fc_a|risk": {
+      "inputs": 1,
+      "valid": 0,
+      "NA": 1,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "current": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "previous": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "new": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 0,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "detected|hdbpmn|all": {
+      "inputs": 3578,
+      "valid": 636,
+      "NA": 2942,
+      "methods": {
+        "parent": {
+          "errors": 515,
+          "chars": 3982,
+          "cer": 0.12933199397287795,
+          "exact": 417,
+          "no_space_cer": 0.12255148166750376
+        },
+        "current": {
+          "errors": 403,
+          "chars": 3982,
+          "cer": 0.1012054244098443,
+          "exact": 457,
+          "no_space_cer": 0.09718734304369664
+        },
+        "previous": {
+          "errors": 410,
+          "chars": 3982,
+          "cer": 0.10296333500753391,
+          "exact": 453,
+          "no_space_cer": 0.09844299347061777
+        },
+        "new": {
+          "errors": 414,
+          "chars": 3982,
+          "cer": 0.10396785534907081,
+          "exact": 451,
+          "no_space_cer": 0.09944751381215469
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 636,
+          "eligible_current_diagram": 559,
+          "false_protection": {
+            "current": 0,
+            "previous": 35,
+            "new": 30
+          },
+          "total_parent": {
+            "current": 77,
+            "previous": 112,
+            "new": 107
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 628,
+            "eligible_current_diagram": 552,
+            "false_protection": {
+              "current": 0,
+              "previous": 35,
+              "new": 30
+            }
+          },
+          "math_code": {
+            "cases": 8,
+            "eligible_current_diagram": 7,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 214,
+        "new": 189
+      },
+      "new_worse_previous": 2,
+      "new_better_previous": 1
+    },
+    "detected|hdbpmn|clean": {
+      "inputs": 3578,
+      "valid": 636,
+      "NA": 2942,
+      "methods": {
+        "parent": {
+          "errors": 515,
+          "chars": 3982,
+          "cer": 0.12933199397287795,
+          "exact": 417,
+          "no_space_cer": 0.12255148166750376
+        },
+        "current": {
+          "errors": 403,
+          "chars": 3982,
+          "cer": 0.1012054244098443,
+          "exact": 457,
+          "no_space_cer": 0.09718734304369664
+        },
+        "previous": {
+          "errors": 410,
+          "chars": 3982,
+          "cer": 0.10296333500753391,
+          "exact": 453,
+          "no_space_cer": 0.09844299347061777
+        },
+        "new": {
+          "errors": 414,
+          "chars": 3982,
+          "cer": 0.10396785534907081,
+          "exact": 451,
+          "no_space_cer": 0.09944751381215469
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 636,
+          "eligible_current_diagram": 559,
+          "false_protection": {
+            "current": 0,
+            "previous": 35,
+            "new": 30
+          },
+          "total_parent": {
+            "current": 77,
+            "previous": 112,
+            "new": 107
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 628,
+            "eligible_current_diagram": 552,
+            "false_protection": {
+              "current": 0,
+              "previous": 35,
+              "new": 30
+            }
+          },
+          "math_code": {
+            "cases": 8,
+            "eligible_current_diagram": 7,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 214,
+        "new": 189
+      },
+      "new_worse_previous": 2,
+      "new_better_previous": 1
+    },
+    "detected|hdbpmn|risk": {
+      "inputs": 0,
+      "valid": 0,
+      "NA": 0,
+      "methods": {
+        "parent": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "current": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "previous": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        },
+        "new": {
+          "errors": 0,
+          "chars": 0,
+          "cer": null,
+          "exact": 0,
+          "no_space_cer": null
+        }
+      },
+      "language": {
+        "Hangul_including_mixed": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 0,
+          "chars": 0,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "current": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "previous": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            },
+            "new": {
+              "errors": 0,
+              "chars": 0,
+              "cer": null,
+              "exact": 0,
+              "no_space_cer": null
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 0,
+          "eligible_current_diagram": 0,
+          "false_protection": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "total_parent": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          },
+          "math_code": {
+            "cases": 0,
+            "eligible_current_diagram": 0,
+            "false_protection": {
+              "current": 0,
+              "previous": 0,
+              "new": 0
+            }
+          }
+        }
+      },
+      "protected": {
+        "current": 0,
+        "previous": 0,
+        "new": 0
+      },
+      "new_worse_previous": 0,
+      "new_better_previous": 0
+    },
+    "language_all_scopes": {
+      "native": {
+        "Hangul_including_mixed": {
+          "cases": 168,
+          "chars": 3408,
+          "diagram": {
+            "current": 3,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 522,
+              "chars": 3408,
+              "cer": 0.15316901408450703,
+              "exact": 26,
+              "no_space_cer": 0.1673577082548059
+            },
+            "current": {
+              "errors": 525,
+              "chars": 3408,
+              "cer": 0.15404929577464788,
+              "exact": 25,
+              "no_space_cer": 0.16773464003015454
+            },
+            "previous": {
+              "errors": 522,
+              "chars": 3408,
+              "cer": 0.15316901408450703,
+              "exact": 26,
+              "no_space_cer": 0.1673577082548059
+            },
+            "new": {
+              "errors": 522,
+              "chars": 3408,
+              "cer": 0.15316901408450703,
+              "exact": 26,
+              "no_space_cer": 0.1673577082548059
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 131,
+          "chars": 2563,
+          "diagram": {
+            "current": 2,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 415,
+              "chars": 2563,
+              "cer": 0.16191962543893873,
+              "exact": 20,
+              "no_space_cer": 0.18057663125948406
+            },
+            "current": {
+              "errors": 418,
+              "chars": 2563,
+              "cer": 0.1630901287553648,
+              "exact": 19,
+              "no_space_cer": 0.18108244815376834
+            },
+            "previous": {
+              "errors": 415,
+              "chars": 2563,
+              "cer": 0.16191962543893873,
+              "exact": 20,
+              "no_space_cer": 0.18057663125948406
+            },
+            "new": {
+              "errors": 415,
+              "chars": 2563,
+              "cer": 0.16191962543893873,
+              "exact": 20,
+              "no_space_cer": 0.18057663125948406
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 4683,
+          "eligible_current_diagram": 4265,
+          "false_protection": {
+            "current": 0,
+            "previous": 86,
+            "new": 88
+          },
+          "total_parent": {
+            "current": 418,
+            "previous": 504,
+            "new": 506
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 4188,
+            "eligible_current_diagram": 3852,
+            "false_protection": {
+              "current": 0,
+              "previous": 77,
+              "new": 80
+            }
+          },
+          "math_code": {
+            "cases": 495,
+            "eligible_current_diagram": 413,
+            "false_protection": {
+              "current": 0,
+              "previous": 9,
+              "new": 8
+            }
+          }
+        }
+      },
+      "detected": {
+        "Hangul_including_mixed": {
+          "cases": 2,
+          "chars": 24,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "current": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "previous": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "new": {
+              "errors": 4,
+              "chars": 24,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            }
+          }
+        },
+        "Hangul_no_Latin": {
+          "cases": 1,
+          "chars": 6,
+          "diagram": {
+            "current": 0,
+            "previous": 0,
+            "new": 0
+          },
+          "methods": {
+            "parent": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "current": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "previous": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            },
+            "new": {
+              "errors": 1,
+              "chars": 6,
+              "cer": 0.16666666666666666,
+              "exact": 0,
+              "no_space_cer": 0.2
+            }
+          }
+        },
+        "no_Hangul_GT": {
+          "cases": 1206,
+          "eligible_current_diagram": 1028,
+          "false_protection": {
+            "current": 0,
+            "previous": 44,
+            "new": 36
+          },
+          "total_parent": {
+            "current": 178,
+            "previous": 222,
+            "new": 214
+          },
+          "note": "additional veto among current-diagram crops; current veto=0 by definition, not a full language classification rate"
+        },
+        "negative_strata": {
+          "english_text": {
+            "cases": 965,
+            "eligible_current_diagram": 851,
+            "false_protection": {
+              "current": 0,
+              "previous": 40,
+              "new": 34
+            }
+          },
+          "math_code": {
+            "cases": 241,
+            "eligible_current_diagram": 177,
+            "false_protection": {
+              "current": 0,
+              "previous": 4,
+              "new": 2
+            }
+          }
+        }
+      }
+    }
+  }
+}

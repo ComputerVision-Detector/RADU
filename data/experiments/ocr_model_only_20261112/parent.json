@@ -1,0 +1,96 @@
+{
+  "name": "parent",
+  "checkpoint": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
+  "metrics": {
+    "all": {
+      "samples": 244,
+      "substitutions": 516,
+      "deletions": 107,
+      "insertions": 116,
+      "errors": 739,
+      "reference_units": 5613,
+      "cer_micro": 0.13165864956351328,
+      "cer_no_space_micro": 0.13458188153310105,
+      "exact_match_rate": 0.21721311475409835,
+      "empty_reference_insertions": 0
+    },
+    "strata": {
+      "korean": {
+        "samples": 82,
+        "substitutions": 179,
+        "deletions": 25,
+        "insertions": 35,
+        "errors": 239,
+        "reference_units": 1695,
+        "cer_micro": 0.1410029498525074,
+        "cer_no_space_micro": 0.15984848484848485,
+        "exact_match_rate": 0.15853658536585366,
+        "empty_reference_insertions": 0
+      },
+      "mixed": {
+        "samples": 79,
+        "substitutions": 260,
+        "deletions": 37,
+        "insertions": 60,
+        "errors": 357,
+        "reference_units": 2761,
+        "cer_micro": 0.1293009779065556,
+        "cer_no_space_micro": 0.13660714285714284,
+        "exact_match_rate": 0.06329113924050633,
+        "empty_reference_insertions": 0
+      },
+      "latin": {
+        "samples": 78,
+        "substitutions": 75,
+        "deletions": 44,
+        "insertions": 20,
+        "errors": 139,
+        "reference_units": 1118,
+        "cer_micro": 0.12432915921288014,
+        "cer_no_space_micro": 0.09859154929577464,
+        "exact_match_rate": 0.41025641025641024,
+        "empty_reference_insertions": 0
+      },
+      "other": {
+        "samples": 5,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1,
+        "errors": 4,
+        "reference_units": 39,
+        "cer_micro": 0.10256410256410256,
+        "cer_no_space_micro": 0.07894736842105263,
+        "exact_match_rate": 0.6,
+        "empty_reference_insertions": 0
+      },
+      "latin_including_mixed": {
+        "samples": 157,
+        "substitutions": 335,
+        "deletions": 81,
+        "insertions": 80,
+        "errors": 496,
+        "reference_units": 3879,
+        "cer_micro": 0.12786800721835526,
+        "cer_no_space_micro": 0.12492269635126778,
+        "exact_match_rate": 0.2356687898089172,
+        "empty_reference_insertions": 0
+      }
+    }
+  },
+  "failures": [],
+  "strict_load": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "active_adapters": [
+    "default"
+  ],
+  "dtype": "torch.bfloat16",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.22.1",
+  "peft": "0.21.2",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "repeat_equal": true
+}

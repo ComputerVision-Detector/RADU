@@ -1,0 +1,116 @@
+{
+  "lines": [
+    {
+      "id": "hf-0094-line-0001",
+      "text": "Date.",
+      "bbox": [
+        1899,
+        104,
+        2021,
+        182
+      ],
+      "crop_sha256": "a5916f27bd72eaa078a39b393f613159d5ab1b9341fd36a447c6e6c580eabf6d",
+      "confidence": null
+    },
+    {
+      "id": "hf-0094-line-0002",
+      "text": "Page.",
+      "bbox": [
+        2479,
+        84,
+        2601,
+        170
+      ],
+      "crop_sha256": "e0d14f9333844268067832239bb7c300077cda0bb6c12ba1844aa7f477dff28e",
+      "confidence": null
+    },
+    {
+      "id": "hf-0094-line-0003",
+      "text": "⑨ 거래사례 비교법 (APT. 빌리에 작용)",
+      "bbox": [
+        151,
+        225,
+        1461,
+        347
+      ],
+      "crop_sha256": "44960b5d19e22734cc209158b2a220f3180e152a4e8a56d7a8d17efca12bc583",
+      "confidence": null
+    },
+    {
+      "id": "hf-0094-line-0004",
+      "text": "· 문의 송유가 동일 손긋",
+      "bbox": [
+        293,
+        350,
+        983,
+        456
+      ],
+      "crop_sha256": "3cc2d39fcb16a68a6717ab04ac19f387337cc09d6ce95cfef8b0d40878f338c9",
+      "confidence": null
+    },
+    {
+      "id": "hf-0094-line-0005",
+      "text": "- 물건이 많이야 함. (ㄱ 2개로는 널리 많음 함손)",
+      "bbox": [
+        293,
+        455,
+        1984,
+        581
+      ],
+      "crop_sha256": "b3d9d6a222225d1a3f18efee453775122ed684714aac0ec05c50047680a20758",
+      "confidence": null
+    },
+    {
+      "id": "hf-0094-line-0006",
+      "text": "· 최신 묻건 (평균 6개월)",
+      "bbox": [
+        293,
+        580,
+        1280,
+        698
+      ],
+      "crop_sha256": "eff6e8e5a7c12775612b2d4d8eb3405aef00ca6efc345fb2d8af4a2577731e72",
+      "confidence": null
+    },
+    {
+      "id": "hf-0094-line-0007",
+      "text": "12층 엔터화 1층은 10% 배커 작은화",
+      "bbox": [
+        535,
+        677,
+        1872,
+        815
+      ],
+      "crop_sha256": "dbeda5976050a577c1778ace9393fc465be6b2c31037c1557cf6b4a469752bfb",
+      "confidence": null
+    }
+  ],
+  "metadata": {
+    "device": "cuda:0",
+    "recognizer_called": true,
+    "config": {
+      "attention": "sdpa",
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "generation_batch_size": 1,
+      "max_new_tokens": 128,
+      "max_pixels": 200704,
+      "max_sequence": 768,
+      "min_pixels": 112896,
+      "num_beams": 1,
+      "padding_side": "left",
+      "prompt": "OCR:",
+      "seed": 42
+    },
+    "binding_sha256": "73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55",
+    "generation_limit_regions": [],
+    "recognizer_seconds": 1.6354948496446013,
+    "peak_gpu_bytes": 1882627584,
+    "strict_loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  }
+}
