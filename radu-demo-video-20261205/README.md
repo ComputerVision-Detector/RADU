@@ -2,6 +2,8 @@
 
 | 파일 | 내용 |
 |---|---|
+| `RADU_시연영상_TTS.mp4` | 아래 영상과 같은 화면에 한국어 AI 내레이션을 입힌 버전 (AAC 48kHz, -16 LUFS) |
+| `내레이션_대본.md` | 내레이션 문장과 영상 속 시작 시각 |
 | `RADU_시연영상.mp4` | 1920×1080 · 30fps · H.264 · 3분 36초 · 하단 자막 포함 · 소리 없음 |
 | `RADU_시연영상_자막없음.mp4` | 같은 영상, 자막만 뺀 버전(발표자가 직접 설명할 때) |
 | `RADU_시연영상_자막.srt` | 자막 텍스트·시간 (편집용) |
@@ -44,3 +46,17 @@ $V compose.py plan_final.json ../RADU_시연영상_자막없음.mp4 --no-caption
 ```
 
 자막·확대 위치·속도는 `record.py`의 `R.cap`, `R.cam`, `R.speed`에서 바꿉니다. 원본 프레임은 `/home/data/claude-demo-work`(`RADU_DEMO_WORK`)에 저장됩니다.
+
+## 내레이션 (TTS)
+
+- OpenAI `gpt-4o-mini-tts-2025-12-15`, 목소리 `marin`으로 27문장을 만들었습니다. 영어 용어(LoRA, Qwen3-VL, JSON 등)는 발음을 위해 한글로 적었습니다.
+- 문장마다 `gpt-4o-transcribe`로 다시 받아써서 원문과 맞는 녹음만 썼습니다. 맞지 않으면 최대 4번(‘라두’가 들어간 문장은 8번) 다시 만들었습니다.
+- 영상 스트림은 `RADU_시연영상.mp4`를 그대로 복사했습니다(MD5 동일). 각 문장은 해당 자막이 뜬 뒤 시작하고, 다음 장면으로는 최대 1.5초까지만 이어집니다.
+- 다시 만들기: 대본은 `tools/narration.json`에서 고칩니다. 키는 `~/.config/radu-demo/openai_key` 또는 `OPENAI_API_KEY`에 둡니다.
+
+```bash
+cd tools
+$V tts.py --model gpt-4o-mini-tts-2025-12-15 --voice marin   # 바뀐 문장만 다시 생성
+$V narrate.py --plan-only                                    # 장면 길이에 맞는지 확인
+$V narrate.py                                                # 믹스 → ../RADU_시연영상_TTS.mp4, ../내레이션_대본.md
+```
