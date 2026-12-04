@@ -1,7 +1,9 @@
 # File location: src/main.py
 import json
 import os
+import argparse
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Dict, Any
 
 # CV 모듈 임포트
@@ -11,13 +13,13 @@ from cv.ocr.recognizer import TextRecognizer
 from cv.relation.spatial_analyzer import SpatialRelationAnalyzer
 
 class HybridOCRPipeline:
-    def __init__(self, detection_model_path: str):
+    def __init__(self, detection_model_path: str = None, gpu: bool = False, use_finetuned_ocr: bool = False):
         """
         CV 파이프라인의 각 모듈을 초기화합니다.
         """
         self.preprocessor = ImageProcessor(blur_threshold=100.0)
         self.detector = ElementDetector(model_path=detection_model_path, conf_threshold=0.5)
-        self.recognizer = TextRecognizer(gpu=True)
+        self.recognizer = TextRecognizer(gpu=gpu, use_finetuned=use_finetuned_ocr)
         self.relation_analyzer = SpatialRelationAnalyzer(
             containment_threshold=0.8,
             connection_distance_threshold=100.0
@@ -59,6 +61,11 @@ class HybridOCRPipeline:
             "metadata": {
                 "image_width": img_width,
                 "image_height": img_height,
+                "document_type": "flowchart",
+                "preprocessing": {
+                    "deskew_and_illumination": True,
+                    "blur_variance": round(float(prep_result["variance"]), 2),
+                },
                 "processing_timestamp": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             },
             "elements": elements,
@@ -67,26 +74,23 @@ class HybridOCRPipeline:
 
         return result_json
 
-if __name__ == "__main__":
-    # 실행 설정
-    INPUT_IMAGE_PATH = "../data/raw_images/sample_001.jpg"
-    OUTPUT_JSON_PATH = "../data/output/cv_result_001.json"
-    MODEL_PATH = "../data/models/yolov8_custom.pt" # 사전학습된 탐지 모델 경로
+def main():
+    parser = argparse.ArgumentParser(description="손그림 순서도 이미지에서 OCR 결과를 추출합니다.")
+    parser.add_argument("image", type=Path)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--document-id", default=None)
+    parser.add_argument("--detection-model", type=Path, help="Text/Arrow/Box YOLO 체크포인트")
+    parser.add_argument("--use-finetuned-ocr", action="store_true",
+                        help="검증 점수가 낮은 로컬 OCR 체크포인트를 비교 목적으로 사용")
+    parser.add_argument("--device", choices=("cpu", "gpu"), default="cpu")
+    args = parser.parse_args()
+    pipeline = HybridOCRPipeline(str(args.detection_model) if args.detection_model else None,
+                                 gpu=args.device == "gpu", use_finetuned_ocr=args.use_finetuned_ocr)
+    result = pipeline.run(str(args.image), args.document_id or args.image.stem)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"RADU CV 결과 저장: {args.output}")
 
-    pipeline = HybridOCRPipeline(detection_model_path=MODEL_PATH)
-    
-    try:
-        final_result = pipeline.run(image_path=INPUT_IMAGE_PATH, document_id="doc_001")
-        
-        if "error" in final_result:
-            print(f"처리 중단: {final_result['message']}")
-        else:
-            # 최종 결과를 파일로 저장 (NLP 모듈의 입력으로 사용)
-            os.makedirs(os.path.dirname(OUTPUT_JSON_PATH), exist_ok=True)
-            with open(OUTPUT_JSON_PATH, 'w', encoding='utf-8') as f:
-                json.dump(final_result, f, ensure_ascii=False, indent=2)
-            
-            print(f"CV 파이프라인 처리가 완료되었습니다. 결과가 저장되었습니다: {OUTPUT_JSON_PATH}")
-            
-    except Exception as e:
-        print(f"오류 발생: {e}")
+
+if __name__ == "__main__":
+    main()

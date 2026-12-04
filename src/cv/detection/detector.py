@@ -2,15 +2,15 @@
 import cv2
 import numpy as np
 from typing import List, Dict, Any
-# 사전학습 모델 적용을 위해 ultralytics YOLO 사용을 가정한 뼈대 코드
-from ultralytics import YOLO
-
 class ElementDetector:
-    def __init__(self, model_path: str, conf_threshold: float = 0.5):
+    def __init__(self, model_path: str = None, conf_threshold: float = 0.5):
         """
         사전학습된 객체 탐지 모델을 초기화합니다.
         """
-        self.model = YOLO(model_path)
+        self.model = None
+        if model_path:
+            from ultralytics import YOLO
+            self.model = YOLO(model_path)
         self.conf_threshold = conf_threshold
         
         # 탐지 모델의 클래스 인덱스를 스키마의 class_type으로 맵핑
@@ -25,6 +25,8 @@ class ElementDetector:
         """
         이미지에서 Text, Arrow, Box를 검출하여 사전 정의된 JSON 스키마 형태의 리스트로 반환합니다.
         """
+        if self.model is None:
+            return []
         results = self.model(image, conf=self.conf_threshold, verbose=False)
         elements = []
 

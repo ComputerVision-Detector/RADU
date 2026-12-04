@@ -67,3 +67,25 @@ HybridOCR/
 * **7~9주차 (OCR 인식 및 결과 통합):** 사전학습 OCR 연동 및 원본 좌표 복원. 비텍스트(Formula, Table, Diagram) 영역의 이미지 보존 처리.
 * **10~12주차 (구조 복원 및 시연 구현):** 화살표/박스 기반 논리 구조 분석 후 JSON 및 Markdown 출력 기능 구현. 웹 기반 시연 화면 개발 및 통합 오류 사례 분석.
 * **13~15주차 (통합 평가 및 결과 정리):** 고정된 테스트 데이터를 활용한 최종 성능 평가(CER, mAP, F1 산출). 연산 시간 및 난이도별 한계점 분석 보고서 작성.
+
+## 6. RADU CV 실행
+
+PaddleOCR 공식 한국어 인식 모델로 Text 영역을 찾고 읽으며, 선택적으로 로컬 파인튜닝 체크포인트를 비교할 수 있습니다. Text·Arrow·Box 검출은 `--detection-model`로 학습된 YOLO 체크포인트를 지정해야 합니다.
+
+```bash
+python src/main.py path/to/flowchart.jpg --output data/output/cv_result.json
+```
+
+현재 로컬 파인튜닝 체크포인트는 `data/ocr_real_eval`의 25개 평가 샘플에서 CER 0.913을 기록했고, 공식 PP-OCRv5 기준은 CER 0.446입니다. 따라서 공식 모델이 기본값이며, 체크포인트 비교는 `--use-finetuned-ocr`로 명시해야 합니다. 재학습에 설정된 `data/ai_hub_OCR/rec_gt_word_train.txt`와 `rec_gt_word_val.txt`는 작업 폴더에 없으므로 데이터셋을 복구하기 전에는 학습을 재현할 수 없습니다.
+
+## 7. OCR 후보 결과 이미지 비교
+
+```bash
+./.venv/bin/python scripts/benchmark_ocr_candidates.py --engines paddleocr_vl_1_6
+```
+
+VL 1.6은 기본적으로 `spotting` 모드로 인식한 텍스트와 실제 다각형 좌표를 함께 반환합니다. `data/ocr_candidate_benchmark/result_paddleocr_vl_1_6.jpg`에 원본 크기로 환산한 박스와 텍스트를 표시하고, JSON의 `annotations`에는 추론 이미지 기준 좌표를 저장합니다. 박스 단위는 모델이 반환한 텍스트 영역(단어 또는 줄)이며 임의로 단어 좌표를 만들지 않습니다. 전체 페이지 블록과 세부 박스의 중복 표시는 제외합니다.
+
+기존 전체 페이지 텍스트 인식은 `--vl-prompt ocr`로 실행할 수 있습니다. 기존 PP-OCRv6·Qwen·CLOVA 선택, GPU 확인, 60초 작업 프로세스 제한 및 결과 저장 기능은 유지합니다. spotting은 좌표 토큰도 생성하므로 최대 생성 토큰을 2048로 설정합니다(기존 ocr 모드는 256). 인식 결과가 없으면 기존 안내 배너를 표시합니다.
+
+VL spotting은 인식 모델을 직접 호출해 입력 확대를 생략하고 `max_pixels=602112`, KV 캐시를 적용합니다. 설치된 PaddleX 파이프라인은 spotting에서 상위 `max_pixels`를 무시하고 최대 1605632픽셀로 처리하므로 이 경로를 우회합니다. 좌표는 입력 이미지 크기로 복원하며, 로딩과 추론 소요 시간을 각각 출력합니다.

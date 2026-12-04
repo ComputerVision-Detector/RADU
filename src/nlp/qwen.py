@@ -1,10 +1,12 @@
 """Qwen3.5-4B 로컬 추론. torch/transformers는 모델 실행 시에만 불러옵니다."""
 
 import json
+import os
 from pathlib import Path
 
 MODEL_ID = "Qwen/Qwen3.5-4B"
-CACHE_DIR = Path(__file__).resolve().parents[2] / ".cache" / "huggingface"
+HF_HOME = Path(os.environ.get("HF_HOME", Path.home() / ".cache" / "huggingface"))
+CACHE_DIR = Path(os.environ.get("HF_HUB_CACHE", HF_HOME / "hub"))
 
 
 def load_document_image(document: dict, image_path: Path):
@@ -52,7 +54,8 @@ def index_predictions(response: dict, field: str, id_field: str, expected_ids: s
 
 
 class QwenModel:
-    def __init__(self, max_input_tokens: int = 4096, max_new_tokens: int = 2048, image=None):
+    def __init__(self, max_input_tokens: int = 4096, max_new_tokens: int = 2048, image=None,
+                 model_id: str = MODEL_ID, cache_dir: Path = CACHE_DIR, device: str = "gpu:0"):
         try:
             import torch
             from transformers import AutoProcessor, AutoTokenizer, Qwen3_5ForConditionalGeneration
@@ -64,17 +67,25 @@ class QwenModel:
         self.max_input_tokens = max_input_tokens
         self.max_new_tokens = max_new_tokens
         self.image = image
-        print(f"모델 로딩: {MODEL_ID} (최초 실행 시 다운로드)", flush=True)
+        self.model_id = model_id
+        self.cache_dir = Path(cache_dir)
+        print(f"모델 로딩: {self.model_id} (로컬 캐시)", flush=True)
         if image is None:
-            self.processor = AutoTokenizer.from_pretrained(MODEL_ID, cache_dir=CACHE_DIR)
+            self.processor = AutoTokenizer.from_pretrained(
+                self.model_id, cache_dir=self.cache_dir, local_files_only=True)
         else:
-            self.processor = AutoProcessor.from_pretrained(MODEL_ID, cache_dir=CACHE_DIR)
+            self.processor = AutoProcessor.from_pretrained(
+                self.model_id, cache_dir=self.cache_dir, local_files_only=True)
             self.processor.image_processor.size = {"shortest_edge": 65536, "longest_edge": 1048576}
+        torch_device = "cuda:" + device.partition(":")[2] if device.startswith("gpu") else device
+        if not torch_device.startswith("cuda") or not torch.cuda.is_available():
+            raise RuntimeError("Qwen OCR은 CUDA GPU에서 실행해야 합니다.")
         self.model = Qwen3_5ForConditionalGeneration.from_pretrained(
-            MODEL_ID,
-            cache_dir=CACHE_DIR,
+            self.model_id,
+            cache_dir=self.cache_dir,
+            local_files_only=True,
             dtype=torch.bfloat16,
-            device_map={"": "cuda:0"},
+            device_map={"": torch_device},
             attn_implementation="sdpa",
         ).eval()
 

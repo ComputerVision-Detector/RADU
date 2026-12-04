@@ -66,14 +66,17 @@ class SpatialRelationAnalyzer:
 
     def analyze(self, elements: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         """요소들의 바운딩 박스 정보를 바탕으로 시각적 관계(포함, 연결)를 추출합니다."""
+        self.relation_counter = 1
         relations = []
         
         # 1. Box 포함 관계 (spatial_contains) 분석
         boxes = [e for e in elements if e.get("class_type") == "Box"]
-        non_boxes = [e for e in elements if e.get("class_type") != "Box"]
+        # Text inside a detected flowchart shape is useful visual evidence;
+        # arrows and arbitrary overlapping regions are not containment targets.
+        text_elements = [e for e in elements if e.get("class_type") == "Text"]
 
         for box in boxes:
-            for target in non_boxes:
+            for target in text_elements:
                 ioa = self._calculate_ioa(box["bounding_box"], target["bounding_box"])
                 if ioa >= self.containment_threshold:
                     relations.append({
