@@ -45,12 +45,13 @@ except ImportError:
 else:
     pillow_heif.register_heif_opener()
 
-from src.cv.detector import analyze_image
+from src.cv.box_proposals import analyze_image  # detector.py's result + the graph-paper Box rule
 from src.cv.exporter import export_document
 from src.cv.ocr_engine import recognize
 from src.cv.preprocess import preprocess_image
 from src.cv.relation import analyze_relations
 from src.cv.structure_qwen import MODES as STRUCTURE_MODES, analyze_structure, relate
+from src.web.backend.diagram_comparisons import router as diagram_comparisons_router
 
 ROOT = Path(__file__).resolve().parents[3]
 FRONTEND = Path(__file__).resolve().parents[1] / "frontend"
@@ -74,6 +75,7 @@ app = FastAPI(
     description="Relation-aware handwritten flowchart restoration and review",
 )
 app.mount("/static", StaticFiles(directory=str(FRONTEND)), name="static")
+app.include_router(diagram_comparisons_router)
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -475,7 +477,7 @@ def _analyze(image: np.ndarray, engine: str, device: str, session_id: str,
                 )
                 structure_failure = {"code": "structure_unavailable", "message": f"Qwen 구조 인식에 실패해 OpenCV 후보 검출로 대체했습니다: {exc}"}
         if document is None:
-            document = analyze_image(processed, preprocess=False, include_text=engine == "none")
+            document = analyze_image(processed, preprocess=False, include_text=engine == "none", original=image)
             if structure_failure:
                 document["warnings"].append(structure_failure)
     warnings = list(document.get("warnings", []))

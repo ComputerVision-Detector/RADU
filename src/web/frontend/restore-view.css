@@ -1,0 +1,33 @@
+/* RADU 복원: the restored flow on the canvas and the task order in the relation tab. */
+#diagram.restored-view .diagram-element:hover .flow-hit{stroke:#5368e8;stroke-opacity:.5}
+#diagram.restored-view .diagram-element:focus-visible .flow-hit{stroke:#5368e8}
+/* Side by side: the photo with the recognised result (left, for reference) beside the restored page to edit (right). */
+#source-overlay{display:none}
+#canvas-card.side-by-side>#source-overlay{display:block;left:0;right:auto;width:50%;background:none;border-left:0;overflow:hidden;touch-action:auto}
+.flow-panel{padding:10px 12px;border-bottom:1px solid #eef0f3}
+.flow-panel h3{margin:0;font-size:12px;color:var(--ink,#20283a)}
+.flow-panel h3 small{margin-left:6px;font-size:9px;font-weight:500;color:var(--muted,#7d8798)}
+.flow-panel .hint{margin-top:6px}
+.flow-panel .flow-warn{color:var(--amber,#bd7322)}
+.flow-sequences{margin:8px 0 0;padding:0;list-style:none}
+.flow-sequences>li{margin-top:6px}
+.flow-sequences>li>b{display:block;font-size:10px;color:var(--muted,#7d8798)}
+.flow-sequences ol{margin:3px 0 0;padding:0;list-style:none}
+.flow-step-row{width:100%;display:flex;align-items:center;gap:7px;padding:5px 6px;border:0;border-radius:7px;background:transparent;text-align:left;color:#3b4558;font-size:11px;cursor:pointer}
+.flow-step-row:hover,.flow-step-row:focus-visible{background:var(--blue-soft,#eef0ff)}
+.flow-num{flex:none;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#3b4fd8;color:#fff;font-size:10px;font-weight:700;line-height:20px;text-align:center}
+.flow-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.flow-next{flex:none;color:var(--muted,#7d8798);font-size:10px}
+
+/* Keep stacked source/OCR actions consistent with the existing button-row gap. */
+.sidebar #analyze-relations,
+.sidebar #compare-ocr{margin-top:9px}
+
+/* Preserve the frozen button markup and its accessible label/handler. */
+#export-menu{font-size:0;column-gap:4px}
+#export-menu::before{content:"내보내기";content:"내보내기" / "";font-size:12px;line-height:1}
+#export-menu::after{content:"";width:6px;height:6px;flex:none;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+@media(max-width:820px){#export-menu::before{font-size:9px}}
+
+/* Match the shape selector text size to the surrounding controls. */
+#shape-kind,#shape-kind option{font-size:12px}
