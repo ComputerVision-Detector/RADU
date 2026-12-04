@@ -1,0 +1,5 @@
+# Install without changing the existing OCR runtime:
+# .venv/bin/python -m pip install --target .training-deps --no-deps -r requirements-finetune.txt
+# The experiment uses existing torch 2.7.1 and transformers 5.17.0; see history.json.
+peft==0.21.2
+bitsandbytes==0.50.2

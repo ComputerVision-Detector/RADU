@@ -323,7 +323,7 @@ def write_report(manifest_path, result_path, reference_path=None):
         'reference_hybrid_with_baseline_fallback':aggregate(fallback_scores),
         'accuracy_available':bool(baseline_scores),
         'limitations':[('Provided user transcriptions are compared verbatim with unmasked full-page predictions; omitted regions and notation conventions can affect errors.' if refs else 'No ground truth => CER/WER/accuracy are not computed; change rate is not accuracy.'),
-          'Five-image pilot does not establish population-level accuracy or latency.',
+          f'Evaluation covers {len(manifest["samples"])} selected pages; results do not establish accuracy on other datasets.',
           'Timing includes fresh process/model initialization per request; not steady-state throughput.',
           'Hybrid reuses identical OCR lines/order; correction cannot recover text with no OCR anchor.',
           'Both arms share OCR geometry; table/arrow structure accuracy requires separate ground truth.',
@@ -375,7 +375,7 @@ def write_report(manifest_path, result_path, reference_path=None):
       'CER/WER는 NFC 정규화·공백 연속 축약 후 계산합니다. 대소문자와 문장부호를 유지합니다. cer_no_space는 공백을 모두 제거합니다. micro는 오류 합/정답 길이 합, macro는 표본별 비율 평균입니다. 오류율은 1을 넘을 수 있습니다.', '',
       '정답이 생기면 references.template.json을 복사해 text와 status=verified를 작성하고 score 명령만 실행하면 됩니다. 실패 표본을 숨기지 않고 기록하며, 정답이 있는 성공 쌍의 비교와 OCR 원문 fallback 정책 결과를 구분합니다.', '',
       '표·화살표 정확도는 별도 셀·연결 정답이 필요하므로 현재 수치화하지 않습니다. 모델·입력·프롬프트·소스 해시는 results.json에 보존합니다.', '']
-    if refs:
+    if refs and baseline_scores:
         text += ['## 표본별 전사 오류율', '', '|표본|Paddle CER (%)|Hybrid CER (%)|Paddle WER (%)|Hybrid WER (%)|CER 변화(%p)|',
                  '|---|---:|---:|---:|---:|---:|']
         for row in rows:

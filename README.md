@@ -1,5 +1,11 @@
 # HybridOCR 작업본
 
+**2026-10-25 영역별 전사 실험:** [비교 결과](https://radu-hybridocr-benchmark-20261023.khrhappy0147.chatgpt.site/regions.html) · [영역 정답 검수 웹](https://radu-hybridocr-benchmark-20261023.khrhappy0147.chatgpt.site/region-review.html) · [보고서](docs/HYBRIDOCR_REGIONS_2026-10-25.md) · [검수·내보내기 안내](docs/REGION_ANNOTATION_GUIDE.md). 검증 CER는 전체 페이지 11.66%, 의미 영역 후보 16.00%, 3타일 17.09%로 영역 방식을 채택하지 않았습니다. 146장의 자동 영역 2,000개와 정답 대응 초안 876개를 만들었으며, 실제 검수 정답 확보 전 영역 추가 지도학습은 실행하지 않았습니다. 실험 원문·고정 선택 기준·로그는 `data/benchmark/regions_v2/`에 보존합니다.
+
+**2026-10-24 두 모델 학습·재평가 완료:** [학습 전후 비교 웹](https://radu-hybridocr-benchmark-20261023.khrhappy0147.chatgpt.site/finetune.html) · [보고서](docs/HYBRIDOCR_FINETUNE_2026-10-24.md) · [고정 실험 프로토콜](docs/FINETUNE_EXPERIMENT_PROTOCOL.md). 146장을 학습 97/검증 25/평가 24장으로 분할했습니다. Qwen 페이지 전사 CER는 24.26% → 17.10%, Paddle은 정상 종료 성공 쌍 17장에서 33.71% → 31.38%입니다. Paddle 전체 24장의 원문 점수와 출력 잘림 7 → 2건도 보고서에 별도 공개합니다. 어댑터는 `data/training/shared146_v1/{paddle,qwen}/training/best_adapter/`에 있으며 기존 운영 모델은 변경하지 않았습니다.
+
+**2026-10-24 공동 정답 146장 전체 비교 완료:** [성능 비교 보고서 및 개선 방향](docs/HYBRIDOCR_SHARED_BENCHMARK_2026-10-24.md) · [비교 웹](https://radu-hybridocr-benchmark-20261023.khrhappy0147.chatgpt.site). 두 조건 성공 142장에서 CER는 Paddle 단독 57.96%, Qwen 추가 67.83%이며 Qwen 실패 4건을 별도 공개합니다. 평가 원본·로그는 `data/benchmark/shared_labels_20261023/`, 웹·PDF·CSV·JSON은 `../hybridocr-comparison-site/dist/`에 보관합니다.
+
 **다른 서버에 바로 배포:** [서버 관리자 전달 안내](labeling/START_HERE.md). Docker·영구 저장·자동 백업·도메인 HTTPS 구성을 포함하며 GitHub 토큰 없이 실행합니다.
 
 **공동 전사 웹 추가:** `RADU/labeling` 브랜치의 [라벨링 웹 배포·사용 안내](labeling/README.md). 이름 입력만으로 작업 맡기·전사·임시 저장·검수 완료·JSON 다운로드를 제공하며 Vercel의 Root Directory는 `labeling`입니다.
