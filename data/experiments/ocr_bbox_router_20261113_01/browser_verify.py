@@ -1,0 +1,78 @@
+"""Headless full-case filtering, inputs/outputs, formula separation and layout QA."""
+import asyncio,base64,json,pathlib,shutil,subprocess,tempfile,time,urllib.request
+import websockets
+ROOT=pathlib.Path(__file__).resolve().parent
+async def check(port):
+    with urllib.request.urlopen(f'http://127.0.0.1:{port}/json/list') as f:target=next(t for t in json.load(f) if t['type']=='page')
+    async with websockets.connect(target['webSocketDebuggerUrl'],max_size=30*1024*1024) as ws:
+        counter=0;errors=[]
+        async def cmd(method,params=None):
+            nonlocal counter
+            counter+=1;i=counter;await ws.send(json.dumps(dict(id=i,method=method,params=params or {})))
+            while True:
+                r=json.loads(await ws.recv())
+                if r.get('method')=='Runtime.exceptionThrown':errors.append(r['params']['exceptionDetails'].get('text'))
+                if r.get('id')==i:
+                    assert 'error' not in r,r
+                    return r.get('result',{})
+        async def js(x):
+            r=await cmd('Runtime.evaluate',dict(expression=x,awaitPromise=True,returnByValue=True));assert 'exceptionDetails' not in r,r
+            return r['result'].get('value')
+        async def wait_loaded():
+            for _ in range(150):
+                if await js("el('crop').complete&&el('crop').naturalWidth>0&&el('source').dataset.ready==='1'"):return
+                await asyncio.sleep(.1)
+            raise RuntimeError('crop/source asset did not load')
+        async def shot(name):
+            await wait_loaded();r=await cmd('Page.captureScreenshot',dict(format='png'));(ROOT/name).write_bytes(base64.b64decode(r['data']))
+        await cmd('Page.enable');await cmd('Runtime.enable');await cmd('Emulation.setDeviceMetricsOverride',dict(width=1440,height=1100,deviceScaleFactor=1,mobile=False))
+        await cmd('Page.navigate',dict(url=(ROOT/'comparison.html').as_uri()))
+        for _ in range(150):
+            if await js('window.RADU_READY===true'):break
+            await asyncio.sleep(.1)
+        checks=dict(test_all_cases=await js("filtered.length===9401&&el('cases').children.length===50"))
+        await shot('comparison-overview.png')
+        await js("el('next').click()")
+        checks['pagination']=await js('offset===50&&el("cases").children.length===50')
+        await js("el('scope').value='native';el('domain').value='mixed';filter()")
+        checks['mixed_native_denominator']=await js('filtered.length===235')
+        await js("show(filtered.find(c=>/[가-힣]/.test(c.gt))||filtered[0]);el('detail').scrollIntoView()")
+        await shot('comparison-case.png')
+        checks['three_expert_outputs']=await js("el('outputs').children.length===3&&el('gt').innerText===selected.gt")
+        await js("el('query').value='__no_case_20261113__';filter()")
+        checks['empty_search_clears_detail']=await js("filtered.length===0&&el('detail').querySelector('.detail-body').style.display==='none'")
+        await js("el('query').value='';el('scope').value='detected';el('domain').value='all';el('kind').value='na';filter()")
+        checks['CER_NA_denominator']=await js("filtered.length===3342&&filtered.length===D.cases.filter(c=>c.phase==='test'&&c.scope==='detected'&&c.gt===null).length")
+        await js("el('scope').value='all';el('kind').value='harm';filter()")
+        checks['harm_includes_actual_bad_choices']=await js('filtered.length>0&&filtered.every(c=>c.routing_harm)')
+        await js("el('tab').value='formula';filter()")
+        checks['formula_separate_full_set']=await js("filtered.length===D.formula.filter(c=>c.phase==='test').length&&el('outputs').children.length===2&&el('scope').disabled&&el('kind').disabled")
+        await js("el('detail').scrollIntoView()")
+        await shot('comparison-formula.png')
+        await js("el('phase').value='all';filter()")
+        checks['formula_46_cases']=await js('filtered.length===46')
+        await js("el('tab').value='main';el('scope').value='all';el('kind').value='all';filter()")
+        checks['validation_plus_test_all']=await js('filtered.length===14907')
+        checks['desktop_width']=await js('document.documentElement.scrollWidth<=innerWidth+1')
+        await cmd('Emulation.setDeviceMetricsOverride',dict(width=390,height=844,deviceScaleFactor=1,mobile=True))
+        checks['mobile_width']=await js('document.documentElement.scrollWidth<=innerWidth+1')
+        checks['no_JS_exceptions']=not errors
+        assert all(checks.values()),(checks,errors)
+        return checks
+def main():
+    profile=pathlib.Path(tempfile.mkdtemp(prefix='viewer-check-',dir=ROOT));t=time.perf_counter()
+    with (ROOT/'browser.log').open('w') as log:
+        proc=subprocess.Popen(['/usr/bin/google-chrome','--headless=new','--disable-gpu','--no-sandbox','--disable-background-networking','--no-first-run','--no-default-browser-check','--remote-debugging-port=0','--user-data-dir='+str(profile),'about:blank'],stdout=log,stderr=log)
+        try:
+            for _ in range(100):
+                active=profile/'DevToolsActivePort'
+                if active.exists():break
+                time.sleep(.1)
+            r=asyncio.run(check(int(active.read_text().splitlines()[0])))
+        finally:
+            proc.terminate()
+            try:proc.wait(timeout=10)
+            except subprocess.TimeoutExpired:proc.kill();proc.wait()
+            shutil.rmtree(profile)
+    out=dict(checks=r,seconds=time.perf_counter()-t);(ROOT/'browser-verification.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n');print(json.dumps(out,ensure_ascii=False))
+if __name__=='__main__':main()

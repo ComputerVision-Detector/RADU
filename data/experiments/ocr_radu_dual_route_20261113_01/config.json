@@ -1,0 +1,32 @@
+{
+  "model": "/home/user/Desktop/RADU/models/vision_language/PaddleOCR-VL-1.6",
+  "dataset": "/home/data/ocr_radu_dual_route_20261113_01",
+  "device": "cuda:0",
+  "prompt": "OCR:",
+  "min_pixels": 112896,
+  "max_pixels": 200704,
+  "max_sequence": 768,
+  "max_new_tokens": 128,
+  "generation_batch_size": 1,
+  "seed": 42,
+  "parent": "/home/user/Desktop/RADU/data/experiments/ocr_v2_vl_lora/train/best-adapter",
+  "parent_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+  "train": {
+    "epochs": 2,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "batch_size": 2,
+    "accumulation": 4,
+    "warmup_steps": 10,
+    "clip": 1.0,
+    "domain_weights": {
+      "fc_a": 3.113622096672944,
+      "hdbpmn": 0.5956526960489973
+    },
+    "domain_expected_mass": {
+      "fc_a": 0.5,
+      "hdbpmn": 0.5
+    },
+    "seed": 42
+  }
+}

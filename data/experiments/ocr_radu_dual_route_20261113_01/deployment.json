@@ -1,0 +1,26 @@
+{
+  "engine": "paddleocrvl16routed",
+  "selected_epoch": 2,
+  "validation_qualified": true,
+  "policy_enabled": true,
+  "files": {
+    "binding.json": "3e8340c23e6366847e5d4a516ed837e1a68b94687e2e572d20cb0977c6973568",
+    "policy.json": "42768b82ba4110a9fe5070d28b66228806044888e913f09dd810293ebbd6e940",
+    "classifier.json": "d7be20a48c69946a052845add3826991dbc1de3ff16ba57185ab837ec26f0087",
+    "worker.py": "06d30e87d59f5d4b80bd6628fa3afc5b278f00c64062387f826a2f3c66fdecc9",
+    "router.py": "d58b0b71528732a6f573a467ffcbf440d2de702831b975c4fa6b9e522c2e61c5",
+    "exec-lock.json": "31e4f078be0d64da93e848a1331cee2b3b549846661bfebed481e8f823e8a519",
+    "selection-lock.json": "8da3ebe3dac86e6307bf59d3de3063253ef175a6329da11792edaa84c3bcc146"
+  },
+  "installed_files": {
+    "/home/user/Desktop/RADU/src/cv/ocr_dual_route.py": "890a1ec4209b792f405e80d9fdbabceb36d1b350397fa0ea10f3dd609fa926b0",
+    "/home/user/Desktop/RADU/src/cv/ocr_dual_route_worker.py": "6431b037f69259aac715413037303387d908c3b6e25919e97da41f2991c2b873",
+    "/home/user/Desktop/RADU/src/cv/ocr_engine.py": "ccdba4a232d51248ec1f2037d7d12965aee4159c21185cdf89ad6f99db52e43d",
+    "/home/user/Desktop/RADU/src/web/backend/app.py": "17ac3dd0c1f64cb4935d2b3e93c02c783e4a8bde73176a10058b62ca91bd6541",
+    "/home/user/Desktop/RADU/src/web/frontend/index.html": "d83f96d04c556474ab1c7d5d0b09f14475998b4d13690486d71e5df64586e0f6",
+    "/home/user/Desktop/RADU/src/web/frontend/app.js": "1b877ed5659d9c97c14d0d7e0dcf4946669286eee5d8f0f4531f26dd9550567f"
+  },
+  "parent_sha256": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
+  "candidate_sha256": "9e786e53c6502c8a37f90b4614c1d568a90d8beda164968fc7f48cd4130b0f05",
+  "scope": "public-only continuation from mixed parent; plain text OCR on approved RADU manifest; no extra formula sources"
+}

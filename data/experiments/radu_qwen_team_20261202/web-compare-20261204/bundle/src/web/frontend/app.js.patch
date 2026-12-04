@@ -1,0 +1,15 @@
+diff --git a/src/web/frontend/app.js b/src/web/frontend/app.js
+index b3ca91a6..a5d37006 100644
+--- a/src/web/frontend/app.js
++++ b/src/web/frontend/app.js
+@@ -337,6 +337,10 @@
+   }
+   function render() {
+     RaduModel.normalize(state.doc);
++    const comparisonSession = state.doc?.image?.source_url && state.doc.session_id;
++    const comparisonLink = $("#diagram-compare-link");
++    if (comparisonLink) comparisonLink.href = "/static/diagram-compare.html" +
++      (/^[a-f0-9]{32}$/.test(comparisonSession || "") ? "?session=" + encodeURIComponent(comparisonSession) : "");
+     setCanvasSize();
+     renderDiagram();
+     renderList();

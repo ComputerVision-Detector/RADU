@@ -1,0 +1,918 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RADU 수식 보호·작은 문구 분리</title><style>body{margin:0;background:#f2f5f8;color:#1c2e41;font:15px/1.65 system-ui}header{padding:25px;background:#18334c;color:white}main{max-width:1450px;margin:auto;padding:20px}section,article{padding:20px;margin-bottom:20px;background:white;border:1px solid #d4e0ec;border-radius:10px}h1{font-size:25px}h2{font-size:20px}h3{font-size:14px}.images,.outputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.outputs>div{background:#f4f7fa;padding:12px}.images img,details img{max-width:100%;max-height:230px;object-fit:contain}.gt{background:#fff6df;padding:12px}pre{font:14px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto}.muted{font-size:13px;color:#627388;overflow-wrap:anywhere}.table{overflow:auto}table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #dbe4ef;text-align:left}a{color:#2465a0}summary{cursor:pointer}@media(max-width:850px){main{padding:10px}.images,.outputs{grid-template-columns:1fr}}</style><header><h1>RADU · 수식 보호와 작은 문구 행 분리</h1><p>LoRA·GT 고정 · 2026-11-13 KST · 진단 후보 미채택</p></header><main><section><h2>필수 두 사례와 전체 성능 모두 채택 조건 미충족</h2><p>until in time은 미복구, i=0의 직전 복구도 유지하지 못했습니다. 좁은 수식 참조 집합의 오류는 직전보다 줄었으나 기존 crop 기준선보다 회귀했습니다. 구조 보존 성공률을 측정한 수치는 아닙니다. LoRA·GT·운영 앱은 그대로 유지했습니다.</p><p>validation1856개에서 두 방식 비교 후 P를 진단용으로 고정 → test9401개 한 번 평가. test125개 개입, 보호 휴리스틱631개(비수식 오탐 포함). 입력 실패를 숨기거나 test에 맞춰 설정을 바꾸지 않았습니다.</p><div class="table"><table><tr><th>같은 분모</th><th>crop/문자</th><th>A CER</th><th>직전 V1</th><th>이번</th><th>정확 일치</th></tr><tr><td>Validation FC-A 영역 · 전체 native GT</td><td>131/902</td><td>33.81%</td><td>—</td><td>33.81%</td><td>45→45</td></tr><tr><td>Validation FC-A 영역 · 범위 경고 제외</td><td>131/902</td><td>33.81%</td><td>—</td><td>33.81%</td><td>45→45</td></tr><tr><td>Validation hdBPMN 단어 · 전체 native GT</td><td>661/3935</td><td>17.00%</td><td>—</td><td>17.26%</td><td>388→385</td></tr><tr><td>Validation hdBPMN 단어 · 범위 경고 제외</td><td>417/2263</td><td>18.69%</td><td>—</td><td>18.91%</td><td>246→245</td></tr><tr><td>Validation 한글·혼합 행 · 전체 native GT</td><td>297/6865</td><td>14.46%</td><td>—</td><td>18.41%</td><td>57→56</td></tr><tr><td>Validation 한글·혼합 행 · 범위 경고 제외</td><td>228/4809</td><td>13.89%</td><td>—</td><td>14.04%</td><td>51→51</td></tr><tr><td>Test FC-A 영역 · 전체 native GT</td><td>693/4727</td><td>25.34%</td><td>26.82%</td><td>25.98%</td><td>327→321</td></tr><tr><td>Test FC-A 영역 · 범위 경고 제외</td><td>692/4709</td><td>25.33%</td><td>26.82%</td><td>25.97%</td><td>327→321</td></tr><tr><td>Test hdBPMN 단어 · 전체 native GT</td><td>3923/23640</td><td>18.71%</td><td>19.25%</td><td>18.91%</td><td>2303→2297</td></tr><tr><td>Test hdBPMN 단어 · 범위 경고 제외</td><td>2746/15497</td><td>18.35%</td><td>18.35%</td><td>18.51%</td><td>1644→1640</td></tr><tr><td>Test 한글·혼합 행 · 전체 native GT</td><td>235/4401</td><td>15.34%</td><td>15.59%</td><td>15.54%</td><td>45→45</td></tr><tr><td>Test 한글·혼합 행 · 범위 경고 제외</td><td>192/3363</td><td>16.21%</td><td>16.27%</td><td>16.47%</td><td>36→36</td></tr></table></div><p>전체/clean은 사전 scope 분모입니다. 서로 다른 영역·단어·행을 합쳐 비교하지 않습니다. 기존 test 반복 검토인 탐색 비교입니다.</p><p><a href="REPORT.md">전체 보고서</a> · <a href="test-evaluation.json">전체 수치·분모</a> · <a href="validation-decision.json">validation 선택</a> · <a href="anchor-traces.json">누락 원인 추적</a> · <a href="verification.json">보존·재현 검증</a></p><p>사례 선정: 필수2개, 보호 효과/오탐2개, 각 영역 clean 악화 상위, 개별 개선, validation 개선/잔여 회귀. 대표 화면이 평균을 대신하지 않습니다.</p></section><article id="E01"><h2>E01 · 필수: i=0 이전 복구 유지 실패</h2><p class="muted">gt|fc_a:writer30_7|gt-95004 · test · native_gt</p><p>whole / one_text_level</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">i=0 swapped=false</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/9d859361c39d26eea27433b4.png"><img src="assets/9d859361c39d26eea27433b4.png" alt="E01 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E01-overlay.png"><img src="assets/E01-overlay.png" alt="E01 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/9d859361c39d26eea27433b4.png"><img src="assets/9d859361c39d26eea27433b4.png" alt="E01 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/a523d4ff06673e7a1af89d03.png"><img src="assets/a523d4ff06673e7a1af89d03.png" alt="E01 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>swapped = false</pre><p>오류 6/17 · CER 35.29%</p></div><div><b>직전 V1</b><pre>i = 0 swapped = false</pre><p>오류 4/17 · CER 23.53%</p></div><div><b>이번 고정 후보</b><pre>swapped = false</pre><p>오류 6/17 · CER 35.29%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;whole&quot;,
+  &quot;reason&quot;: &quot;one_text_level&quot;,
+  &quot;boxes&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;version&quot;: &quot;layout-guard-v2&quot;,
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        25,
+        237,
+        88
+      ],
+      &quot;score&quot;: 0.8066171489830689,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          0,
+          20,
+          237,
+          88
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 16,
+        &quot;max_glyph_height&quot;: 53,
+        &quot;span&quot;: 236,
+        &quot;round_fraction&quot;: 0.3125,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 3254
+      }
+    },
+    {
+      &quot;bbox&quot;: [
+        63,
+        0,
+        162,
+        39
+      ],
+      &quot;score&quot;: 0.773619045092851,
+      &quot;parent&quot;: 1,
+      &quot;children&quot;: [
+        [
+          60,
+          0,
+          165,
+          42
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 5,
+        &quot;max_glyph_height&quot;: 22,
+        &quot;span&quot;: 76,
+        &quot;round_fraction&quot;: 0.2,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 443
+      }
+    }
+  ],
+  &quot;rejected&quot;: [],
+  &quot;duplicates&quot;: []
+}</pre></details></article><article id="E02"><h2>E02 · 필수: until in time 분리·복구 실패</h2><p class="muted">det|hdbpmn:ex07_writer0096|det-0017 · test · multi_partial_gt</p><p>whole / one_text_level</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">CER=N/A: 부분/다중/미연결 GT; 새 결합 GT를 만들지 않음
+완전 포함 native 단어 관측: [&#x27;response&#x27;, &#x27;time&#x27;, &#x27;in&#x27;, &#x27;until&#x27;, &#x27;external&#x27;, &#x27;asks&#x27;]</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/2ab6c51dd1435a747bb649dc.png"><img src="assets/2ab6c51dd1435a747bb649dc.png" alt="E02 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E02-overlay.png"><img src="assets/E02-overlay.png" alt="E02 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/2ab6c51dd1435a747bb649dc.png"><img src="assets/2ab6c51dd1435a747bb649dc.png" alt="E02 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/2ab6c51dd1435a747bb649dc.png"><img src="assets/2ab6c51dd1435a747bb649dc.png" alt="E02 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>asks external response</pre><p>CER=N/A</p></div><div><b>직전 V1</b><pre>asks external response</pre><p>CER=N/A</p></div><div><b>이번 고정 후보</b><pre>asks external response</pre><p>CER=N/A</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;whole&quot;,
+  &quot;reason&quot;: &quot;one_text_level&quot;,
+  &quot;boxes&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;version&quot;: &quot;layout-guard-v2&quot;,
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        6,
+        182,
+        46
+      ],
+      &quot;score&quot;: 0.7183477838088607,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          0,
+          3,
+          185,
+          48
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 9,
+        &quot;max_glyph_height&quot;: 38,
+        &quot;span&quot;: 182,
+        &quot;round_fraction&quot;: 0.3333333333333333,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 1583
+      }
+    },
+    {
+      &quot;bbox&quot;: [
+        157,
+        2,
+        278,
+        41
+      ],
+      &quot;score&quot;: 0.6533881478575483,
+      &quot;parent&quot;: 1,
+      &quot;children&quot;: [
+        [
+          154,
+          0,
+          279,
+          44
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 13,
+        &quot;max_glyph_height&quot;: 25,
+        &quot;span&quot;: 116,
+        &quot;round_fraction&quot;: 0.6153846153846154,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 1085
+      }
+    }
+  ],
+  &quot;rejected&quot;: [],
+  &quot;duplicates&quot;: []
+}</pre></details></article><article id="E03"><h2>E03 · 수식 참조: 원 입력 유지·직전 오류 회피</h2><p class="muted">gt|fc_a:writer6_14|gt-62018 · test · native_gt</p><p>whole / math_structure_protected</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">Output (-b+sqrt(delta))/2a</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/1b11b3d7578d4dedc51bba39.png"><img src="assets/1b11b3d7578d4dedc51bba39.png" alt="E03 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E03-overlay.png"><img src="assets/E03-overlay.png" alt="E03 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/1b11b3d7578d4dedc51bba39.png"><img src="assets/1b11b3d7578d4dedc51bba39.png" alt="E03 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/88a683e9679742af2b3105c5.png"><img src="assets/88a683e9679742af2b3105c5.png" alt="E03 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>Output 2a</pre><p>오류 17/26 · CER 65.38%</p></div><div><b>직전 V1</b><pre>- b + \sqrt{\Delta} a + p a t = t \frac{v}{2a}</pre><p>오류 39/26 · CER 150.00%</p></div><div><b>이번 고정 후보</b><pre>Output 2a</pre><p>오류 17/26 · CER 65.38%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;whole&quot;,
+  &quot;reason&quot;: &quot;math_structure_protected&quot;,
+  &quot;boxes&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: true,
+    &quot;bars&quot;: [
+      {
+        &quot;line&quot;: [
+          121,
+          60,
+          231,
+          54
+        ],
+        &quot;above&quot;: 1192,
+        &quot;below&quot;: 629,
+        &quot;shared_columns&quot;: 70,
+        &quot;bar_intensity&quot;: 0.0
+      },
+      {
+        &quot;line&quot;: [
+          150,
+          59,
+          231,
+          56
+        ],
+        &quot;above&quot;: 885,
+        &quot;below&quot;: 449,
+        &quot;shared_columns&quot;: 43,
+        &quot;bar_intensity&quot;: 0.0
+      },
+      {
+        &quot;line&quot;: [
+          122,
+          59,
+          184,
+          56
+        ],
+        &quot;above&quot;: 588,
+        &quot;below&quot;: 520,
+        &quot;shared_columns&quot;: 53,
+        &quot;bar_intensity&quot;: 0.0
+      }
+    ]
+  },
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article><article id="E04"><h2>E04 · 비수식 보호 오탐: 원 입력 유지·직전 오류 회피</h2><p class="muted">gt|hdbpmn:ex02_writer0088|gt-29 · test · native_gt</p><p>whole / math_structure_protected</p><p>범위 경고: [&#x27;neighbor_GT_overlap:gt-31&#x27;]</p><pre class="gt">received</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/6530833652dbcddb7497b1b7.png"><img src="assets/6530833652dbcddb7497b1b7.png" alt="E04 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E04-overlay.png"><img src="assets/E04-overlay.png" alt="E04 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/6530833652dbcddb7497b1b7.png"><img src="assets/6530833652dbcddb7497b1b7.png" alt="E04 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/0aa3852f2216007420dbb7e0.png"><img src="assets/0aa3852f2216007420dbb7e0.png" alt="E04 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>received</pre><p>오류 0/8 · CER 0.00%</p></div><div><b>직전 V1</b><pre>claim received</pre><p>오류 6/8 · CER 75.00%</p></div><div><b>이번 고정 후보</b><pre>received</pre><p>오류 0/8 · CER 0.00%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;whole&quot;,
+  &quot;reason&quot;: &quot;math_structure_protected&quot;,
+  &quot;boxes&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: true,
+    &quot;bars&quot;: [
+      {
+        &quot;line&quot;: [
+          8,
+          19,
+          35,
+          19
+        ],
+        &quot;above&quot;: 122,
+        &quot;below&quot;: 47,
+        &quot;shared_columns&quot;: 17,
+        &quot;bar_intensity&quot;: 80.5
+      },
+      {
+        &quot;line&quot;: [
+          8,
+          18,
+          36,
+          18
+        ],
+        &quot;above&quot;: 113,
+        &quot;below&quot;: 61,
+        &quot;shared_columns&quot;: 16,
+        &quot;bar_intensity&quot;: 74.0
+      }
+    ]
+  },
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article><article id="E05"><h2>E05 · fc_a: clean 오류 증가 상위</h2><p class="muted">gt|fc_a:writer30_5|gt-28004 · test · native_gt</p><p>split / hierarchical_text_regions</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">more examples?</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/277ba51c344b6c84edb2e473.png"><img src="assets/277ba51c344b6c84edb2e473.png" alt="E05 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E05-overlay.png"><img src="assets/E05-overlay.png" alt="E05 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/5b63f4cfc7afffbc0f1b8eb0.png"><img src="assets/5b63f4cfc7afffbc0f1b8eb0.png" alt="E05 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/7494aee38d42dab9075a1c20.png"><img src="assets/7494aee38d42dab9075a1c20.png" alt="E05 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>More examples?</pre><p>오류 1/14 · CER 7.14%</p></div><div><b>직전 V1</b><pre>More examples?</pre><p>오류 1/14 · CER 7.14%</p></div><div><b>이번 고정 후보</b><pre>/More, ... examples?</pre><p>오류 7/14 · CER 50.00%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;split&quot;,
+  &quot;reason&quot;: &quot;hierarchical_text_regions&quot;,
+  &quot;boxes&quot;: [
+    [
+      0,
+      0,
+      124,
+      48
+    ],
+    [
+      0,
+      24,
+      161,
+      37
+    ],
+    [
+      0,
+      44,
+      161,
+      101
+    ]
+  ],
+  &quot;regions&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        0,
+        124,
+        48
+      ],
+      &quot;score&quot;: 0.8127831651063788,
+      &quot;parent&quot;: 1
+    },
+    {
+      &quot;bbox&quot;: [
+        0,
+        24,
+        161,
+        37
+      ],
+      &quot;score&quot;: 0.8242504788453632,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        0,
+        44,
+        161,
+        101
+      ],
+      &quot;score&quot;: 0.8242504788453632,
+      &quot;parent&quot;: 0
+    }
+  ],
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        30,
+        161,
+        101
+      ],
+      &quot;score&quot;: 0.8242504788453632,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          0,
+          24,
+          161,
+          37
+        ],
+        [
+          0,
+          44,
+          161,
+          101
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 14,
+        &quot;max_glyph_height&quot;: 44,
+        &quot;span&quot;: 161,
+        &quot;round_fraction&quot;: 0.6428571428571429,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 1872
+      }
+    },
+    {
+      &quot;bbox&quot;: [
+        0,
+        0,
+        120,
+        44
+      ],
+      &quot;score&quot;: 0.8127831651063788,
+      &quot;parent&quot;: 1,
+      &quot;children&quot;: [
+        [
+          0,
+          0,
+          124,
+          48
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 4,
+        &quot;max_glyph_height&quot;: 34,
+        &quot;span&quot;: 107,
+        &quot;round_fraction&quot;: 1.0,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 961
+      }
+    }
+  ],
+  &quot;duplicates&quot;: [],
+  &quot;rejected&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;ink_coverage&quot;: 0.9578840970350404,
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article><article id="E06"><h2>E06 · hdbpmn: clean 오류 증가 상위</h2><p class="muted">gt|hdbpmn:ex01_writer0102|gt-12 · test · native_gt</p><p>split / hierarchical_text_regions</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">risk</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/47a310a0442f2a605afd76c2.png"><img src="assets/47a310a0442f2a605afd76c2.png" alt="E06 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E06-overlay.png"><img src="assets/E06-overlay.png" alt="E06 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/85fcc1a1bf1e28cf7feb5c46.png"><img src="assets/85fcc1a1bf1e28cf7feb5c46.png" alt="E06 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/47a310a0442f2a605afd76c2.png"><img src="assets/47a310a0442f2a605afd76c2.png" alt="E06 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>risk</pre><p>오류 0/4 · CER 0.00%</p></div><div><b>직전 V1</b><pre>risk</pre><p>오류 0/4 · CER 0.00%</p></div><div><b>이번 고정 후보</b><pre>r=13K</pre><p>오류 4/4 · CER 100.00%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;split&quot;,
+  &quot;reason&quot;: &quot;hierarchical_text_regions&quot;,
+  &quot;boxes&quot;: [
+    [
+      19,
+      56,
+      92,
+      119
+    ],
+    [
+      121,
+      26,
+      141,
+      59
+    ],
+    [
+      113,
+      74,
+      133,
+      116
+    ],
+    [
+      174,
+      53,
+      212,
+      116
+    ],
+    [
+      229,
+      21,
+      317,
+      111
+    ]
+  ],
+  &quot;regions&quot;: [
+    {
+      &quot;bbox&quot;: [
+        19,
+        56,
+        92,
+        119
+      ],
+      &quot;score&quot;: 0.8164205971457674,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        121,
+        26,
+        141,
+        59
+      ],
+      &quot;score&quot;: 0.8164205971457674,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        113,
+        74,
+        133,
+        116
+      ],
+      &quot;score&quot;: 0.8164205971457674,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        174,
+        53,
+        212,
+        116
+      ],
+      &quot;score&quot;: 0.8164205971457674,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        229,
+        21,
+        317,
+        111
+      ],
+      &quot;score&quot;: 0.8164205971457674,
+      &quot;parent&quot;: 0
+    }
+  ],
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        2,
+        329,
+        140
+      ],
+      &quot;score&quot;: 0.8164205971457674,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          19,
+          56,
+          92,
+          119
+        ],
+        [
+          121,
+          26,
+          141,
+          59
+        ],
+        [
+          113,
+          74,
+          133,
+          116
+        ],
+        [
+          174,
+          53,
+          212,
+          116
+        ],
+        [
+          229,
+          21,
+          317,
+          111
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 11,
+        &quot;max_glyph_height&quot;: 88,
+        &quot;span&quot;: 296,
+        &quot;round_fraction&quot;: 0.6363636363636364,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 4549
+      }
+    }
+  ],
+  &quot;duplicates&quot;: [],
+  &quot;rejected&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;ink_coverage&quot;: 1.0,
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article><article id="E07"><h2>E07 · mixed: clean 오류 증가 상위</h2><p class="muted">mixed|hf-0081|hf-0081-line-0006 · test · native_gt</p><p>split / hierarchical_text_regions</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">- 아웃라이어를 걸러내는 과정을 가진 추정 기법</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/f759205fcb0ffec7a6481bb9.png"><img src="assets/f759205fcb0ffec7a6481bb9.png" alt="E07 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E07-overlay.png"><img src="assets/E07-overlay.png" alt="E07 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/68ee103a810d08f5f2118c23.png"><img src="assets/68ee103a810d08f5f2118c23.png" alt="E07 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/f759205fcb0ffec7a6481bb9.png"><img src="assets/f759205fcb0ffec7a6481bb9.png" alt="E07 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>- 아웃라이어를 갈래내는 과정을 가진 축정 기법</pre><p>오류 3/26 · CER 11.54%</p></div><div><b>직전 V1</b><pre>- 아웃라이어를 갈래내는 과정을 가진 축정 기법</pre><p>오류 3/26 · CER 11.54%</p></div><div><b>이번 고정 후보</b><pre>아웃라이어 22 길레내는 피정을 가진 축정 기법</pre><p>오류 9/26 · CER 34.62%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;split&quot;,
+  &quot;reason&quot;: &quot;hierarchical_text_regions&quot;,
+  &quot;boxes&quot;: [
+    [
+      75,
+      20,
+      270,
+      105
+    ],
+    [
+      271,
+      45,
+      338,
+      108
+    ],
+    [
+      341,
+      52,
+      381,
+      84
+    ],
+    [
+      347,
+      95,
+      384,
+      126
+    ],
+    [
+      424,
+      0,
+      1398,
+      126
+    ]
+  ],
+  &quot;regions&quot;: [
+    {
+      &quot;bbox&quot;: [
+        75,
+        20,
+        270,
+        105
+      ],
+      &quot;score&quot;: 0.7603011871562759,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        271,
+        45,
+        338,
+        108
+      ],
+      &quot;score&quot;: 0.7603011871562759,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        341,
+        52,
+        381,
+        84
+      ],
+      &quot;score&quot;: 0.7603011871562759,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        347,
+        95,
+        384,
+        126
+      ],
+      &quot;score&quot;: 0.7603011871562759,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        424,
+        0,
+        1398,
+        126
+      ],
+      &quot;score&quot;: 0.8257103438384159,
+      &quot;parent&quot;: 1
+    }
+  ],
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        2,
+        28,
+        433,
+        124
+      ],
+      &quot;score&quot;: 0.7603011871562759,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          75,
+          20,
+          270,
+          105
+        ],
+        [
+          271,
+          45,
+          338,
+          108
+        ],
+        [
+          341,
+          52,
+          381,
+          84
+        ],
+        [
+          347,
+          95,
+          384,
+          126
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 19,
+        &quot;max_glyph_height&quot;: 58,
+        &quot;span&quot;: 352,
+        &quot;round_fraction&quot;: 0.7368421052631579,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 4643
+      }
+    },
+    {
+      &quot;bbox&quot;: [
+        434,
+        3,
+        1398,
+        124
+      ],
+      &quot;score&quot;: 0.8257103438384159,
+      &quot;parent&quot;: 1,
+      &quot;children&quot;: [
+        [
+          424,
+          0,
+          1398,
+          126
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 93,
+        &quot;max_glyph_height&quot;: 72,
+        &quot;span&quot;: 956,
+        &quot;round_fraction&quot;: 0.8064516129032258,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 14194
+      }
+    }
+  ],
+  &quot;duplicates&quot;: [],
+  &quot;rejected&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;ink_coverage&quot;: 0.9681107408356832,
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article><article id="E08"><h2>E08 · 개별 오류 감소: 전체 개선으로 해석하지 않음</h2><p class="muted">gt|fc_a:writer32_5b|gt-141018 · test · native_gt</p><p>split / hierarchical_text_regions</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">best_error=error</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/f38c023631b60b407fabb730.png"><img src="assets/f38c023631b60b407fabb730.png" alt="E08 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E08-overlay.png"><img src="assets/E08-overlay.png" alt="E08 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/0fa3b5a75b026d0dfeca90b5.png"><img src="assets/0fa3b5a75b026d0dfeca90b5.png" alt="E08 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary><a href="assets/0fa3b5a75b026d0dfeca90b5.png"><img src="assets/0fa3b5a75b026d0dfeca90b5.png" alt="E08 입력"></a></details><div class="outputs"><div><b>기존 전체 crop</b><pre>best. err = err</pre><p>오류 7/16 · CER 43.75%</p></div><div><b>직전 V1</b><pre>best.err =err</pre><p>오류 5/16 · CER 31.25%</p></div><div><b>이번 고정 후보</b><pre>best.err =err</pre><p>오류 5/16 · CER 31.25%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;split&quot;,
+  &quot;reason&quot;: &quot;hierarchical_text_regions&quot;,
+  &quot;boxes&quot;: [
+    [
+      0,
+      0,
+      151,
+      42
+    ],
+    [
+      0,
+      35,
+      151,
+      80
+    ]
+  ],
+  &quot;regions&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        0,
+        151,
+        42
+      ],
+      &quot;score&quot;: 0.8517892653342419,
+      &quot;parent&quot;: 1
+    },
+    {
+      &quot;bbox&quot;: [
+        0,
+        35,
+        151,
+        80
+      ],
+      &quot;score&quot;: 0.8276619131933421,
+      &quot;parent&quot;: 0
+    }
+  ],
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        38,
+        151,
+        80
+      ],
+      &quot;score&quot;: 0.8276619131933421,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          0,
+          35,
+          151,
+          80
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 5,
+        &quot;max_glyph_height&quot;: 27,
+        &quot;span&quot;: 91,
+        &quot;round_fraction&quot;: 0.4,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 698
+      }
+    },
+    {
+      &quot;bbox&quot;: [
+        0,
+        0,
+        151,
+        39
+      ],
+      &quot;score&quot;: 0.8517892653342419,
+      &quot;parent&quot;: 1,
+      &quot;children&quot;: [
+        [
+          0,
+          0,
+          151,
+          42
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 6,
+        &quot;max_glyph_height&quot;: 33,
+        &quot;span&quot;: 149,
+        &quot;round_fraction&quot;: 0.3333333333333333,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 1272
+      }
+    }
+  ],
+  &quot;duplicates&quot;: [],
+  &quot;rejected&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;ink_coverage&quot;: 1.0,
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article><article id="E09"><h2>E09 · validation: 과도한 분리 억제 효과</h2><p class="muted">validation|hf-0155|hf-0155-line-0012 · validation · native_gt</p><p>whole / one_supported_region</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">Pesudo-ID consistency 좋음.</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/cbcb5269f5aecfbfddd90f3b.png"><img src="assets/cbcb5269f5aecfbfddd90f3b.png" alt="E09 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E09-overlay.png"><img src="assets/E09-overlay.png" alt="E09 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/cbcb5269f5aecfbfddd90f3b.png"><img src="assets/cbcb5269f5aecfbfddd90f3b.png" alt="E09 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary></details><div class="outputs"><div><b>기존 전체 crop</b><pre>Pesudo-ID consistency 짧은</pre><p>오류 3/25 · CER 12.00%</p></div><div><b>이번 고정 후보</b><pre>Pesudo-ID consistency 짧은</pre><p>오류 3/25 · CER 12.00%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;whole&quot;,
+  &quot;reason&quot;: &quot;one_supported_region&quot;,
+  &quot;boxes&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;version&quot;: &quot;layout-guard-v2&quot;,
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        0,
+        826,
+        98
+      ],
+      &quot;score&quot;: 0.8104840139547055,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          0,
+          0,
+          826,
+          98
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 18,
+        &quot;max_glyph_height&quot;: 72,
+        &quot;span&quot;: 788,
+        &quot;round_fraction&quot;: 0.5,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 8536
+      }
+    }
+  ],
+  &quot;rejected&quot;: [],
+  &quot;duplicates&quot;: []
+}</pre></details></article><article id="E10"><h2>E10 · validation: 최종 후보에도 남은 회귀</h2><p class="muted">public_validation_gt|hdbpmn:ex06_writer0066|gt-11 · validation · native_gt</p><p>split / hierarchical_text_regions</p><p>범위 경고: 자동 경고 없음; 전사 정확성 보증 아님</p><pre class="gt">received</pre><div class="images"><div><h3>원 crop / A 입력</h3><a href="assets/30cbcf510671cb28d25cfc36.png"><img src="assets/30cbcf510671cb28d25cfc36.png" alt="E10 입력"></a></div><div><h3>파랑 부모 · 보라 자식 · 빨강 최종 · 초록 보호선</h3><a href="assets/E10-overlay.png"><img src="assets/E10-overlay.png" alt="E10 입력"></a></div><div><h3>이번 실제 LoRA 입력</h3><a href="assets/2150ac162b667be7d671b87c.png"><img src="assets/2150ac162b667be7d671b87c.png" alt="E10 입력"></a></div></div><details><summary>직전 V1 실제 입력</summary></details><div class="outputs"><div><b>기존 전체 crop</b><pre>Received</pre><p>오류 1/8 · CER 12.50%</p></div><div><b>이번 고정 후보</b><pre>Pr give</pre><p>오류 5/8 · CER 62.50%</p></div></div><details><summary>기하 판정 원자료</summary><pre>{
+  &quot;action&quot;: &quot;split&quot;,
+  &quot;reason&quot;: &quot;hierarchical_text_regions&quot;,
+  &quot;boxes&quot;: [
+    [
+      6,
+      2,
+      65,
+      32
+    ],
+    [
+      7,
+      32,
+      65,
+      55
+    ],
+    [
+      71,
+      5,
+      172,
+      55
+    ]
+  ],
+  &quot;regions&quot;: [
+    {
+      &quot;bbox&quot;: [
+        6,
+        2,
+        65,
+        32
+      ],
+      &quot;score&quot;: 0.7943088895894185,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        7,
+        32,
+        65,
+        55
+      ],
+      &quot;score&quot;: 0.7943088895894185,
+      &quot;parent&quot;: 0
+    },
+    {
+      &quot;bbox&quot;: [
+        71,
+        5,
+        172,
+        55
+      ],
+      &quot;score&quot;: 0.7943088895894185,
+      &quot;parent&quot;: 0
+    }
+  ],
+  &quot;parents&quot;: [
+    {
+      &quot;bbox&quot;: [
+        0,
+        0,
+        172,
+        59
+      ],
+      &quot;score&quot;: 0.7943088895894185,
+      &quot;parent&quot;: 0,
+      &quot;children&quot;: [
+        [
+          6,
+          2,
+          65,
+          32
+        ],
+        [
+          7,
+          32,
+          65,
+          55
+        ],
+        [
+          71,
+          5,
+          172,
+          55
+        ]
+      ],
+      &quot;support&quot;: {
+        &quot;text_like&quot;: true,
+        &quot;reason&quot;: &quot;supported_text&quot;,
+        &quot;components&quot;: 18,
+        &quot;max_glyph_height&quot;: 28,
+        &quot;span&quot;: 165,
+        &quot;round_fraction&quot;: 0.6666666666666666,
+        &quot;repeated_small_dots&quot;: false,
+        &quot;ink_pixels&quot;: 1579
+      }
+    }
+  ],
+  &quot;duplicates&quot;: [],
+  &quot;rejected&quot;: [],
+  &quot;math_guard&quot;: {
+    &quot;protected&quot;: false,
+    &quot;bars&quot;: []
+  },
+  &quot;ink_coverage&quot;: 1.0,
+  &quot;version&quot;: &quot;layout-guard-v2&quot;
+}</pre></details></article></main></html>

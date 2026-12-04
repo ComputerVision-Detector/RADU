@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>RADU · 순서도 복원 작업실</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/labeled-dataset.css">
+  <link rel="stylesheet" href="/static/restore-view.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">R</span><div><strong>RADU</strong><small>FLOWCHART RESTORATION</small></div></div>
+      <div class="project"><input id="project-name" value="새 순서도 프로젝트" aria-label="프로젝트 이름"><small id="save-state">저장되지 않은 문서</small></div>
+      <div class="top-actions"><button class="button" id="open-json">JSON 열기</button><input id="json-file" class="sr-only" type="file" accept="application/json,.json"><button class="button" id="open-sessions">문서 열기</button><button class="button" id="view-json" title="분석 결과(현재 문서)를 JSON으로 바로 봅니다">JSON 보기</button><button class="button" id="save">저장</button><button class="button primary" id="export-menu">내보내기⌄</button></div>
+    </header>
+    <main class="workspace">
+      <aside class="sidebar">
+        <section class="panel-section">
+          <h2 class="section-title">PROJECT <span>새로 시작</span></h2>
+          <div class="button-row start-actions"><button class="button primary" id="new-blank">빈 캔버스</button><button class="button" id="new-from-image">이미지 분석</button></div><button class="button full template-button" id="templates">순서도 템플릿</button>
+          <h2 class="section-title source-title">SOURCE IMAGE <span>문서 입력</span></h2>
+          <label class="upload-box" id="upload-box" for="image-file"><span class="upload-icon">⇧</span><span class="upload-meta"><b id="upload-name">순서도 이미지를 선택하세요</b><small id="upload-hint">SVG 및 래스터 이미지 · 파일 크기는 저장 공간과 메모리에 따라 제한</small></span></label>
+          <input id="image-file" class="sr-only" type="file" accept="image/*,.svg,.heic,.heif,.avif,.tif,.tiff,.bmp,.dib,.gif,.jfif,.jpe,.jp2,.j2k,.tga,.pcx,.psd,.ico,.cur,.ppm,.pgm,.pbm,.pnm,.qoi">
+          <div class="button-row"><button class="button" id="replace-image">이미지 선택</button><button class="button primary" id="analyze">이미지 분석</button></div><button class="button full" id="analyze-relations" disabled>관계 분석 실행</button><button class="button full retry-analysis" id="retry-analysis" hidden>분석 다시 시도</button>
+          <label class="field"><span>라벨 데이터셋 (Hugging Face)</span><select id="labeled-page" class="control" aria-describedby="labeled-summary"><option value="">직접 라벨링한 페이지 선택…</option></select></label>
+          <div class="button-row"><button class="button" id="labeled-load" disabled>불러오기</button><button class="button" id="labeled-evaluate" disabled title="분석한 OCR 결과를 라벨 정답과 대조합니다">정답 대조</button></div>
+          <p class="hint" id="labeled-summary" role="status">라벨 데이터셋 목록을 불러오는 중…</p>
+          <label class="field"><span>프로젝트 데이터셋</span><select id="local-source" class="control" aria-describedby="local-summary"><option value="">데이터셋 선택…</option></select></label>
+          <div class="button-row"><select id="local-split" class="control" aria-label="데이터셋 split"><option value="validation">validation</option><option value="test">test</option></select><button class="button" id="local-load" disabled>불러오기</button></div>
+          <select id="local-sample" class="control" aria-label="데이터셋 이미지"><option value="">이미지 선택…</option></select>
+          <p class="hint" id="local-summary" role="status">프로젝트 데이터셋 목록을 불러오는 중…</p>
+          <label class="field"><span>OCR 처리 모드</span><select id="ocr-engine" class="control" aria-describedby="ocr-mode-help"><optgroup label="CV 최종 모드"><option value="paddleocrvl16routed" selected>자동 모드 · 혼합 문서</option><option value="paddleocrvl16lora">한국어 전용 모드 · 기존 LoRA</option></optgroup><optgroup label="기존 OCR 엔진"><option value="none">OCR 없이 요소 분석</option><option value="paddleocrv6">PaddleOCR v6</option><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="clova">CLOVA OCR (API 설정 필요)</option></optgroup></select></label>
+          <p class="hint" id="ocr-mode-help">자동 모드는 혼합 문서의 인식 경로를 선택합니다. 한국어 전용 모드는 한국어 중심 문서에 기존 학습 모델을 사용합니다.</p>
+          <label class="field"><span>구조 인식 모델</span><select id="structure-model" class="control" aria-describedby="structure-model-help"><option value="opencv">OpenCV 후보 검출 (기존)</option><optgroup label="Qwen3-VL LoRA · GPU 0"><option value="qwen-diagram">도식 · 도형·화살표·연결</option><option value="qwen-formula">수식 · LaTeX</option><option value="qwen-table">표 · 셀 구조</option><option value="qwen-all" selected>도식 + 수식 + 표</option></optgroup></select></label>
+          <p class="hint" id="structure-model-help">자동 모드는 Qwen3-VL LoRA(도식 + 수식 + 표)를 함께 실행합니다. 이미지 종류를 알면 해당 항목만 고르면 더 빠르고 오검출이 줄어듭니다. 글자는 위 OCR 모드가 읽고 위치로 합칩니다.</p>
+          <label class="field"><span>추론 장치</span><select id="device" class="control"><option value="cpu">CPU</option><option value="gpu:0">GPU 0</option><option value="gpu:1">GPU 1</option></select></label>
+          <label class="field"><span>OCR 비교 기준</span><select id="ocr-compare-baseline" class="control"><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrv6">PaddleOCR v6</option></select></label>
+          <button class="button full" id="compare-ocr" disabled title="이미지를 분석한 뒤 GPU 장치를 선택해 같은 원본의 OCR 출력을 비교합니다">기존 엔진 · LoRA 비교</button>
+          <button class="button full" id="compare-ocr-reopen" hidden title="마지막 비교 결과를 다시 엽니다. 다른 이미지나 문서를 불러오면 지워집니다">비교 결과 다시 보기</button>
+          <details class="lora-models" id="lora-models"><summary>연결된 LoRA 모델 4개</summary><ul>
+            <li><b>한국어 필기 LoRA</b> — 이 비교의 LoRA 쪽 · 한국어 전용 모드 · 자동 모드의 기본 경로<br>기반 PaddleOCR-VL 1.6 · rank 8 / alpha 16 · 직접 라벨링한 한국어 노트 train 129쪽 · epoch 3 선택 (validation CER 14.2%)<br><code>data/experiments/ocr_v2_vl_lora/train/best-adapter</code></li>
+            <li><b>영문·도식 글자 LoRA</b> — 자동 모드에서 글자 영역별로 선택 (불확실하면 한국어 LoRA) · 이 비교에는 쓰지 않음<br>기반 PaddleOCR-VL 1.6 · rank 8 / alpha 16 · 공개 데이터 전사 9,920개 · epoch 2<br><code>data/experiments/ocr_radu_dual_route_20261113_01/epoch-2-adapter</code></li>
+            <li><b>Qwen3-VL 도식 LoRA</b> — 구조 인식 "도식" (도형·화살표·연결) · 이 비교에는 쓰지 않음<br>기반 Qwen3-VL-4B-Instruct · rank 16 / alpha 32 · 16개 source 학습의 step 6,000<br><code>models/radu/qwen3-vl-4b-lora-final/checkpoint-6000</code></li>
+            <li><b>Qwen3-VL 수식·표 LoRA</b> — 구조 인식 "수식", "표" · 이 비교에는 쓰지 않음<br>같은 학습의 step 18,000 (19,347 step에서 중단한 학습 중 선택)<br><code>models/radu/qwen3-vl-4b-lora-final/checkpoint-18000</code></li>
+          </ul><p>비교 기준(PaddleOCR-VL 1.6, PaddleOCR v6)은 LoRA가 없는 원본 엔진입니다.</p></details>
+          <p class="hint">자동 검출은 후보 결과입니다. 텍스트·도형·화살표와 연결 방향을 원본에서 확인해 주세요.</p>
+        </section>
+        <section class="panel-section">
+          <h2 class="section-title">ANALYSIS SUMMARY <span id="analysis-state">대기 중</span></h2>
+          <div class="stats"><div><b id="count-text">0</b><small>텍스트</small></div><div><b id="count-shape">0</b><small>도형</small></div><div><b id="count-arrow">0</b><small>화살표</small></div><div><b id="count-relation">0</b><small>관계</small></div></div>
+          <div class="warning-summary">⚑ 검토할 항목 <b id="warning-count">0</b></div>
+        </section>
+        <section class="element-section"><h2 class="section-title">ELEMENTS <span id="element-heading">0개</span></h2><select id="element-filter" class="control element-filter" aria-label="요소 종류 필터"><option value="all">모든 요소</option><option value="Text">텍스트</option><option value="Box">도형</option><option value="Arrow">화살표</option></select><div id="element-list" class="empty-list">분석된 요소가 여기에 표시됩니다.</div></section>
+        <div class="sidebar-footer"><button class="button full" id="add-process">＋ 도형 추가</button></div>
+      </aside>
+      <section class="center">
+        <div class="toolbar"><div class="tools" role="toolbar" aria-label="편집 도구">
+          <button class="tool active" data-tool="select" title="선택 및 이동 (V)">↖</button><button class="tool" data-tool="pan" title="캔버스 이동 (Space 드래그)">✋</button><button class="tool" id="grid-snap" title="10픽셀 격자 맞춤">▦</button><i></i><button class="tool" data-tool="text" title="텍스트 추가">T</button><select id="shape-kind" class="tool-select" aria-label="순서도 도형 종류"><option value="process">처리</option><option value="terminator">시작·종료</option><option value="decision">판단</option><option value="input_output">입력·출력</option><option value="document">문서</option><option value="database">저장 데이터</option><option value="predefined_process">서브프로세스</option><option value="manual_input">수동 입력</option><option value="preparation">준비</option><option value="connector">연결자</option><option value="delay">지연</option></select><button class="tool" data-tool="shape" data-shape-tool title="선택한 도형을 그립니다">□</button><button class="tool" data-tool="arrow" title="화살표 연결 그리기">↗</button><button class="tool" data-tool="link" title="두 도형 연결">⛓</button><button class="tool" data-tool="style" title="서식 복사: 원본 요소를 클릭한 다음 대상 요소를 클릭">▧</button><i></i><button class="tool" id="undo" title="실행 취소 (Ctrl+Z)">↶</button><button class="tool" id="redo" title="다시 실행 (Ctrl+Shift+Z)">↷</button><button class="tool" id="arrange" title="다중 요소 정렬">☷</button>
+        </div><div class="view-tools"><button class="button view-mode comparison-mode" id="ocr-view" title="선택한 OCR 엔진의 텍스트 검출 결과만 표시" disabled>OCR 기준</button><button class="button view-mode comparison-mode" id="radu-view" title="왼쪽에 원본 사진과 인식 결과를, 오른쪽에 화살표 방향(OCR 화살표 기호와 도식 화살표)으로 작업 순서를 정한 편집 가능한 순서도를 나란히 보여 줍니다" disabled>RADU 복원</button><button class="button view-mode" id="view-mode" title="원본·오버레이·복원·나란히 비교 보기 전환">오버레이</button><button class="tool" id="zoom-out" title="축소">−</button><span id="zoom-label">맞춤</span><button class="tool" id="zoom-in" title="확대">＋</button><i></i><button class="tool" id="fit" title="화면에 맞춤">⛶</button></div></div>
+        <div class="canvas-scroll" id="canvas-scroll"><div class="canvas-card" id="canvas-card"><img id="source-image" alt="순서도 원본" hidden><svg id="source-overlay" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg><svg id="diagram" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="검출 결과 캔버스"></svg><div id="empty-stage" class="empty-stage"><div><span>▧</span><h2>순서도 복원 작업실</h2><p>이미지를 분석하면 텍스트, 도형, 화살표와 관계를 원본 위에서 검수하고 편집할 수 있습니다.</p></div></div></div></div>
+        <footer class="stage-status"><span><i class="status-dot" id="status-dot"></i><span id="status-text" role="status" aria-live="polite">이미지를 업로드해 분석을 시작하세요.</span></span><span id="dimension-label">캔버스 준비 중</span></footer>
+      </section>
+      <aside class="inspector"><nav class="tabs"><button class="active" data-tab="properties">요소 속성</button><button data-tab="relations">관계</button><button data-tab="warnings">검토</button></nav><div class="inspector-content" id="inspector-content"></div><div class="inspector-actions"><button class="button danger" id="delete-selected">삭제</button><button class="button primary" id="apply">변경 적용</button></div></aside>
+    </main>
+  </div>
+  <div id="toast-root" aria-live="polite"></div><div id="modal-root"></div>
+  <script src="/static/editor-model.js" defer></script>
+  <script src="/static/editor-tools.js" defer></script>
+  <script src="/static/flow-restore.js" defer></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/labeled-dataset.js" defer></script>
+  <script src="/static/local-dataset.js" defer></script>
+</body>
+</html>

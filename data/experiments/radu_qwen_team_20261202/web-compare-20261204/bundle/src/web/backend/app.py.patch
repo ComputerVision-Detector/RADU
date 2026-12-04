@@ -1,0 +1,20 @@
+diff --git a/src/web/backend/app.py b/src/web/backend/app.py
+index cb46c39f..5cf2f660 100644
+--- a/src/web/backend/app.py
++++ b/src/web/backend/app.py
+@@ -51,6 +51,7 @@ from src.cv.ocr_engine import recognize
+ from src.cv.preprocess import preprocess_image
+ from src.cv.relation import analyze_relations
+ from src.cv.structure_qwen import MODES as STRUCTURE_MODES, analyze_structure, relate
++from src.web.backend.diagram_comparisons import router as diagram_comparisons_router
+ 
+ ROOT = Path(__file__).resolve().parents[3]
+ FRONTEND = Path(__file__).resolve().parents[1] / "frontend"
+@@ -74,6 +75,7 @@ app = FastAPI(
+     description="Relation-aware handwritten flowchart restoration and review",
+ )
+ app.mount("/static", StaticFiles(directory=str(FRONTEND)), name="static")
++app.include_router(diagram_comparisons_router)
+ 
+ 
+ @app.get("/", response_class=HTMLResponse)

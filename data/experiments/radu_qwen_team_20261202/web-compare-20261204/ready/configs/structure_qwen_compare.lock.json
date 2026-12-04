@@ -1,0 +1,19 @@
+{
+  "config": "configs/qwen3_vl_4b_lora_final.json",
+  "config_sha256": "f14efe3b5a42b2c62eb8de049e65e0b5aca879b8b424e3cf7615c1d500162329",
+  "prompt_1x1_sha256": "f9ec2afd0c3f228cfc879e02a85f3aa32de5a51d0bf35bc909e2d87d97db272e",
+  "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "max_new_tokens": 6000,
+  "arms": {
+    "legacy": {
+      "path": "/home/user/Desktop/RADU/models/radu/qwen3-vl-4b-lora-final/checkpoint-6000",
+      "weights_sha256": "4ad4e81127ad4a46838f3788c5e7e39db2685ef5735cd671503feb0debb4fac7",
+      "config_sha256": "9968e29ee78df92b627174ffc8be4487c154862816d34c389d792010a9797660"
+    },
+    "team": {
+      "path": "/home/data/radu_qwen_team_20261202/team-fit/training/checkpoint-8",
+      "weights_sha256": "912b6112b09b79f583f3f43c4c054cd9a3274e63308ef055214bf67875f6b209",
+      "config_sha256": "f5da7fca733a8eae9e43c36276096fbebb82114453117dccffb3f4db43c2f013"
+    }
+  }
+}

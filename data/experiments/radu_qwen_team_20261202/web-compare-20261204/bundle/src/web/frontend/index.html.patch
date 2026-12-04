@@ -1,0 +1,12 @@
+diff --git a/src/web/frontend/index.html b/src/web/frontend/index.html
+index 1842b495..787fe8a1 100644
+--- a/src/web/frontend/index.html
++++ b/src/web/frontend/index.html
+@@ -36,6 +36,7 @@
+           <p class="hint" id="ocr-mode-help">자동 모드는 혼합 문서의 인식 경로를 선택합니다. 한국어 전용 모드는 한국어 중심 문서에 기존 학습 모델을 사용합니다.</p>
+           <label class="field"><span>구조 인식 모델</span><select id="structure-model" class="control" aria-describedby="structure-model-help"><option value="opencv">OpenCV 후보 검출 (기존)</option><optgroup label="Qwen3-VL LoRA · GPU 0"><option value="qwen-diagram">도식 · 도형·화살표·연결</option><option value="qwen-formula">수식 · LaTeX</option><option value="qwen-table">표 · 셀 구조</option><option value="qwen-all" selected>도식 + 수식 + 표</option></optgroup></select></label>
+           <p class="hint" id="structure-model-help">자동 모드는 Qwen3-VL LoRA(도식 + 수식 + 표)를 함께 실행합니다. 이미지 종류를 알면 해당 항목만 고르면 더 빠르고 오검출이 줄어듭니다. 글자는 위 OCR 모드가 읽고 위치로 합칩니다.</p>
++          <a class="button full" id="diagram-compare-link" href="/static/diagram-compare.html" target="_blank" rel="noopener">Qwen 도식 LoRA 두 모델 비교 ↗</a>
+           <label class="field"><span>추론 장치</span><select id="device" class="control"><option value="cpu">CPU</option><option value="gpu:0">GPU 0</option><option value="gpu:1">GPU 1</option></select></label>
+           <label class="field"><span>OCR 비교 기준</span><select id="ocr-compare-baseline" class="control"><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrv6">PaddleOCR v6</option></select></label>
+           <button class="button full" id="compare-ocr" disabled title="이미지를 분석한 뒤 GPU 장치를 선택해 같은 원본의 OCR 출력을 비교합니다">기존 엔진 · LoRA 비교</button>

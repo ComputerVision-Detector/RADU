@@ -1,0 +1,757 @@
+--- /dev/null
++++ b/configs/ocr_lora_backend.lock.json
+@@ -0,0 +1,43 @@
++{
++  "adapter": "data/experiments/ocr_v2_vl_lora/train/best-adapter",
++  "files": {
++    "data/experiments/ocr_v2_vl_lora/train/best-adapter/adapter_config.json": "f68fe0b7694f220dee10845075cbabfaed88cab46906a5ce58bab5304b5f729d",
++    "data/experiments/ocr_v2_vl_lora/train/best-adapter/adapter_model.safetensors": "ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5",
++    "models/vision_language/PaddleOCR-VL-1.6/.gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
++    "models/vision_language/PaddleOCR-VL-1.6/LICENSE": "b8c4d7deccd236af023af1c88c4d4e8f0fc2f41914e0fb23a3ec9678fb5a8456",
++    "models/vision_language/PaddleOCR-VL-1.6/README.md": "d6c5b77a660577f6e18021defccd835bdc93a8c6538f5a479d597f3e94288abf",
++    "models/vision_language/PaddleOCR-VL-1.6/added_tokens.json": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
++    "models/vision_language/PaddleOCR-VL-1.6/chat_template.jinja": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
++    "models/vision_language/PaddleOCR-VL-1.6/config.json": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
++    "models/vision_language/PaddleOCR-VL-1.6/configuration_paddleocr_vl.py": "753dd93654c3a9c8c85a3eaee1e3092dd12591b0f2dce0305e1abfb7a41ff160",
++    "models/vision_language/PaddleOCR-VL-1.6/generation_config.json": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
++    "models/vision_language/PaddleOCR-VL-1.6/image_processing_paddleocr_vl.py": "a4fa521b9cb16e207f94b7f2d16427771776dfc634420d319fc4916ee58049ec",
++    "models/vision_language/PaddleOCR-VL-1.6/inference.yml": "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e",
++    "models/vision_language/PaddleOCR-VL-1.6/model.safetensors": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
++    "models/vision_language/PaddleOCR-VL-1.6/modeling_paddleocr_vl.py": "c5013dff57ca8b87dc1de64d0fd839a44313de09d230a4fb2d08289d2cad5111",
++    "models/vision_language/PaddleOCR-VL-1.6/preprocessor_config.json": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
++    "models/vision_language/PaddleOCR-VL-1.6/processing_paddleocr_vl.py": "e29cb1e5f275f2bd3ce051bd5c9983a33894e693b2823a0e13d4c07c8c4f9e13",
++    "models/vision_language/PaddleOCR-VL-1.6/processor_config.json": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
++    "models/vision_language/PaddleOCR-VL-1.6/special_tokens_map.json": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
++    "models/vision_language/PaddleOCR-VL-1.6/tokenizer.json": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
++    "models/vision_language/PaddleOCR-VL-1.6/tokenizer.model": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
++    "models/vision_language/PaddleOCR-VL-1.6/tokenizer_config.json": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
++    "src/training/ocr_vl_lora.py": "bc81f9afb7cd736ad6ab86373dad27a9412e60b20ebac233971675c54a17d072"
++  },
++  "inference": {
++    "attention": "sdpa",
++    "do_sample": false,
++    "dtype": "bfloat16",
++    "generation_batch_size": 1,
++    "max_new_tokens": 128,
++    "max_pixels": 200704,
++    "max_sequence": 768,
++    "min_pixels": 112896,
++    "num_beams": 1,
++    "padding_side": "left",
++    "prompt": "OCR:",
++    "seed": 42
++  },
++  "model": "models/vision_language/PaddleOCR-VL-1.6",
++  "schema": 1
++}
+--- a/src/cv/ocr_engine.py
++++ b/src/cv/ocr_engine.py
+@@ -195,6 +195,9 @@
+ 
+ def recognize(image: np.ndarray, engine: str, device: str | None = None) -> tuple[str, dict[str, Any]]:
+     key = engine.strip().lower().replace("-", "").replace("_", "")
++    if key == "paddleocrvl16lora":
++        from src.cv.ocr_lora import recognize_lora
++        return recognize_lora(image, device)
+     if key in {"paddleocrv6", "ppocrv6"}:
+         return _paddleocrv6(image, requested_device=device)
+     if key in {"paddleocrvl16", "paddleocrvl1.6", "ppocrvl16"}:
+--- /dev/null
++++ b/src/cv/ocr_lora.py
+@@ -0,0 +1,118 @@
++"""Optional, fixed selected LoRA OCR; existing OCR engines stay independent."""
++from __future__ import annotations
++
++import hashlib
++import json
++import os
++from pathlib import Path
++import re
++import subprocess
++import tempfile
++import time
++
++ROOT = Path(__file__).resolve().parents[2]
++ENGINE = 'paddleocrvl16lora'
++ADAPTER = Path('data/experiments/ocr_v2_vl_lora/train/best-adapter')
++ADAPTER_SHA256 = 'ab1bfcfba5c0711ebfc82e83432eca13b47fbb48ca0800d9e7b4d590e15421e5'
++ADAPTER_CONFIG_SHA256 = 'f68fe0b7694f220dee10845075cbabfaed88cab46906a5ce58bab5304b5f729d'
++BINDING_SHA256 = '73c19d2ffe91db34a84427174a9bb0a3356f629e147cdab0ca4b4cdbaf213c55'
++
++
++def check_digest(path: Path, expected: str) -> str:
++    if not path.is_file():
++        raise RuntimeError(f'고정 LoRA 구성 파일이 없습니다: {path.name}')
++    h = hashlib.sha256()
++    with path.open('rb') as source:
++        for chunk in iter(lambda: source.read(1048576), b''):
++            h.update(chunk)
++    actual = h.hexdigest()
++    if actual != expected:
++        raise RuntimeError(f'고정 모델 SHA-256 불일치: {path.name}. 다른 모델로 전환하지 않았습니다.')
++    return actual
++
++
++def gpu_device(device: str | None) -> str:
++    device = device or os.getenv('RADU_PADDLE_DEVICE', 'cpu')
++    if not re.fullmatch(r'gpu(?::\d+)?', device):
++        raise ValueError('LoRA OCR은 검증된 GPU 장치(gpu:0 등)를 선택해 주세요.')
++    return 'cuda:' + (device.partition(':')[2] or '0')
++
++
++def verify_adapter(root: Path = ROOT) -> dict:
++    return {
++        'adapter_sha256': check_digest(root / ADAPTER / 'adapter_model.safetensors', ADAPTER_SHA256),
++        'adapter_config_sha256': check_digest(root / ADAPTER / 'adapter_config.json', ADAPTER_CONFIG_SHA256),
++    }
++
++
++def fixed_binding() -> dict:
++    path = ROOT / 'configs/ocr_lora_backend.lock.json'
++    check_digest(path, BINDING_SHA256)
++    binding = json.loads(path.read_text())
++    for name, expected in binding['files'].items():
++        check_digest(ROOT / name, expected)
++    verify_adapter()
++    return binding
++
++
++def run_stage(stage: str, image: Path, output: Path, device: str, workdir: Path,
++              *, detections: Path | None = None) -> None:
++    variable = 'RADU_LORA_DETECTOR_PYTHON' if stage == 'detect' else 'RADU_LORA_PYTHON'
++    relative = '.cache/venvs/ocr-v2/bin/python' if stage == 'detect' else '.cache/venvs/ocr-vl-lora/bin/python'
++    python = Path(os.environ.get(variable, str(ROOT / relative)))
++    if not python.is_file():
++        raise RuntimeError(f'LoRA OCR 실행 환경이 없습니다. {variable} 설정을 확인해 주세요.')
++    command = [str(python), '-m', 'src.cv.ocr_lora_worker', stage, str(image), str(output), '--device', device]
++    if detections is not None:
++        command += ['--detections', str(detections)]
++    env = os.environ.copy()
++    env.update(HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1', PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK='True')
++    with (workdir / (stage + '.log')).open('w') as log:
++        try:
++            completed = subprocess.run(command, cwd=ROOT, env=env, stdout=log,
++                                       stderr=subprocess.STDOUT, timeout=60 if stage == 'detect' else 600)
++        except subprocess.TimeoutExpired as error:
++            raise TimeoutError(f'LoRA OCR {stage} 단계의 실행 시간을 초과했습니다.') from error
++    if not output.is_file():
++        tail = (workdir / (stage + '.log')).read_text(errors='replace')[-1600:]
++        raise RuntimeError(f'LoRA OCR {stage} 실패: {tail}')
++    payload = json.loads(output.read_text())
++    if completed.returncode != 0 or payload.get('error'):
++        raise RuntimeError(f"LoRA OCR {stage} 실패: {payload.get('error', 'worker failed')}")
++
++
++def recognize_lora(image, device: str | None = None) -> tuple[str, dict]:
++    from PIL import Image
++
++    cuda = gpu_device(device)
++    device = 'gpu:' + cuda.partition(':')[2]
++    verified = verify_adapter()
++    started = time.perf_counter()
++    with tempfile.TemporaryDirectory(prefix='radu-fixed-lora-') as directory:
++        workdir = Path(directory)
++        image_path = workdir / 'input.png'
++        if image.ndim == 3 and image.shape[2] == 3:
++            Image.fromarray(image[:, :, ::-1]).save(image_path)
++        elif image.ndim == 2:
++            Image.fromarray(image).convert('RGB').save(image_path)
++        else:
++            raise ValueError('LoRA OCR에는 BGR 또는 회색조 이미지가 필요합니다.')
++        detection_path = workdir / 'detections.json'
++        run_stage('detect', image_path, detection_path, device, workdir)
++        detections = json.loads(detection_path.read_text())
++        if detections['regions']:
++            result_path = workdir / 'recognition.json'
++            run_stage('recognize', image_path, result_path, device, workdir, detections=detection_path)
++            result = json.loads(result_path.read_text())
++            lines, metadata = result['lines'], result['metadata']
++        else:
++            lines = []
++            metadata = {'recognizer_called': False, 'generation_limit_regions': [], 'device': cuda}
++        metadata.update(verified, model='PaddleOCR-VL-1.6 + fixed LoRA',
++                        detector='PP-OCRv6_medium_det', detector_seconds=detections['seconds'],
++                        detection_count=len(detections['regions']), input_sha256=detections['image_sha256'],
++                        width=detections['width'], height=detections['height'],
++                        total_seconds=time.perf_counter()-started, engine_path='PP-OCRv6 detection + fixed crop + LoRA OCR')
++        return '\n'.join(line['text'] for line in lines), {
++            'lines': lines, 'metadata': metadata, 'model': metadata['model'], 'device': cuda, 'resource': 'local',
++        }
+--- /dev/null
++++ b/src/cv/ocr_lora_worker.py
+@@ -0,0 +1,100 @@
++"""Separate existing Paddle detector and Torch/PEFT fixed LoRA workers."""
++from __future__ import annotations
++import argparse
++import hashlib
++import json
++import math
++import os
++from pathlib import Path
++import random
++import time
++
++
++def sha(path):
++    h=hashlib.sha256()
++    with Path(path).open('rb') as source:
++        for chunk in iter(lambda:source.read(1048576),b''):h.update(chunk)
++    return h.hexdigest()
++
++
++def make_crops(image_path: Path, polygons, directory: Path) -> list:
++    from PIL import Image
++    directory.mkdir(parents=True, exist_ok=True)
++    regions=[]
++    with Image.open(image_path) as image:
++        width,height=image.size
++        boxes=[]
++        for polygon in polygons:
++            values=[float(v) for point in polygon for v in point]
++            if len(values)<6 or len(values)%2 or not all(math.isfinite(v) for v in values):
++                raise ValueError('검출기가 유효하지 않은 좌표를 반환했습니다.')
++            xs,ys=values[::2],values[1::2]
++            box=[max(0,math.floor(min(xs))),max(0,math.floor(min(ys))),min(width,math.ceil(max(xs))),min(height,math.ceil(max(ys)))]
++            if box[2]<=box[0] or box[3]<=box[1]:raise ValueError('검출 박스의 크기가 유효하지 않습니다.')
++            boxes.append(box)
++        boxes.sort(key=lambda b:(b[1],b[0],b[3],b[2]))
++        for i,box in enumerate(boxes):
++            path=directory/f'{i:04d}.png';image.crop(box).save(path)
++            regions.append({'region_id':f'det-{i:04d}','bbox':box,'image':str(path),'crop_sha256':sha(path)})
++    return regions
++
++
++def detect(image,output,device):
++    from PIL import Image
++    from src.cv.ocr_lora import ROOT
++    os.environ['PADDLE_PDX_CACHE_HOME']=str(ROOT/'.cache/paddlex')
++    os.environ['PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK']='True'
++    from paddlex import create_model
++    from src.cv.ocr_engine import _result_payload
++    tick=time.perf_counter()
++    model=create_model(model_name='PP-OCRv6_medium_det',model_dir=str(ROOT/'models/detection/PP-OCRv6_medium_det'),device=device)
++    payload=_result_payload(list(model.predict(str(image)))[0])
++    regions=make_crops(image,payload['dt_polys'],output.parent/'crops')
++    with Image.open(image) as source:width,height=source.size
++    return {'regions':regions,'width':width,'height':height,'image_sha256':sha(image),'seconds':time.perf_counter()-tick}
++
++
++def recognize(image,output,device,detections):
++    from src.cv.ocr_lora import ROOT, fixed_binding, gpu_device
++    binding=fixed_binding();data=json.loads(detections.read_text())
++    if sha(image)!=data['image_sha256']:raise ValueError('검출·인식 입력 이미지가 다릅니다.')
++    for row in data['regions']:
++        if sha(row['image'])!=row['crop_sha256']:raise ValueError('검출 crop이 변경됐습니다.')
++    import numpy as np
++    import torch
++    from peft import PeftModel
++    from src.training.ocr_vl_lora import load, encode, generation_limit
++    config=dict(binding['inference'],model=str(ROOT/binding['model']),dataset=str(output.parent),device=gpu_device(device))
++    tick=time.perf_counter();base,processor,loading=load(config)
++    model=PeftModel.from_pretrained(base,ROOT/binding['adapter'],is_trainable=False)
++    model.eval();processor.tokenizer.padding_side='left';lines=[];limits=[]
++    torch.cuda.reset_peak_memory_stats(config['device'])
++    for row in data['regions']:
++        random.seed(42);np.random.seed(42);torch.manual_seed(42);torch.cuda.manual_seed_all(42)
++        batch=encode(processor,[dict(row,text='')],config,False).to(config['device'])
++        with torch.inference_mode():
++            tokens=model.generate(**batch,do_sample=False,num_beams=1,max_new_tokens=128,use_cache=True)
++        generated=tokens[:,batch['input_ids'].shape[1]:]
++        text=processor.batch_decode(generated,skip_special_tokens=True,clean_up_tokenization_spaces=False)[0]
++        if generation_limit(generated[0],128,processor.tokenizer.eos_token_id):limits.append(row['region_id'])
++        lines.append({'id':row['region_id'],'text':text,'bbox':row['bbox'],'crop_sha256':row['crop_sha256'],'confidence':None})
++    return {'lines':lines,'metadata':{'device':config['device'],'recognizer_called':True,
++        'config':binding['inference'],'binding_sha256':sha(ROOT/'configs/ocr_lora_backend.lock.json'),
++        'generation_limit_regions':limits,'recognizer_seconds':time.perf_counter()-tick,
++        'peak_gpu_bytes':torch.cuda.max_memory_allocated(config['device']),'strict_loading':loading}}
++
++
++def main():
++    parser=argparse.ArgumentParser();parser.add_argument('stage',choices=['detect','recognize'])
++    parser.add_argument('image',type=Path);parser.add_argument('output',type=Path)
++    parser.add_argument('--device',required=True);parser.add_argument('--detections',type=Path)
++    args=parser.parse_args()
++    try:
++        if args.stage=='detect':result=detect(args.image,args.output,args.device)
++        else:result=recognize(args.image,args.output,args.device,args.detections)
++        args.output.write_text(json.dumps(result,ensure_ascii=False));return 0
++    except Exception as error:
++        args.output.write_text(json.dumps({'error':f'{type(error).__name__}: {error}'},ensure_ascii=False));return 1
++
++
++if __name__=='__main__':raise SystemExit(main())
+--- a/src/web/backend/app.py
++++ b/src/web/backend/app.py
+@@ -61,7 +61,7 @@
+ MAX_EMBEDDED_IMAGE_PIXELS = 40_000_000
+ ANALYSIS_TIMEOUT_SECONDS = 900
+ SESSION_ID_RE = re.compile(r"^[a-f0-9]{32}$")
+-SUPPORTED_ENGINES = {"none", "paddleocrv6", "paddleocrvl16", "clova"}
++SUPPORTED_ENGINES = {"none", "paddleocrv6", "paddleocrvl16", "paddleocrvl16lora", "clova"}
+ INFERENCE_LOCK = threading.Lock()
+ IMAGE_DECODE_LOCK = threading.Lock()
+ Image.MAX_IMAGE_PIXELS = None
+@@ -365,6 +365,18 @@
+         str(image_path), str(result_path), engine, device, session_id, original_name, str(OUT),
+     ]
+     log_path = result_path.with_suffix(".log")
++    if engine == "paddleocrvl16lora":
++        from src.web.backend.ocr_compare import run_process
++        code = await run_process(command, log_path, ANALYSIS_TIMEOUT_SECONDS)
++        output = log_path.read_text(encoding="utf-8", errors="replace")[-4000:]
++        if output:
++            print(f"[RADU worker:{session_id}] {output.rstrip()}", flush=True)
++        if code != 0:
++            raise RuntimeError(f"LoRA 문서 분석에 실패했습니다. {output}")
++        try:
++            return json.loads(result_path.read_text(encoding="utf-8"))
++        except (OSError, json.JSONDecodeError) as error:
++            raise RuntimeError("LoRA 분석 결과를 읽을 수 없습니다.") from error
+     deadline = asyncio.get_running_loop().time() + ANALYSIS_TIMEOUT_SECONDS
+     with log_path.open("wb") as log_stream:
+         try:
+@@ -444,6 +456,8 @@
+                 "lines": lines,
+                 "metadata": details.get("metadata", {}),
+             }
++            if engine == "paddleocrvl16lora" and details.get("metadata", {}).get("generation_limit_regions"):
++                warnings.append({"code": "ocr_truncated", "message": "일부 LoRA OCR 출력이 생성 길이 한도에 도달했습니다. 원본과 대조해 확인하세요."})
+             for index, line in enumerate(lines):
+                 raw = line.get("bbox") or []
+                 if raw and isinstance(raw[0], (list, tuple)):
+@@ -514,6 +528,8 @@
+         raise HTTPException(400, f"Unsupported OCR engine: {engine}")
+     if device != "cpu" and not re.fullmatch(r"gpu(?::\d+)?", device):
+         raise HTTPException(400, "Paddle device must be cpu, gpu, or gpu:<index>")
++    if engine == "paddleocrvl16lora" and device == "cpu":
++        raise HTTPException(400, "LoRA OCR은 검증된 GPU 장치를 선택해 주세요.")
+     # Raw image uploads are preferred; multipart is retained for older clients.
+     content_type = request.headers.get("content-type", "application/octet-stream")
+     payload = await request.body()
+@@ -559,6 +575,28 @@
+         if isinstance(exc, OSError):
+             raise HTTPException(507, "이미지 저장 공간이 부족하거나 파일을 기록할 수 없습니다.") from exc
+         raise HTTPException(500, f"문서 분석 중 오류가 발생했습니다: {exc}") from exc
++
++
++@app.post("/api/sessions/{session_id}/compare-ocr")
++async def compare_ocr(session_id: str, baseline: str = Query("paddleocrvl16"),
++                      device: str = Query("gpu:0")) -> dict:
++    from src.web.backend.ocr_compare import LOCAL_BASELINES, run_comparison
++
++    if baseline not in LOCAL_BASELINES:
++        raise HTTPException(400, "비교 기준은 PP-OCRv6 또는 PaddleOCR-VL 1.6을 선택해 주세요.")
++    if not re.fullmatch(r"gpu(?::\d+)?", device):
++        raise HTTPException(400, "LoRA OCR 비교에는 GPU 장치가 필요합니다.")
++    document_path = _session_path(session_id)
++    sources = sorted(OUT.glob(f"{session_id}.source.*"))
++    if not document_path.is_file() or not sources:
++        raise HTTPException(404, "비교할 원본 이미지가 있는 문서를 먼저 분석하거나 열어 주세요.")
++    try:
++        with tempfile.TemporaryDirectory(prefix="radu-ocr-compare-") as directory:
++            return await run_comparison(sources[0], Path(directory), baseline, device)
++    except TimeoutError as error:
++        raise HTTPException(504, str(error)) from error
++    except RuntimeError as error:
++        raise HTTPException(500, str(error)) from error
+ 
+ 
+ @app.get("/api/sessions")
+--- /dev/null
++++ b/src/web/backend/ocr_compare.py
+@@ -0,0 +1,75 @@
++"""Read-only local OCR engine comparison on identical preprocessed pixels."""
++from __future__ import annotations
++import asyncio
++import hashlib
++import json
++import os
++from pathlib import Path
++import signal
++import sys
++import time
++
++from src.cv.ocr_engine import recognize, release_paddleocrv6
++from src.cv.preprocess import preprocess_image
++
++ROOT=Path(__file__).resolve().parents[3]
++LOCAL_BASELINES={'paddleocrv6','paddleocrvl16'}
++
++
++def compare_image(image,baseline,device):
++    if baseline not in LOCAL_BASELINES:raise ValueError('비교 기준은 로컬 OCR 엔진만 지원합니다.')
++    processed=preprocess_image(image)
++    fingerprint=hashlib.sha256(processed.tobytes()).hexdigest()
++    results=[]
++    for engine in [baseline,'paddleocrvl16lora']:
++        tick=time.perf_counter();record={'engine':engine,'input_sha256':fingerprint}
++        try:
++            text,details=recognize(processed.copy(),engine,device=device)
++            record.update(text=text,lines=details.get('lines',[]),metadata=details.get('metadata',{}))
++        except Exception as error:record['error']=f'{type(error).__name__}: {error}'
++        finally:
++            if engine=='paddleocrv6':
++                try:release_paddleocrv6()
++                except Exception as error:record['error']=f'기준 엔진 GPU 자원 해제 실패: {error}'
++        record['seconds']=time.perf_counter()-tick;results.append(record)
++    return {'results':results,'input_sha256':fingerprint,'width':processed.shape[1],
++            'height':processed.shape[0],'successful_engines':sum('error' not in r for r in results),
++            'comparison_kind':'complete engine paths; same preprocessing, different detection/recognition paths',
++            'accuracy_metrics':None}
++
++
++async def run_process(command,log_path,timeout):
++    with Path(log_path).open('wb') as log:
++        process=await asyncio.create_subprocess_exec(*command,cwd=ROOT,stdout=log,
++                    stderr=asyncio.subprocess.STDOUT,start_new_session=True)
++        try:
++            return await asyncio.wait_for(process.wait(),timeout)
++        except (asyncio.TimeoutError,asyncio.CancelledError) as error:
++            try:os.killpg(process.pid,signal.SIGKILL)
++            except ProcessLookupError:pass
++            await process.wait()
++            if isinstance(error,asyncio.CancelledError):raise
++            raise TimeoutError('OCR 비교 시간이 초과되어 비교 작업을 종료했습니다.') from error
++
++
++async def run_comparison(source,workdir,baseline,device):
++    output=workdir/'comparison.json';log=workdir/'comparison.log'
++    command=[sys.executable,'-m','src.web.backend.ocr_compare',str(source),str(output),baseline,device]
++    code=await run_process(command,log,900)
++    if code!=0 or not output.is_file():
++        raise RuntimeError('OCR 비교 작업에 실패했습니다: '+log.read_text(errors='replace')[-1800:])
++    return json.loads(output.read_text())
++
++
++def main():
++    import cv2
++    import numpy as np
++    from PIL import Image,ImageOps
++    source,output,baseline,device=sys.argv[1:]
++    with Image.open(source) as image:
++        bgr=cv2.cvtColor(np.asarray(ImageOps.exif_transpose(image).convert('RGB')),cv2.COLOR_RGB2BGR)
++    result=compare_image(bgr,baseline,device)
++    Path(output).write_text(json.dumps(result,ensure_ascii=False))
++
++
++if __name__=='__main__':main()
+--- a/src/web/frontend/app.css
++++ b/src/web/frontend/app.css
+@@ -29,3 +29,8 @@
+ .modal-backdrop.palette-dragging{pointer-events:none;opacity:.55}
+ .editor-menubar{flex-wrap:nowrap;overflow-x:auto;min-height:47px;scrollbar-width:thin}.editor-menubar .button,.editor-menubar>span{flex:none}
+ .style-toggle-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;color:#556177;font-size:12px}.style-toggle-row label{display:flex;align-items:center;gap:5px;cursor:pointer}
++
++/* Optional OCR comparison; existing editor styles stay unchanged. */
++.modal.ocr-comparison{width:min(1120px,100%)}.ocr-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ocr-comparison-panel{min-width:0}.ocr-comparison-panel h3{font-size:14px}.ocr-comparison-panel svg{width:100%;max-height:400px;display:block;background:#f5f6f8}.ocr-comparison-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.6 system-ui}.ocr-comparison-panel [role=alert]{color:var(--red)}@media(max-width:760px){.ocr-comparison-grid{grid-template-columns:1fr}}
++
++.ocr-comparison .ocr-truncated-warning{padding:8px;background:#fff1dc;color:#8d5619}
+--- a/src/web/frontend/app.js
++++ b/src/web/frontend/app.js
+@@ -292,6 +292,11 @@
+       );
+     }
+   }
++  function updateOcrCompareAvailability() {
++    const button = $("#compare-ocr");
++    if (button) button.disabled = state.busy || !state.doc?.image?.source_url ||
++      !/^[a-f0-9]{32}$/.test(state.doc?.session_id || "");
++  }
+   function render() {
+     RaduModel.normalize(state.doc);
+     setCanvasSize();
+@@ -299,6 +304,7 @@
+     renderList();
+     renderSummary();
+     renderInspector();
++    updateOcrCompareAvailability();
+     $("#analyze-relations").disabled = state.busy ||
+       !state.doc || !state.doc.elements.some((element) =>
+         element.type === "Box" || element.type === "Arrow"
+@@ -875,7 +881,7 @@
+       '"></label></div></label><label class="field"><span>인식 신뢰도 <b class="confidence-value">' +
+       (Number.isFinite(e.confidence)
+         ? Math.round(e.confidence * 100) + "%"
+-        : "수동") +
++        : e.source === "paddleocrvl16lora" ? "미제공" : "수동") +
+       '</b></span><input class="control" id="prop-confidence" type="range" min="0" max="1" step="0.01" value="' +
+       (Number.isFinite(e.confidence) ? e.confidence : 1) + '" ' +
+       (e.source === "manual" ? "" : "disabled") + "></label>" +
+@@ -2112,6 +2118,59 @@
+       toast(e.message || "이미지를 열 수 없습니다.", true);
+     }
+   }
++  async function compareOcr() {
++    if (state.busy) return;
++    const sessionId = state.doc?.session_id;
++    if (!/^[a-f0-9]{32}$/.test(sessionId || "")) return;
++    const device = $("#device").value;
++    if (!/^gpu(?::\d+)?$/.test(device)) {
++      toast("LoRA OCR 비교에는 GPU 장치를 선택해 주세요.", true);
++      return;
++    }
++    const baseline = $("#ocr-compare-baseline").value;
++    state.busy = true;
++    $("#analyze").disabled = true;
++    render();
++    status("같은 원본 이미지의 기존 엔진과 LoRA 출력을 비교하고 있습니다.", "busy");
++    try {
++      const query = new URLSearchParams({ baseline, device });
++      const response = await request("/api/sessions/" + sessionId + "/compare-ocr?" + query, { method: "POST" });
++      const result = await response.json();
++      const labels = { paddleocrv6: "PaddleOCR v6", paddleocrvl16: "PaddleOCR-VL 1.6", paddleocrvl16lora: "PaddleOCR-VL 1.6 + LoRA" };
++      const width = result.width, height = result.height;
++      const panels = result.results.map((item) => {
++        if (item.error) return '<section class="ocr-comparison-panel"><h3>' + esc(labels[item.engine] || item.engine) + '</h3><p role="alert">' + esc(item.error) + '</p></section>';
++        const rectangles = (item.lines || []).map((line) => {
++          const raw = line.bbox || [];
++          let box;
++          if (Array.isArray(raw[0])) {
++            const xs = raw.map((p) => p[0]), ys = raw.map((p) => p[1]);
++            box = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
++          } else box = raw;
++          if (box.length !== 4 || !box.every(Number.isFinite)) return "";
++          const left = Math.max(0, Math.min(width, box[0])), top = Math.max(0, Math.min(height, box[1]));
++          const right = Math.max(left, Math.min(width, box[2])), bottom = Math.max(top, Math.min(height, box[3]));
++          return '<rect x="' + left + '" y="' + top + '" width="' + (right-left) + '" height="' + (bottom-top) + '" fill="none" stroke="#df6239" stroke-width="2" vector-effect="non-scaling-stroke"><title>' + esc(line.text) + '</title></rect>';
++        }).join("");
++        const limited = (item.metadata?.generation_limit_regions || []).length;
++        const warning = limited ? '<p class="ocr-truncated-warning" role="status">' + limited + '개 영역이 출력 길이 한도에 도달했습니다. 누락된 내용이 없는지 원본과 대조해 주세요.</p>' : '';
++        return '<section class="ocr-comparison-panel"><h3>' + esc(labels[item.engine] || item.engine) + '</h3><p>' + (item.lines || []).length + '개 영역 · ' + Number(item.seconds).toFixed(2) + '초</p>' + warning + '<svg role="img" aria-label="' + esc(labels[item.engine] || item.engine) + ' 검출 위치" viewBox="0 0 ' + width + ' ' + height + '"><image href="/api/sessions/' + sessionId + '/processed-image" width="' + width + '" height="' + height + '"/>' + rectangles + '</svg><pre>' + esc(item.text) + '</pre></section>';
++      }).join("");
++      $("#modal-root").innerHTML = '<div class="modal-backdrop"><div class="modal ocr-comparison" role="dialog" aria-modal="true" aria-label="OCR 엔진 비교"><div class="modal-head"><h2>기존 엔진 · LoRA 비교</h2><button class="modal-close" aria-label="닫기">×</button></div><p class="hint">같은 전처리 이미지의 텍스트와 검출 위치입니다. 엔진별 검출 방식이 다르며, 정답 라벨 없는 이미지의 정확도 점수는 계산하지 않습니다. 편집 중인 문서는 변경하지 않습니다.</p><div class="ocr-comparison-grid">' + panels + '</div></div></div>';
++      $(".modal-close").onclick = closeModal;
++      $(".modal-close").focus();
++      $(".modal-backdrop").onclick = (event) => { if (event.target === event.currentTarget) closeModal(); };
++      const truncated = result.results.some((item) => (item.metadata?.generation_limit_regions || []).length);
++      status(result.successful_engines !== 2 ? "일부 엔진의 비교에 실패했습니다. 오류 내용을 확인해 주세요." : truncated ? "비교 완료 · 일부 출력의 길이 한도를 확인해 주세요." : "OCR 출력 비교를 완료했습니다.", result.successful_engines === 2 && !truncated ? "ready" : "error");
++    } catch (error) {
++      toast(error.message || "OCR 비교에 실패했습니다.", true);
++      status("OCR 비교에 실패했습니다.", "error");
++    } finally {
++      state.busy = false;
++      $("#analyze").disabled = false;
++      render();
++    }
++  }
+   async function analyze() {
+     if (state.busy) return;
+     if (!state.file) {
+@@ -2192,6 +2251,7 @@
+       state.busy = false;
+       $("#analyze").disabled = false;
+       $("#busy-overlay")?.remove();
++      updateOcrCompareAvailability();
+     }
+   }
+   async function analyzeRelations() {
+@@ -2240,6 +2300,7 @@
+       $("#analyze-relations").disabled =
+         !state.doc || !state.doc.elements.length;
+       $("#busy-overlay")?.remove();
++      updateOcrCompareAvailability();
+     }
+   }
+   function validateImportedDoc(doc, nestedPage = false) {
+@@ -2712,6 +2773,7 @@
+   $("#analyze-relations").onclick = analyzeRelations;
+   $("#retry-analysis").onclick = analyze;
+   $("#save").onclick = saveDocument;
++  if ($("#compare-ocr")) $("#compare-ocr").onclick = compareOcr;
+   $("#export-menu").onclick = exportMenu;
+   $("#open-sessions").onclick = openSessions;
+   $("#delete-selected").onclick = deleteSelected;
+--- a/src/web/frontend/index.html
++++ b/src/web/frontend/index.html
+@@ -24,8 +24,10 @@
+           <label class="upload-box" id="upload-box" for="image-file"><span class="upload-icon">⇧</span><span class="upload-meta"><b id="upload-name">순서도 이미지를 선택하세요</b><small id="upload-hint">SVG 및 래스터 이미지 · 파일 크기는 저장 공간과 메모리에 따라 제한</small></span></label>
+           <input id="image-file" class="sr-only" type="file" accept="image/*,.svg,.heic,.heif,.avif,.tif,.tiff,.bmp,.dib,.gif,.jfif,.jpe,.jp2,.j2k,.tga,.pcx,.psd,.ico,.cur,.ppm,.pgm,.pbm,.pnm,.qoi">
+           <div class="button-row"><button class="button" id="replace-image">이미지 선택</button><button class="button primary" id="analyze">이미지 분석</button></div><button class="button full" id="analyze-relations" disabled>관계 분석 실행</button><button class="button full retry-analysis" id="retry-analysis" hidden>분석 다시 시도</button>
+-          <label class="field"><span>텍스트 인식 엔진</span><select id="ocr-engine" class="control"><option value="none">OCR 없이 요소 분석</option><option value="paddleocrv6">PaddleOCR v6</option><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="clova">CLOVA OCR (API 설정 필요)</option></select></label>
++          <label class="field"><span>텍스트 인식 엔진</span><select id="ocr-engine" class="control"><option value="none">OCR 없이 요소 분석</option><option value="paddleocrv6">PaddleOCR v6</option><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrvl16lora">PaddleOCR-VL 1.6 + LoRA (GPU)</option><option value="clova">CLOVA OCR (API 설정 필요)</option></select></label>
+           <label class="field"><span>추론 장치</span><select id="device" class="control"><option value="cpu">CPU</option><option value="gpu:0">GPU 0</option><option value="gpu:1">GPU 1</option></select></label>
++          <label class="field"><span>OCR 비교 기준</span><select id="ocr-compare-baseline" class="control"><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrv6">PaddleOCR v6</option></select></label>
++          <button class="button full" id="compare-ocr" disabled title="이미지를 분석한 뒤 GPU 장치를 선택해 같은 원본의 OCR 출력을 비교합니다">기존 엔진 · LoRA 비교</button>
+           <p class="hint">자동 검출은 후보 결과입니다. 텍스트·도형·화살표와 연결 방향을 원본에서 확인해 주세요.</p>
+         </section>
+         <section class="panel-section">
+--- /dev/null
++++ b/tests/test_ocr_lora_backend.py
+@@ -0,0 +1,177 @@
++import asyncio
++import contextlib
++import hashlib
++import importlib
++import io
++import json
++import os
++from pathlib import Path
++import subprocess
++import sys
++import tempfile
++import unittest
++from unittest.mock import AsyncMock, patch
++
++import numpy as np
++from PIL import Image
++from fastapi.testclient import TestClient
++from src.web.backend import app as api
++
++
++def optional_module(name):
++    try:
++        return importlib.import_module(name)
++    except ModuleNotFoundError as error:
++        if error.name == name:
++            return None
++        raise
++
++
++adapter = optional_module('src.cv.ocr_lora')
++worker = optional_module('src.cv.ocr_lora_worker')
++comparison = optional_module('src.web.backend.ocr_compare')
++
++
++def image_bytes():
++    stream = io.BytesIO()
++    Image.new('RGB', (20, 12), 'white').save(stream, 'PNG')
++    return stream.getvalue()
++
++
++class LoraApiTests(unittest.TestCase):
++    def test_lora_engine_is_selectable_without_changing_existing_default(self):
++        async def fake_run(image, result, engine, device, session_id, name):
++            return {'ocr': {'engine': engine}, 'device': device}
++        with tempfile.TemporaryDirectory() as directory, patch.object(api, 'OUT', Path(directory)), patch.object(api, '_run_analysis_worker', fake_run), TestClient(api.app) as client:
++            response = client.post('/api/analyze?ocr_engine=paddleocrvl16lora&device=gpu:0', content=image_bytes(), headers={'content-type':'image/png'})
++            self.assertEqual(response.status_code, 200, response.text)
++            self.assertEqual(response.json()['ocr']['engine'], 'paddleocrvl16lora')
++            default = client.post('/api/analyze', content=image_bytes(), headers={'content-type':'image/png'})
++            self.assertEqual(default.status_code, 200)
++            self.assertEqual(default.json()['ocr']['engine'], 'none')
++
++    def test_lora_rejects_unverified_cpu_before_creating_session_but_v6_keeps_cpu(self):
++        async def fake_run(*args): return {'ok': True}
++        with tempfile.TemporaryDirectory() as directory, patch.object(api, 'OUT', Path(directory)), patch.object(api, '_run_analysis_worker', fake_run), TestClient(api.app) as client:
++            response = client.post('/api/analyze?ocr_engine=paddleocrvl16lora&device=cpu', content=image_bytes())
++            self.assertEqual(response.status_code, 400)
++            self.assertIn('GPU', response.json()['detail'])
++            self.assertEqual(list(Path(directory).iterdir()), [])
++            response = client.post('/api/analyze?ocr_engine=paddleocrv6&device=cpu', content=image_bytes())
++            self.assertEqual(response.status_code, 200)
++
++    def test_compare_keeps_saved_document_byte_identical(self):
++        session = 'a'*32
++        result = {'results':[{'engine':'paddleocrv6','text':'base'},{'engine':'paddleocrvl16lora','text':'lora'}]}
++        with tempfile.TemporaryDirectory() as directory:
++            folder=Path(directory);saved=folder/(session+'.json');saved.write_bytes(b'{"user_edit":"preserve"}')
++            source=folder/(session+'.source.png');source.write_bytes(image_bytes())
++            runner = patch.object(comparison, 'run_comparison', AsyncMock(return_value=result)) if comparison else contextlib.nullcontext()
++            with patch.object(api,'OUT',folder), runner, TestClient(api.app) as client:
++                response=client.post('/api/sessions/'+session+'/compare-ocr?baseline=paddleocrv6&device=gpu:0')
++            self.assertEqual(response.status_code,200,response.text)
++            self.assertEqual(response.json()['results'][1]['text'],'lora')
++            self.assertEqual(saved.read_bytes(),b'{"user_edit":"preserve"}')
++
++    def test_comparison_rejects_paid_engine_and_missing_source(self):
++        with tempfile.TemporaryDirectory() as directory, patch.object(api,'OUT',Path(directory)), TestClient(api.app) as client:
++            response=client.post('/api/sessions/'+('a'*32)+'/compare-ocr?baseline=clova&device=gpu:0')
++            self.assertEqual(response.status_code,400)
++            response=client.post('/api/sessions/'+('a'*32)+'/compare-ocr?baseline=paddleocrv6&device=gpu:0')
++            self.assertEqual(response.status_code,404)
++
++
++class LoraAdapterTests(unittest.TestCase):
++    def test_corrupt_or_missing_weights_are_rejected_before_loading_models(self):
++        self.assertIsNotNone(adapter,'fixed LoRA adapter is missing')
++        with tempfile.TemporaryDirectory() as directory:
++            p=Path(directory)/'weight';p.write_bytes(b'abc')
++            self.assertEqual(adapter.check_digest(p,'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'), 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad')
++            with self.assertRaisesRegex(RuntimeError,'SHA-256'):adapter.check_digest(p,'0'*64)
++            with self.assertRaises(RuntimeError):adapter.check_digest(p.with_name('missing'),'0'*64)
++
++    def test_float_polygons_use_frozen_axis_aligned_crop_and_original_pixels(self):
++        self.assertIsNotNone(worker,'LoRA worker is missing')
++        with tempfile.TemporaryDirectory() as directory:
++            folder=Path(directory);source=folder/'source.png'
++            image=Image.new('RGB',(6,4));image.putdata([(x*20,y*30,10) for y in range(4) for x in range(6)]);image.save(source)
++            regions=worker.make_crops(source,[[[-1.2,1.1],[2.2,1.1],[2.2,4.8],[-1.2,4.8]],[[3.2,.2],[5.8,.2],[5.8,1.8],[3.2,1.8]]],folder/'crops')
++            self.assertEqual([r['bbox'] for r in regions],[[3,0,6,2],[0,1,3,4]])
++            with Image.open(regions[0]['image']) as crop:
++                self.assertEqual(crop.size,(3,2));self.assertEqual(crop.getpixel((0,0)),(60,0,10))
++
++    def test_empty_detection_does_not_load_torch_or_call_recognizer(self):
++        self.assertIsNotNone(adapter,'fixed LoRA adapter is missing')
++        def fake_stage(stage,image,output,device,workdir,**kwargs):
++            if stage!='detect': raise AssertionError('recognizer must not run without text detections')
++            Path(output).write_text(json.dumps({'regions':[],'width':20,'height':12,'image_sha256':'input','seconds':.1}))
++        with patch.object(adapter,'verify_adapter',return_value={'adapter_sha256':'approved'}), patch.object(adapter,'run_stage',side_effect=fake_stage):
++            text,details=adapter.recognize_lora(np.full((12,20,3),255,dtype=np.uint8),'gpu:0')
++        self.assertEqual(text,'');self.assertEqual(details['lines'],[])
++        self.assertFalse(details['metadata']['recognizer_called'])
++
++    def test_invalid_cpu_does_not_initialize_models(self):
++        self.assertIsNotNone(adapter,'fixed LoRA adapter is missing')
++        with self.assertRaisesRegex(ValueError,'GPU'):
++            adapter.recognize_lora(np.zeros((2,2,3),dtype=np.uint8),'cpu')
++
++
++class ComparisonTests(unittest.TestCase):
++    def test_baseline_gpu_model_is_released_before_lora_starts(self):
++        memory={'allocated':False}
++        def recognize(frame,engine,device=None):
++            if engine=='paddleocrv6':memory['allocated']=True;return 'baseline',{'lines':[]}
++            if memory['allocated']:raise RuntimeError('baseline GPU allocation still held')
++            return 'lora',{'lines':[]}
++        def release():memory['allocated']=False
++        with patch.object(comparison,'recognize',side_effect=recognize), patch.object(comparison,'release_paddleocrv6',side_effect=release,create=True):
++            result=comparison.compare_image(np.full((12,20,3),255,dtype=np.uint8),'paddleocrv6','gpu:0')
++        self.assertEqual(result['successful_engines'],2)
++        self.assertEqual(result['results'][1]['text'],'lora')
++
++    def test_failed_baseline_releases_gpu_before_lora_starts(self):
++        memory={'allocated':False}
++        def recognize(frame,engine,device=None):
++            if engine=='paddleocrv6':memory['allocated']=True;raise RuntimeError('baseline failed after allocating')
++            if memory['allocated']:raise RuntimeError('baseline GPU allocation still held')
++            return 'lora',{'lines':[]}
++        def release():memory['allocated']=False
++        with patch.object(comparison,'recognize',side_effect=recognize), patch.object(comparison,'release_paddleocrv6',side_effect=release,create=True):
++            result=comparison.compare_image(np.full((12,20,3),255,dtype=np.uint8),'paddleocrv6','gpu:0')
++        self.assertEqual(result['successful_engines'],1)
++        self.assertEqual(result['results'][1]['text'],'lora')
++
++    def test_each_engine_gets_identical_pixels_even_if_first_mutates_its_copy(self):
++        self.assertIsNotNone(comparison,'comparison module is missing')
++        image=np.full((12,20,3),255,dtype=np.uint8)
++        def recognize(frame,engine,device=None):
++            value=str(int(frame[0,0,0]));frame[:]=0
++            return value,{'lines':[],'metadata':{'device':device}}
++        with patch.object(comparison,'recognize',side_effect=recognize):
++            result=comparison.compare_image(image,'paddleocrv6','gpu:0')
++        self.assertEqual([r['text'] for r in result['results']],['255','255'])
++        self.assertEqual(int(image[0,0,0]),255)
++        self.assertEqual(result['results'][0]['input_sha256'],result['results'][1]['input_sha256'])
++
++    def test_one_engine_failure_is_explicit_and_does_not_hide_other_result(self):
++        self.assertIsNotNone(comparison,'comparison module is missing')
++        def recognize(frame,engine,device=None):
++            if engine=='paddleocrvl16lora':raise RuntimeError('selected adapter changed')
++            return 'baseline',{'lines':[]}
++        with patch.object(comparison,'recognize',side_effect=recognize):
++            result=comparison.compare_image(np.full((12,20,3),255,dtype=np.uint8),'paddleocrv6','gpu:0')
++        self.assertEqual(result['results'][0]['text'],'baseline')
++        self.assertIn('selected adapter changed',result['results'][1]['error'])
++        self.assertEqual(result['successful_engines'],1)
++
++    def test_timeout_reaps_only_its_own_process_group(self):
++        self.assertIsNotNone(comparison,'comparison module is missing')
++        with tempfile.TemporaryDirectory() as directory:
++            log=Path(directory)/'child.log'
++            command=[sys.executable,'-c','import os,time; print(os.getpid(),flush=True); time.sleep(60)']
++            with self.assertRaises(TimeoutError):asyncio.run(comparison.run_process(command,log,.4))
++            pid=int(log.read_text().strip())
++            with self.assertRaises(ProcessLookupError):os.kill(pid,0)
++
++
++if __name__=='__main__':unittest.main()

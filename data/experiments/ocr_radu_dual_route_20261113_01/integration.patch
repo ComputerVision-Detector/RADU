@@ -1,0 +1,72 @@
+--- before/src/cv/ocr_engine.py
++++ after/src/cv/ocr_engine.py
+@@ -195,6 +195,9 @@
+ 
+ def recognize(image: np.ndarray, engine: str, device: str | None = None) -> tuple[str, dict[str, Any]]:
+     key = engine.strip().lower().replace("-", "").replace("_", "")
++    if key == "paddleocrvl16routed":
++        from src.cv.ocr_dual_route import recognize_routed
++        return recognize_routed(image, device)
+     if key == "paddleocrvl16lora":
+         from src.cv.ocr_lora import recognize_lora
+         return recognize_lora(image, device)
+--- before/src/web/backend/app.py
++++ after/src/web/backend/app.py
+@@ -61,7 +61,7 @@
+ MAX_EMBEDDED_IMAGE_PIXELS = 40_000_000
+ ANALYSIS_TIMEOUT_SECONDS = 900
+ SESSION_ID_RE = re.compile(r"^[a-f0-9]{32}$")
+-SUPPORTED_ENGINES = {"none", "paddleocrv6", "paddleocrvl16", "paddleocrvl16lora", "clova"}
++SUPPORTED_ENGINES = {"none", "paddleocrv6", "paddleocrvl16", "paddleocrvl16lora", "paddleocrvl16routed", "clova"}
+ INFERENCE_LOCK = threading.Lock()
+ IMAGE_DECODE_LOCK = threading.Lock()
+ Image.MAX_IMAGE_PIXELS = None
+@@ -365,7 +365,7 @@
+         str(image_path), str(result_path), engine, device, session_id, original_name, str(OUT),
+     ]
+     log_path = result_path.with_suffix(".log")
+-    if engine == "paddleocrvl16lora":
++    if engine in {"paddleocrvl16lora", "paddleocrvl16routed"}:
+         from src.web.backend.ocr_compare import run_process
+         code = await run_process(command, log_path, ANALYSIS_TIMEOUT_SECONDS)
+         output = log_path.read_text(encoding="utf-8", errors="replace")[-4000:]
+@@ -456,7 +456,7 @@
+                 "lines": lines,
+                 "metadata": details.get("metadata", {}),
+             }
+-            if engine == "paddleocrvl16lora" and details.get("metadata", {}).get("generation_limit_regions"):
++            if engine in {"paddleocrvl16lora", "paddleocrvl16routed"} and details.get("metadata", {}).get("generation_limit_regions"):
+                 warnings.append({"code": "ocr_truncated", "message": "일부 LoRA OCR 출력이 생성 길이 한도에 도달했습니다. 원본과 대조해 확인하세요."})
+             for index, line in enumerate(lines):
+                 raw = line.get("bbox") or []
+@@ -528,7 +528,7 @@
+         raise HTTPException(400, f"Unsupported OCR engine: {engine}")
+     if device != "cpu" and not re.fullmatch(r"gpu(?::\d+)?", device):
+         raise HTTPException(400, "Paddle device must be cpu, gpu, or gpu:<index>")
+-    if engine == "paddleocrvl16lora" and device == "cpu":
++    if engine in {"paddleocrvl16lora", "paddleocrvl16routed"} and device == "cpu":
+         raise HTTPException(400, "LoRA OCR은 검증된 GPU 장치를 선택해 주세요.")
+     # Raw image uploads are preferred; multipart is retained for older clients.
+     content_type = request.headers.get("content-type", "application/octet-stream")
+--- before/src/web/frontend/index.html
++++ after/src/web/frontend/index.html
+@@ -24,7 +24,7 @@
+           <label class="upload-box" id="upload-box" for="image-file"><span class="upload-icon">⇧</span><span class="upload-meta"><b id="upload-name">순서도 이미지를 선택하세요</b><small id="upload-hint">SVG 및 래스터 이미지 · 파일 크기는 저장 공간과 메모리에 따라 제한</small></span></label>
+           <input id="image-file" class="sr-only" type="file" accept="image/*,.svg,.heic,.heif,.avif,.tif,.tiff,.bmp,.dib,.gif,.jfif,.jpe,.jp2,.j2k,.tga,.pcx,.psd,.ico,.cur,.ppm,.pgm,.pbm,.pnm,.qoi">
+           <div class="button-row"><button class="button" id="replace-image">이미지 선택</button><button class="button primary" id="analyze">이미지 분석</button></div><button class="button full" id="analyze-relations" disabled>관계 분석 실행</button><button class="button full retry-analysis" id="retry-analysis" hidden>분석 다시 시도</button>
+-          <label class="field"><span>텍스트 인식 엔진</span><select id="ocr-engine" class="control"><option value="none">OCR 없이 요소 분석</option><option value="paddleocrv6">PaddleOCR v6</option><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrvl16lora">PaddleOCR-VL 1.6 + LoRA (GPU)</option><option value="clova">CLOVA OCR (API 설정 필요)</option></select></label>
++          <label class="field"><span>텍스트 인식 엔진</span><select id="ocr-engine" class="control"><option value="none">OCR 없이 요소 분석</option><option value="paddleocrv6">PaddleOCR v6</option><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrvl16lora">PaddleOCR-VL 1.6 + LoRA (GPU)</option><option value="paddleocrvl16routed">한국어·영문 도식 라우팅 · 실험용 (GPU)</option><option value="clova">CLOVA OCR (API 설정 필요)</option></select></label>
+           <label class="field"><span>추론 장치</span><select id="device" class="control"><option value="cpu">CPU</option><option value="gpu:0">GPU 0</option><option value="gpu:1">GPU 1</option></select></label>
+           <label class="field"><span>OCR 비교 기준</span><select id="ocr-compare-baseline" class="control"><option value="paddleocrvl16">PaddleOCR-VL 1.6</option><option value="paddleocrv6">PaddleOCR v6</option></select></label>
+           <button class="button full" id="compare-ocr" disabled title="이미지를 분석한 뒤 GPU 장치를 선택해 같은 원본의 OCR 출력을 비교합니다">기존 엔진 · LoRA 비교</button>
+--- before/src/web/frontend/app.js
++++ after/src/web/frontend/app.js
+@@ -881,7 +881,7 @@
+       '"></label></div></label><label class="field"><span>인식 신뢰도 <b class="confidence-value">' +
+       (Number.isFinite(e.confidence)
+         ? Math.round(e.confidence * 100) + "%"
+-        : e.source === "paddleocrvl16lora" ? "미제공" : "수동") +
++        : ["paddleocrvl16lora", "paddleocrvl16routed"].includes(e.source) ? "미제공" : "수동") +
+       '</b></span><input class="control" id="prop-confidence" type="range" min="0" max="1" step="0.01" value="' +
+       (Number.isFinite(e.confidence) ? e.confidence : 1) + '" ' +
+       (e.source === "manual" ? "" : "disabled") + "></label>" +
