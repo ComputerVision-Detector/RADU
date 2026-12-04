@@ -5,7 +5,6 @@
 | `RADU_시연영상_TTS.mp4` | 아래 영상과 같은 화면에 한국어 AI 내레이션을 입힌 버전 (AAC 48kHz, -16 LUFS) |
 | `내레이션_대본.md` | 내레이션 문장과 영상 속 시작 시각 |
 | `RADU_시연영상.mp4` | 1920×1080 · 30fps · H.264 · 3분 36초 · 하단 자막 포함 · 소리 없음 |
-| `RADU_시연영상_자막없음.mp4` | 같은 영상, 자막만 뺀 버전(발표자가 직접 설명할 때) |
 | `RADU_시연영상_자막.srt` | 자막 텍스트·시간 (편집용) |
 | `tools/` | 다시 만드는 스크립트와 입력 이미지·분석 결과 |
 
@@ -42,7 +41,6 @@ cd tools
 $V record.py main && $V record.py korean && $V record.py compare   # 8860 서버가 떠 있어야 함
 $V cards.py
 $V compose.py plan_final.json ../RADU_시연영상.mp4 --srt ../RADU_시연영상_자막.srt
-$V compose.py plan_final.json ../RADU_시연영상_자막없음.mp4 --no-captions
 ```
 
 자막·확대 위치·속도는 `record.py`의 `R.cap`, `R.cam`, `R.speed`에서 바꿉니다. 원본 프레임은 `/home/data/claude-demo-work`(`RADU_DEMO_WORK`)에 저장됩니다.
