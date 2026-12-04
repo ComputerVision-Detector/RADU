@@ -103,9 +103,23 @@
       saveDocument({ silent: true, automatic: true });
     }, 1800);
   }
+  // RADU 복원: arrow direction (OCR arrow symbols and drawn arrows) -> connections and task
+  // order. doc.flow is recomputed on every edit, so the JSON always matches the canvas.
+  const flowReady = () => !hybrid && !!globalThis.RaduFlow;
+  // RADU 복원 with a photo is a side-by-side view: the photo with the recognised result on
+  // the left for reference, the restored page to edit on a blank canvas on the right.
+  const sideBySide = () => state.viewMode === "radu" && flowReady() &&
+      !!(state.doc?.image?.processed_source_url || state.doc?.image?.source_url || state.previewUrl),
+    splitCanvas = () => state.viewMode === "compare" || sideBySide();
+  function refreshFlow() {
+    if (!flowReady() || !state.doc || !Array.isArray(state.doc.elements)) return null;
+    state.doc.flow = RaduFlow.derive(state.doc);
+    return state.doc.flow;
+  }
   function commit() {
     if (!state.doc) return;
     RaduModel.normalize(state.doc);
+    refreshFlow();
     state.history = state.history.slice(0, state.historyIndex + 1);
     state.history.push(clone(state.doc));
     if (state.history.length > 80) state.history.shift();
@@ -121,6 +135,7 @@
     clearTimeout(scheduleLocalDraft.serverTimer);
   }
   function resetHistory() {
+    refreshFlow();
     state.history = state.doc ? [clone(state.doc)] : [];
     state.historyIndex = state.history.length - 1;
     state.savedDoc = state.doc ? clone(state.doc) : null;
@@ -192,9 +207,10 @@
   }
   function setCanvasSize() {
     const size = dimensions(), card = $("#canvas-card");
-    const compare = state.viewMode === "compare";
+    const compare = splitCanvas();
     $("#diagram").style.pointerEvents = state.viewMode === "ocr" ? "none" : "";
     card.classList.toggle("compare-mode", compare);
+    card.classList.toggle("side-by-side", sideBySide());
     card.style.width = size.width * (compare ? 2 : 1) + "px";
     card.style.height = size.height + "px";
     card.style.transform = "scale(" + state.zoom + ")";
@@ -211,7 +227,7 @@
     const size = dimensions(),
       area = $("#canvas-scroll"),
       fit = Math.min(
-      (area.clientWidth - 42) / (size.width * (state.viewMode === "compare" ? 2 : 1)),
+      (area.clientWidth - 42) / (size.width * (splitCanvas() ? 2 : 1)),
         (area.clientHeight - 42) / size.height,
         1,
       );
@@ -337,6 +353,10 @@
   }
   function render() {
     RaduModel.normalize(state.doc);
+    const comparisonSession = state.doc?.image?.source_url && state.doc.session_id;
+    const comparisonLink = $("#diagram-compare-link");
+    if (comparisonLink) comparisonLink.href = "/static/diagram-compare.html" +
+      (/^[a-f0-9]{32}$/.test(comparisonSession || "") ? "?session=" + encodeURIComponent(comparisonSession) : "");
     setCanvasSize();
     renderDiagram();
     renderList();
@@ -355,8 +375,12 @@
         ? ""
         : (image.processed_source_url || image.source_url) ||
           state.previewUrl || "";
-    $("#source-image").hidden = !source;
-    $("#source-image").src = source;
+    // RADU 복원 draws the restored document on a blank page, never over the photo; the photo
+    // with the recognised result stays beside it on the left.
+    const restoredView = state.viewMode === "radu" && flowReady(), beside = sideBySide();
+    $("#source-image").hidden = !source || restoredView && !beside;
+    if (!restoredView || beside) $("#source-image").src = source;
+    $("#diagram").classList.toggle("restored-view", restoredView);
     const hasOcr = !!(state.doc && state.doc.ocr);
     $("#ocr-view").disabled = !hasOcr;
     $("#radu-view").disabled = !hasOcr;
@@ -446,8 +470,17 @@
   }
   let renderedZoom = null;
   function renderDiagram() {
-    const svg = $("#diagram"), doc = state.doc;
-    renderedZoom = state.zoom;
+    drawDiagram($("#diagram"), state.viewMode, false);
+    // Side by side, the left half draws the same document over the photo as the overlay view does.
+    const reference = $("#source-overlay");
+    if (!reference) return;
+    if (sideBySide()) drawDiagram(reference, "overlay", true);
+    else reference.innerHTML = "";
+  }
+  // passive: a reference drawing with no handles, guides or editing; a click there selects.
+  function drawDiagram(svg, mode, passive) {
+    const doc = state.doc;
+    if (!passive) renderedZoom = state.zoom;
     if (!doc) {
       svg.innerHTML = "";
       return;
@@ -456,7 +489,7 @@
     svg.setAttribute("viewBox", "0 0 " + w + " " + h);
     svg.setAttribute("width", w);
     svg.setAttribute("height", h);
-    if (state.viewMode === "original") {
+    if (mode === "original") {
       svg.innerHTML = "";
       return;
     }
@@ -465,10 +498,70 @@
       map = new Map(doc.elements.map((e) => [e.id, e]));
     // Over the source image, draw detections like plotted bounding boxes: solid, saturated
     // outlines with no fill, at least ~2.5 screen pixels wide at the current zoom.
-    const overImage = !hybrid && ["overlay", "ocr", "radu"].includes(state.viewMode) &&
+    const overImage = !hybrid && ["overlay", "ocr"].includes(mode) &&
         Boolean(doc.image.processed_source_url || doc.image.source_url || state.previewUrl),
       outlineWidth = 2.5 / Math.max(state.zoom || 1, .01);
-    (state.viewMode === "ocr" ? [] : doc.relations || []).forEach((rel) => {
+    // RADU 복원 view: analysed on every draw, so a drag shows the new connections at once.
+    const restored = mode === "radu" && flowReady() ? RaduFlow.analyze(doc) : null,
+      px = (n) => n / Math.max(state.zoom || 1, .05),
+      huge = (e) => (e.bbox[2] - e.bbox[0]) * (e.bbox[3] - e.bbox[1]) >= w * h * .5;
+    if (restored) {
+      const head = (id, color) => '<marker id="' + id + '" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="' + color + '"/></marker>';
+      out += "<defs>" + head("radu-flow-head", "#3b4fd8") + head("radu-flow-loop", "#d2873d") + "</defs>";
+    }
+    const flowFont = "system-ui,'Noto Sans KR',sans-serif",
+      fittedText = (value, bbox, color, weight) => {
+        const bw = Math.max(1, bbox[2] - bbox[0]), bh = Math.max(1, bbox[3] - bbox[1]),
+          size = Math.max(px(8), Math.min(bh * .62, bw / Math.max(1, RaduFlow.measure(value)) * .98));
+        return '<text x="' + (bbox[0] + bw / 2) + '" y="' + (bbox[1] + bh / 2) + '" text-anchor="middle" dominant-baseline="central" font-size="' + size +
+          '" font-family="' + flowFont + '" font-weight="' + weight + '" fill="' + color + '" pointer-events="none">' + esc(value) + "</text>";
+      },
+      padded = (bbox) => [bbox[0] - px(4), bbox[1] - px(3), bbox[2] + px(4), bbox[3] + px(3)],
+      chip = (bbox, selected) => {
+        const b = padded(bbox);
+        return '<rect class="flow-chip" x="' + b[0] + '" y="' + b[1] + '" width="' + (b[2] - b[0]) + '" height="' + (b[3] - b[1]) + '" rx="' + px(6) +
+          '" fill="#f4f6ff" stroke="' + (selected ? "#5368e8" : "#3b4fd8") + '" stroke-width="' + px(selected ? 2.2 : 1.4) + '"/>';
+      },
+      connector = (edge) => {
+        const source = restored.units.get(edge.source), target = restored.units.get(edge.target),
+          anchor = (unit, toward) => unit.kind === "box" ? edgePoint(map.get(unit.element_id), toward) : RaduModel.boundary({ bbox: padded(unit.bbox) }, toward),
+          p = anchor(source, center(target)), q = anchor(target, center(source)),
+          color = edge.loop ? "#d2873d" : "#3b4fd8", head = edge.loop ? "radu-flow-loop" : "radu-flow-head",
+          d = "M " + p.x + " " + p.y + " L " + q.x + " " + q.y;
+        let markup = '<path class="flow-edge" d="' + d + '" fill="none" stroke="' + color + '" stroke-width="' + px(2) + '" stroke-linecap="round"' +
+          (edge.loop ? ' stroke-dasharray="' + px(6) + " " + px(4) + '"' : "") + ' marker-end="url(#' + head + ')"' +
+          (edge.directed ? "" : ' marker-start="url(#' + head + ')"') + '/><path d="' + d + '" fill="none" stroke="transparent" stroke-width="' + px(14) + '"/>';
+        if (edge.label) {
+          const size = px(12), mx = (p.x + q.x) / 2 + px(8), my = (p.y + q.y) / 2;
+          markup += '<text x="' + mx + '" y="' + my + '" font-size="' + size + '" font-family="' + flowFont + '" font-weight="700" fill="' + color + '" dominant-baseline="central" pointer-events="none">' + esc(edge.label) + "</text>";
+        }
+        return markup;
+      },
+      // Text in the restored view: plain words, step chips with their arrows, or an arrow mark.
+      restoredText = (e, selected) => {
+        // A page-sized text is a mis-sized model output; it has no place in the restored page.
+        if (huge(e)) return "";
+        const role = restored.roles.get(e.id) || { role: "text" }, own = restored.flow.edges.filter((edge) => edge.element_id === e.id),
+          hit = '<rect class="flow-hit" x="' + e.bbox[0] + '" y="' + e.bbox[1] + '" width="' + Math.max(2, e.bbox[2] - e.bbox[0]) + '" height="' + Math.max(2, e.bbox[3] - e.bbox[1]) +
+            '" fill="transparent" stroke="' + (selected ? "#5368e8" : "none") + '" stroke-width="' + px(1.5) + '" stroke-dasharray="' + px(5) + " " + px(4) + '"/>';
+        if (role.role === "mark") {
+          return hit + (own.length ? own.map(connector).join("")
+            : fittedText(e.text, e.bbox, "#d2873d", 700) + '<title>연결할 위·아래 또는 양옆 글자를 찾지 못한 화살표</title>');
+        }
+        if (role.role === "segments") {
+          return hit + role.units.map((id) => {
+            const unit = restored.units.get(id);
+            return (restored.stepOf.has(id) ? chip(unit.bbox, selected) : "") + fittedText(unit.text, unit.bbox, "#1f2937", 500);
+          }).join("") + own.map(connector).join("");
+        }
+        return hit + (role.role === "text" && restored.stepOf.has(role.unit) ? chip(e.bbox, selected) : "") + fittedText(e.text, e.bbox, "#1f2937", 400);
+      },
+      restoredStroke = (e) => e.type === "Arrow"
+        ? (doc.relations.some((r) => r.arrow_id === e.id && r.source && r.target) ? "#2f3b52" : "#d2873d")
+        : e.type === "Box"
+        ? (restored.stepOf.has(e.id) ? "#2f3b52" : e.semantic_type === "table-cell" ? "#8a96a8" : "#b4bccb")
+        : "#5368e8";
+    (mode === "ocr" ? [] : doc.relations || []).forEach((rel) => {
       if (rel.type !== "flows_to") return;
       const arrow = map.get(rel.arrow_id);
       if (arrow && arrow.start && arrow.end) return;
@@ -481,9 +574,12 @@
         (review ? 'stroke-dasharray="8 6"' : "") + ' marker-end="url(#' +
         (review ? "radu-warn-arrow" : "radu-arrow") + ')" opacity=".9"/>';
     });
-    doc.elements.filter(e => RaduModel.visible(doc,e) &&
-      (state.viewMode !== "ocr" ||
-        e.type === "Text" && e.source === doc.ocr?.engine)).forEach((e) => {
+    const drawn = doc.elements.filter(e => RaduModel.visible(doc,e) &&
+      (mode !== "ocr" ||
+        e.type === "Text" && e.source === doc.ocr?.engine));
+    // Page-sized elements (a page border, a mis-sized model box) go underneath; drawn on
+    // top they would catch every click and drag meant for the shapes inside them.
+    (hybrid ? drawn : drawn.filter(huge).concat(drawn.filter((e) => !huge(e)))).forEach((e) => {
       const b = e.bbox,
         x = b[0],
         y = b[1],
@@ -491,21 +587,28 @@
         eh = Math.max(2, b[3] - y),
         style = e.style || {},
         selected = state.selectedIds.includes(e.id) || e.id === state.selected,
+        flowNode = !!restored && restored.stepOf.has(e.id),
         stroke = selected
           ? "#5368e8"
-          : safeColor(style.stroke, e.type === "Arrow"
+          : safeColor(style.stroke, restored ? restoredStroke(e) : e.type === "Arrow"
           ? (overImage ? "#00a35c" : "#199574")
           : e.type === "Text"
           ? (overImage ? "#0b6bff" : "#4b8bc5")
           : (overImage ? "#ff5a00" : "#de8b48")),
-        sw = Math.max(overImage ? outlineWidth : 0, Math.min(30, Math.max(1, Number(style.stroke_width) || 2))),
-        fill = overImage ? "none" : safeColor(style.fill, "#ffffff");
+        sw = restored
+          ? Math.max(px(e.type === "Arrow" ? 1.1 : flowNode ? 2 : 1.3), Number(style.stroke_width) || 0)
+          : Math.max(overImage ? outlineWidth : 0, Math.min(30, Math.max(1, Number(style.stroke_width) || 2))),
+        fill = overImage || restored && !flowNode ? "none" : safeColor(style.fill, "#ffffff");
       out += '<g class="diagram-element" data-id="' + esc(e.id) +
-        '" tabindex="' + (state.viewMode === "ocr" ? "-1" : "0") +
-        '" role="' + (state.viewMode === "ocr" ? "img" : "button") + '" aria-label="' +
+        '" tabindex="' + (mode === "ocr" || passive ? "-1" : "0") +
+        '" role="' + (mode === "ocr" ? "img" : "button") + '" aria-label="' +
         esc(kindName(e) + " " + (e.text || e.id)) + '" style="cursor:' +
-        (state.tool === "select" ? "move" : "pointer") + '" opacity="' + (style.opacity ?? 1) + '"' +
-        (overImage ? ' pointer-events="all"' : "") +
+        (state.tool === "select" && !passive ? "move" : "pointer") + '" opacity="' + (style.opacity ?? 1) + '"' +
+        // In the reference drawing a page-sized element must not catch the clicks meant for the rest.
+        (overImage ? ' pointer-events="' + (passive && huge(e) ? "none" : "all") + '"' : "") +
+        // The words inside a step's shape are part of it: a press there grabs the shape.
+        (restored && e.type === "Text" && (huge(e) || restored.roles.get(e.id)?.role === "label" &&
+          restored.stepOf.has(restored.roles.get(e.id).unit)) ? ' pointer-events="none"' : "") +
         (e.rotation ? ' transform="rotate(' + Number(e.rotation) + " " +
           (x + ew / 2) + " " + (y + eh / 2) + ')"' : "") + '>';
       if (e.type === "Image") {
@@ -524,7 +627,8 @@
           dash = style.line_style === "dashed" ? ' stroke-dasharray="10 7"'
             : style.line_style === "dotted" ? ' stroke-dasharray="2 7"' : "";
         const markerKey="radu-marker-"+doc.elements.indexOf(e),
-          marker=(kind,start)=>kind==="none" ? "" : '<marker id="'+markerKey+(start?"-start":"-end")+'" markerWidth="10" markerHeight="10" refX="'+(start?2:8)+'" refY="5" orient="'+(start?"auto-start-reverse":"auto")+'" markerUnits="userSpaceOnUse"><path d="'+(kind==="diamond"?"M1 5L5 1L9 5L5 9Z":"M1 1L9 5L1 9Z")+'" fill="'+stroke+'"/></marker>',
+          markerSize=restored ? px(12) : 10,
+          marker=(kind,start)=>kind==="none" ? "" : '<marker id="'+markerKey+(start?"-start":"-end")+'" viewBox="0 0 10 10" markerWidth="'+markerSize+'" markerHeight="'+markerSize+'" refX="'+(start?2:8)+'" refY="5" orient="'+(start?"auto-start-reverse":"auto")+'" markerUnits="userSpaceOnUse"><path d="'+(kind==="diamond"?"M1 5L5 1L9 5L5 9Z":"M1 1L9 5L1 9Z")+'" fill="'+stroke+'"/></marker>',
           startStyle=style.marker_start||"none",endStyle=style.marker_end||"arrow";
         out+='<defs>'+marker(startStyle,true)+marker(endStyle,false)+'</defs>';
         out += '<path class="element-shape" d="' + path +
@@ -544,17 +648,22 @@
           lines.forEach((line, index) => out += '<tspan x="' + lx + '" dy="' + (index ? 18 : 0) + '">' + esc(line) + '</tspan>');
           out += "</text>";
         }
+      } else if (e.type === "Text" && restored) {
+        out += restoredText(e, selected);
       } else if (e.type === "Text") {
         out += '<rect class="element-shape" x="' + x + '" y="' + y +
           '" width="' + ew + '" height="' + eh + '" rx="3" fill="' +
-          (overImage ? (selected ? "#5268e817" : "none") : selected ? "#eef2ff" : hybrid && state.viewMode === "overlay" ? "#fffffff2" : "#54a1d10c") + '" stroke="' + stroke +
+          (overImage ? (selected ? "#5268e817" : "none") : selected ? "#eef2ff" : hybrid && mode === "overlay" ? "#fffffff2" : "#54a1d10c") + '" stroke="' + stroke +
           '" stroke-width="' + sw + '" ' +
           (selected || overImage ? "" : 'stroke-dasharray="5 4"') + "/>";
       } else {
-        out += renderBoxShape(e.shape || "process", x, y, ew, eh,
+        const shape = renderBoxShape(e.shape || "process", x, y, ew, eh,
           selected ? "#5268e817" : fill, stroke, sw);
+        // In the restored view a box that no arrow reaches is only a detection candidate.
+        out += restored && !flowNode && !selected && e.semantic_type !== "table-cell"
+          ? '<g stroke-dasharray="' + px(6) + " " + px(5) + '">' + shape + "</g>" : shape;
       }
-      if (e.type === "Box" || e.type === "Text") {
+      if (e.type === "Box" || e.type === "Text" && !restored) {
         const label = e.text ?? e.shape_label ?? (e.source ? "" : kindName(e)),
           textLayout = layoutText(label, ew, eh, Number(style.font_size) || Math.max(11, Math.min(20, eh * .22))),
           fontSize = textLayout.fontSize, lines = textLayout.lines,
@@ -573,7 +682,7 @@
         });
         out += "</text>";
       }
-      if (selected && !RaduModel.locked(doc,e) && state.selectedIds.length <= 1 && e.type === "Arrow") {
+      if (!passive && selected && !RaduModel.locked(doc,e) && state.selectedIds.length <= 1 && e.type === "Arrow") {
         const a = point(e.start, { x: x, y: y }),
           q = point(e.end, { x: b[2], y: b[3] });
         [["start", a], ["end", q]].forEach(([name, p]) => {
@@ -582,7 +691,7 @@
             Math.max(7, w * .004) + '" fill="white" stroke="#5368e8" stroke-width="' +
             Math.max(2, w * .0018) + '"/>';
         });
-      } else if (selected && !RaduModel.locked(doc,e) && state.selectedIds.length <= 1) {
+      } else if (!passive && selected && !RaduModel.locked(doc,e) && state.selectedIds.length <= 1) {
         const handles = {
           nw: [x, y],
           n: [x + ew / 2, y],
@@ -601,15 +710,24 @@
             Math.max(2, w * .0018) + '"/>';
         });
       }
-      if (e.type === "Box" && (state.tool === "arrow" || state.tool === "link")) {
-        const ports = [[x + ew / 2, y], [x + ew, y + eh / 2], [x + ew / 2, y + eh], [x, y + eh / 2]];
+      if (!passive && e.type === "Box" && (state.tool === "arrow" || state.tool === "link")) {
+        const ports =[[x + ew / 2, y], [x + ew, y + eh / 2], [x + ew / 2, y + eh], [x, y + eh / 2]];
         ports.forEach(([px, py]) => {
           out += '<circle class="connection-port" cx="' + px + '" cy="' + py + '" r="' + Math.max(5, w * .0035) + '" fill="#fff" stroke="#5368e8" stroke-width="' + Math.max(2, w * .0018) + '" pointer-events="none"/>';
         });
       }
       out += "</g>";
     });
-    if(state.selectedIds.length>1 && state.tool==="select") {
+    if (restored) {
+      // Step numbers in the order the arrows give.
+      restored.flow.nodes.forEach((node) => {
+        const unit = restored.units.get(node.id), corner = unit.kind === "box" ? unit.bbox : padded(unit.bbox), r = px(10);
+        out += '<g class="flow-step" pointer-events="none"><circle cx="' + corner[0] + '" cy="' + corner[1] + '" r="' + r + '" fill="#3b4fd8" stroke="#ffffff" stroke-width="' + px(1.5) +
+          '"/><text x="' + corner[0] + '" y="' + corner[1] + '" text-anchor="middle" dominant-baseline="central" font-size="' + px(node.step > 99 ? 8 : 11) +
+          '" font-family="' + flowFont + '" font-weight="700" fill="#ffffff">' + node.step + "</text></g>";
+      });
+    }
+    if(!passive && state.selectedIds.length>1 && state.tool==="select") {
       const items=state.doc.elements.filter(e=>state.selectedIds.includes(e.id)&&RaduModel.visible(doc,e)&&!RaduModel.locked(doc,e));
       if(items.length>1){
         const b=RaduModel.bounds(items),cx=(b[0]+b[2])/2,cy=(b[1]+b[3])/2;
@@ -619,12 +737,12 @@
         out+='</g>';
       }
     }
-    (state.guides || []).forEach((guide) => {
+    (passive ? [] : state.guides || []).forEach((guide) => {
       out += guide.axis === "x"
         ? '<line class="alignment-guide" x1="' + guide.value + '" y1="0" x2="' + guide.value + '" y2="' + h + '" pointer-events="none"/>'
         : '<line class="alignment-guide" x1="0" y1="' + guide.value + '" x2="' + w + '" y2="' + guide.value + '" pointer-events="none"/>';
     });
-    if (state.draw) {
+    if (state.draw && !passive) {
       const d = state.draw,
         x = Math.min(d.start.x, d.end.x),
         y = Math.min(d.start.y, d.end.y),
@@ -638,7 +756,7 @@
           '" height="' + Math.max(1, dh) +
           '" fill="#5368e818" stroke="#5368e8" stroke-width="3" stroke-dasharray="8 5"/>';
     }
-    if (state.marquee) {
+    if (state.marquee && !passive) {
       const m = state.marquee,
         x = Math.min(m.start.x, m.end.x),
         y = Math.min(m.start.y, m.end.y),
@@ -648,15 +766,22 @@
         '" height="' + height +
         '" fill="#5268e81a" stroke="#5268e8" stroke-width="2" stroke-dasharray="7 5" pointer-events="none"/>';
     }
-    if (doc.canvas?.ruler && state.viewMode !== "ocr") {
+    if (doc.canvas?.ruler && mode !== "ocr" && !passive) {
       const step = Math.max(50, Math.ceil(50 / Math.max(.1, state.zoom) / 50) * 50);
       out += '<g class="canvas-rulers" pointer-events="none"><path d="M0 0H'+w+'V20H20V'+h+'H0Z" fill="#f1f3f8" stroke="#b8c0d0" stroke-width="1"/>';
       for (let x = step; x < w; x += step) out += '<path d="M'+x+' 20V11" stroke="#8290a6"/><text x="'+(x+3)+'" y="10" font-size="9" fill="#657187">'+x+'</text>';
       for (let y = step; y < h; y += step) out += '<path d="M20 '+y+'H11" stroke="#8290a6"/><text x="3" y="'+(y-3)+'" font-size="9" fill="#657187">'+y+'</text>';
       out += '</g>';
     }
-    svg.innerHTML = out;
-    if (state.viewMode === "ocr") return;
+    // The reference drawing shares the page with #diagram, so its marker ids get their own prefix.
+    svg.innerHTML = passive ? out.replace(/(\sid="|url\(#)radu-/g, "$1source-radu-") : out;
+    if (mode === "ocr") return;
+    if (passive) {
+      $$(".diagram-element", svg).forEach((g) => g.onclick = () => {
+        if (state.tool !== "link") selectElement(g.dataset.id);
+      });
+      return;
+    }
     $$(".diagram-element", svg).forEach((g) => {
       g.onpointerdown = elementPointerDown;
       g.onclick = (ev) => {
@@ -731,9 +856,12 @@
       items.filter((e) => e.type === "Text").length;
     $("#count-shape").textContent =
       items.filter((e) => e.type === "Box").length;
+    // In RADU 복원 the arrow count includes the arrow symbols OCR read, and the relation
+    // count is the directed connections that set the task order.
+    const flow = state.viewMode === "radu" && flowReady() ? state.doc?.flow : null;
     $("#count-arrow").textContent =
-      items.filter((e) => e.type === "Arrow").length;
-    $("#count-relation").textContent =
+      items.filter((e) => e.type === "Arrow").length + (flow ? flow.summary.ocr_symbols : 0);
+    $("#count-relation").textContent = flow ? flow.summary.edges :
       rels.filter((r) => r.type === "flows_to").length;
     $("#warning-count").textContent = warnings.length +
       rels.filter((r) =>
@@ -741,7 +869,31 @@
         (!r.review_status || r.review_status === "pending")
       ).length;
     $("#analysis-state").textContent = !state.doc ? "대기 중"
-      : state.viewMode === "ocr" ? "OCR 기준 보기" : "검토 중";
+      : state.viewMode === "ocr" ? "OCR 기준 보기"
+      : flow ? "작업 순서 " + flow.summary.steps + "단계" : "검토 중";
+  }
+  // The task order the arrows give, at the top of the relation tab.
+  function flowPanel(doc) {
+    const flow = flowReady() ? doc.flow : null;
+    if (!flow) return "";
+    const s = flow.summary, head = '<section class="flow-panel" aria-label="작업 순서"><h3>작업 순서 <small>화살표 방향 기준</small></h3>';
+    if (!s.steps) {
+      return head + '<p class="hint">' + (flow.unresolved.length
+        ? "화살표 " + flow.unresolved.length + "개를 찾았지만 앞뒤로 이어 줄 글자나 도형을 찾지 못했습니다. RADU 복원 화면에 주황색으로 표시합니다."
+        : "화살표가 없어 순서를 정하지 못했습니다. 글자에 → ↓ 같은 화살표를 넣거나, 화살표 도구(↗)·연결 도구(⛓)로 도형을 이어 주세요.") + "</p></section>";
+    }
+    const name = (node) => node.text || "[" + (RaduFlow.shapeNames[node.shape] || "도형") + "]";
+    const sequences = flow.sequences.map((sequence) => '<li><b>흐름 ' + sequence.id + "</b><ol>" + sequence.steps.map((step) => {
+      const node = flow.nodes[step - 1],
+        next = flow.edges.filter((edge) => edge.source === node.id || !edge.directed && edge.target === node.id).map((edge) =>
+          (edge.directed ? "→" : "↔") + (edge.source === node.id ? edge.target_step : edge.source_step) +
+          (edge.label ? "(" + esc(edge.label) + ")" : "") + (edge.loop ? "↺" : ""));
+      return '<li><button class="flow-step-row" data-flow-element="' + esc(node.element_id) + '"><span class="flow-num">' + step + '</span><span class="flow-text">' +
+        esc(name(node)) + "</span>" + (next.length ? '<span class="flow-next">' + [...new Set(next)].join(" ") + "</span>" : "") + "</button></li>";
+    }).join("") + "</ol></li>").join("");
+    return head + '<p class="hint">OCR 화살표 기호로 ' + s.ocr_symbol_edges + "개, 도식 화살표로 " + s.diagram_edges + "개를 이어 " + s.steps +
+      "단계를 정했습니다. 화살표를 바꾸거나 옮기면 다시 계산되고 JSON의 flow에 반영됩니다.</p><ol class=\"flow-sequences\">" + sequences + "</ol>" +
+      (flow.unresolved.length ? '<p class="hint flow-warn">이어 줄 대상을 찾지 못한 화살표 ' + flow.unresolved.length + "개는 RADU 복원 화면에 주황색으로 표시합니다.</p>" : "") + "</section>";
   }
   function renderInspector() {
     const root = $("#inspector-content"), doc = state.doc;
@@ -783,7 +935,7 @@
     if (state.tab === "relations") {
       const relations = doc.relations || [],
         rels = state.relationFilter === "all" ? relations : relations.filter((r) => (r.review_status || "pending") === state.relationFilter);
-      root.innerHTML = '<div class="review-filter"><label>관계 검수 상태<select class="control" id="relation-filter"><option value="all">전체</option><option value="pending">확인 필요</option><option value="modified">수정됨</option><option value="confirmed">확인 완료</option><option value="deferred">보류</option></select></label></div>' + (rels.length
+      root.innerHTML = flowPanel(doc) + '<div class="review-filter"><label>관계 검수 상태<select class="control" id="relation-filter"><option value="all">전체</option><option value="pending">확인 필요</option><option value="modified">수정됨</option><option value="confirmed">확인 완료</option><option value="deferred">보류</option></select></label></div>' + (rels.length
         ? rels.map((r) =>
           '<div class="relation-row"><div class="relation-top"><span>' +
           esc(
@@ -825,6 +977,7 @@
           esc(r.id) + '" title="관계 삭제">×</button></div></div>'
         ).join("")
         : '<div class="inspector-empty">' + (relations.length ? "선택한 상태의 관계가 없습니다." : "화살표 도구로 연결을 그리거나 연결 도구로 두 도형을 선택하세요.") + "</div>");
+      $$("[data-flow-element]", root).forEach((row) => row.onclick = () => selectElement(row.dataset.flowElement));
       $("#relation-filter", root).value = state.relationFilter;
       $("#relation-filter", root).onchange = (event) => { state.relationFilter = event.target.value; renderInspector(); };
       $$(".relation-source,.relation-target,.review-state", root).forEach(
@@ -934,11 +1087,21 @@
       (e.type === "Arrow"
         ? '<div class="quality-card">화살표의 시작점·끝점과 연결 대상을 원본에서 확인하세요.</div><button class="button full" id="reverse-arrow">화살표 방향 반전</button>'
         : "") +
+      (e.type === "Text" && flowReady() && RaduFlow.hasArrow(e.text)
+        ? '<button class="button full" id="reverse-text-arrows" title="같은 글자에서 화살표 방향만 바꿉니다. 작업 순서가 다시 계산됩니다.">글자 속 화살표 방향 반전 (→ ↔ ←, ↓ ↔ ↑)</button>'
+        : "") +
       (Number.isFinite(e.confidence) && e.confidence < .7
         ? '<div class="quality-card">신뢰도가 낮습니다. 원본에서 내용과 위치를 확인해 주세요.</div>'
         : "") +
       "</div>";
     $$("[id^=prop-]", root).forEach((field) => field.onchange = applyChanges);
+    $("#reverse-text-arrows", root)?.addEventListener("click", () => {
+      const item = state.doc.elements.find((element) => element.id === state.selected);
+      if (!item || RaduModel.locked(state.doc, item)) { toast("잠금을 해제한 후 편집하세요.", true); return; }
+      item.text = RaduFlow.flipArrows(item.text);
+      if (item.source && item.source !== "manual") item.source = "manual-edit";
+      commit(); render(); status("글자 속 화살표 방향을 반전했습니다. 작업 순서를 다시 계산했습니다.");
+    });
     $("#reverse-arrow", root)?.addEventListener("click", () => {
       const arrow = state.doc.elements.find((item) => item.id === state.selected),
         relation = state.doc.relations.find((item) => item.arrow_id === state.selected);
@@ -1274,10 +1437,39 @@
       })),
       group: g,
     };
+    // A box carries the words written inside it, so moving the box keeps its label (and the
+    // JSON coordinates of those words) with it.
+    if (state.drag.mode === "move" && flowReady()) {
+      const movingBoxes = state.drag.ids.filter((boxId) => state.doc.elements.find((e) => e.id === boxId)?.type === "Box"),
+        carried = RaduFlow.textsInside(state.doc, movingBoxes).filter((textId) => {
+          const text = state.doc.elements.find((e) => e.id === textId);
+          return text && !state.drag.ids.includes(textId) && !RaduModel.locked(state.doc, text);
+        });
+      if (carried.length) {
+        state.drag.carried = new Set(carried);
+        state.drag.ids = state.drag.ids.concat(carried);
+        carried.forEach((textId) => { state.drag.boxes[textId] = state.doc.elements.find((e) => e.id === textId).bbox.slice(); });
+      }
+    }
     $("#diagram").setPointerCapture(event.pointerId);
     renderDiagram();
     renderList();
     renderInspector();
+  }
+  // A text dropped somewhere else belongs to the box it now sits in, or to none.
+  function reattachText(id) {
+    if (!flowReady()) return;
+    const holder = RaduFlow.holderOf(state.doc, id),
+      attached = (r) => (r.type === "contains" || r.type === "near_text") && r.target === id;
+    if (state.doc.relations.some((r) => r.type === "contains" && r.target === id && r.source === holder)) return;
+    if (!holder && !state.doc.relations.some(attached)) return;
+    state.doc.relations = state.doc.relations.filter((r) => !attached(r));
+    if (holder) {
+      let relationId = "contains-" + holder + "-" + id;
+      if (state.doc.relations.some((r) => r.id === relationId)) relationId += "-" + crypto.randomUUID().slice(0, 8);
+      state.doc.relations.push({ id: relationId, type: "contains", source: holder, target: id, status: "inferred", review_status: "modified" });
+    }
+    state.doc.warnings = (state.doc.warnings || []).filter((w) => !(w.code === "ambiguous_text_attachment" && w.element_id === id));
   }
   function createTable(start, end) {
     RaduModel.normalize(state.doc);
@@ -1684,11 +1876,13 @@
       ) {
         if (d.mode === "arrow-endpoint" && e.type === "Arrow") attachArrowByGeometry(e);
         d.ids.forEach((id) => {
+          if (d.carried?.has(id)) return;  // words that moved along with their box
           const item = state.doc.elements.find((candidate) =>
             candidate.id === id
           );
           if (item?.type === "Box") syncConnectedArrows(id);
           markRelations(id);
+          if (item?.type === "Text") reattachText(id);
         });
         if (e.type === "Arrow") {
           if (d.mode !== "arrow-endpoint") attachArrowByGeometry(e);
@@ -1740,7 +1934,8 @@
     editor.value = item.text || "";
     const originalText = editor.value;
     Object.assign(editor.style, {
-      left: x + "px",
+      // Split views draw the editable page in the right half of the card.
+      left: x + (splitCanvas() ? dimensions().width : 0) + "px",
       top: y + "px",
       width: Math.max(120, item.type === "Arrow" ? 180 : right - boxX) + "px",
       height: Math.max(28, item.type === "Arrow" ? 48 : bottom - boxY) + "px",
@@ -2719,6 +2914,55 @@
       toast(e.message, true);
     }
   }
+  // Show the current document (the analysis result plus any edits) as JSON without exporting a file.
+  function viewJson() {
+    if (!state.doc) { toast("먼저 이미지를 분석하거나 문서를 열어 주세요.", true); return; }
+    refreshFlow();
+    const doc = state.doc, root = $("#modal-root");
+    // flow (the restored order) and elements/relations follow every edit; ocr and structure
+    // are what the models returned at analysis time and are kept unchanged as the record.
+    const sections = [["flow", "복원 결과 · 작업 순서 (flow)"], ["", "전체 문서"], ["elements", "요소 (elements)"], ["relations", "관계 (relations)"],
+      ["ocr", "OCR 원본 (ocr · 분석 당시, 편집 미반영)"], ["structure", "구조 인식 원본 (structure · 분석 당시, 편집 미반영)"],
+      ["warnings", "경고 (warnings)"]].filter(([key]) => !key || doc[key] != null);
+    root.innerHTML = '<div class="modal-backdrop"><div class="modal json-view" role="dialog" aria-modal="true" aria-label="결과 JSON"><div class="modal-head"><h2>결과 JSON</h2><button class="modal-close" aria-label="닫기">×</button></div>' +
+      '<div class="json-view-tools"><select class="control" id="json-view-section" aria-label="표시할 부분">' + sections.map(([key, label]) => '<option value="' + key + '">' + esc(label) + '</option>').join("") +
+      '</select><button class="button" id="json-view-copy">복사</button><button class="button" id="json-view-download">파일로 저장</button></div>' +
+      '<p class="hint" id="json-view-info" role="status"></p><pre id="json-view-text" tabindex="0"></pre></div></div>';
+    let text = "";
+    const show = () => {
+      const key = $("#json-view-section", root).value, value = key ? doc[key] : doc;
+      text = JSON.stringify(value, null, 2);
+      $("#json-view-text", root).textContent = text;
+      $("#json-view-info", root).textContent = (Array.isArray(value) ? value.length + "개 항목 · " : "") + text.length.toLocaleString() + "자" +
+        (key === "ocr" || key === "structure" ? " · 모델이 분석 당시 반환한 원본 기록이라 편집해도 바뀌지 않습니다. 편집 결과는 flow·elements·relations에 있습니다."
+          : key === "flow" ? " · 화살표 방향으로 정한 연결과 작업 순서입니다. 요소를 옮기거나 화살표를 바꾸면 다시 계산됩니다."
+          : state.dirty ? " · 저장하지 않은 편집 내용이 포함되어 있습니다." : " · 지금 화면의 문서 내용입니다. 편집하면 편집 결과가 반영됩니다.");
+    };
+    $("#json-view-section", root).onchange = show;
+    $("#json-view-copy", root).onclick = async () => {
+      try { await navigator.clipboard.writeText(text); toast("JSON을 복사했습니다."); }
+      catch (error) {
+        const range = document.createRange(); range.selectNodeContents($("#json-view-text", root));
+        const selection = getSelection(); selection.removeAllRanges(); selection.addRange(range);
+        // navigator.clipboard is unavailable on plain-HTTP addresses; copy the selection instead.
+        let copied = false;
+        try { copied = document.execCommand("copy"); } catch (_) { /* not supported */ }
+        if (copied) { selection.removeAllRanges(); toast("JSON을 복사했습니다."); }
+        else toast("자동 복사가 막혀 있어 전체를 선택했습니다. Ctrl+C로 복사해 주세요.", true);
+      }
+    };
+    $("#json-view-download", root).onclick = () => {
+      const key = $("#json-view-section", root).value, link = document.createElement("a");
+      link.href = URL.createObjectURL(new Blob([text], { type: "application/json" }));
+      link.download = (doc.name || "radu").replace(/[\\/:*?"<>|]+/g, "_") + (key ? "." + key : "") + ".json";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    };
+    $(".modal-close", root).onclick = closeModal;
+    $(".modal-backdrop", root).onclick = (event) => { if (event.target === event.currentTarget) closeModal(); };
+    show();
+    $(".modal-close", root).focus();
+  }
   function exportMenu() {
     if (!state.doc) { toast("먼저 순서도를 만들거나 이미지를 분석해 주세요.", true); return; }
     const root = $("#modal-root");
@@ -2847,6 +3091,7 @@
   if ($("#compare-ocr")) $("#compare-ocr").onclick = compareOcr;
   if ($("#compare-ocr-reopen")) $("#compare-ocr-reopen").onclick = showOcrComparison;
   $("#export-menu").onclick = exportMenu;
+  if ($("#view-json")) $("#view-json").onclick = viewJson;
   $("#open-sessions").onclick = openSessions;
   $("#delete-selected").onclick = deleteSelected;
   $("#apply").onclick = applyChanges;
@@ -2934,11 +3179,21 @@
     state.viewMode = "radu";
     state.selected = null;
     state.selectedIds = [];
+    const flow = refreshFlow();
     render();
-    if (state.fitMode) fitCanvas();
-    status(state.doc.radu?.status === "not_run"
-      ? "RADU 미실행 상태입니다. 현재는 OCR 텍스트 오버레이만 표시합니다."
-      : "같은 OCR 텍스트에 RADU 도형·화살표 검출과 관계 복원을 함께 표시합니다.");
+    // The side-by-side view is twice as wide, so fit it even after a manual zoom.
+    if (state.fitMode || sideBySide()) fitCanvas();
+    if (!flow) {
+      status(state.doc.radu?.status === "not_run"
+        ? "RADU 미실행 상태입니다. 현재는 OCR 텍스트 오버레이만 표시합니다."
+        : "같은 OCR 텍스트에 RADU 도형·화살표 검출과 관계 복원을 함께 표시합니다.");
+      return;
+    }
+    const s = flow.summary;
+    status(s.steps
+      ? "화살표 방향으로 " + s.sequences + "개 흐름, " + s.steps + "단계를 복원했습니다 (OCR 화살표 기호 " + s.ocr_symbol_edges + "개 · 도식 화살표 " + s.diagram_edges + "개" +
+        (s.unresolved ? " · 이어 줄 대상이 없는 화살표 " + s.unresolved + "개는 주황색" : "") + "). 순서는 관계 탭에 있습니다."
+      : "화살표가 없어 작업 순서를 만들지 못했습니다. 글자에 → ↓ 같은 화살표를 넣거나 화살표·연결 도구로 이어 주세요.");
   };
   window.addEventListener("resize", () => {
     if (state.fitMode) fitCanvas();
@@ -2991,8 +3246,11 @@
       state.doc && state.selectedIds.length
     ) {
       e.preventDefault();
-      const delta = e.shiftKey ? 10 : 1, size = dimensions();
-      state.selectedIds.forEach((id) => {
+      const delta = e.shiftKey ? 10 : 1, size = dimensions(),
+        // Words inside a selected box move with it, as with dragging.
+        carried = flowReady() ? RaduFlow.textsInside(state.doc, state.selectedIds.filter((id) =>
+          state.doc.elements.find((candidate) => candidate.id === id)?.type === "Box")).filter((id) => !state.selectedIds.includes(id)) : [];
+      state.selectedIds.concat(carried).forEach((id) => {
         const item = state.doc.elements.find((candidate) =>
           candidate.id === id
         );
@@ -3017,7 +3275,7 @@
         );
         item.bbox = item.bbox.map((v, i) => v + (i % 2 === 0 ? mx : my));
         if (item.type === "Box") syncConnectedArrows(id);
-        markRelations(id);
+        if (!carried.includes(id)) markRelations(id);
       });
       commit();
       render();
@@ -3056,7 +3314,7 @@
     const area = $("#canvas-scroll"),
       after = $("#canvas-card").getBoundingClientRect();
     area.scrollLeft += (after.left - bounds.left) +
-      (next - previous) * dimensions().width * rx;
+      (next - previous) * dimensions().width * (splitCanvas() ? 2 : 1) * rx;
     area.scrollTop += (after.top - bounds.top) +
       (next - previous) * dimensions().height * ry;
   }, { passive: false });
@@ -3081,6 +3339,7 @@
     if (!hybrid && draft?.document && confirm("이 브라우저에 저장된 자동 복구 문서가 있습니다. 복구할까요?")) {
       beginDocumentReplacement();
       state.doc = validateImportedDoc(draft.document);
+      refreshFlow();
       state.file = null;
       state.selected = null;
       state.selectedIds = [];

@@ -97,3 +97,23 @@ GPU가 필요하다(CPU는 400). OCR 모드와 독립이라 자동·한국어 �
 | 영문·도식 글자 | PaddleOCR-VL 1.6 | r8 / α16 | 공개 데이터 전사 9,920개, epoch 2 | 자동 모드의 글자 영역별 선택 | `data/experiments/ocr_radu_dual_route_20261113_01/epoch-2-adapter` |
 | Qwen3-VL 도식 | Qwen3-VL-4B-Instruct | r16 / α32 | 16개 source, step 6,000 | 구조 인식 "도식" | `models/radu/qwen3-vl-4b-lora-final/checkpoint-6000` |
 | Qwen3-VL 수식·표 | Qwen3-VL-4B-Instruct | r16 / α32 | 같은 학습, step 18,000 | 구조 인식 "수식", "표" | `models/radu/qwen3-vl-4b-lora-final/checkpoint-18000` |
+
+## 결과 JSON 바로 보기 (2026-11-16 추가)
+
+상단 "JSON 보기"는 지금 문서(분석 결과와 이후 편집 내용)를 창에서 JSON으로 보여 준다. 처음에는 `flow`(작업 순서, 아래 절)를 보여 주고, 전체 문서 또는 `elements`·`relations`·`ocr`·`structure`·`warnings`만 골라 볼 수도 있다. 복사와 파일 저장을 지원한다. `ocr`·`structure`는 분석 당시 모델이 반환한 원본 기록이라 편집해도 바뀌지 않고, 편집 결과는 `flow`·`elements`·`relations`에 있다. 모델별 adapter·시간 기록은 `ocr.metadata`와 `structure.metadata`에 있다. 서버 요청 없이 브라우저의 문서를 그대로 보여 준다.
+
+## RADU 복원과 작업 순서 `flow` (2026-11-18 추가)
+
+"RADU 복원"은 화면을 둘로 나눈다. 왼쪽은 원본 사진 위에 인식 결과를 그린 참고 화면(오버레이 보기와 같음)이고, 오른쪽은 빈 캔버스에 도형·글자·화살표를 다시 그리고 화살표 방향으로 정한 작업 순서 번호를 붙인 편집 화면이다. 두 쪽은 같은 문서를 보여 주므로 오른쪽에서 고친 내용이 왼쪽에도 반영되고, 왼쪽에서 요소를 누르면 오른쪽에서 선택된다. 같은 글자라도 화살표 방향에 따라 순서가 달라진다. `6G → 스타링크`는 6G가 먼저고 `6G ← 스타링크`는 스타링크가 먼저다. 흐름별 단계 목록은 "관계" 탭 맨 위에 있다.
+
+- OCR 화살표 기호: 인식 글자 속 `→ ← ↑ ↓ ↔ ↕`와 `->`·`=>`·`<-`. 줄 안의 화살표는 그 줄을 단계로 나누고, 줄 앞·뒤의 화살표는 옆 글자와 잇고, 따로 떨어진 `↓`·`↑`는 위·아래의 가장 가까운 글자와 잇는다. 화살표 옆의 짧은 글자(`↓T`의 `T`)는 연결 라벨이 된다.
+- 도식 화살표: 구조 인식의 `flows_to` 관계로 상자를 잇는다. 상자 안 글자가 그 단계의 이름이 된다.
+- 순서: 연결을 따라 위상 정렬하고, 앞뒤가 정해지지 않은 단계는 읽기 순서(위→아래, 왼→오른)로 둔다. 되돌아가는 연결은 반복(`loop`)으로 표시한다.
+
+`flow`는 편집(이동, 글자 수정, 화살표 반전, 실행 취소)할 때마다 다시 계산되고, 자동 저장과 내보내기에 함께 들어간다. `sequences`는 흐름별 단계, `nodes`는 단계와 원래 요소(`element_id`), `edges`는 연결이다. `edges`의 `via`는 출처를 나타낸다: `ocr_symbol`(OCR 기호), `diagram_arrow`(도식 화살표), `link`(화살표 요소 없는 `flows_to` 관계). `unresolved`는 이어 줄 대상을 찾지 못한 화살표다.
+
+편집기에서 상자를 옮기면 안의 글자가 함께 움직인다. 화살표가 든 글자는 "요소 속성"의 "글자 속 화살표 방향 반전"으로 방향을 바꿀 수 있다. 페이지 절반 이상을 덮는 요소는 맨 아래에 그려서 다른 요소를 고를 때 걸리지 않는다.
+
+- `src/web/frontend/flow-restore.js`(`RaduFlow`)는 연결과 순서를 계산한다. 테스트는 `tests/web_flow_restore_test.js`다.
+- `src/web/frontend/restore-view.css`는 복원 화면 스타일이다.
+- `index.html`·`app.js`를 바꿨으므로 `configs/ocr_cv_final.lock.json`의 설치 파일 hash를 갱신했다(release `radu-cv-final-2026-11-18-side-by-side`). OCR 모델·정책·frozen 실험 기록은 그대로다.
